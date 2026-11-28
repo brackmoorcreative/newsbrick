@@ -1,0 +1,1849 @@
+{
+  "version": 1,
+  "date": "2026-11-28",
+  "generatedAt": "2026-11-28T17:38:19.465Z",
+  "model": "gemini-3.5-flash-lite",
+  "categories": [
+    {
+      "id": "top-world",
+      "title": "Top Stories · World",
+      "bricks": [
+        {
+          "id": "top-world-0",
+          "headline": "Spain Votes in High-Stakes Snap Election",
+          "summary": "Spaniards are voting in a snap general election called by Prime Minister Pedro Sánchez. Opinion polls suggest the Socialist government could face defeat by a conservative coalition that includes the far-right Vox party.",
+          "whyItMatters": "A shift in Spain's government could change European policies on migration, defense, and the war in Gaza.",
+          "explainer": "Spaniards are heading to the polls in a high-stakes snap general election called by Socialist Prime Minister Pedro Sánchez. The vote could bring a far-right party into Spain's government for the first time since the country returned to democracy in 1975. Polls indicate that Sánchez and his party could lose power to a coalition of conservative and far-right parties, which would alter the nation's political landscape and influence broader European Union policies.",
+          "keyTerms": [
+            {
+              "term": "Snap election",
+              "definition": "An election called earlier than legally required by the electoral schedule."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/b9a77ff0acafa5113462214754989b05ee5eaa94/654_0_4700_3760/master/4700.jpg?width=140&quality=85&auto=format&fit=max&s=5aa95d7f3c0f3a35c0aa42658d5cf634",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Spain to vote in election that could put far right in power for first time since Franco",
+              "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco"
+            },
+            {
+              "name": "DW",
+              "title": "As Spain votes, what could change for Europe?",
+              "url": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-world-4025-rdf"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Two visions of Spain collide as voters weigh PM Sanchez’s record",
+              "url": "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-1",
+          "headline": "Taiwan Ruling Party Wins Local Elections",
+          "summary": "Taiwan's ruling Democratic Progressive Party won its best local election result in a decade. The party nearly doubled the number of local constituencies it controls in a vote expected to anger Beijing.",
+          "whyItMatters": "Local election results in Taiwan can signal voter moods and influence regional tensions involving China.",
+          "explainer": "Taiwan's ruling Democratic Progressive Party (DPP) secured a major victory in local elections, nearly doubling the number of mayoral and county races it controls. The strong showing comes after a poor performance four years ago. Analysts expect the outcome to draw scrutiny and anger from Beijing, which claims the self-ruled island as its territory.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/1f0eb7fd86d1d5b48750744f4d17758191b19de3/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=4f78362ca34c955940579c9c2a2263c6",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+              "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
+            }
+          ]
+        },
+        {
+          "id": "top-world-2",
+          "headline": "Victorian Labor Suffers Historic Defeat",
+          "summary": "Victoria's Labor government lost power after 12 years in office following a historic defeat in the state election. The Coalition won a majority government, and Jess Wilson is set to become the state's first popularly elected female premier.",
+          "whyItMatters": "This political shift changes state leadership, public policy, and funding priorities for millions of residents in Victoria, Australia.",
+          "explainer": "Australia's Victorian Labor party suffered a historic defeat, ending 12 years in power as the Coalition won a majority government. Jess Wilson is slated to become the state's first popularly elected female premier following the severe loss. Meanwhile, minor parties like the Greens saw significant gains during the election cycle.",
+          "keyTerms": [
+            {
+              "term": "Premier",
+              "definition": "The head of government in a state of a federal nation like Australia."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/70dd71dda5062cecb8d206d21febef2cfb8c172f/275_0_3756_3005/master/3756.jpg?width=140&quality=85&auto=format&fit=max&s=e4e17eee86c9a1c29970481f3d4f53ef",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Victorian election 2026: Coalition wins majority government as Labor suffers historic defeat",
+              "url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making",
+              "url": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Wilson vows to ‘bring back hope’ after historic victory in Vic election – as it happened",
+              "url": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb"
+            }
+          ]
+        },
+        {
+          "id": "top-world-3",
+          "headline": "Two Staff Killed in Gaza Clinic Strike",
+          "summary": "An Israeli strike on a medical clinic in Gaza City killed two staff members from Médecins Sans Frontières. The international charity condemned the attack, stating the clinic's location was known to the Israeli military.",
+          "whyItMatters": "Attacks on medical facilities disrupt emergency healthcare access and endanger aid workers in conflict zones.",
+          "explainer": "An Israeli airstrike hit a clinic in Gaza City operated by the international charity Médecins Sans Frontières, resulting in the deaths of two staff members. The charity condemned the strike, noting that the building was clearly marked and its coordinates were shared with the military. The Israeli military stated it was targeting members of Hamas in the area.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/2b407f70dc48284cb361ed01b3cabb77ccda0da2/516_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=951a3dcd4239d93beadf5c30d7e021fc",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+              "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike"
+            },
+            {
+              "name": "BBC News",
+              "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+              "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-4",
+          "headline": "Explosion Near Afghan School Kills Students",
+          "summary": "An explosion near a middle school in Afghanistan killed at least six students and injured nearly 100 others. Local officials stated the blast originated from a nearby depot used for storing mining explosives.",
+          "whyItMatters": "Tragedies like this deeply affect local families and highlight ongoing safety hazards from leftover munitions and storage sites.",
+          "explainer": "An explosion near a middle school in Asadabad, Afghanistan, resulted in the deaths of several students and left nearly a hundred others injured. According to the Afghan interior ministry and local officials, the blast was an accident caused by carelessness at a nearby depot used for storing mining explosives rather than a deliberate attack.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+              "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+              "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Several students killed in blast beside Afghan school",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/several-students-killed-in-blast-beside-afghan-school?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-world",
+      "title": "Politics · World",
+      "bricks": [
+        {
+          "id": "politics-world-0",
+          "headline": "Spain Votes in High-Stakes Election With Far-Right Surge",
+          "summary": "Spaniards are voting in a snap general election called by Socialist Prime Minister Pedro Sanchez. Polls suggest the conservative party and the far-right Vox could win a majority, which would bring the far right into government for the first time since 1975.",
+          "whyItMatters": "The election outcome could change Spain's approach to migration, defense, and international conflicts like the war in Gaza.",
+          "explainer": "Spain is holding a snap general election that could significantly shift European politics. Prime Minister Pedro Sanchez called the vote early following political friction. Opinion polls indicate that a conservative coalition, which includes the far-right Vox party, could achieve a majority. If the far right enters government, it would mark a historic shift for the country, which has not seen a far-right party in power since the end of Francisco Franco's dictatorship in 1975. Observers note the results could alter Madrid's stance on key European Union issues, including defense policy and migration.",
+          "keyTerms": [
+            {
+              "term": "Snap general election",
+              "definition": "An election called earlier than the date it was originally scheduled for."
+            },
+            {
+              "term": "Far right",
+              "definition": "Political groups that hold strongly conservative views, often emphasizing strict national sovereignty and border control."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/b9a77ff0acafa5113462214754989b05ee5eaa94/654_0_4700_3760/master/4700.jpg?width=140&quality=85&auto=format&fit=max&s=5aa95d7f3c0f3a35c0aa42658d5cf634",
+          "sources": [
+            {
+              "name": "DW",
+              "title": "As Spain votes, what could change for Europe?",
+              "url": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-world-4025-rdf"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Spain to vote in election that could put far right in power for first time since Franco",
+              "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Two visions of Spain collide as voters weigh PM Sanchez’s record",
+              "url": "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-1",
+          "headline": "Taiwan Ruling Party Scores Major Victory in Local Elections",
+          "summary": "Taiwan's ruling Democratic Progressive Party won its best local election result in a decade, nearly doubling the constituencies it controls. The strong showing by the party is expected to anger Beijing.",
+          "whyItMatters": "Local election results in Taiwan signal shifts in public support for the island's political leadership amid ongoing regional tensions with China.",
+          "explainer": "Taiwan's ruling Democratic Progressive Party (DPP) secured a major win in local elections across the island, taking at least nine of the 22 mayoral and county magistrate races. This is a dramatic recovery from its poor performance four years ago and marks the party's best local election result in ten years. Voters cast ballots for mayors, council members, and local leaders. Because the DPP advocates for Taiwan's separate identity, the strong election outcome is expected to draw a negative reaction from Beijing, which claims the island as its territory.",
+          "keyTerms": [
+            {
+              "term": "Constituency",
+              "definition": "A body of voters in a specified area who elect a representative to a legislative body."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/1f0eb7fd86d1d5b48750744f4d17758191b19de3/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=4f78362ca34c955940579c9c2a2263c6",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+              "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
+              "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-2",
+          "headline": "International Tribunal Rejects Argentina's Bid to Block Falklands Oil",
+          "summary": "An international tribunal rejected Argentina's request to stop oil and gas exploration near the Falkland Islands. The UK government urged Argentina to end economic pressure on the territory after the ruling.",
+          "whyItMatters": "The decision allows offshore oil projects to proceed in a disputed region, affecting the economic future of the British overseas territory.",
+          "explainer": "An international tribunal has dismissed an application by Argentina to suspend an offshore oil and gas project near the Falkland Islands. The project, known as Sea Lion, involves a joint venture between UK and Israeli companies exploring the waters around the disputed territory. Argentina sought to block the drilling as part of its ongoing claim to sovereignty over the islands. Following the ruling, the United Kingdom called on Buenos Aires to halt what it termed economic warfare and pressure against the islands.",
+          "keyTerms": [
+            {
+              "term": "Sovereignty",
+              "definition": "The authority of a state to govern itself or another territory."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Argentina's bid to stop Falklands oil drilling rejected",
+              "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
+              "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Argentina fails to block oil drilling off Falkland Islands",
+              "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-3",
+          "headline": "Blast Near Afghan School Kills Students",
+          "summary": "An explosion near a middle school in Afghanistan killed several students and injured nearly a hundred others. An interior ministry spokesman stated the blast was caused by carelessness at a nearby explosives depot.",
+          "whyItMatters": "The tragedy highlights the persistent dangers children face from unsecured military materials left behind in conflict zones.",
+          "explainer": "An explosion occurred next to a middle school in Asadabad, Afghanistan, resulting in the deaths of at least six students and injuring 97 others. An official spokesperson for the Afghan interior ministry explained that the blast was not an intentional attack, but rather the result of carelessness at a nearby explosives depot. Decades of conflict in Afghanistan have left behind various weapon stockpiles and munitions depots that continue to pose severe safety risks to civilians, particularly children living near them.",
+          "keyTerms": [
+            {
+              "term": "Depot",
+              "definition": "A building or place where supplies or weapons are stored."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+              "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Several students killed in blast beside Afghan school",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/several-students-killed-in-blast-beside-afghan-school?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-world",
+      "title": "Economy · World",
+      "bricks": [
+        {
+          "id": "economy-world-0",
+          "headline": "Energy Bills to Soar by 26% in January",
+          "summary": "Energy bills will rise by 26% for millions of homes in January. A jump in gas prices caused by the war in Iran is driving the sharp cost increase.",
+          "whyItMatters": "Higher energy bills directly reduce the money families have left for food, housing, and other daily necessities.",
+          "explainer": "Households in certain regions are facing a steep financial shock as utility costs jump significantly. The primary driver behind this price hike is a severe surge in global gas prices, which has been triggered by ongoing conflict involving Iran. When the cost of the fuel used to generate power and heat homes rises sharply, energy companies pass those expenses directly on to consumers. For many ordinary people, this increase means difficult choices about turning on the heat during the coldest months of the year, directly squeezing household budgets and creating widespread anxiety over basic survival costs.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Millions of households face a confirmed 26% spike in energy bills starting in January due to surging gas prices from the Iran war.",
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e16/live/61435b70-ea7a-11f1-99b6-a35a62fa4264.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Will new energy fixes cost more in January?",
+              "url": "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "'We're scared to turn our heating on'",
+              "url": "https://www.bbc.co.uk/news/videos/c6jd7yj4ve9xo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-1",
+          "headline": "Airline Norse Atlantic Files for Bankruptcy",
+          "summary": "Low-cost airline Norse Atlantic has suspended all flights and filed for bankruptcy. The Norwegian carrier struggled to make a profit before fuel prices spiked.",
+          "whyItMatters": "Travelers holding tickets may face canceled plans, and airline workers lose their jobs as the company shuts down.",
+          "explainer": "Norse Atlantic, a budget-friendly airline based in Norway, has officially filed for bankruptcy and grounded all of its flights. The company had already been struggling to become profitable in a very competitive aviation market. However, the final blow came when aviation fuel prices spiked dramatically due to the ongoing war in Iran. Operating an airline requires massive amounts of fuel, and when those costs soar suddenly, budget carriers operating on thin profit margins often cannot survive. This sudden collapse leaves passengers scrambling for alternative travel plans and employees facing sudden joblessness.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The low-cost airline Norse Atlantic has officially grounded all flights and filed for bankruptcy due to high aviation fuel costs.",
+          "importance": 7,
+          "image": null,
+          "sources": [
+            {
+              "name": "DW",
+              "title": "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs",
+              "url": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-bus-2091-rdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-africa",
+      "title": "World · Africa",
+      "bricks": [
+        {
+          "id": "region-africa-0",
+          "headline": "Kenyan Cult Leader Convicted Over More Deaths",
+          "summary": "A court in Kenya found doomsday cult leader Paul Mackenzie guilty of killing 123 followers. The conviction follows his recent sentencing for the mass murder of children.",
+          "whyItMatters": "This case brings a measure of justice to families affected by one of the deadliest cult tragedies in modern history.",
+          "explainer": "A court in Kenya has found doomsday cult leader Paul Mackenzie guilty of the deaths of 123 followers. This new conviction comes just weeks after he was sentenced for the mass murder of children. The trials follow the discovery of mass graves in a remote forest, shocking the nation and drawing international attention to the dangers of extremist groups.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Paul Mackenzie has now been found guilty of killing an additional 123 followers following his previous child murder convictions.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd53/live/e165d810-ea74-11f1-a828-d384c0290f6b.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Kenyan doomsday cult leader convicted over further 123 deaths",
+              "url": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-asia",
+      "title": "World · Asia & Pacific",
+      "bricks": [
+        {
+          "id": "region-asia-0",
+          "headline": "Myanmar Military Airstrike Kills 21 at Wedding",
+          "summary": "A military air strike hit a wedding venue in Myanmar. At least twenty-one people died in the attack, according to a rights group.",
+          "whyItMatters": "This attack directly threatens the safety and lives of ordinary civilians caught in Myanmar's ongoing conflict.",
+          "explainer": "Myanmar has been caught in a civil conflict since the military took power in a coup. Rights groups frequently report on airstrikes hitting civilian areas, causing mass casualties. This recent attack on a wedding venue highlights the severe dangers ordinary people face during everyday celebrations in the country.",
+          "keyTerms": [
+            {
+              "term": "Air strike",
+              "definition": "An attack where military aircraft drop bombs or fire missiles from the sky."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-1",
+          "headline": "Explosion Near School in Afghanistan Kills Students",
+          "summary": "An explosion happened right beside a middle school in Afghanistan. At least six students were killed and nearly a hundred others were hurt.",
+          "whyItMatters": "This tragic event threatens the safety of children and families seeking education in Afghanistan.",
+          "explainer": "Afghanistan continues to experience frequent security incidents and explosions that target public spaces, including schools. Children and education staff face immense risks as safety conditions remain fragile across the country under Taliban rule, impacting daily life and basic rights to schooling.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Several students killed in blast beside Afghan school",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/several-students-killed-in-blast-beside-afghan-school?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-2",
+          "headline": "Taiwan's Ruling Party Wins Big in Local Elections",
+          "summary": "Taiwan's ruling Democratic Progressive Party won its best local election result in a decade. The party nearly doubled the number of local constituencies it controls.",
+          "whyItMatters": "These local results show how Taiwanese voters feel about current leadership and may influence future relations with Beijing.",
+          "explainer": "Voters across Taiwan cast ballots for mayors, council members, and other local leaders in twenty-two districts. The ruling Democratic Progressive Party secured victories in at least nine mayoral and county races. Observers note the strong outcome is likely to increase political tensions with Beijing.",
+          "keyTerms": [
+            {
+              "term": "Constituency",
+              "definition": "An area whose voters elect a representative to a governing body."
+            }
+          ],
+          "disagreement": null,
+          "update": "Taiwan's ruling party secured its best local election result in a decade, nearly doubling its controlled constituencies despite concerns over foreign interference.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/1f0eb7fd86d1d5b48750744f4d17758191b19de3/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=4f78362ca34c955940579c9c2a2263c6",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+              "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
+              "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-europe",
+      "title": "World · Europe",
+      "bricks": [
+        {
+          "id": "region-europe-0",
+          "headline": "Spain Votes in High-Stakes Election Amid Housing Crisis",
+          "summary": "Spaniards are voting in a snap general election. Socialist Prime Minister Pedro Sánchez faces a strong challenge from conservative and far-right leaders. High housing costs have become the central issue for voters.",
+          "whyItMatters": "The election could bring a far-right party into Spain's government for the first time in decades and shift the country's stance on migration and European defense.",
+          "explainer": "Voters across Spain are heading to the polls in a high-stakes snap general election called by Prime Minister Pedro Sánchez. The socialist leader is fighting to stay in power against conservative challenger Alberto Núñez Feijóo and potential coalitions with far-right groups like Vox. The campaign has been dominated by public frustration over soaring housing costs, which many young people say make buying or renting a home nearly impossible. The outcome could change how one of Europe's largest nations handles foreign policy, immigration, and support for Ukraine.",
+          "keyTerms": [
+            {
+              "term": "Snap election",
+              "definition": "An election called earlier than scheduled by law."
+            },
+            {
+              "term": "Coalition",
+              "definition": "A group of political parties working together to form a government."
+            }
+          ],
+          "disagreement": null,
+          "update": "Voters are casting their ballots today as candidates make their final appeals.",
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/b9a77ff0acafa5113462214754989b05ee5eaa94/654_0_4700_3760/master/4700.jpg?width=140&quality=85&auto=format&fit=max&s=5aa95d7f3c0f3a35c0aa42658d5cf634",
+          "sources": [
+            {
+              "name": "DW",
+              "title": "As Spain votes, what could change for Europe?",
+              "url": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-world-4025-rdf"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Spain to vote in election that could put far right in power for first time since Franco",
+              "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco"
+            },
+            {
+              "name": "BBC News",
+              "title": "Spanish PM and rivals rally supporters in final pitch for votes",
+              "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Spanish election: What you need to know and what's at stake",
+              "url": "https://www.bbc.co.uk/news/articles/c6wy4ejnyvdyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Who to watch in Spain's election race",
+              "url": "https://www.bbc.co.uk/news/articles/cxr5g4lyp94no?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Leaders clash in final Spain election debate as housing dominates run-in",
+              "url": "https://www.bbc.co.uk/news/articles/ckr5gr4g8gn5o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-1",
+          "headline": "EU Leaders Fail to Reach Agreement on Budget and Aid",
+          "summary": "European Union leaders failed to agree on a new seven-year budget during a summit in Brussels. Talks broke down over financial aid for Ukraine and a proposed tax on major U.S. tech companies.",
+          "whyItMatters": "Delays in the EU budget could stall long-term funding for Ukraine and affect economic plans across member countries.",
+          "explainer": "European Union leaders wrapped up a tense summit without a deal on the bloc's upcoming seven-year budget. Deep divisions remain among member states, particularly over how to fund financial and military aid for Ukraine. The budget proposal also includes a three percent tax on large U.S. tech companies to help generate extra revenue, adding another layer of disagreement. Officials hope to resume talks and conclude the budget process by the end of the year.",
+          "keyTerms": [
+            {
+              "term": "Bloc",
+              "definition": "A group of countries working together for a common purpose."
+            }
+          ],
+          "disagreement": null,
+          "update": "Divisions among member states remain deep after talks stalled at the recent Brussels summit.",
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a83/live/c35a2570-ea0f-11f1-8868-df2967876f4c.jpg",
+          "sources": [
+            {
+              "name": "DW",
+              "title": "Divisions deepen between EU member states after tense budget summit",
+              "url": "https://www.dw.com/en/divisions-deepen-between-eu-member-states-after-tense-budget-summit/a-80078599?maca=en-rss-en-world-4025-rdf"
+            },
+            {
+              "name": "BBC News",
+              "title": "EU leaders fail to bridge budget splits as talks stall",
+              "url": "https://www.bbc.co.uk/news/articles/cw4gnm3m9deno?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-latam",
+      "title": "World · Latin America",
+      "bricks": [
+        {
+          "id": "region-latam-0",
+          "headline": "Tribunal Rejects Argentina's Bid to Stop Falklands Oil",
+          "summary": "An international tribunal rejected Argentina's request to stop oil drilling near the Falkland Islands. The UK government called on Argentina to end economic pressure on the islands following the ruling.",
+          "whyItMatters": "This ruling affects the local economy and oil project vital to the British overseas territory, while keeping regional tensions high between Argentina and the UK.",
+          "explainer": "An international court has turned down a legal request from Argentina to stop an offshore oil project near the Falkland Islands. Argentina had tried to halt the Sea Lion project, which is important for the future of the British overseas territory. After the court's decision, the United Kingdom urged Argentina to stop putting economic pressure on the islands. The islands are located in the South Atlantic and have been a subject of a long-standing dispute between the two nations.",
+          "keyTerms": [
+            {
+              "term": "International tribunal",
+              "definition": "A court made up of international judges that decides legal disputes between countries."
+            },
+            {
+              "term": "Offshore oil project",
+              "definition": "A project that drills for oil in the ocean water far from the land."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/32371dbe4bb863597422e9658bc6f2ab94586f6c/301_0_2043_1635/master/2043.jpg?width=140&quality=85&auto=format&fit=max&s=ea56b0b7871d801ab073df12080686d1",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
+              "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Argentina fails to block oil drilling off Falkland Islands",
+              "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-1",
+          "headline": "Climate Crisis and US Crackdown Strain Guatemalan Migrants",
+          "summary": "Severe droughts are ruining farmland in rural Guatemala, leaving Indigenous families with barely any food. As the US increases deportations, many climate migrants attempting to journey north find their options disappearing.",
+          "whyItMatters": "This crisis directly threatens the livelihoods and safety of rural families who depend on farming to survive.",
+          "explainer": "In eastern Guatemala, small farms in an Indigenous Maya village are suffering from a severe lack of rain during the rainy season. Crops like maize are barely growing or failing completely due to the worsening climate crisis. Because people can no longer grow enough food to survive, more villagers are attempting to trek north. However, tighter US deportations and border crackdowns are closing off those escape routes, leaving rural families with fewer options.",
+          "keyTerms": [
+            {
+              "term": "Climate migrants",
+              "definition": "People who must leave their homes because changes in the weather and environment ruin their ability to live there."
+            },
+            {
+              "term": "Deportations",
+              "definition": "When a government forces a person who is not a citizen to leave the country."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/b89ec80234738b8d7d92f09174624f3e678927ab/1561_521_6229_4983/master/6229.jpg?width=140&quality=85&auto=format&fit=max&s=cdc42eb6d96ac3ca7855ceacd788690d",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+              "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-2",
+          "headline": "Eight Dead in Peruvian Military Helicopter Crash",
+          "summary": "A Peruvian military helicopter crashed in a remote area known for drug trafficking. Eight people died, while the pilot was the sole survivor during a rescue mission.",
+          "whyItMatters": "This tragic accident impacts military families and emergency rescue operations in a dangerous region.",
+          "explainer": "A Peruvian military helicopter crashed while on a rescue mission in a remote part of the country. The area is well known for drug trafficking activities. Out of the people on board, eight individuals lost their lives. Only the pilot survived the crash and is now recovering.",
+          "keyTerms": [
+            {
+              "term": "Rescue mission",
+              "definition": "An operation organized to find and save people who are lost, trapped, or in danger."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/faea/live/b54be270-eadc-11f1-81da-2ff518b71d00.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Eight killed in Peruvian military helicopter crash",
+              "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-mideast",
+      "title": "World · Middle East",
+      "bricks": [
+        {
+          "id": "region-mideast-0",
+          "headline": "Two medical charity staff killed in Gaza City strike",
+          "summary": "An Israeli strike hit a clinic run by Médecins Sans Frontières in Gaza City. Two staff members were killed in the blast. The medical charity said its location was well-marked and known to the military.",
+          "whyItMatters": "This touches the safety of aid workers and civilians trying to get medical care during the conflict.",
+          "explainer": "Médecins Sans Frontières, also known as Doctors Without Borders, is an international charity that provides medical care in places affected by violence and disaster. The group reported that an Israeli strike hit their clinic in Gaza City, killing two staff members. The charity stated that the military knew where the clinic was located and that it had clear markings. The World Health Organization condemned the attack, while Israel claimed that security guards at the facility were members of Hamas.",
+          "keyTerms": [
+            {
+              "term": "Médecins Sans Frontières",
+              "definition": "An international medical charity that provides aid in war zones and disaster areas."
+            }
+          ],
+          "disagreement": "The charity says the strike hit a clearly marked clinic, while Israel claims security guards at the site were members of Hamas.",
+          "update": null,
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/2b407f70dc48284cb361ed01b3cabb77ccda0da2/516_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=951a3dcd4239d93beadf5c30d7e021fc",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+              "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-1",
+          "headline": "Iran responds to Kuwait drone strike claims",
+          "summary": "Iran blamed the US and Israel for trying to escalate war after Italy and Kuwait linked Tehran to a drone strike. The attack had killed two Italian technicians. Regional aviation continues to face severe disruptions from the conflict.",
+          "whyItMatters": "Rising tensions between nations can affect regional safety and global travel costs.",
+          "explainer": "Italy and Kuwait previously stated that an Iranian drone was involved in a strike on a Kuwaiti air-defense station that killed two workers. Iran responded by pointing to Europe's role in the war and stating that the US and Israel might be trying to make the conflict worse. Meanwhile, the ongoing crisis in the region has caused fuel costs to spike, forcing some budget airlines to end their flights.",
+          "keyTerms": [],
+          "disagreement": "Italy and Kuwait say an Iranian drone caused the strike, while Iran denies responsibility and blames the US and Israel.",
+          "update": "Iran stated that the US and Israel may be trying to escalate the war following accusations from Italy and Kuwait.",
+          "importance": 8,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+              "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-2",
+          "headline": "Healthcare workers face attacks in the West Bank",
+          "summary": "Human rights groups report that paramedics in the occupied West Bank are facing increasing attacks. Armed settlers and soldiers fired at medics trying to help wounded villagers. The incidents highlight growing dangers for local emergency responders.",
+          "whyItMatters": "This affects the safety of local healthcare workers and the ability of injured people to get emergency help.",
+          "explainer": "Human rights groups have reported a rise in attacks against Palestinian healthcare workers in the occupied West Bank. In one recent incident, paramedics trying to help wounded people after a village attack came under gunfire. Medics say they face regular threats from armed settlers and soldiers while trying to do their jobs.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/1365070fc8389da0874c16002ebd52add8ee8c2d/699_0_3541_2832/master/3541.jpg?width=140&quality=85&auto=format&fit=max&s=3c4463a74d3e1b46e34b2587fdbe437a",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "‘Systematic assault’: paramedics blocked and attacked by Israeli settlers and soldiers in West Bank",
+              "url": "https://www.theguardian.com/world/2026/nov/27/paramedics-blocked-attacked-by-settlers-west-bank"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "top-us",
+      "title": "Top Stories · United States",
+      "bricks": [
+        {
+          "id": "top-us-0",
+          "headline": "Thanksgiving Storms Leave Hundreds of Thousands Without Power",
+          "summary": "Severe storms hit both coasts of the United States over Thanksgiving, knocking out power for hundreds of thousands of people. High winds and heavy rain flooded roads, downed trees, and caused major travel delays.",
+          "whyItMatters": "Power outages and travel delays disrupted holiday plans and daily life for hundreds of thousands of people trying to get home or celebrate.",
+          "explainer": "A powerful weather system swept across parts of the United States during the Thanksgiving holiday, bringing damaging winds and heavy rain. The severe conditions flooded roadways and knocked down trees, cutting off electricity to nearly one million customers, particularly on the East Coast and in Pennsylvania. Utility crews have been working to restore power, while travelers faced significant delays trying to return home.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Crews are still working to restore power for thousands of homes a day after the massive Thanksgiving storm.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/058e/live/011ab230-eaab-11f1-9d2d-dd9286f639a6.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
+              "url": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "News Wrap: Crews work to restore power for thousands after Thanksgiving storm",
+              "url": "https://www.pbs.org/newshour/show/news-wrap-crews-work-to-restore-power-for-thousands-after-thanksgiving-storm"
+            },
+            {
+              "name": "BBC News",
+              "title": "Severe Thanksgiving storms leave roads flooded and trees fallen",
+              "url": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels",
+              "url": "https://www.npr.org/2026/11/27/g-s1-156004/up-first-newsletter-thanksgiving-storm-black-friday-shopping-asylum-supreme-court"
+            },
+            {
+              "name": "NPR",
+              "title": "From Thanksgiving blackouts to Black Friday, a holiday hit by wild weather and economic woes",
+              "url": "https://www.npr.org/2026/11/27/nx-s1-6054884/thanksgiving-weather-black-friday"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-us",
+      "title": "Politics · United States",
+      "bricks": [
+        {
+          "id": "politics-us-0",
+          "headline": "Republicans Rethink Tariffs After Recent Election Losses",
+          "summary": "Following heavy election losses tied to rising costs, some Republicans are open to reconsidering President Trump's tariff plans. The shift gives Democrats a new chance to challenge these trade policies.",
+          "whyItMatters": "Tariffs can raise the cost of everyday goods for consumers, affecting household budgets and the broader economy.",
+          "explainer": "After suffering major losses in recent elections where voters worried about rising costs, some Republican lawmakers are rethinking new taxes on imported goods known as tariffs. These levies are a central part of President Trump's global trade agenda. This shift inside the Republican party gives Democrats a new opening to challenge the trade policies. Economists and politicians disagree on whether tariffs protect local jobs or simply drive up prices for shoppers buying everyday products.",
+          "keyTerms": [
+            {
+              "term": "Tariff",
+              "definition": "A tax placed on goods brought in from other countries."
+            }
+          ],
+          "disagreement": null,
+          "update": "Lawmakers are rethinking these trade plans following election losses tied to rising costs.",
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-11T141701Z_915037207_RC2PLOAJAKCL_RTRMADP_3_USA-CONGRESS-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Republicans rethink tariffs, giving Democrats an opening to challenge Trump",
+              "url": "https://www.pbs.org/newshour/politics/republicans-rethink-tariffs-giving-democrats-an-opening-to-challenge-trump"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-1",
+          "headline": "Supreme Court to Review Trump Asylum Restrictions",
+          "summary": "President Trump's sweeping rules have nearly ended asylum for people coming to the U.S. The Supreme Court will soon decide if these actions take away legal rights.",
+          "whyItMatters": "This decision will determine the legal rights of vulnerable people seeking safety in the United States.",
+          "explainer": "President Trump has used various immigration changes, including an asylum ban, mass firings, and new legal maneuvers, to virtually stop the processing of asylum seekers. Legal advocates argue these sudden shifts deny people due process and violate their rights. The Supreme Court is set to review the case to decide if the administration's actions are lawful. The outcome will shape how the U.S. handles individuals fleeing danger in their home countries.",
+          "keyTerms": [
+            {
+              "term": "Asylum",
+              "definition": "Protection given by a country to someone fleeing danger in their homeland."
+            },
+            {
+              "term": "Due Process",
+              "definition": "The legal right to a fair trial and proper legal procedures."
+            }
+          ],
+          "disagreement": null,
+          "update": "The Supreme Court is preparing to review whether these immigration shifts deny individuals proper legal process.",
+          "importance": 8,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5079x3386+0+0/resize/5079x3386!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2F2e%2Fbd2ef7014b16a3b474a9ef7aad59%2Fgettyimages-2301934612.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Trump effectively ended asylum. Advocates look to the Supreme Court to restore it",
+              "url": "https://www.npr.org/2026/11/27/nx-s1-6037854/trump-effectively-ended-asylum-supreme-court"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-2",
+          "headline": "New Democratic Attorneys General May Shift Justice System",
+          "summary": "Recent Democratic victories in attorney general races could change how state laws are enforced. The new officials may alter which crimes are investigated and lead to new lawsuits.",
+          "whyItMatters": "State attorneys general have the power to launch major lawsuits and shape law enforcement priorities that affect public safety and civil rights.",
+          "explainer": "State attorneys general are top legal officers who enforce state laws, defend state policies, and launch legal challenges against federal rules or private companies. Recent elections brought a new wave of Democratic attorneys general into office across parts of the United States. Observers note this shift could lead to different priorities for criminal investigations, consumer protection, and environmental lawsuits. These decisions directly affect the legal landscape and rights of residents in those states.",
+          "keyTerms": [
+            {
+              "term": "Attorney General",
+              "definition": "The top legal officer of a state or country who handles legal matters for the government."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5966x3977+0+0/resize/5966x3977!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F34%2Fac%2F5997b06047b288aee65e30c7da98%2Fap26078063733457.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "New wave of Democratic attorneys general may reshape the justice system",
+              "url": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-us",
+      "title": "Economy · United States",
+      "bricks": [
+        {
+          "id": "economy-us-0",
+          "headline": "Americans Spend Heavily on Black Friday Despite High Inflation",
+          "summary": "Shoppers turned out in large numbers for Black Friday sales. Many consumers used buy-now-pay-later programs to manage holiday costs as prices remain high.",
+          "whyItMatters": "This spending shows how everyday Americans are stretching their personal finances to afford holiday gifts despite ongoing inflation.",
+          "explainer": "Black Friday remains one of the busiest shopping days of the year, drawing massive crowds to physical stores even as online shopping grows. Retailers offered deep discounts weeks in advance to attract budget-conscious buyers. Many consumers relied on financing tools like buy-now-pay-later plans to afford gifts. Economists and retail experts are watching these holiday sales closely to gauge the overall health of consumer spending.",
+          "keyTerms": [
+            {
+              "term": "Inflation",
+              "definition": "A general rise in the prices of goods and services over time."
+            },
+            {
+              "term": "Buy Now, Pay Later",
+              "definition": "A type of short-term financing that lets shoppers pay for purchases in installments."
+            }
+          ],
+          "disagreement": null,
+          "update": "Millions of shoppers turned to buy-now-pay-later financing programs to handle holiday costs as the shopping weekend continued.",
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/online-shopping-photo-1-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "American consumers face pitfalls with rise of 'buy now, pay later'",
+              "url": "https://www.pbs.org/newshour/show/american-consumers-face-pitfalls-with-rise-of-buy-now-pay-later"
+            },
+            {
+              "name": "CNBC",
+              "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
+              "url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Weeks of hot deals are encouraging record Black Friday spending despite inflation concerns",
+              "url": "https://www.pbs.org/newshour/economy/before-sunrise-at-macys-a-familiar-black-friday-ritual-returns-despite-weeks-of-online-deals"
+            },
+            {
+              "name": "NPR",
+              "title": "Record spending expected on Black Friday",
+              "url": "https://www.npr.org/2026/11/27/nx-s1-6047460/record-spending-expected-on-black-friday"
+            },
+            {
+              "name": "NPR",
+              "title": "Why Americans are still Black Friday shopping despite strained wallets",
+              "url": "https://www.npr.org/2026/11/27/nx-s1-6054846/why-americans-are-still-black-friday-shopping-despite-strained-wallets"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-1",
+          "headline": "President Trump Demands Probe Into Higher GDP Data",
+          "summary": "President Donald Trump called a major upward revision of third-quarter economic growth a mistake. He demanded an immediate investigation into the Commerce Department.",
+          "whyItMatters": "Official economic data shapes policies that affect jobs, interest rates, and the cost of living for everyday Americans.",
+          "explainer": "The gross domestic product, or GDP, measures the total value of goods and services produced in a country. Government agencies regularly update these figures as more information becomes available. President Trump argued that the latest significant upward revision was incorrect and called for a federal investigation into the Commerce Department's handling of the numbers.",
+          "keyTerms": [
+            {
+              "term": "GDP",
+              "definition": "Gross domestic product measures the total value of all goods and services produced in a country."
+            }
+          ],
+          "disagreement": null,
+          "update": "President Trump continued to dispute the latest gross domestic product figures, demanding an immediate investigation into the Commerce Department.",
+          "importance": 7,
+          "image": null,
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
+              "url": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-top",
+      "title": "Sports · Top Headlines",
+      "bricks": [
+        {
+          "id": "sports-top-0",
+          "headline": "Spain beats Great Britain to reach Davis Cup final",
+          "summary": "Spain defeated Great Britain 2-0 in the semi-finals of the Davis Cup. Rafael Jodar and Carlos Alcaraz earned crucial wins to send Spain through to the final.",
+          "whyItMatters": "This determines which nation takes home the historic tennis trophy, impacting the players' national legacies and fan pride.",
+          "explainer": "The Davis Cup is an international team tennis competition run by the International Tennis Federation. It is described as the World Cup of Tennis, where players compete representing their home countries in knockout rounds throughout the year. Spain secured their spot in the final after victories by Rafael Jodar and Carlos Alcaraz over Great Britain's team, ending British captain Leon Smith's tenure.",
+          "keyTerms": [
+            {
+              "term": "Davis Cup",
+              "definition": "An international men's team tennis tournament played in a knockout format."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c20/live/532e74a0-eb3a-11f1-99b6-a35a62fa4264.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Alcaraz sends Spain into Davis Cup final with dominant win against Fery",
+              "url": "https://www.bbc.co.uk/sport/tennis/videos/cmp3vqkkyvd7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "GB miss out on Davis Cup final as Alcaraz stars for Spain",
+              "url": "https://www.bbc.co.uk/sport/tennis/articles/cr0jxq709ngxo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Jodar beats Norrie to give Spain lead in Davis Cup",
+              "url": "https://www.bbc.co.uk/sport/tennis/videos/cq98xepg73pyo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-1",
+          "headline": "Nottingham Forest defeats Chelsea as struggles continue",
+          "summary": "Nottingham Forest beat Chelsea 3-2 in the Premier League. Morgan Gibbs-White scored twice and Igor Jesus added a goal, handing Chelsea their third straight league defeat.",
+          "whyItMatters": "The loss deals a blow to Chelsea's standing in the Premier League table and heightens pressure on the team during a tough slump.",
+          "explainer": "Nottingham Forest secured a home victory against Chelsea in the Premier League thanks to strong performances from Morgan Gibbs-White and Igor Jesus. The win provides a boost for Forest, who have fought hard this season. Meanwhile, the defeat marks three losses in a row for Chelsea, leading to frustration among fans and pressure on manager Xabi Alonso and defender Wesley Fofana.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9676/live/9a001150-eab2-11f1-a094-5fdc692f3e33.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Glasner praises 'smart' Igor Jesus after Chelsea win",
+              "url": "https://www.bbc.co.uk/sport/football/videos/ck7v2lpe2rpgo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Chelsea must stick together in 'difficult moment' - Alonso",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgpj5xn0do?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Gibbs-White scores twice as Forest beat struggling Chelsea",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cm5y10n8e737o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "'You're not welcome here' - fans turn on Fofana as Chelsea lose again",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cmqlqeqd4wg5o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-2",
+          "headline": "Steelers beat Broncos following Aaron Rodgers departure",
+          "summary": "The Pittsburgh Steelers defeated the Denver Broncos 27 points to nothing. The win followed a chaotic week that included the team releasing starting quarterback Aaron Rodgers.",
+          "whyItMatters": "The victory helps the Steelers move forward on the field after a high-profile roster change that drew massive fan and media attention.",
+          "explainer": "The Pittsburgh Steelers bounced back from a turbulent week to secure a convincing shutout victory against the Denver Broncos. Earlier in the week, the franchise made major headlines by publicly criticising and releasing their starting quarterback, Aaron Rodgers. Despite the off-field drama, the team rallied to score 27 points and claim the win.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfbf/live/70eb4160-eb46-11f1-99a1-253766e7ad8b.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Steelers overcome Rodgers drama with win over Broncos",
+              "url": "https://www.bbc.co.uk/sport/american-football/videos/c69vw7dyr9v3o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-3",
+          "headline": "Wales and Ireland finish Nations Championship campaigns with wins",
+          "summary": "Wales defeated Japan 40-10 in their final match of the Nations Championship. Meanwhile, Ireland beat Australia 38-14 to finish fifth in the tournament.",
+          "whyItMatters": "These results wrap up the international rugby season for these countries, giving fans a final look at their teams' form.",
+          "explainer": "The inaugural Nations Championship concluded with strong performances from both Wales and Ireland. Wales secured a comfortable six-try victory over Japan at Twickenham's Allianz Stadium. Elsewhere in London, Ireland bounced back to beat Australia 38-14, securing fifth place in the tournament standings despite some concern over low crowd attendance.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd20/live/9fb67910-eb46-11f1-867f-2ba50c8646d5.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Farrell says low Twickenham crowd for Ireland win 'a shame'",
+              "url": "https://www.bbc.co.uk/sport/rugby-union/articles/crn4kw7yp8jko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Wales 40-10 Japan - highlights",
+              "url": "https://www.bbc.co.uk/sport/rugby-union/videos/cw987djzvdmjo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Wales end Nations Championship with hearty win over Japan",
+              "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm7021z6xze6o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Watch: Ireland recover to beat Australia in London",
+              "url": "https://www.bbc.co.uk/sport/rugby-union/videos/c83vg3vd4yryo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-4",
+          "headline": "Brentford beats Manchester United to keep relegation fears alive",
+          "summary": "Brentford secured a 2-1 victory at Old Trafford against Manchester United. Callum Wilson scored twice to hand Brentford their first win at the stadium since 1937.",
+          "whyItMatters": "The loss deepens Manchester United's struggles and keeps them facing the threat of relegation from the Premier League.",
+          "explainer": "Manchester United suffered a historic home defeat as Brentford claimed their first victory at Old Trafford since 1937. Striker Callum Wilson scored two goals to lead Brentford to the win. The result leaves Manchester United struggling near the bottom of the table and places intense pressure on the players and coaching staff as the season progresses.",
+          "keyTerms": [
+            {
+              "term": "Relegation",
+              "definition": "The process where the worst-performing teams are moved down to a lower league."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3612/live/98295210-eb4d-11f1-99b6-a35a62fa4264.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Whose Man Utd days look numbered? Player ratings",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nfl",
+      "title": "Sports · NFL",
+      "bricks": [
+        {
+          "id": "sports-nfl-0",
+          "headline": "Steelers Route Broncos in 27-5 Win After Tough Week",
+          "summary": "The Pittsburgh Steelers beat the Denver Broncos 27-5 on Friday. Steelers players said they played with extra energy following a difficult week. Broncos quarterback Bo Nix said he let his team down after a tough game.",
+          "whyItMatters": "This win helps the Steelers in the standings, while the Broncos must bounce back from a rough loss to keep their playoff hopes alive.",
+          "explainer": "The Pittsburgh Steelers secured a dominant 27-5 victory over the Denver Broncos on Friday. The team played with high intensity following a turbulent week that included a national spotlight on roster changes. The defense scored two touchdowns and pressured Broncos quarterback Bo Nix all game. Nix admitted after the match that he felt he let his team down after struggling on the field. The win gives the Steelers a much-needed boost, while Denver is left to fix mistakes before their next matchup.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://a.espncdn.com/photo/2026/1127/r1752193_1296x1296_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Steelers, fueled by jabs over Aaron Rodgers drama, 'come together' to rout Broncos",
+              "url": "https://www.espn.com/nfl/story/_/id/50618077/steelers-fueled-jabs-aaron-rodgers-drama-rout-broncos"
+            },
+            {
+              "name": "ESPN",
+              "title": "Bo Nix, after one of his worst games for Broncos, says 'I let the team down'",
+              "url": "https://www.espn.com/nfl/story/_/id/50617060/qb-bo-nix-says-let-team-broncos-routed-steelers"
+            },
+            {
+              "name": "ESPN",
+              "title": "Inspired Steelers move on from Rodgers' exit with cathartic 27-5 win over sloppy Broncos",
+              "url": "http://www.espn.com/nfl/recap?gameId=401873083"
+            },
+            {
+              "name": "ESPN",
+              "title": "Steelers rally after tumultuous week to grab key Black Friday win over Broncos",
+              "url": "https://www.espn.com/nfl/story/_/id/50599095/steelers-beat-broncos-black-friday-two-defensive-touchdowns"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-1",
+          "headline": "49ers Rule Out Brock Purdy; Seahawks QB Sam Darnold Returns",
+          "summary": "San Francisco 49ers quarterback Brock Purdy will miss Sunday's game with an ankle injury, meaning Mac Jones will start. Meanwhile, Seattle Seahawks quarterback Sam Darnold is back after missing two games with a quad injury.",
+          "whyItMatters": "These quarterback changes affect both teams as they battle in a tight divisional race in the NFC West.",
+          "explainer": "The San Francisco 49ers will be without starting quarterback Brock Purdy on Sunday due to an ankle injury. Coach Kyle Shanahan announced that Mac Jones will step in as the starter against the Seattle Seahawks. On the other side, Seahawks quarterback Sam Darnold is ready to return to the field after sitting out the last two games with a quad injury. His return comes at a crucial time as Seattle fights to stay competitive in the NFC West race.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1016/r1731410_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sam Darnold 'ready to roll' vs. 49ers as Seahawks fight to stay in NFC West race",
+              "url": "https://www.espn.com/nfl/story/_/id/50616624/seahawks-sam-darnold-return-vs-49ers-2-game-absence"
+            },
+            {
+              "name": "ESPN",
+              "title": "49ers rule QB Brock Purdy (ankle) out; Mac Jones to start vs. Seahawks",
+              "url": "https://www.espn.com/nfl/story/_/id/50615653/49ers-rule-qb-purdy-ankle-start-jones-vs-seahawks"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-2",
+          "headline": "Chargers QB Justin Herbert Out with Concussion",
+          "summary": "Los Angeles Chargers quarterback Justin Herbert is in the concussion protocol and will miss Sunday's game. Coach Jim Harbaugh said DJ Uiagalelei will start in his place against the Patriots.",
+          "whyItMatters": "Losing a starting quarterback is a major challenge for the Chargers' offense as they try to win without their leader.",
+          "explainer": "The Los Angeles Chargers will play their upcoming game against the New England Patriots without starting quarterback Justin Herbert. Coach Jim Harbaugh stated that Herbert remains in the league's concussion protocol and cannot play. Backup quarterback DJ Uiagalelei will take over the starting role for Sunday's matchup.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1127/r1752259_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol",
+              "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nba",
+      "title": "Sports · NBA",
+      "bricks": [
+        {
+          "id": "sports-nba-0",
+          "headline": "Sixers Play Without Star Players Against Rockets",
+          "summary": "The Sixers will play the Rockets without several key players. Joel Embiid, LeBron James, and Jaylen Brown will all miss the game.",
+          "whyItMatters": "Missing top players makes it much harder for the team to win and gives fans a different game experience.",
+          "explainer": "The Philadelphia 76ers will be missing three of their biggest star players for their upcoming game against the Houston Rockets. According to sources, Joel Embiid, LeBron James, and Jaylen Brown will all be out. This comes right after the team secured an NBA Cup win over the Pacers. Playing without such key talent presents a major challenge for the team's rotation and coaching staff as they face a tough opponent.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Today, sources report that LeBron James and Joel Embiid will also miss the game alongside Jaylen Brown.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1018/r1732542_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Source: Sixers' Joel Embiid, LeBron James, Jaylen Brown all out against Rockets",
+              "url": "https://www.espn.com/nba/story/_/id/50619298/source-sixers-joel-embiid-lebron-james-jaylen-brown-all-rockets"
+            },
+            {
+              "name": "ESPN",
+              "title": "LeBron stays in groove, scores 21 as 76ers cruise into NBA Cup knockout round",
+              "url": "https://www.espn.com/nba/story/_/id/50619012/lebron-scores-21-76ers-cruise-nba-cup-knockout-round"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-1",
+          "headline": "Spurs Beat Lakers and Advance in NBA Cup",
+          "summary": "The Spurs beat the Lakers in an NBA Cup game with help from Victor Wembanyama and Stephon Castle. After the loss, Lakers star Luka Doncic had a brief altercation with a fan.",
+          "whyItMatters": "The win sends the Spurs forward in the tournament, while the Lakers look to recover from a tough loss.",
+          "explainer": "The San Antonio Spurs secured a spot in the NBA Cup knockout round with a 99-96 victory over the Los Angeles Lakers. Stephon Castle scored 26 points, while Victor Wembanyama added 25 points and 16 rebounds to lead the second-half surge. Following the intense game, Lakers star Luka Doncic was involved in a brief postgame altercation where he was shoved by a fan, which he later described as a ritual gone wrong.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1128/r1752362_608x342_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Wemby tops Luka in MVP duel, Spurs teach Lakers valuable playoff lesson",
+              "url": "https://www.espn.com/nba/story/_/id/50619806/lakers-spurs-luka-wemby-playoff-lesson-mvp"
+            },
+            {
+              "name": "ESPN",
+              "title": "Spurs ride second-half surge to earn spot in NBA Cup knockout round with 99-96 victory over Lakers",
+              "url": "http://www.espn.com/nba/recap?gameId=401909333"
+            },
+            {
+              "name": "ESPN",
+              "title": "Lakers' Luka Doncic has altercation with fan after NBA Cup loss to Spurs",
+              "url": "https://www.espn.com/nba/story/_/id/50619658/lakers-luka-doncic-altercation-fan-loss-spurs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-wnba",
+      "title": "Sports · WNBA",
+      "bricks": [
+        {
+          "id": "sports-wnba-0",
+          "headline": "Search for New WNBA Commissioner Moves Forward",
+          "summary": "The search for a new WNBA commissioner is moving faster. Sources say several people are being looked at for the job.",
+          "whyItMatters": "The new commissioner will make big decisions that affect the players, teams, and fans.",
+          "explainer": "The search for a new leader for the Women's National Basketball Association is moving ahead. Sources say that the league is looking at several different people for the top job. The commissioner is in charge of running the league and helping it grow. This person will make important choices about the future of women's basketball. Fans and players are watching to see who will be chosen to lead next.",
+          "keyTerms": [
+            {
+              "term": "Commissioner",
+              "definition": "The top leader in charge of running a sports league."
+            }
+          ],
+          "disagreement": null,
+          "update": "The search for a new commissioner has added several serious candidates to the list.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/0901/r1710037_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Search for new WNBA commissioner picks up steam, sources say",
+              "url": "https://www.espn.com/wnba/story/_/id/50596708/sources-ex-players-cash-feaster-wnba-commish-candidates"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-1",
+          "headline": "WNBA Players Choose New Union Leader",
+          "summary": "Players in the WNBA chose Elizabeth Williams as their new union president. She takes over the job from Nneka Ogwumike, who led since 2016.",
+          "whyItMatters": "The union president helps players negotiate pay, safety rules, and working conditions.",
+          "explainer": "Players in the Women's National Basketball Association have a new leader for their union. Chicago Sky center Elizabeth Williams was voted in as the president of the Women's National Basketball Players Association. She replaces Nneka Ogwumike, who held the job since 2016. The union helps protect players and speaks for them when they talk to the league about rules and money.",
+          "keyTerms": [
+            {
+              "term": "Union",
+              "definition": "An organization of workers that helps protect their rights and jobs."
+            }
+          ],
+          "disagreement": null,
+          "update": "Elizabeth Williams has officially taken over the role of union president from Nneka Ogwumike.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1124/r1750763_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "WNBA players elect Elizabeth Williams as union president",
+              "url": "https://www.espn.com/wnba/story/_/id/50585586/wnba-players-elect-elizabeth-williams-lead-players-union"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-2",
+          "headline": "WNBA Player Cameron Brink Gets Married",
+          "summary": "Los Angeles Sparks forward Cameron Brink got married at Stanford University. She married Ben Felter after getting engaged last year.",
+          "whyItMatters": "This is a personal life update for a professional basketball player and does not affect the team's season.",
+          "explainer": "Los Angeles Sparks basketball player Cameron Brink got married. She and her husband, Ben Felter, had their wedding at the Memorial Church at Stanford University. The couple first met in 2021 and got engaged in 2024. Many fans sent their good wishes to the newlyweds on social media.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 2,
+          "image": "https://a.espncdn.com/photo/2026/1125/r1750880_600x338_16-9.png",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sparks forward Cameron Brink, Ben Felter wed at Stanford",
+              "url": "https://www.espn.com/wnba/story/_/id/50587846/cameron-brink-ben-felter-wedding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mlb",
+      "title": "Sports · MLB",
+      "bricks": [
+        {
+          "id": "sports-mlb-0",
+          "headline": "MLB Sues Players Union to Ask for Legal Lockout",
+          "summary": "Major League Baseball asked a federal court to declare that its planned lockout is legal. The league filed the lawsuit against the players union. The legal move comes as teams rush to sign players.",
+          "whyItMatters": "A lockout could halt baseball operations, affecting games, player pay, and the upcoming season for fans and workers.",
+          "explainer": "Major League Baseball took legal action against the players union by filing a lawsuit in federal court. The league wants the court to state that a planned lockout of players is legal under labor laws. Teams have been busy signing athletes to new contracts before any potential work stoppage occurs. Contract disputes and labor rules heavily impact the business side of baseball and can disrupt the sport for fans and players alike.",
+          "keyTerms": [
+            {
+              "term": "lockout",
+              "definition": "A situation where management stops workers from doing their jobs until a labor dispute is resolved."
+            }
+          ],
+          "disagreement": null,
+          "update": "Major League Baseball has now filed a lawsuit asking a federal court to declare its upcoming lockout legal.",
+          "importance": 9,
+          "image": "https://a.espncdn.com/photo/2024/1008/r1397998_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "MLB sues players' union, asking court to declare lockout legal",
+              "url": "https://www.espn.com/mlb/story/_/id/50595155/mlb-sues-players-union-asking-court-declare-lockout-legal"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-1",
+          "headline": "Mets Sign Pitcher Tarik Skubal for Record Deal",
+          "summary": "Pitcher Tarik Skubal signed a record contract with the New York Mets. The deal is worth $450 million for nine years. Skubal is a two-time Cy Young Award winner.",
+          "whyItMatters": "This massive contract sets a new financial benchmark for baseball players and changes the strength of the Mets' pitching rotation.",
+          "explainer": "Pitcher Tarik Skubal finalized a historic contract with the New York Mets worth $450 million over nine years. Skubal is recognized as one of the top pitchers in the sport, having won the Cy Young Award twice. The signing is a major addition to the Mets team and has big ripple effects across the league as other clubs try to compete with the bolstered roster.",
+          "keyTerms": [
+            {
+              "term": "Cy Young Award",
+              "definition": "An annual award given to the best pitchers in Major League Baseball."
+            }
+          ],
+          "disagreement": null,
+          "update": "Tarik Skubal officially finalized his record-setting $450 million contract with the New York Mets.",
+          "importance": 7,
+          "image": "https://a.espncdn.com/photo/2026/1003/r1725460_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Mets owners 'thrilled' to add 'impressive' Tarik Skubal to rotation",
+              "url": "https://www.espn.com/mlb/story/_/id/50599216/mets-owners-steve-alex-cohen-thrilled-impressive-skubal-rotation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nhl",
+      "title": "Sports · NHL",
+      "bricks": [
+        {
+          "id": "sports-nhl-0",
+          "headline": "Kraken Beat Oilers For Fifth Straight Loss",
+          "summary": "Kaapo Kakko scored two goals in the third period. The Seattle Kraken beat the Edmonton Oilers four to two.",
+          "whyItMatters": "This loss adds to a tough streak for the Edmonton Oilers and their fans.",
+          "explainer": "Kaapo Kakko scored two goals in a fast two-minute span during the third period on Friday night. This helped the Seattle Kraken defeat the Edmonton Oilers four to two. The win gives Seattle a victory in the start of their home-and-home set of games. For Edmonton, this marks their fifth loss in a row.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892809.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Kakko scores twice in 3rd as Kraken hand Oilers their 5th straight loss",
+              "url": "http://www.espn.com/nhl/recap?gameId=401892809"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-1",
+          "headline": "Blackhawks Place Patrick Kane On Injured Reserve",
+          "summary": "The Chicago Blackhawks placed forward Patrick Kane on injured reserve. He has a lower-body injury.",
+          "whyItMatters": "Losing a key player affects the team's chances to win upcoming games.",
+          "explainer": "The Chicago Blackhawks announced a roster change before their game against the Rangers. They placed thirty-eight-year-old forward Patrick Kane on injured reserve because of a lower-body injury. The move was made retroactive to Wednesday. To fill the spot, the team recalled forward Landon Slaggert from Rockford.",
+          "keyTerms": [
+            {
+              "term": "Injured Reserve",
+              "definition": "A list teams use to temporarily replace hurt players on their active roster."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1127/r1752239_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Short-handed Blackhawks place Patrick Kane on injured reserve",
+              "url": "https://www.espn.com/nhl/story/_/id/50615550/chicago-blackhawks-place-patrick-kane-injured-reserve"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-2",
+          "headline": "Maple Leafs Defenseman Chris Tanev Placed On IR",
+          "summary": "Toronto player Chris Tanev got hurt in a game against the Bruins. He needed help leaving the ice.",
+          "whyItMatters": "The team will have to play without a key defenseman while he recovers from his injury.",
+          "explainer": "Toronto Maple Leafs defenseman Chris Tanev got hurt during a game against the Boston Bruins. The injury happened three minutes into the second period after a collision with Bruins forward Mark Kastelic. Tanev needed help to get off the ice and has now been placed on the injured reserve list.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2025/0514/r1492273_3_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Maple Leafs' Chris Tanev injured in collision vs. Bruins, placed on IR",
+              "url": "https://www.espn.com/nhl/story/_/id/50622164/maple-leafs-place-chris-tanev-injured-reserve"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cfb",
+      "title": "Sports · College Football",
+      "bricks": [
+        {
+          "id": "sports-cfb-0",
+          "headline": "Texas Beats Texas A&M to Reach SEC Title Game",
+          "summary": "Texas defeated Texas A&M 16-6 in the final week of the regular season. The win earned Texas a spot in the SEC championship game against Georgia.",
+          "whyItMatters": "This win moves Texas one step closer to a conference championship and a shot at the national playoffs.",
+          "explainer": "College football teams play a regular season of games against rival schools in their conference. At the end of the season, the top teams in certain conferences play in a special championship game. The Texas Longhorns beat the Texas A&M Aggies 16-6 to secure their fifth close win of the season. This victory gave them a 10-win season and punched their ticket to play the Georgia Bulldogs for the SEC title. Fans and players alike celebrated the hard-fought rivalry win, which keeps their championship hopes alive.",
+          "keyTerms": [
+            {
+              "term": "SEC",
+              "definition": "The Southeastern Conference, a major group of college sports teams."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1128/r1752331_1296x1296_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Texas 'not perfect' but finds way again at Texas A&M, earns SEC title shot",
+              "url": "https://www.espn.com/college-football/story/_/id/50619461/texas-not-perfect-finds-way-again-win-texas-am"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-1",
+          "headline": "No. 2 Utah Finishes Regular Season Undefeated",
+          "summary": "No. 2 Utah defeated West Virginia 52-28. Quarterback Devon Dampier threw for five touchdowns and 393 yards to finish the regular season undefeated.",
+          "whyItMatters": "An undefeated season is a rare achievement that keeps Utah in the top tier of college football playoff contenders.",
+          "explainer": "Finishing the regular season without a single loss is one of the hardest things to do in college football. The Utah Utes managed this feat by beating West Virginia 52-28. Quarterback Devon Dampier led the team with a huge game, throwing for five touchdowns and 393 yards. With a 12-0 record, Utah secured their place at the top of the standings and earned a spot in the upcoming Big 12 championship game against Texas Tech.",
+          "keyTerms": [
+            {
+              "term": "Undefeated",
+              "definition": "Winning every single game played in a season without any losses."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401856880.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Dampier throws for 5 TDs, 393 yards as No. 2 Utah routs West Virginia to reach 12-0",
+              "url": "http://www.espn.com/ncf/recap?gameId=401856880"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-2",
+          "headline": "No. 13 Iowa Cruises Past Nebraska 31-7",
+          "summary": "No. 13 Iowa beat No. 25 Nebraska 31-7. Iowa quarterback Hank Brown ran for three touchdowns and threw for another.",
+          "whyItMatters": "Iowa must now wait for other game results to see if they will play in the Big Ten championship game.",
+          "explainer": "The Iowa Hawkeyes finished their regular season with a strong 31-7 win over the Nebraska Cornhuskers. Quarterback Hank Brown had a standout performance, scoring three touchdowns with his legs and throwing for another. While Iowa finished their games, they could not immediately celebrate a conference title game appearance. They had to watch other games around the country to see if the standings would fall in their favor.",
+          "keyTerms": [
+            {
+              "term": "Big Ten",
+              "definition": "A large and historic college sports conference in the United States."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1109/r1743396_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "No. 13 Iowa waits for Big Ten, CFP fates after cruising by Nebraska",
+              "url": "https://www.espn.com/college-football/story/_/id/50620510/iowa-rocks-nebraska-31-7-blowout-waits-big-ten-fate"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-3",
+          "headline": "Baylor Expected to Hire UTSA Coach Jeff Traylor",
+          "summary": "Baylor is expected to hire UTSA coach Jeff Traylor as its next football coach. The move comes after Baylor fired its previous coach last month.",
+          "whyItMatters": "A new head coach can completely change the direction, culture, and success of a college football program.",
+          "explainer": "College sports teams often change coaches when the team does not win enough games. Baylor fired its former coach, Dave Aranda, last month. Sources indicate the school plans to hire Jeff Traylor, who just led UTSA to a 10-2 record and a win over Tulsa. Traylor will take over the Baylor Bears to try and bring more wins and stability to the program.",
+          "keyTerms": [
+            {
+              "term": "Head Coach",
+              "definition": "The main leader in charge of training, strategy, and running a sports team."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1128/r1752317_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Baylor expected to hire UTSA's Jeff Traylor as Bears' next coach, sources say",
+              "url": "https://www.espn.com/college-football/story/_/id/50617811/baylor-expected-hire-utsa-coach-jeff-traylor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cbb",
+      "title": "Sports · College Basketball",
+      "bricks": []
+    },
+    {
+      "id": "sports-mls",
+      "title": "Sports · MLS",
+      "bricks": [
+        {
+          "id": "sports-mls-0",
+          "headline": "Columbus Crew Knocks Out Inter Miami and Messi",
+          "summary": "Inter Miami and Lionel Messi are out of the MLS playoffs. The Columbus Crew won 1-0 with a late goal on Friday night.",
+          "whyItMatters": "Fans of Inter Miami will see their team's championship defense end early in the postseason.",
+          "explainer": "The defending MLS champions, Inter Miami, faced the Columbus Crew in the second game of their best-of-three playoff series. With the score tied late in the match, Columbus player Santiago Rodríguez scored a goal two minutes into stoppage time. Goalkeeper Patrick Schulte kept a clean sheet, meaning Miami did not score any goals. The 1-0 win eliminates Miami and star player Lionel Messi from the 2026 MLS playoffs.",
+          "keyTerms": [
+            {
+              "term": "stoppage time",
+              "definition": "Extra minutes added to the end of a half to make up for time lost to injuries or delays."
+            },
+            {
+              "term": "clean sheet",
+              "definition": "A game where a team prevents their opponent from scoring any goals."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://a.espncdn.com/photo/2026/1128/r1752326_1024x576_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Columbus eliminates Miami, Messi from MLS playoffs with stoppage-time winner",
+              "url": "https://www.espn.com/soccer/story/_/id/50617897/columbus-eliminates-inter-miami-messi-mls-playoffs"
+            },
+            {
+              "name": "ESPN",
+              "title": "Crew eliminate defending champion Inter Miami, Messi from playoffs",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401933727"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-epl",
+      "title": "Sports · Premier League",
+      "bricks": [
+        {
+          "id": "sports-epl-0",
+          "headline": "Brentford Beats Manchester United 4-0",
+          "summary": "Brentford defeated Manchester United 4-0 at Old Trafford. This is Brentford's first win at the stadium since 1937. Manchester United set an unwanted record by conceding two or more goals in seven straight halves.",
+          "whyItMatters": "Fans of Manchester United face a difficult season as their team struggles near the bottom of the league standings.",
+          "explainer": "Manchester United suffered a heavy 4-0 defeat against Brentford at home, extending their winless run in the Premier League to 10 games. The team's weak defense set a new league record by letting in two or more goals in seven consecutive halves of football. Manager Mauricio Pochettino is facing heavy pressure following the rough start to his time at the club.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://a.espncdn.com/photo/2026/1128/r1752484_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Brentford pummel Manchester United to hand Mauricio Pochettino nightmare Old Trafford debut",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401879226"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man United at risk of going bottom of Premier League after 4-0 Brentford loss",
+              "url": "https://www.espn.com/soccer/story/_/id/50622177/man-united-brentford-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man United's dreadful defence breaks unwanted Premier League record",
+              "url": "https://www.espn.com/soccer/story/_/id/50621721/man-united-brentford-premier-league-record"
+            },
+            {
+              "name": "ESPN",
+              "title": "Premier League recap: Brentford rout United in Pochettino's home debut",
+              "url": "https://www.espn.com/soccer/story/_/id/50613817/premier-league-live-updates-manchester-united-brentford"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-1",
+          "headline": "Nottingham Forest Beats Chelsea 3-2",
+          "summary": "Nottingham Forest beat Chelsea 3-2 for their third loss in a row. Chelsea fans booed player Wesley Fofana early in the match after an unauthorized interview. Manager Xabi Alonso urged the team to stick together.",
+          "whyItMatters": "Chelsea supporters are frustrated as the team's recent losses put mounting pressure on the coaching staff and players.",
+          "explainer": "Chelsea fell to a 3-2 defeat against Nottingham Forest, marking their third consecutive loss in the Premier League. During the match, Chelsea fans booed player Wesley Fofana because of comments he made in an unauthorized interview. Manager Xabi Alonso called for the team to stay united to overcome this difficult stretch.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1127/r1752262_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Alonso urges Chelsea to 'stick together' amid run of three losses",
+              "url": "https://www.espn.com/soccer/story/_/id/50615700/alonso-chelsea-stick-together-run-three-losses"
+            },
+            {
+              "name": "ESPN",
+              "title": "Jesus stunner helps Forest dump Chelsea for another big home win",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401879225"
+            },
+            {
+              "name": "ESPN",
+              "title": "Xabi Alonso: Wesley Fofana interview row 'closed' after apology",
+              "url": "https://www.espn.com/soccer/story/_/id/50604615/xabi-alonso-wesley-fofana-chelsea"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-laliga",
+      "title": "Sports · La Liga",
+      "bricks": [
+        {
+          "id": "sports-laliga-0",
+          "headline": "Barcelona Appeals Fermín López Ban",
+          "summary": "Barcelona is appealing a two-match ban for Fermín López. He got a red card during a win against Villarreal last weekend.",
+          "whyItMatters": "This affects Barcelona's roster and player availability for upcoming matches.",
+          "explainer": "Barcelona has officially decided to appeal the two-match suspension given to player Fermín López. López received a red card, which means he was forced to leave the field early, during a recent comeback victory against Villarreal last weekend. Because of the suspension, he is currently scheduled to miss two games. The club is hoping to overturn or reduce this ban so he can return to the field sooner to help the team in upcoming matches.",
+          "keyTerms": [
+            {
+              "term": "Red card",
+              "definition": "A penalty card shown by a referee that forces a player to leave the game."
+            }
+          ],
+          "disagreement": null,
+          "update": "Barcelona has now officially moved forward with appealing the two-match ban for Fermín López after his red card against Villarreal.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1125/r1751001_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Barcelona to appeal Fermín López's two-match ban - sources",
+              "url": "https://www.espn.com/soccer/story/_/id/50591588/fermin-lopez-barcelona-ban-appeal-sources"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-bundesliga",
+      "title": "Sports · Bundesliga",
+      "bricks": [
+        {
+          "id": "sports-bundesliga-0",
+          "headline": "Bayern Munich tied with Hamburg after red card",
+          "summary": "Bayern Munich tied 0-0 with Hamburg on Saturday. Bayern captain Joshua Kimmich received a red card for pulling an opponent's hair.",
+          "whyItMatters": "This draw affects Bayern Munich's standings in the league race.",
+          "explainer": "In a recent Bundesliga match, Bayern Munich played to a scoreless draw against Hamburg SV. During the game, Bayern captain and midfielder Joshua Kimmich received a red card and was sent off the field after pulling an opposing player's hair. A red card forces a team to play a player down for the rest of the match, and usually leads to a suspension for future games.",
+          "keyTerms": [
+            {
+              "term": "Red card",
+              "definition": "A penalty that forces a player to leave the game immediately for a serious rule break."
+            },
+            {
+              "term": "Draw",
+              "definition": "A game that ends with both teams having the exact same score."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1128/r1752462_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Joshua Kimmich sent off as Bayern Munich held to goalless draw by Hamburg",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401884722"
+            },
+            {
+              "name": "ESPN",
+              "title": "Bayern Munich's Joshua Kimmich sent off for hair-pull",
+              "url": "https://www.espn.com/soccer/story/_/id/50621629/bayern-munich-joshua-kimmich-sent-hair-pull"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-seriea",
+      "title": "Sports · Serie A",
+      "bricks": [
+        {
+          "id": "sports-seriea-0",
+          "headline": "Fabregas Stays at Como Amid Rumors",
+          "summary": "Cesc Fabregas says he will stay at Como for now. He was linked to a future job coaching Barcelona.",
+          "whyItMatters": "This news affects Como fans by keeping their current coach in place for the near future.",
+          "explainer": "Cesc Fabregas has stated that he plans to stay with his current team, Como. This comes after people talked about him possibly moving in the future to coach Barcelona, a famous Spanish club. For now, he is focused on his work at Como, where he wants to help the team grow and succeed. Soccer fans and club leaders watch these rumors closely because coaching changes can greatly alter how a team plays and wins games over the course of a season.",
+          "keyTerms": [
+            {
+              "term": "Coach",
+              "definition": "The person who trains a sports team and picks the players for games."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1126/r1751604_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Cesc Fàbregas plays down Barcelona links, pledges immediate future to Como",
+              "url": "https://www.espn.com/soccer/story/_/id/50603870/cesc-fabregas-barcelona-como-hansi-flick"
+            }
+          ]
+        },
+        {
+          "id": "sports-seriea-1",
+          "headline": "Arsenal and Newcastle Eye Pio Esposito",
+          "summary": "Arsenal and Newcastle United want to sign Inter player Pio Esposito. Both teams hope he can help their offense.",
+          "whyItMatters": "This transfer talk could change which team the player plays for next season.",
+          "explainer": "Two English soccer teams, Arsenal and Newcastle United, are interested in buying Pio Esposito from Inter. Teams often look for new players to improve their scoring and win more matches. Transfer rumors are common during the soccer season as clubs plan for the future. If a deal happens, it would move the player to the English league and change the lineup options for both his current club and the teams trying to buy him.",
+          "keyTerms": [
+            {
+              "term": "Transfer",
+              "definition": "When a sports player moves from one team to another."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1124/r1750825_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Transfer rumors, news: Arsenal, Newcastle eye Inter's Pio Esposito",
+              "url": "https://www.espn.com/soccer/story/_/id/50580721/transfer-rumors-news-psg-estevao-luis-diaz-chelsea-bayern"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-ligue1",
+      "title": "Sports · Ligue 1",
+      "bricks": []
+    },
+    {
+      "id": "sports-ucl",
+      "title": "Sports · Champions League",
+      "bricks": [
+        {
+          "id": "sports-ucl-0",
+          "headline": "Kimmich Criticizes Bayern Over Musiala",
+          "summary": "Bayern Munich midfielder Joshua Kimmich criticized the club's treatment of teammate Jamal Musiala. Musiala deals with a health condition causing seizures, sparking concerns about player care.",
+          "whyItMatters": "It raises questions about how professional sports teams protect and care for the health and safety of their players.",
+          "explainer": "Bayern Munich midfielder Joshua Kimmich spoke out against his club's handling of teammate Jamal Musiala. Musiala deals with a condition that causes seizures. Kimmich called the club's actions an absolute no-go and not typical of Bayern Munich, pointing to worries over how the team looks after its athletes when they face serious medical challenges.",
+          "keyTerms": [
+            {
+              "term": "Midfielder",
+              "definition": "A soccer player who plays in the middle of the field to connect the defense and offense."
+            }
+          ],
+          "disagreement": null,
+          "update": "Kimmich renewed his criticism of the club's handling of Musiala's medical condition, calling it an absolute no-go.",
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1126/r1751555_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Joshua Kimmich blasts Bayern Munich over Jamal Musiala treatment: 'Absolute no-go'",
+              "url": "https://www.espn.com/soccer/story/_/id/50602935/bayern-munich-jamal-musiala-health-issues-kimmich"
+            },
+            {
+              "name": "ESPN",
+              "title": "Bayern Munich, Jamal Musiala mess shows German champs at their worst",
+              "url": "https://www.espn.com/soccer/story/_/id/50595091/bayern-munich-jamal-musiala-fainting-injuries"
+            }
+          ]
+        },
+        {
+          "id": "sports-ucl-1",
+          "headline": "Injury-Hit Bayern Loses to Lille in Champions League",
+          "summary": "Bayern Munich lost 2-1 to Lille after giving up an early lead. The defeat leaves their hopes of finishing in the top eight of the Champions League in danger.",
+          "whyItMatters": "It hurts Bayern Munich's chances of advancing to the next round of the tournament.",
+          "explainer": "Bayern Munich suffered their first Champions League loss of the season against Lille. Playing with a team affected by injuries, Bayern scored first but let the lead slip away. The 2-1 defeat puts their goal of finishing in the top eight of the standings in serious jeopardy as the tournament moves forward.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Bayern Munich suffered their first loss of the tournament after giving up an early lead to Lille.",
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1125/r1751327_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Injury-hit Bayern beaten by Lille to suffer 1st UCL loss",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401915377"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-f1",
+      "title": "Sports · Formula 1",
+      "bricks": [
+        {
+          "id": "sports-f1-0",
+          "headline": "Kimi Antonelli Leads Practice at Qatar Grand Prix",
+          "summary": "Mercedes driver Kimi Antonelli was the fastest in all three practice sessions ahead of qualifying for the Qatar Grand Prix. He led teammate George Russell in the first session.",
+          "whyItMatters": "This strong start puts Antonelli in a great position to fight for pole position and a race win.",
+          "explainer": "Practice sessions are untimed events where Formula 1 drivers learn the track and test their cars before the real competition begins. Kimi Antonelli, driving for the Mercedes team, showed incredible speed by finishing at the top of the time charts in all three practice runs in Qatar. His teammate, George Russell, also showed strong pace right behind him. Doing well in practice does not give points, but it helps the team set up the car perfectly for qualifying and race day.",
+          "keyTerms": [
+            {
+              "term": "Practice session",
+              "definition": "A trial run where drivers test their cars and learn the track before the race."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1128/r1752438_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Kimi Antonelli completes practice clean sweep ahead of Qatar GP qualifying",
+              "url": "https://www.espn.com/f1/story/_/id/50603972/kimi-antonelli-final-practice-qatar-grand-prix-formula-1"
+            },
+            {
+              "name": "ESPN",
+              "title": "Qatar Grand Prix: Kimi Antonelli quickest in disrupted second practice",
+              "url": "https://www.espn.com/f1/story/_/id/50603962/kimi-antonelli-second-practice-qatar-grand-prix-formula-1"
+            },
+            {
+              "name": "ESPN",
+              "title": "Qatar Grand Prix: Kimi Antonelli leads George Russell in first practice",
+              "url": "https://www.espn.com/f1/story/_/id/50603958/kimi-antonelli-george-russell-qatar-grand-prix-formula-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-tennis",
+      "title": "Sports · Tennis",
+      "bricks": [
+        {
+          "id": "sports-tennis-0",
+          "headline": "Italy Reaches Davis Cup Final After Defeating Czech Republic",
+          "summary": "Italy beat the Czech Republic 2-1 to reach the Davis Cup final. Lorenzo Musetti and Andrea Vavassori won the final doubles match to secure the victory.",
+          "whyItMatters": "This win keeps Italy on track to defend its Davis Cup title in the final.",
+          "explainer": "Defending champion Italy has advanced to the Davis Cup final. The team secured a hard-fought 2-1 victory over the Czech Republic on Friday. Lorenzo Musetti and Andrea Vavassori won the deciding doubles match to clinch the series. Italy now moves one step closer to winning the championship trophy once again in the international men's tennis team competition.",
+          "keyTerms": [
+            {
+              "term": "Davis Cup",
+              "definition": "A major international team tennis competition played between countries."
+            }
+          ],
+          "disagreement": null,
+          "update": "Italy advanced to the final after defeating the Czech Republic.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1128/r1752338_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Italy advances to Davis Cup final with win over Czech Republic",
+              "url": "https://www.espn.com/tennis/story/_/id/50618699/italy-advances-davis-cup-final-win-czech-republic"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

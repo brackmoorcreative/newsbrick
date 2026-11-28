@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-27T19:13:31.667Z",
-  "weekEnding": "2026-11-27",
+  "generatedAt": "2026-11-28T17:38:21.104Z",
+  "weekEnding": "2026-11-28",
   "questions": [
     {
       "storyId": "economy-world-0",
-      "question": "How large is the additional tax the US is proposing on Chinese imports?",
+      "question": "What percentage is the U.S. currently proposing as an additional tax on Chinese imports?",
       "options": [
         "10%",
         "20%",
@@ -12,55 +12,55 @@
         "40%"
       ],
       "answer": 1,
-      "explanation": "The US is proposing an additional 20% tax on Chinese imports."
+      "explanation": "The U.S. is proposing an additional 20% tax on Chinese imports."
     },
     {
       "storyId": "region-europe-0",
-      "question": "What is the main reason Spain called an early general election?",
+      "question": "Why did Spain's government call an early general election?",
       "options": [
-        "A national housing crisis",
-        "A sudden sports scandal",
-        "An election law change",
-        "A massive weather disaster"
+        "Because of a national housing crisis and high costs",
+        "Because of a severe weather emergency",
+        "Because of new sports regulations",
+        "Because the computer systems crashed"
       ],
       "answer": 0,
-      "explanation": "Spain called an early election after facing significant public pressure regarding a national housing crisis."
+      "explanation": "Spain called an early general election after public pressure over a national housing crisis and high costs."
     },
     {
-      "storyId": "top-world-0",
-      "question": "What weapon did Ukraine use to strike Russian vessels off the coast of Libya?",
+      "storyId": "politics-us-0",
+      "question": "Which company's CEO position is Jensen Huang returning to?",
       "options": [
-        "Fighter jets",
-        "Naval drones",
-        "Long-range missiles",
-        "Submarines"
+        "Apple",
+        "Google",
+        "Nvidia",
+        "Microsoft"
       ],
-      "answer": 1,
+      "answer": 2,
+      "explanation": "Jensen Huang was reinstated as the CEO of Nvidia."
+    },
+    {
+      "storyId": "region-europe-0",
+      "question": "Where did Ukraine use naval drones to strike a Russian warship?",
+      "options": [
+        "In Libya",
+        "In Spain",
+        "In Germany",
+        "In the UK"
+      ],
+      "answer": 0,
       "explanation": "Ukraine used naval drones to strike a Russian warship docked in Libya."
     },
     {
-      "storyId": "economy-us-0",
-      "question": "What was the U.S. inflation rate in October?",
+      "storyId": "region-asia-0",
+      "question": "What type of event was hit by a military airstrike in Myanmar, killing 21 people?",
       "options": [
-        "2.5%",
-        "3.6%",
-        "3.8%",
-        "4.2%"
+        "A sports match",
+        "A wedding",
+        "A school graduation",
+        "A market"
       ],
-      "answer": 2,
-      "explanation": "Government data shows consumer prices rose 3.8% in October compared to last year."
-    },
-    {
-      "storyId": "region-mideast-0",
-      "question": "Judges in which country's leader's trial recently called for corruption charges to be dropped?",
-      "options": [
-        "Israel",
-        "Jordan",
-        "Egypt",
-        "Lebanon"
-      ],
-      "answer": 0,
-      "explanation": "Judges presiding over Israeli Prime Minister Benjamin Netanyahu's corruption trial called on prosecutors to drop the charges."
+      "answer": 1,
+      "explanation": "A military airstrike hit a wedding venue in Myanmar, killing at least 21 people."
     }
   ]
 }
