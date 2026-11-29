@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-11-28T17:38:21.104Z",
-  "weekEnding": "2026-11-28",
+  "generatedAt": "2026-11-29T18:01:45.539Z",
+  "weekEnding": "2026-11-29",
   "questions": [
     {
+      "storyId": "region-europe-0",
+      "question": "What major issue caused public frustration and led to an early general election in Spain?",
+      "options": [
+        "High housing costs",
+        "Food shortages",
+        "School closures",
+        "Water pollution"
+      ],
+      "answer": 0,
+      "explanation": "High housing costs led to mass protests and a snap general election in Spain."
+    },
+    {
       "storyId": "economy-world-0",
-      "question": "What percentage is the U.S. currently proposing as an additional tax on Chinese imports?",
+      "question": "By what percentage is the US proposing to increase taxes on Chinese imports?",
       "options": [
         "10%",
         "20%",
@@ -12,55 +24,43 @@
         "40%"
       ],
       "answer": 1,
-      "explanation": "The U.S. is proposing an additional 20% tax on Chinese imports."
+      "explanation": "The US proposed an additional 20% tax on Chinese imports, making the total tax 40%."
     },
     {
-      "storyId": "region-europe-0",
-      "question": "Why did Spain's government call an early general election?",
+      "storyId": "economy-world-0",
+      "question": "How much are energy bills expected to rise by in January for many homes due to soaring gas prices?",
       "options": [
-        "Because of a national housing crisis and high costs",
-        "Because of a severe weather emergency",
-        "Because of new sports regulations",
-        "Because the computer systems crashed"
+        "10%",
+        "26%",
+        "50%",
+        "75%"
       ],
-      "answer": 0,
-      "explanation": "Spain called an early general election after public pressure over a national housing crisis and high costs."
-    },
-    {
-      "storyId": "politics-us-0",
-      "question": "Which company's CEO position is Jensen Huang returning to?",
-      "options": [
-        "Apple",
-        "Google",
-        "Nvidia",
-        "Microsoft"
-      ],
-      "answer": 2,
-      "explanation": "Jensen Huang was reinstated as the CEO of Nvidia."
-    },
-    {
-      "storyId": "region-europe-0",
-      "question": "Where did Ukraine use naval drones to strike a Russian warship?",
-      "options": [
-        "In Libya",
-        "In Spain",
-        "In Germany",
-        "In the UK"
-      ],
-      "answer": 0,
-      "explanation": "Ukraine used naval drones to strike a Russian warship docked in Libya."
+      "answer": 1,
+      "explanation": "Energy bills will rise by 26% for millions of homes in January because of a jump in gas prices."
     },
     {
       "storyId": "region-asia-0",
-      "question": "What type of event was hit by a military airstrike in Myanmar, killing 21 people?",
+      "question": "What kind of event was struck by a military air attack in Myanmar, causing twenty-one deaths?",
       "options": [
-        "A sports match",
-        "A wedding",
-        "A school graduation",
-        "A market"
+        "A wedding venue",
+        "A sports stadium",
+        "A local school",
+        "A community market"
+      ],
+      "answer": 0,
+      "explanation": "A military airstrike hit a wedding venue in Myanmar, killing at least twenty-one people."
+    },
+    {
+      "storyId": "top-us-0",
+      "question": "Who was reinstated as the CEO of Nvidia after briefly stepping down?",
+      "options": [
+        "Donald Trump",
+        "Jensen Huang",
+        "Peter Magyar",
+        "Pedro Sánchez"
       ],
       "answer": 1,
-      "explanation": "A military airstrike hit a wedding venue in Myanmar, killing at least 21 people."
+      "explanation": "Jensen Huang returned as the CEO of Nvidia after previously stepping down."
     }
   ]
 }
