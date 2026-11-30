@@ -1,0 +1,2304 @@
+{
+  "version": 1,
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T22:48:03.348Z",
+  "model": "gemini-3.5-flash, gemini-3.5-flash-lite",
+  "categories": [
+    {
+      "id": "top-world",
+      "title": "Top Stories · World",
+      "bricks": [
+        {
+          "id": "top-world-0",
+          "headline": "Spain's PM Resigns as Right-Wing Parties Seek Coalition",
+          "summary": "Prime Minister Pedro Sánchez resigned as leader of Spain's Socialist Party after right-wing parties won a majority in the snap election. Alberto Núñez Feijóo's People's Party is now negotiating to form a government with the far-right Vox party.",
+          "whyItMatters": "A shift to a right-wing government in Spain could change European politics and national policies on immigration and the economy.",
+          "explainer": "Spaniards voted in a snap general election that ended eight years of rule by Prime Minister Pedro Sánchez and his Socialist party. Right-wing parties won a majority of seats in parliament. Sánchez announced his resignation as party leader following the defeat. Alberto Núñez Feijóo, leader of the conservative People's Party, is now trying to form a coalition government with the anti-immigration Vox party. Vox leaders expressed interest in joining the government to push for stricter national and immigration policies. If successful, this coalition would mark the first time a far-right party has entered Spain's government in decades.",
+          "keyTerms": [
+            {
+              "term": "coalition government",
+              "definition": "A government formed by two or more political parties joining together."
+            }
+          ],
+          "disagreement": null,
+          "update": "Pedro Sánchez resigned as party leader after losing the election, and right-wing parties are now working to form a government.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "What Spain's election means for Europe",
+              "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "DW",
+              "title": "Fact check: Old far-right videos falsely linked to Spain vote",
+              "url": "https://www.dw.com/en/fact-check-old-far-right-videos-falsely-linked-to-spain-vote/a-80098821?maca=en-rss-en-world-4025-rdf"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Far-right Vox vows to be ‘decisive force’ in Spain’s future as Sánchez stands down",
+              "url": "https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down"
+            },
+            {
+              "name": "BBC News",
+              "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+              "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Spain's likely new leader looks to his right as coalition looms",
+              "url": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – as it happened",
+              "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news"
+            }
+          ]
+        },
+        {
+          "id": "top-world-1",
+          "headline": "Former Philippine President Pleads Not Guilty at ICC",
+          "summary": "Former Philippine President Rodrigo Duterte pleaded not guilty as his trial opened at the International Criminal Court. The 81-year-old is charged with murder and attempted murder related to his government's war on drugs.",
+          "whyItMatters": "The trial is a rare effort by an international court to hold a former world leader accountable for thousands of deaths in an anti-drug crackdown.",
+          "explainer": "Former Philippine President Rodrigo Duterte appeared before the International Criminal Court in The Hague to face trial for alleged crimes against humanity. Duterte pleaded not guilty to three counts of murder and attempted murder. The charges stem from thousands of killings carried out by security forces during his administration's deadly anti-drug campaign. Families of victims have waited years for international judges to review the government's actions. The trial marks a significant moment for international law, as former heads of state are rarely brought to trial before the court.",
+          "keyTerms": [
+            {
+              "term": "crimes against humanity",
+              "definition": "Serious, widespread, or systematic violent crimes committed against civilians."
+            }
+          ],
+          "disagreement": null,
+          "update": "Rodrigo Duterte pleaded not guilty on the opening day of his trial at the International Criminal Court.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad74/live/e29948d0-ed02-11f1-99a1-253766e7ad8b.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+              "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-2",
+          "headline": "Syrian Ex-General Wanted for War Crimes Arrested in Lebanon",
+          "summary": "Lebanese authorities arrested Bassam al-Hassan, a former Syrian general wanted for crimes against humanity. He was a top adviser to former President Bashar al-Assad and oversaw Syria's chemical weapons program. France requested his arrest.",
+          "whyItMatters": "The arrest could bring justice to victims of chemical attacks in Syria and help resolve the disappearance of foreign captives.",
+          "explainer": "Lebanese officials arrested former Syrian army general Bassam al-Hassan following a request from French authorities. Hassan served as a senior military adviser to former Syrian President Bashar al-Assad and headed the country's chemical weapons program. He is wanted internationally for alleged crimes against humanity, including a 2013 chemical attack in Ghouta, Syria, that killed hundreds of civilians. Authorities also link him to the disappearance of kidnapped American journalist Austin Tice. His arrest is one of the highest-profile detentions of former Syrian officials involved in the country's long civil war.",
+          "keyTerms": [
+            {
+              "term": "chemical weapons",
+              "definition": "Toxic chemicals used as weapons to injure or kill people."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6276x3942+0+0/resize/6276x3942!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fad%2F33%2Fd7e5bc5646e0bd0322bac6e3c769%2Fbassam.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+              "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice"
+            },
+            {
+              "name": "BBC News",
+              "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+              "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-3",
+          "headline": "Israel Approves Foreign Force Deployment in Gaza",
+          "summary": "Israel approved an initial deployment of an International Stabilization Force into Gaza. The US-backed force is intended to help disarm Hamas and maintain security. A pilot project will test how the international force works.",
+          "whyItMatters": "An international force in Gaza could affect security, humanitarian aid delivery, and everyday safety for residents in the region.",
+          "explainer": "Israel has approved the initial deployment of an International Stabilization Force in Gaza, according to peace envoys and official reports. The proposal, backed by the United States and international partners, aims to establish security and disarm the militant group Hamas. Officials are considering a pilot project to test how the foreign force operates on the ground. Israeli officials approved the plan while military operations continue in the region. The deployment still requires further planning and coordination among international partners before troops can enter Gaza.",
+          "keyTerms": [
+            {
+              "term": "stabilization force",
+              "definition": "A foreign military or police group sent to keep peace and order in a conflict area."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d3e/live/87c0ff20-ecee-11f1-9371-396fb86471bd.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Board of Peace officials due to brief Trump on Gaza stabilization force",
+              "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Did Netanyahu avoid clearing the International Stabilization Force?",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-netanyahu-avoid-clearing-international-stabilization-force?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Jerusalem Daily: Israel approves foreign force in Gaza to ‘disarm Hamas’",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/jerusalem-daily-israel-approves-foreign-force-in-gaza-to-disarm?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-4",
+          "headline": "Nine Nations Sign Charter for World's First Defence Bank",
+          "summary": "Nine countries signed a charter to create the world's first global defence bank. Championed by Canada, the bank has raised about $4 billion. It will fund military and defence projects for member nations.",
+          "whyItMatters": "A dedicated defence bank will allow participating countries to pool money and fund joint military and security equipment.",
+          "explainer": "Nine nations signed a charter to establish the Defence and Security Reconstruction Bank, which is the first global bank dedicated to military spending. Led by Canada, the initiative has raised about $4 billion in initial funding. The bank is designed to help member countries finance defence projects, upgrade military technology, and build shared security infrastructure. Leaders hope the new financial institution will make it easier for allied nations to coordinate defence spending and meet growing security needs worldwide.",
+          "keyTerms": [
+            {
+              "term": "charter",
+              "definition": "A formal written document that creates an organization and sets its rules."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Nine nations sign charter for world’s first global defence bank",
+              "url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-world",
+      "title": "Politics · World",
+      "bricks": [
+        {
+          "id": "politics-world-0",
+          "headline": "Spanish PM steps down after far-right election gains",
+          "summary": "Spanish Prime Minister Pedro Sánchez is stepping down following general election losses. The far-right Vox party gained significant support and is seeking a role in forming the next government. This marks a major shift in Spanish politics.",
+          "whyItMatters": "The election outcome could shift Spain's national policies and change the political balance within the European Union.",
+          "explainer": "After calling a snap general election, Socialist Prime Minister Pedro Sánchez conceded defeat and announced he will step down. The anti-immigration Vox party doubled down on its core platform and expressed plans to help form the next governing coalition. If Vox enters government, it would be the first time a far-right party holds power in Spain since the end of Francisco Franco's dictatorship in 1975. The election results reflect a broader trend across Europe, where right-wing parties have gained ground in national legislatures.",
+          "keyTerms": [
+            {
+              "term": "Coalition",
+              "definition": "A temporary alliance of political parties joining together to form a government."
+            }
+          ],
+          "disagreement": null,
+          "update": "Socialist Prime Minister Pedro Sánchez is stepping down after election losses, and the far-right Vox party is seeking to join the next government.",
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-30T121851Z_1006479107_RC2BYOAWA0DX_RTRMADP_3_SPAIN-ELECTION-VOX-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Far-right leaders across Europe cheer results of Spain's election and look ahead to 2027 elections",
+              "url": "https://www.pbs.org/newshour/world/far-right-leaders-across-europe-cheer-results-of-spains-election-and-look-ahead-to-2027-elections"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Far-right Vox vows to be ‘decisive force’ in Spain’s future as Sánchez stands down",
+              "url": "https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-1",
+          "headline": "Former Philippine President Duterte pleads not guilty at ICC",
+          "summary": "Former Philippine President Rodrigo Duterte pleaded not guilty as his trial began at the International Criminal Court. The 81-year-old faces charges of crimes against humanity over killings during his drug war.",
+          "whyItMatters": "The trial holds a former world leader accountable under international law for thousands of deaths during a state policy.",
+          "explainer": "Former Philippine President Rodrigo Duterte appeared at the International Criminal Court in The Hague, where he pleaded not guilty to three counts of murder and attempted murder related to his anti-drug campaign. As president, Duterte launched a violent crackdown on illegal drugs that left thousands dead, drawing intense international condemnation. This trial marks the first time an Asian leader has been tried by the international tribunal for crimes against humanity.",
+          "keyTerms": [
+            {
+              "term": "International Criminal Court",
+              "definition": "A global court that tries individuals accused of major international crimes like genocide and war crimes."
+            }
+          ],
+          "disagreement": null,
+          "update": "Former Philippine President Rodrigo Duterte pleaded not guilty as his trial for crimes against humanity officially began at the International Criminal Court.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad74/live/e29948d0-ed02-11f1-99a1-253766e7ad8b.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+              "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-2",
+          "headline": "North Korea's Kim Jong Un to make state visit to China",
+          "summary": "North Korean leader Kim Jong Un will travel to China for a state visit with President Xi Jinping. This marks Kim's second meeting with Xi this year and his first official state visit since taking power.",
+          "whyItMatters": "High-level talks between North Korea and China shape regional security, economic sanctions, and global diplomacy in East Asia.",
+          "explainer": "North Korean leader Kim Jong Un is set to travel to China for an official state visit to meet Chinese President Xi Jinping, according to state media. This will be Kim's seventh trip to China since becoming leader in 2011, but his first designated as an official state visit. The meeting follows a previous summit between the two leaders in Pyongyang in June. China remains North Korea's most important economic and political ally, and meetings between their leaders often focus on bilateral trade, regional stability, and international sanctions.",
+          "keyTerms": [
+            {
+              "term": "State visit",
+              "definition": "An official formal visit by a head of state to a foreign country."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Kim Jong Un to visit China, says state media",
+              "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Xi invites North Korea's Kim to China for state visit",
+              "url": "https://www.pbs.org/newshour/world/xi-invites-north-koreas-kim-to-china-for-state-visit"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-3",
+          "headline": "Estonia closes border crossings with Russia over security concerns",
+          "summary": "Estonia has closed its road and pedestrian border crossings with Russia for at least six months. Government officials cited national security concerns following an alleged Russian sabotage attempt.",
+          "whyItMatters": "The closure cuts off direct land transit between the two countries, affecting border communities, travel, and trade while heightening regional tensions.",
+          "explainer": "Estonia announced the immediate shutdown of its land border crossings with Russia for at least six months. Estonian officials stated that the decision was necessary to protect national security following an alleged sabotage attempt linked to Moscow. The closure applies to both vehicles and pedestrians trying to cross the border. The move reflects growing security fears among Baltic nations and NATO members bordering Russia, leading to increased physical barriers and restricted movement along Europe's eastern border.",
+          "keyTerms": [
+            {
+              "term": "Sabotage",
+              "definition": "Deliberate action taken to damage, destroy, or weaken an enemy or rival."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464b/live/0cef0450-ed0b-11f1-80a2-134e283dd7fd.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Estonia's border shutdown with Russia poses dilemma for families",
+              "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Estonia prepares to close Russian border crossings, deepening rift",
+              "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-4",
+          "headline": "Nine nations sign charter for world's first defense bank",
+          "summary": "Nine countries have signed a charter to establish the world's first global defense bank. The institution has secured around $4 billion to fund defense projects among member states.",
+          "whyItMatters": "The new bank will provide dedicated funding for military and security projects for its member nations.",
+          "explainer": "Nine nations signed a charter establishing the Defense and Security Reserve Bank, described as the world's first global defense bank. The initiative was championed by Canada, which helped secure approximately $4 billion in initial funding. The new financial institution is designed to finance defense and military infrastructure projects across participating member countries. Supporters say the bank will streamline financing for security needs, while member states aim to strengthen military cooperation through shared resources.",
+          "keyTerms": [
+            {
+              "term": "Charter",
+              "definition": "A formal document outlining the creation, rights, and responsibilities of an organization."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Nine nations sign charter for world’s first global defence bank",
+              "url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-world",
+      "title": "Economy · World",
+      "bricks": [
+        {
+          "id": "economy-world-0",
+          "headline": "Nvidia CEO to Face Questioning From US Lawmakers",
+          "summary": "Nvidia CEO Jensen Huang will answer questions from US lawmakers behind closed doors. Congress is investigating chip smuggling to China and ties to a suspected spy. Huang was recently brought back to lead the company.",
+          "whyItMatters": "Government actions on microchips can affect global trade, tech prices, and job availability in the technology sector.",
+          "explainer": "Nvidia is a major technology company that makes advanced computer chips used in artificial intelligence. Its chief executive, Jensen Huang, is scheduled to appear before three US House panels for questioning behind closed doors. Lawmakers want to ask Huang about efforts to smuggle computer chips to China and his connection to a suspected Chinese intelligence asset. The US government has placed strict limits on selling advanced technology to China due to national security concerns. The congressional inquiry comes after federal officials worked to reinstall Huang as Nvidia's top executive. The outcome could impact trade relations between the United States and China.",
+          "keyTerms": [
+            {
+              "term": "Microchip",
+              "definition": "A tiny piece of electronic equipment that helps computers process information."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/8c8c538fc2e414a579156c63861303f004db46b4/277_0_2333_1867/master/2333.jpg?width=140&quality=85&auto=format&fit=max&s=54822fce3e5f561c2d36b47a87741eb4",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+              "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels"
+            },
+            {
+              "name": "BBC News",
+              "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+              "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-1",
+          "headline": "California Investigates Private Equity Impact on Youth Sports",
+          "summary": "California regulators have launched an investigation into private equity in youth sports. Officials want to see if large investment firms are overcharging families. They worry high costs are keeping poorer children from playing.",
+          "whyItMatters": "Rising costs for youth sports can make extra activities harder to afford for families on tight budgets.",
+          "explainer": "Youth sports in the United States have become a 40-billion-dollar business, shifting away from low-cost local leagues. Private equity firms have invested billions of dollars into buying and running these youth sports programs. California's new consumer agency has now started an investigation into these financial investments. State officials are checking whether investment firms are unfairly raising prices for families and driving out children from lower-income backgrounds. The inquiry aims to protect consumers and ensure sports remain accessible to young people across the state.",
+          "keyTerms": [
+            {
+              "term": "Private equity",
+              "definition": "Investment firms that buy businesses to try to increase their profits."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://i.guim.co.uk/img/media/dc206fb5609c150afd3a27575305b3e7a48a8f93/415_0_4153_3323/master/4153.jpg?width=140&quality=85&auto=format&fit=max&s=4c91de15fa4e7e40731458c8a0c9b472",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "California opens inquiry into private equity’s multibillion-dollar investment in youth sports",
+              "url": "https://www.theguardian.com/us-news/2026/nov/30/california-private-equity-youth-sports-investigation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-africa",
+      "title": "World · Africa",
+      "bricks": [
+        {
+          "id": "region-africa-0",
+          "headline": "Covert US and UAE Drone Strikes Kill Civilians in Somalia",
+          "summary": "Secret drone strikes by the United Arab Emirates and the US have reportedly killed civilians in Somalia. The strikes aimed to hit Islamic State fighters. Neither country has shared details about the secret attacks.",
+          "whyItMatters": "Unannounced airstrikes put ordinary civilians in targeted areas of Somalia in direct physical danger.",
+          "explainer": "An investigation revealed that the United States and the United Arab Emirates have conducted covert drone strikes from a shared airbase in Somalia. The military campaign targeted members of the Islamic State group. However, reports indicate that these secret airstrikes have also caused the deaths of innocent civilians. Neither the United States nor the United Arab Emirates has publicly shared information about the strikes or acknowledged the civilian casualties. The secret nature of the operation has raised concerns about accountability for civilian harm in the region.",
+          "keyTerms": [
+            {
+              "term": "covert",
+              "definition": "Done in secret or not shown openly."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/15b758e981809618e91cf62f9e1d189ac6dc395f/593_0_1455_1163/master/1455.jpg?width=140&quality=85&auto=format&fit=max&s=9035ddb25ab6eaa2afc594a24c7271cc",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+              "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-1",
+          "headline": "Ghana Limits Bank Withdrawals After Cyber-Attack",
+          "summary": "Ghana limited bank cash withdrawals after a cyber-attack hit its financial system. The attack caused days of trouble for banks and online payment apps. Officials restricted withdrawals while fixing the problems.",
+          "whyItMatters": "People in Ghana face daily difficulties paying for goods and accessing their money during the system outage.",
+          "explainer": "Ghana placed limits on bank cash withdrawals after a cyber-attack targeted the country's financial system. The attack created several days of disruption for banks and digital payment platforms used by ordinary citizens. Authorities stepped in to restrict withdrawal amounts to protect the banking network while technical teams work to resolve the security breach. As a result of the disruption, many people and businesses across Ghana faced difficulties making electronic payments or accessing their money. Financial institutions are working to restore normal operations safely.",
+          "keyTerms": [
+            {
+              "term": "cyber-attack",
+              "definition": "An effort by hackers to damage or disrupt computer systems."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57ce/live/85a76860-ecb6-11f1-a8c7-b773761fc200.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+              "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-2",
+          "headline": "Sudan War Triggers Mental Health Crisis for Survivors",
+          "summary": "The ongoing war in Sudan is causing a severe mental health crisis for survivors. Many people are suffering from deep trauma and despair. Health services are struggling to help those in need.",
+          "whyItMatters": "The lasting emotional damage of the war leaves survivors without adequate care as medical networks collapse.",
+          "explainer": "As the war in Sudan continues, health workers report a severe mental health crisis among people surviving the conflict. Exposure to violence, loss of loved ones, and displacement have left thousands of citizens experiencing extreme emotional distress. Many survivors are struggling with deep despair and suicidal thoughts. Medical facilities in the country are overwhelmed or damaged by fighting, making it difficult for victims of war-related trauma to receive psychological support or treatment. Health experts warn that mental trauma is becoming a lasting danger of the ongoing war.",
+          "keyTerms": [
+            {
+              "term": "psychological trauma",
+              "definition": "Severe mental distress caused by scary or dangerous events."
+            }
+          ],
+          "disagreement": null,
+          "update": "Reports show the ongoing war in Sudan is driving a silent crisis of psychological trauma and suicidal thoughts among survivors.",
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "War-scarred Sudan grapples with silent crisis of suicide and trauma",
+              "url": "https://www.aljazeera.com/features/2026/11/30/war-scarred-sudan-grapples-with-silent-crisis-of-suicide-and-trauma?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-3",
+          "headline": "Senegal President Threatens to Dissolve Parliament Over Budget",
+          "summary": "Senegal's president threatened to dissolve parliament over a budget disagreement. The political fight has put a 2.2 billion dollar loan from the International Monetary Fund on hold.",
+          "whyItMatters": "Delays to the government budget and international loans can slow down public spending and affect the national economy.",
+          "explainer": "Senegal's president warned that he may dissolve parliament as a political dispute over the national budget deepens. Lawmakers have been unable to agree on proposed budget and debt plans for the country. This disagreement has delayed a 2.2 billion dollar loan from the International Monetary Fund that Senegal needs for its economy. If the president dissolves parliament, new elections will be called to choose a new legislature. In the meantime, the stalled loan and uncertain budget leave the country's financial planning in limbo.",
+          "keyTerms": [
+            {
+              "term": "dissolve parliament",
+              "definition": "To officially end a legislature so new elections can be held."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d97/live/9d0e5cd0-ea30-11f1-b33b-b39c81e690e4.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Why Senegal's president is threatening to dissolve parliament",
+              "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-4",
+          "headline": "Kenyan Wildlife Conservancy CEO Arrested in Police Search",
+          "summary": "Police in Kenya arrested the head of the Ol Pejeta wildlife conservancy. Officers searched his property and found guns, elephant tusks, and animal skins. He is stepping down during the investigation.",
+          "whyItMatters": "The leadership change affects one of Kenya's primary nature reserves and wildlife protection sites.",
+          "explainer": "Police in Kenya arrested Justin Heath, the chief executive officer of the Ol Pejeta wildlife conservancy, following a raid on his property. During the search, officers reported finding illegal firearms, elephant tusks, and animal skins. Ol Pejeta is one of Kenya's major private wildlife preserves, known for protecting endangered animals like rhinos. The conservancy announced that Heath will step down from his post while police carry out their investigation into the seized items. The case has drawn attention due to Ol Pejeta's prominent role in international wildlife conservation.",
+          "keyTerms": [
+            {
+              "term": "conservancy",
+              "definition": "An area of land set aside to protect wildlife and nature."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Kenyan conservationist arrested after search reveals guns, tusks and skins",
+              "url": "https://www.aljazeera.com/news/2026/11/30/kenyan-conservationist-arrested-after-search-reveals-guns-tusks-and-skins?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-asia",
+      "title": "World · Asia & Pacific",
+      "bricks": [
+        {
+          "id": "region-asia-0",
+          "headline": "Rodrigo Duterte Pleads Not Guilty at Hague Trial",
+          "summary": "Former Philippine President Rodrigo Duterte pleaded not guilty as his trial opened at the International Criminal Court. He faces charges of crimes against humanity over his anti-drug campaign. Prosecutors say his actions led to thousands of deaths.",
+          "whyItMatters": "The trial could hold a former national leader accountable for widespread killings carried out during his presidency.",
+          "explainer": "Rodrigo Duterte served as president of the Philippines from 2016 to 2022. During his presidency, he led an aggressive anti-drug campaign in which police and armed groups killed thousands of suspects. Prosecutors at the International Criminal Court in The Hague are examining dozens of specific murder and attempted murder cases from between 2011 and 2019. Duterte, who is 81 years old, pleaded not guilty to three counts of crimes against humanity. If convicted, he could face up to life in prison.",
+          "keyTerms": [
+            {
+              "term": "International Criminal Court",
+              "definition": "A global court that tries individuals accused of severe international crimes like genocide and crimes against humanity."
+            },
+            {
+              "term": "Crimes against humanity",
+              "definition": "Serious, widespread, or systematic violent acts committed against civilian populations."
+            }
+          ],
+          "disagreement": null,
+          "update": "Former President Rodrigo Duterte pleaded not guilty to crimes against humanity charges as his trial opened at the International Criminal Court.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/f97dc8bdc28cc82f3b8faf594b14ca9b46b84fcd/480_0_3944_3154/master/3944.jpg?width=140&quality=85&auto=format&fit=max&s=a7bb163c83a65872f039dd7f2fac0b20",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Rodrigo Duterte pleads not guilty at ICC trial – video",
+              "url": "https://www.theguardian.com/world/video/2026/nov/30/rodrigo-duterte-pleads-not-guilty-at-icc-trial-video"
+            },
+            {
+              "name": "BBC News",
+              "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+              "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+              "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs"
+            },
+            {
+              "name": "BBC News",
+              "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+              "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-1",
+          "headline": "North Korea’s Kim Jong Un Invited to Visit China",
+          "summary": "North Korean leader Kim Jong Un will travel to China for a state visit after an invitation from Chinese President Xi Jinping. Media reports say Kim could travel soon by train. The trip comes amid talk of a meeting between Kim and Donald Trump.",
+          "whyItMatters": "Relations between North Korea and China shape security and diplomacy across East Asia.",
+          "explainer": "North Korean leader Kim Jong Un has accepted an invitation from Chinese President Xi Jinping to make a state visit to China. State media in both North Korea and China confirmed the upcoming trip, though exact dates were not released. Experts view China as North Korea's main economic and diplomatic partner. The visit happens amid renewed interest in high-level talks between North Korea and the United States, as observers watch how Beijing and Pyongyang coordinate their foreign policies.",
+          "keyTerms": [
+            {
+              "term": "State visit",
+              "definition": "An official visit by a head of state to another country, hosted by that country's leader."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/a406169e168f7dcf703aa177cec24da482d04190/549_79_3358_2687/master/3358.jpg?width=140&quality=85&auto=format&fit=max&s=edbfce97e0da61b2a70e676ebf92402a",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Xi Jinping invites Kim Jong-un to China for state visit",
+              "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping"
+            },
+            {
+              "name": "BBC News",
+              "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+              "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-2",
+          "headline": "India Proposes Bill to Expand Parliament and Redraw Map",
+          "summary": "The Indian government introduced a plan to expand the country's parliament and redraw its political map. The bill would increase parliamentary seats by 50 percent. It also sets aside seats for women.",
+          "whyItMatters": "Redrawing voting districts and adding seats for women could change who holds political power in the world's most populous nation.",
+          "explainer": "Prime Minister Narendra Modi's government introduced a revised bill to redraw India's electoral boundaries and enlarge its parliament. Under the proposal, the total number of seats in parliament would grow by 50 percent to match population changes across the country. The bill also includes a provision that reserves seats specifically for female lawmakers. Supporters say the plan updates representation and increases women's voice in government, while critics watch closely to see how the new boundaries affect different regions.",
+          "keyTerms": [
+            {
+              "term": "Parliament",
+              "definition": "A group of elected politicians who make and change a country's laws."
+            },
+            {
+              "term": "Electoral map",
+              "definition": "The geographical boundaries that divide a country into voting districts for elections."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40fb/live/6b798430-eca9-11f1-b49d-d3d9eece4b14.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Modi gov’t advances bid to expand India’s parliament, set quota for women",
+              "url": "https://www.aljazeera.com/news/2026/11/30/modi-government-advances-bid-to-expand-parliament-set-quota-for-women?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Modi revives bill to dramatically redraw India's political map",
+              "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-3",
+          "headline": "Macau Jails Pro-Democracy Politician Under Security Law",
+          "summary": "Former Macau politician Au Kam San was sentenced to prison under national security laws in the Chinese territory. He is one of the first major pro-democracy figures jailed under the new rules. The European Union criticized the court's decision.",
+          "whyItMatters": "The sentencing shows how national security laws are being used to limit political opposition in Macau.",
+          "explainer": "Au Kam San, a 69-year-old former member of Macau's legislature, was sentenced to prison after being arrested under the Chinese special administrative region's national security laws. He was one of the few prominent pro-democracy voices remaining in Macau, a former Portuguese territory now governed by China under a special arrangement. The European Union condemned the ruling, raising concerns about human rights and free speech in the territory. Au's family said they were shocked by the sentence and questioned the lack of presented evidence.",
+          "keyTerms": [
+            {
+              "term": "National security law",
+              "definition": "A law designed to protect a government from threats like treason, subversion, or foreign interference."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/be04e11be763e83ef94a22ef63c7c46a3c6e5e56/1795_1150_3447_2759/master/3447.jpg?width=140&quality=85&auto=format&fit=max&s=1e4ecc31eb391be3d4b68678f36a93bc",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
+              "url": "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-europe",
+      "title": "World · Europe",
+      "bricks": [
+        {
+          "id": "region-europe-0",
+          "headline": "Right Wing Wins Spain Election as Prime Minister Resigns",
+          "summary": "Spain's conservative People's Party and far-right Vox party won enough seats to form a majority government. Prime Minister Pedro Sánchez conceded defeat and resigned as leader of the Socialist party. The two right-wing parties are now working on a coalition.",
+          "whyItMatters": "This election outcome could bring a far-right party into Spain's national government for the first time in decades.",
+          "explainer": "Pedro Sánchez called a snap election after earlier political setbacks, but his Socialist party lost to the conservative People's Party, led by Alberto Núñez Feijóo. To form a government, the People's Party is negotiating with Vox, an anti-immigration far-right party. If they reach an agreement, it will mark the first time a far-right party enters Spain's national government since the end of military rule in 1975. The loss also reflects a broader political shift across Europe, where conservative and far-right parties have been gaining ground while centre-left parties lose power.",
+          "keyTerms": [
+            {
+              "term": "Snap election",
+              "definition": "An election called earlier than scheduled by a leader."
+            },
+            {
+              "term": "Coalition",
+              "definition": "An agreement between political parties to join together to form a government."
+            }
+          ],
+          "disagreement": null,
+          "update": "Prime Minister Pedro Sánchez conceded defeat and resigned as Socialist party leader after conservative and far-right parties won a majority.",
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "What Spain's election means for Europe",
+              "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Is Spain’s swing to the right a warning for Europe? - The Latest",
+              "url": "https://www.theguardian.com/news/video/2026/nov/30/is-spains-lurch-to-the-right-a-warning-for-europe-the-latest"
+            },
+            {
+              "name": "The Guardian",
+              "title": "The Guardian view on Spain’s election: a dark moment for progressive forces in Europe | Editorial",
+              "url": "https://www.theguardian.com/commentisfree/2026/nov/30/the-guardian-view-on-spains-election-a-dark-moment-for-progressive-forces-in-europe"
+            },
+            {
+              "name": "DW",
+              "title": "Fact check: Old far-right videos falsely linked to Spain vote",
+              "url": "https://www.dw.com/en/fact-check-old-far-right-videos-falsely-linked-to-spain-vote/a-80098821?maca=en-rss-en-world-4025-rdf"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Far-right Vox vows to be ‘decisive force’ in Spain’s future as Sánchez stands down",
+              "url": "https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down"
+            },
+            {
+              "name": "BBC News",
+              "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+              "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Spain's likely new leader looks to his right as coalition looms",
+              "url": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – as it happened",
+              "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election loss – video",
+              "url": "https://www.theguardian.com/world/video/2026/nov/30/pedro-sanchez-resigns-as-leader-of-spains-socialist-party-after-election-loss-video"
+            },
+            {
+              "name": "The Guardian",
+              "title": "In Spain, we’ve just called an end to eight years of progress. And it feels like a sad step back in time | María Ramírez",
+              "url": "https://www.theguardian.com/commentisfree/2026/nov/30/spain-elections-ending-eight-years-of-progress-pedro-sanchez"
+            },
+            {
+              "name": "The Guardian",
+              "title": "EU’s centre left was once mighty; now it’s out of power almost everywhere. What went wrong?",
+              "url": "https://www.theguardian.com/world/2026/nov/30/sanchez-defeat-latest-stage-of-centre-left-vertiginous-fall-across-eu"
+            },
+            {
+              "name": "BBC News",
+              "title": "The winners and losers in Spain's election",
+              "url": "https://www.bbc.co.uk/news/articles/cxr5g4lyp94no?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Spanish PM Sánchez concedes defeat as rightwing coalition wins election – video",
+              "url": "https://www.theguardian.com/world/video/2026/nov/30/spanish-pm-sanchez-concedes-defeat-as-rightwing-coalition-wins-election-video"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-1",
+          "headline": "Ulf Kristersson Re-elected as Swedish Prime Minister",
+          "summary": "Ulf Kristersson will lead a new right-leaning minority government in Sweden. He was re-elected after a key party switched sides from a left-leaning group.",
+          "whyItMatters": "Swedish government decisions affect national laws, public spending, and international alliances for people living in Sweden.",
+          "explainer": "Ulf Kristersson, a centre-right politician, was re-elected to lead Sweden after coalition talks in a rival left-leaning political group collapsed. A key political party from that group changed its support, allowing Kristersson to form a new right-leaning minority government. Unlike his previous administration, this new government will not be bound by an official agreement with the far-right Sweden Democrats. However, because his minority government does not hold a majority of seats in parliament, Kristersson will still need votes from other political parties to pass new laws and budgets.",
+          "keyTerms": [
+            {
+              "term": "Minority government",
+              "definition": "A government formed by political parties that do not hold most of the seats in parliament."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/d9ef8c805bb1eb504e5cea05452f2a3c96945c07/2107_227_2862_2290/master/2862.jpg?width=140&quality=85&auto=format&fit=max&s=9fbcce484c12a57e896496d8814b7922",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Ulf Kristersson re-elected as Swedish prime minister despite losing election",
+              "url": "https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-2",
+          "headline": "French Court Upholds Nicolas Sarkozy Campaign Conviction",
+          "summary": "A French court rejected an appeal by former President Nicolas Sarkozy. The court upheld his five-year prison sentence for trying to get illegal campaign money from Libya.",
+          "whyItMatters": "The ruling reinforces legal standards and accountability for top political leaders in France.",
+          "explainer": "Former French President Nicolas Sarkozy lost an appeal against a criminal conviction involving his successful 2007 presidential campaign. A French court found that Sarkozy illegally attempted to obtain election campaign financing from Libya, which was then ruled by Moammar Gadhafi. The appeals court upheld his five-year prison sentence for conspiracy. Sarkozy had challenged the earlier verdict, but judges rejected his defense and ruled that the conviction and sentence will remain standing. The case is part of broader legal efforts in France to hold high-ranking former officials accountable for political financing violations.",
+          "keyTerms": [
+            {
+              "term": "Appeals court",
+              "definition": "A court that reviews legal decisions made by lower courts."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e02e/live/cfe9fdc0-eccf-11f1-9bde-a990e3a760d4.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+              "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "DW",
+              "title": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term",
+              "url": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-world-4025-rdf"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-3",
+          "headline": "Switzerland Votes to Relax Rules on Arms Exports",
+          "summary": "Switzerland voted to loosen its rules on exporting weapons. The change allows Swiss arms sales to 36 Western countries, even if those nations are at war.",
+          "whyItMatters": "The rule change affects Switzerland's defense industry and its long-standing international role as a neutral country.",
+          "explainer": "Switzerland voted to ease its strict national rules on exporting military equipment and weapons to foreign countries. Under the updated policy, Swiss companies can now sell arms to 36 designated Western nations, even if those countries are currently involved in an armed conflict. Supporters of the measure argued that the change is necessary to protect Switzerland's domestic defense industry and maintain cooperation with international security partners. Opponents of the vote criticized the decision, warning that selling weapons to countries at war damages Switzerland's long-standing global reputation for strict political and military neutrality.",
+          "keyTerms": [
+            {
+              "term": "Neutrality",
+              "definition": "A policy of not taking sides in wars between other nations."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Switzerland votes to ease strict arms export rules",
+              "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-4",
+          "headline": "Estonia Shuts Down Russia Border Over Security Concerns",
+          "summary": "Estonia closed its road and pedestrian border crossings with Russia for at least six months. Government officials ordered the shutdown due to national security concerns.",
+          "whyItMatters": "The border closure separates families living on opposite sides of the border and restricts travel between the two nations.",
+          "explainer": "Estonian government officials announced a complete shutdown of all road and pedestrian border crossings with neighboring Russia for at least six months. Officials cited growing national security concerns as the main reason for halting travel across the border. The sudden decision creates a major dilemma for local families with relatives living on opposite sides of the border, making regular visits difficult or impossible. The action reflects broader decisions by Baltic countries to increase border controls and tighten security measures along their frontiers with Russia amid rising regional political tensions.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464b/live/0cef0450-ed0b-11f1-80a2-134e283dd7fd.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Estonia's border shutdown with Russia poses dilemma for families",
+              "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-latam",
+      "title": "World · Latin America",
+      "bricks": [
+        {
+          "id": "region-latam-0",
+          "headline": "Venezuela Opposition Leader Urges Millions of Emigrants to Return",
+          "summary": "Venezuelan opposition leader María Corina Machado has returned from exile. She launched a plan for the country's future. She asked millions of Venezuelans who left the country to come back home.",
+          "whyItMatters": "Millions of Venezuelan families living abroad could see major political changes if the opposition's plans move forward.",
+          "explainer": "About eight million people have left Venezuela over the last decade. This is about one-quarter of the country's entire population. Most left because of severe economic problems and strict rule by the government. Venezuelan main opposition leader María Corina Machado was living in exile before returning to the country. Upon her return, she released a new blueprint outlining her goals for Venezuela's future. She also appealed to Venezuelans living overseas, asking them to return and help rebuild the nation.",
+          "keyTerms": [
+            {
+              "term": "Exile",
+              "definition": "Being forced to live away from your home country, often for political reasons."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/a362e8ff49e5db9360c164bbd9f8e63ca5992401/377_0_3767_3013/master/3767.jpg?width=140&quality=85&auto=format&fit=max&s=8033c5d29359a26bca70cd3a3ae3259a",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Machado issues ‘come home and help’ plea to Venezuela’s 8m expatriates",
+              "url": "https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-1",
+          "headline": "Bolivia Deploys Army as Transport Strike Begins",
+          "summary": "Bolivia sent its military across the country as transport unions began an indefinite strike. Workers are protesting higher diesel prices. The strike affects travel and shipping nationwide.",
+          "whyItMatters": "Public transit and goods shipments across Bolivia could be stopped, making travel and buying everyday items harder for residents.",
+          "explainer": "Transport unions in Bolivia started an indefinite, nationwide strike to protest a government increase in diesel fuel prices. Drivers and transport workers depend on fuel to run buses, trucks, and taxis to earn their living. In response to the planned work stoppage, the Bolivian government deployed the military across the country to maintain order. Higher fuel prices directly increase costs for drivers, while nationwide strikes can cause major disruption to daily commuting, food distribution, and local businesses for people living across the country.",
+          "keyTerms": [
+            {
+              "term": "Transport union",
+              "definition": "An organization of workers who drive or operate public and commercial vehicles."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Bolivia deploys army nationwide amid strike over diesel price hike",
+              "url": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-2",
+          "headline": "Guatemala Sacks 144 Police Officers Over Security Concerns",
+          "summary": "Guatemala fired 144 police officers as part of a police cleanup effort. The decision follows the murder of a former anti-corruption prosecutor. Officials are restructuring the country's police force.",
+          "whyItMatters": "Cleaning up the police force aims to reduce corruption and improve safety for people living in Guatemala.",
+          "explainer": "Guatemala has dismissed 144 police officers as part of an effort to restructure the national police force. The government took action following the murder of a former anti-corruption prosecutor, which raised serious safety and integrity concerns inside law enforcement. Anti-corruption prosecutors are legal officials who investigate illegal activities by public figures and law enforcement members. The Guatemalan government is making these sweeping changes to the police force to address internal corruption, improve public safety, and rebuild trust in the legal system.",
+          "keyTerms": [
+            {
+              "term": "Prosecutor",
+              "definition": "A lawyer who represents the government in court to prove that an accused person broke the law."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c13/live/52092800-ecba-11f1-8c26-c73f200610dd.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Guatemala sacks 144 police officers over security concerns",
+              "url": "https://www.bbc.co.uk/news/articles/cq4gnp537yrjo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-3",
+          "headline": "Chile Arrests 14 French Athletes at Ancient Desert Site",
+          "summary": "Chilean authorities arrested 14 French athletes in the Atacama Desert. Officials say the athletes damaged a protected archaeological site called the Atacama Giant. The ancient site is hundreds of years old.",
+          "whyItMatters": "The arrests highlight strict laws protecting cultural heritage and historical landmarks for visitors and locals.",
+          "explainer": "Police in Chile arrested 14 French athletes for allegedly desecrating a famous archaeological site in the Atacama Desert. The site features the Atacama Giant, a massive ancient figure located inside a protected area. Experts believe the ancient monument is between 600 and 1,000 years old. Chilean laws strictly protect historical and cultural landmarks from vandalism or damage. Because the protected area was allegedly damaged, authorities took swift legal action against the visiting athletes as investigations into the incident continue.",
+          "keyTerms": [
+            {
+              "term": "Archaeological site",
+              "definition": "A place where ancient objects, structures, or human remains are studied and protected."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2025/live/80463340-ec27-11f1-99a1-253766e7ad8b.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+              "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-mideast",
+      "title": "World · Middle East",
+      "bricks": [
+        {
+          "id": "region-mideast-0",
+          "headline": "Israel Approves Plan for Foreign Force in Gaza",
+          "summary": "Israel approved the initial deployment of an international force in Gaza. The US-backed force aims to disarm Hamas while attacks in Gaza continue. Officials plan to brief Donald Trump on the project.",
+          "whyItMatters": "A foreign security force in Gaza could change safety conditions for civilians living in the war zone.",
+          "explainer": "Israel has approved an initial deployment of an International Stabilization Force in Gaza. The effort, which is backed by the United States, is intended to disarm Hamas while military attacks in Gaza continue. The United Nations Relief and Works Agency stated that a pilot project to allow foreign forces into the region could work if managed properly. Officials from the Board of Peace plan to brief U.S. President Donald Trump on the deployment plan soon. Meanwhile, some political analysts in Israel have publicly questioned the timing of the government's approval.",
+          "keyTerms": [
+            {
+              "term": "International Stabilization Force",
+              "definition": "A group of international troops or police sent to help keep peace in a conflict zone."
+            },
+            {
+              "term": "UNRWA",
+              "definition": "The United Nations agency that provides aid and relief to Palestinian refugees."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d3e/live/87c0ff20-ecee-11f1-9371-396fb86471bd.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Board of Peace officials due to brief Trump on Gaza stabilization force",
+              "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Did Netanyahu avoid clearing the International Stabilization Force?",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-netanyahu-avoid-clearing-international-stabilization-force?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Jerusalem Daily: Israel approves foreign force in Gaza to ‘disarm Hamas’",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/jerusalem-daily-israel-approves-foreign-force-in-gaza-to-disarm?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-1",
+          "headline": "Lebanon Arrests Syrian General Wanted for Chemical Attacks",
+          "summary": "Lebanese authorities arrested Bassam al-Hassan, a former Syrian military commander. France requested his arrest over chemical weapons attacks in 2013. He was a senior adviser to ousted Syrian President Bashar al-Assad.",
+          "whyItMatters": "The arrest of a former top military official brings a major figure to justice for wartime acts against civilians.",
+          "explainer": "Authorities in Lebanon have detained former Syrian military commander Bassam al-Hassan following a formal legal request from France. Al-Hassan served as a senior adviser to ousted Syrian President Bashar al-Assad and managed Syria's chemical weapons program for years. French authorities requested his detention in connection with chemical weapons attacks, including the 2013 strikes in Ghouta, Syria. Human rights groups and international observers have long sought accountability for chemical strikes during the Syrian civil war, making this arrest a significant milestone in international legal efforts.",
+          "keyTerms": [
+            {
+              "term": "Chemical weapons",
+              "definition": "Powerful toxic substances used in military attacks to harm or kill people."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f58/live/1f2919a0-ece1-11f1-bea7-dbdff43ac2cf.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+              "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-2",
+          "headline": "Houthis Attack Saudi Gas Facilities and Jeddah Port",
+          "summary": "Houthi forces in Yemen say they launched attacks against gas facilities in Saudi Arabia and the port of Jeddah. In response, coalition forces targeted a Houthi-controlled port in Yemen.",
+          "whyItMatters": "Attacks on major energy and shipping ports can disrupt energy supplies and increase economic strain in the region.",
+          "explainer": "Houthi forces based in Yemen announced that they carried out military strikes targeting gas facilities inside Saudi Arabia as well as the Red Sea port city of Jeddah. At the same time, Saudi-led coalition forces reported targeting the Yemeni port of Ras Isa, an area currently controlled by the Houthis. Fighting between the Houthis and the Saudi-led coalition has continued to impact regional security and maritime trade routes. The latest round of reciprocal strikes highlights ongoing tensions and military clashes across the Arabian Peninsula.",
+          "keyTerms": [
+            {
+              "term": "Houthis",
+              "definition": "An armed political and military group based in Yemen."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/383d/live/c25c24c0-ec30-11f1-8af5-9744093ca9e9.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+              "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-3",
+          "headline": "Israeli Unity Talks Stagnate as Deadline Looms",
+          "summary": "Talks between Israeli leaders Benjamin Netanyahu and Gadi Eisenkot ended without plans for more meetings. Prime minister-designate Eisenkot faces a December 6 deadline to form a government. Meanwhile, opposition leader Naftali Bennett visited the UAE.",
+          "whyItMatters": "Political uncertainty in Israel affects how the country is governed and how it manages domestic issues and conflict.",
+          "explainer": "Political leaders in Israel are struggling to break a deadlock and form a new coalition government following recent elections. Caretaker Prime Minister Benjamin Netanyahu met with main rival Gadi Eisenkot to discuss a potential power-sharing agreement and a rotating prime minister role. However, reports indicate no future talks are planned between the two leaders due to substantial differences. Eisenkot faces a December 6 deadline to assemble a government coalition. Meanwhile, opposition leader Naftali Bennett visited Abu Dhabi amid reports that the United Arab Emirates could support a unity government.",
+          "keyTerms": [
+            {
+              "term": "Coalition government",
+              "definition": "A government formed when multiple political parties join together to rule."
+            }
+          ],
+          "disagreement": null,
+          "update": "Netanyahu and Eisenkot met to discuss their differences, but reports state no further talks are planned.",
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/0758487f125f891f78ade1d9041547c8d515d47f/316_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=5d45fdf6dc1031d692c826441226a970",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Can Eisenkot break Israel’s political deadlock?",
+              "url": "https://www.aljazeera.com/video/inside-story/2026/11/30/can-eisenkot-break-israels-political-deadlock?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Israeli opposition leader Bennett ‘visited UAE’ amid government talks",
+              "url": "https://www.aljazeera.com/news/2026/11/30/israeli-opposition-leader-bennett-visited-uae-amid-government-talks-report?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
+              "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
+            },
+            {
+              "name": "BBC News",
+              "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+              "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "top-us",
+      "title": "Top Stories · United States",
+      "bricks": [
+        {
+          "id": "top-us-0",
+          "headline": "U.S. Warns Companies on China Risks Amid Chip Scrutiny",
+          "summary": "The U.S. government warned companies about doing business in China. At the same time, lawmakers are questioning tech leaders over advanced microchip sales.",
+          "whyItMatters": "These trade rules can affect the cost of tech products, jobs in the tech sector, and trade relations between global superpowers.",
+          "explainer": "The U.S. government has issued a new warning to American companies about the risks of doing business in China. Officials say a deteriorating business climate makes it hard to follow U.S. laws. Meanwhile, lawmakers are looking closely at how advanced computer chips made by American firms like Nvidia are reaching China. These actions are part of a larger effort to control technology trade and national security.",
+          "keyTerms": [
+            {
+              "term": "microchip",
+              "definition": "A tiny piece of silicon used inside computers and phones to process data."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/AP26322340652461-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump administration issues new warning to U.S. companies about risks in China",
+              "url": "https://www.pbs.org/newshour/politics/trump-administration-issues-new-warning-to-u-s-companies-about-risks-in-china"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "How the Nvidia scandal heightens scrutiny of Chinese access to American chip technology",
+              "url": "https://www.pbs.org/newshour/world/how-the-nvidia-scandal-heightens-scrutiny-of-chinese-access-to-american-chip-technology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-us",
+      "title": "Politics · United States",
+      "bricks": [
+        {
+          "id": "politics-us-0",
+          "headline": "Supreme Court Hears Arguments on State Gun Bans",
+          "summary": "The Supreme Court is hearing arguments to decide if states can ban certain semi-automatic weapons. The case tests the limits of the Second Amendment and state gun laws.",
+          "whyItMatters": "This case could change the gun laws across the country and affect the safety and rights of citizens everywhere.",
+          "explainer": "The Supreme Court is reviewing whether state bans on semi-automatic weapons violate the Second Amendment. The court is examining what power states have to make their own rules about firearms. The decision will determine if these laws can stay in place or if they must be struck down.",
+          "keyTerms": [
+            {
+              "term": "Supreme Court",
+              "definition": "The highest court in the United States, which makes final decisions on constitutional laws."
+            },
+            {
+              "term": "Second Amendment",
+              "definition": "The part of the U.S. Constitution that protects the right of people to keep and bear arms."
+            }
+          ],
+          "disagreement": null,
+          "update": "The Supreme Court is hearing arguments this week to decide if state bans on certain semi-automatic weapons violate the Second Amendment.",
+          "importance": 8,
+          "image": null,
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "The Supreme Court case that could change America's gun laws",
+              "url": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-1",
+          "headline": "Congress Faces Deadline to Avoid Government Shutdown",
+          "summary": "Congress has less than two weeks to pass a funding bill and avoid a government shutdown. Lawmakers warn that a shutdown would distract the government from pressing issues like the cost of living.",
+          "whyItMatters": "A government shutdown can disrupt federal services, delay paychecks for government workers, and affect the broader economy.",
+          "explainer": "Lawmakers in Washington return to Capitol Hill with a tight deadline to keep federal agencies funded. If Congress fails to pass a budget or a temporary spending measure before the deadline, non-essential government services will pause. Representatives note that a shutdown would waste valuable time and distract from tackling everyday economic challenges.",
+          "keyTerms": [
+            {
+              "term": "Government Shutdown",
+              "definition": "A temporary halt to non-essential operations of the federal government due to a lack of approved funding."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2001+0+0/resize/3000x2001!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa1%2F31%2F6342e46c4ee2a6478e7ce2041f00%2Fgettyimages-2046527275.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+              "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping"
+            },
+            {
+              "name": "NPR",
+              "title": "Another government shutdown would be a 'major distraction,' says Rep. Glenn Ivey",
+              "url": "https://www.npr.org/2026/11/30/nx-s1-6055616/rep-glenn-ivey-d-md-on-whats-at-stake-for-congressional-budget-negotiations"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-2",
+          "headline": "Medicaid Recipients Face New Work Requirements",
+          "summary": "Medicaid recipients in certain states face new rules requiring them to work, volunteer, or go to school. Beneficiaries face uncertainty over the timing of these new mandates.",
+          "whyItMatters": "This rule changes how low-income Americans access health insurance, making coverage dependent on meeting strict work or school hours.",
+          "explainer": "Medicaid is a government health insurance program for low-income individuals and families. Under new rules, adults in states that chose to expand the program must work or volunteer 80 hours a month, or be in school at least half-time. Although states have the option to delay, recipients are facing uncertainty about when these changes will take effect in their areas.",
+          "keyTerms": [
+            {
+              "term": "Medicaid",
+              "definition": "A government program that provides free or low-cost health coverage to millions of Americans with low incomes."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/10/2026-10-14T154154Z_545614168_RC213OAGAY2S_RTRMADP_3_USA-HEALTH-FRAUD-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Medicaid recipients face uncertainty over timing of new work requirements despite states' option to delay",
+              "url": "https://www.pbs.org/newshour/nation/medicaid-recipients-face-uncertainty-over-timing-of-new-work-requirements-despite-states-option-to-delay"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-3",
+          "headline": "Senate Passes Sweeping Permitting Reform Bill",
+          "summary": "The Senate has passed a major permitting reform bill known as BAAJA with little debate. Environmental and tribal groups are now urging the House to change or block the legislation.",
+          "whyItMatters": "This law could reshape infrastructure and environmental rules across the country, affecting public health and local communities.",
+          "explainer": "The Senate recently approved a sweeping permitting reform bill called BAAJA. Supporters argue the changes will make it easier to build and develop projects in the United States. However, environmental, historic preservation, public health, and tribal groups are asking the House of Representatives to either improve the bill or stop it entirely.",
+          "keyTerms": [
+            {
+              "term": "Permitting Reform",
+              "definition": "Changes to the legal process required to get government approval to build energy or infrastructure projects."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5000x3333+0+0/resize/5000x3333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb4%2Fad%2Fdedb83fe400c9089e867d15b50bf%2Fap26273805228229.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Unpacking BAAJA, the permitting reform bill that both sides say will reshape the U.S.",
+              "url": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-4",
+          "headline": "Supreme Court Considers Title IX Case for School Staff",
+          "summary": "The Supreme Court is reviewing whether a former college coach can sue under Title IX after complaining about unequal resources. Justices appeared divided during oral arguments.",
+          "whyItMatters": "The ruling could determine whether school employees can use civil rights laws to fight workplace discrimination and unequal treatment.",
+          "explainer": "Title IX is a federal law that protects people from discrimination based on sex in education programs. The Supreme Court is deciding if a former women's basketball coach can sue under this law after alleging she was fired for pointing out that the men's team received more resources. A decision against her could limit how employees challenge perceived unfairness in schools.",
+          "keyTerms": [
+            {
+              "term": "Title IX",
+              "definition": "A federal law that bans sex discrimination in any school or education program that gets federal money."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-16T143210Z_1656457559_RC22HOAM0J1K_RTRMADP_3_USA-COURT-TRUMP-RESEARCH-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "LISTEN: Supreme Court hears case on Title IX for school employees",
+              "url": "https://www.pbs.org/newshour/politics/listen-live-supreme-court-hears-case-on-title-ix-for-school-employees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-us",
+      "title": "Economy · United States",
+      "bricks": [
+        {
+          "id": "economy-us-0",
+          "headline": "Holiday Shopping Continues With Strong Sales and Records",
+          "summary": "U.S. shoppers spent billions of dollars on Black Friday, with retail sales rising compared to last year. Cyber Monday is also on track to set a daily online spending record amid high inflation.",
+          "whyItMatters": "These sales numbers show whether everyday shoppers feel confident enough to keep spending money despite high prices.",
+          "explainer": "Following a busy Thanksgiving weekend, holiday shopping continues to break records. Mastercard SpendingPulse data shows that retail sales went up 5.8% compared to last year's Black Friday. Experts are closely watching these spending trends to gauge the overall health of the U.S. economy and see how consumers are handling inflation.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Holiday spending remains strong after Black Friday, with Cyber Monday expected to set new online records.",
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2025/12/2025-12-01T145508Z_1431583311_RC2P7IANBI00_RTRMADP_3_RETAIL-HOLIDAYSHOPPING-CYBER-MONDAY-1024x683.jpg",
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
+              "url": "https://www.cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Cyber Monday could set a daily online spending record amid high inflation",
+              "url": "https://www.pbs.org/newshour/economy/cyber-monday-could-set-a-daily-online-spending-record-amid-high-inflation"
+            },
+            {
+              "name": "NPR",
+              "title": "Holiday season spending expected to break records",
+              "url": "https://www.npr.org/2026/11/30/nx-s1-6057153/holiday-season-spending-expected-to-break-records"
+            },
+            {
+              "name": "NPR",
+              "title": "What Black Friday spending surge says about the state of the U.S. economy",
+              "url": "https://www.npr.org/2026/11/30/nx-s1-6055662/what-black-friday-spending-surge-says-about-the-state-of-the-u-s-economy"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "U.S. shoppers spent billions on Black Friday while seeking wide-ranging deals",
+              "url": "https://www.pbs.org/newshour/economy/u-s-shoppers-spent-billions-on-black-friday-while-seeking-wide-ranging-deals"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-top",
+      "title": "Sports · Top Headlines",
+      "bricks": [
+        {
+          "id": "sports-top-0",
+          "headline": "Italy Defeats Spain to Win Davis Cup Title",
+          "summary": "Italy won the Davis Cup after a thrilling doubles win against Spain. Lorenzo Musetti and Andrea Vavassori beat Carlos Alcaraz and Marcel Granollers to secure Italy's fourth straight title.",
+          "whyItMatters": "This victory crowns Italy as the champion of a major international tennis team tournament.",
+          "explainer": "The Davis Cup is a top international team competition in men's tennis where countries play against each other in knockout rounds. In the final, Italy and Spain traded hard-fought wins in the singles matches, forcing a decisive doubles match. Italy's pair ultimately came out on top to claim the prestigious trophy for the fourth consecutive year, capping off a remarkable team effort.",
+          "keyTerms": [
+            {
+              "term": "Davis Cup",
+              "definition": "A major annual international team competition in men's tennis."
+            },
+            {
+              "term": "Doubles",
+              "definition": "A tennis match where two players play on each team instead of one."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2855/live/24fa2940-ec4c-11f1-99b6-a35a62fa4264.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Italy beat Spain in doubles decider to lift Davis Cup",
+              "url": "https://www.bbc.co.uk/sport/tennis/videos/cxyvd83gr2lpo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "'Too good' - Alcaraz beats Cobolli to set up Davis Cup doubles decider",
+              "url": "https://www.bbc.co.uk/sport/tennis/videos/cq62p5dn6y22o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Brilliant Musetti beats Jodar in incredible Davis Cup encounter",
+              "url": "https://www.bbc.co.uk/sport/tennis/videos/c6kgrk2jv9z4o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-1",
+          "headline": "France Wins Nations Championship With Late Try",
+          "summary": "France won the Nations Championship with a dramatic late try against South Africa. Theo Attissogbe scored in the final seconds to secure the victory in an all-time classic match.",
+          "whyItMatters": "This thrilling finish crowns the tournament champion in a major international rugby event.",
+          "explainer": "The Nations Championship brings together top international rugby teams to compete for a major seasonal title. In the final, South Africa was on the verge of victory before a stunning last-second try by France turned the game completely around. The dramatic score broke South African hearts and sealed an unforgettable championship win for the French team.",
+          "keyTerms": [
+            {
+              "term": "Try",
+              "definition": "A score in rugby worth five points, achieved by grounding the ball in the opponent's try zone."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/260c/live/3b89d180-ec2c-11f1-99b6-a35a62fa4264.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "France win Nations Championship after remarkable late drama",
+              "url": "https://www.bbc.co.uk/sport/rugby-union/videos/cw62p9rn2qy2o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "France score sensational last-gasp try to win Nations Championship",
+              "url": "https://www.bbc.co.uk/sport/rugby-union/videos/ckge35yqj8j5o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-2",
+          "headline": "Browns Quarterback Deshaun Watson Out for Season",
+          "summary": "Cleveland Browns quarterback Deshaun Watson will miss the rest of the NFL season. He suffered a serious knee injury during a turbulent period with the team.",
+          "whyItMatters": "This serious injury leaves the Browns without their starting quarterback for the remainder of the football season.",
+          "explainer": "Deshaun Watson plays the crucial quarterback position for the Cleveland Browns in the National Football League. A serious knee injury means he will not be able to play again this year, dealing a major blow to the team's offensive plans and leaving his future with the franchise uncertain.",
+          "keyTerms": [
+            {
+              "term": "Quarterback",
+              "definition": "The most important offensive player in American football who calls plays and throws the ball."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd5b/live/8943ace0-ed01-11f1-acab-11ae6ecdc5c2.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Browns quarterback Watson's season ended by injury",
+              "url": "https://www.bbc.co.uk/sport/american-football/articles/c5gm3xepg2x2o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nfl",
+      "title": "Sports · NFL",
+      "bricks": [
+        {
+          "id": "sports-nfl-0",
+          "headline": "Browns QB Deshaun Watson Suffers Season-Ending Knee Injury",
+          "summary": "Cleveland Browns quarterback Deshaun Watson will miss the rest of the season. He suffered a fractured bone and ligament damage in his knee during Sunday's game.",
+          "whyItMatters": "The loss of their starting quarterback is a major blow to the team's chances for the rest of the season.",
+          "explainer": "Cleveland Browns quarterback Deshaun Watson suffered a severe injury during Sunday night's game. The team announced that he has a fractured left tibial plateau and ligament damage in his knee. Because of this major injury, Watson will not be able to play for the remainder of the season, forcing the team to look for other options at the quarterback position.",
+          "keyTerms": [
+            {
+              "term": "Tibial plateau",
+              "definition": "The top part of the shin bone that helps form the knee joint."
+            },
+            {
+              "term": "Ligament",
+              "definition": "A tough band of tissue that connects bones together and keeps joints stable."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753586_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Browns QB Deshaun Watson has tibial fracture, ligament damage, team says",
+              "url": "https://www.espn.com/nfl/story/_/id/50646751/browns-qb-deshaun-watson-tibial-fracture-ligament-damage"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-1",
+          "headline": "Falcons Sign Quarterback Daniel Jones",
+          "summary": "The Atlanta Falcons are adding free agent quarterback Daniel Jones. Sources say the team is bringing him in to help at quarterback.",
+          "whyItMatters": "This roster change affects the team's quarterback plans and the future of their offense.",
+          "explainer": "The Atlanta Falcons are making a change at the quarterback position by signing free agent Daniel Jones. Sources close to the situation confirmed the move to league reporters. This addition gives the team a new veteran option to direct their offense as the season moves forward.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The Falcons are adding Daniel Jones after releasing Tua Tagovailoa.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1119/r1747894_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Former Colts QB Daniel Jones signing with Falcons, sources say",
+              "url": "https://www.espn.com/nfl/story/_/id/50646527/former-colts-qb-daniel-jones-signing-falcons-sources-say"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-2",
+          "headline": "Denver Broncos Coach Jamar Cain Dies at Age 46",
+          "summary": "Denver Broncos defensive line coach Jamar Cain has died at age 46. The team shared the sad news on Monday.",
+          "whyItMatters": "This is a tragic loss for the football team and the coach's family.",
+          "explainer": "The Denver Broncos announced the death of their defensive line coach, Jamar Cain, on Monday. He was 46 years old. The unexpected loss brings great sadness to the team, his fellow coaches, and the players he guided.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753679_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Broncos defensive line coach Jamar Cain dies at 46",
+              "url": "https://www.espn.com/nfl/story/_/id/50646697/broncos-defensive-line-coach-jamar-cain-dies-46"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nba",
+      "title": "Sports · NBA",
+      "bricks": [
+        {
+          "id": "sports-nba-0",
+          "headline": "Bucks Center Myles Turner Out Six Weeks With Knee Injury",
+          "summary": "Milwaukee Bucks center Myles Turner will miss at least six weeks. He suffered a sprained MCL in his right knee. The team shared the news on Monday.",
+          "whyItMatters": "This injury leaves the Bucks without a key starting player for a major portion of the season.",
+          "explainer": "The Milwaukee Bucks announced on Monday that center Myles Turner will be out of action for at least six weeks. Turner suffered a sprained MCL in his right knee. An MCL sprain is an injury to the ligament on the inner side of the knee joint, which is common in sports that involve quick cuts and jumping. Losing a starting center for six weeks forces the team to rely on its bench players and alters their strategy for upcoming games.",
+          "keyTerms": [
+            {
+              "term": "MCL",
+              "definition": "A band of tissue on the inner part of the knee that helps keep the joint stable."
+            },
+            {
+              "term": "Center",
+              "definition": "A tall basketball player who usually plays near the basket to block shots and grab rebounds."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753704_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bucks center Myles Turner out 6 weeks with sprained MCL in right knee",
+              "url": "https://www.espn.com/nba/story/_/id/50647144/bucks-myles-turner-6-weeks-sprained-mcl-right-knee"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mlb",
+      "title": "Sports · MLB",
+      "bricks": [
+        {
+          "id": "sports-mlb-0",
+          "headline": "Tarik Skubal Replaced on Union Committee Before Expected Lockout",
+          "summary": "Pitcher Tarik Skubal was replaced by David Peterson on the players union subcommittee. The change happens right before an expected work stoppage by Major League Baseball.",
+          "whyItMatters": "This leadership change happens while the league and players face a labor dispute that could delay games and affect the upcoming season.",
+          "explainer": "As Major League Baseball heads toward an expected lockout, changes are happening within the players union. Pitcher Tarik Skubal left his spot on the executive subcommittee and was replaced by David Peterson. A lockout happens when team owners stop players from working during a contract dispute. Fans and players are watching closely as the labor talks continue and deadlines get closer.",
+          "keyTerms": [
+            {
+              "term": "lockout",
+              "definition": "A situation where team owners close facilities and stop players from working during a labor dispute."
+            },
+            {
+              "term": "subcommittee",
+              "definition": "A smaller group within a larger organization that helps make decisions."
+            }
+          ],
+          "disagreement": null,
+          "update": "Tarik Skubal stepped down from his union leadership role ahead of the league's expected work stoppage.",
+          "importance": 7,
+          "image": "https://a.espncdn.com/photo/2026/1124/r1750765_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Skubal replaced on MLBPA subcommittee in rare change ahead of expected stoppage",
+              "url": "https://www.espn.com/mlb/story/_/id/50647404/tarik-skubal-replaced-mlbpa-subcommittee-rare-change"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-1",
+          "headline": "Poll Shows Fans Want Salary Cap But Oppose Lockout",
+          "summary": "A new poll shows that most baseball fans support a salary cap to keep teams balanced. However, the same fans strongly oppose losing games to a labor dispute.",
+          "whyItMatters": "Fan opinions show how people who love the sport feel about the business fights that might interrupt games.",
+          "explainer": "A recent poll by ESPN and Seton Hall University asked baseball fans about league business. The results showed that most fans like the idea of a salary cap because it helps keep competition fair between rich and poor teams. At the same time, those fans do not want a lockout that could cancel games and ruin a season. These views highlight the tricky balance between team business and fan enjoyment.",
+          "keyTerms": [
+            {
+              "term": "salary cap",
+              "definition": "A rule that limits the total amount of money teams can spend on player salaries."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2024/0916/r1387578_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Poll: Most MLB fans support salary cap for competitive balance but oppose lockout",
+              "url": "https://www.espn.com/mlb/story/_/id/50643757/most-mlb-fans-oppose-losing-season-salary-cap-dispute"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nhl",
+      "title": "Sports · NHL",
+      "bricks": [
+        {
+          "id": "sports-nhl-0",
+          "headline": "Bruins Place Top Scorers on Injured Reserve",
+          "summary": "The Boston Bruins put their top two scorers, David Pastrnak and Elias Lindholm, on injured reserve. Both players will miss time to heal from their injuries.",
+          "whyItMatters": "Losing their best scorers makes it much harder for the team to win games and entertain fans.",
+          "explainer": "The Boston Bruins announced that forward David Pastrnak and forward Elias Lindholm have been placed on injured reserve. In hockey, injured reserve is a list that teams use when a player is hurt and cannot play for a set amount of time. This allows the team to bring another player up from the minor leagues to take their place while they recover.",
+          "keyTerms": [
+            {
+              "term": "injured reserve",
+              "definition": "A special list for hurt players that lets a team use an extra roster spot while they heal."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753680_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bruins place top 2 scorers David Pastrnak, Elias Lindholm on injured reserve",
+              "url": "https://www.espn.com/nhl/story/_/id/50646689/bruins-place-top-2-scorers-pastrnak-lindholm-injured-reserve"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-1",
+          "headline": "Ottawa Senators Beat Nashville Predators 3-2",
+          "summary": "Nikolas Matinpalo scored a late goal to help the Ottawa Senators beat the Nashville Predators. The Senators fell behind by two goals before coming back to win.",
+          "whyItMatters": "This thrilling comeback win gives the Senators a boost in the league standings for their season.",
+          "explainer": "The Ottawa Senators pulled off a close 3-2 victory against the Nashville Predators. The Senators fell behind by two goals early in the game, but fought back. Nikolas Matinpalo scored the winning goal by tipping the puck in with just over one minute left in the game, sealing the comeback win for Ottawa.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892825.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Matinpalo scores to lift Senators past Predators 3-2",
+              "url": "http://www.espn.com/nhl/recap?gameId=401892825"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-2",
+          "headline": "Pittsburgh Penguins Put Andrei Kuzmenko on Waivers",
+          "summary": "The Pittsburgh Penguins placed forward Andrei Kuzmenko on waivers. This move comes two months after his father was killed in a bear attack.",
+          "whyItMatters": "This roster change could mean the player might move to a new team or be sent down to the minor leagues.",
+          "explainer": "The Pittsburgh Penguins placed forward Andrei Kuzmenko on waivers on Monday. When a team places a player on waivers, other teams in the league have a chance to claim that player and take over his current contract. If no other team claims him, the team can send him to their minor league affiliate.",
+          "keyTerms": [
+            {
+              "term": "waivers",
+              "definition": "A league process where a team offers a player to other teams before sending them to the minor leagues."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753711_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Penguins put Andrei Kuzmenko on waivers",
+              "url": "https://www.espn.com/nhl/story/_/id/50647233/penguins-put-andrei-kuzmenko-waivers"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-3",
+          "headline": "Blue Jackets Coach Rick Bowness Away Due to Health",
+          "summary": "Columbus Blue Jackets coach Rick Bowness is away from the team. He suffered a health setback during his recovery from a recent illness.",
+          "whyItMatters": "The team will have to play their upcoming games without their head coach while he recovers.",
+          "explainer": "Columbus Blue Jackets coach Rick Bowness is expected to miss a couple of games. He experienced a health setback while recovering from a recent ailment. Assistant coaches will step in to lead the team while he is away and focusing on his health.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753351_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Blue Jackets coach Rick Bowness away from team again after health setback",
+              "url": "https://www.espn.com/nhl/story/_/id/50639950/rick-bowness-steps-away-blue-jackets-again-health-setback"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cfb",
+      "title": "Sports · College Football",
+      "bricks": [
+        {
+          "id": "sports-cfb-0",
+          "headline": "LSU Hires Legal Counsel to Defend Against SEC Threat",
+          "summary": "LSU has hired outside lawyers to defend the school's spot in the SEC. The school president says they are facing a threat of expulsion due to a long-running feud.",
+          "whyItMatters": "This dispute could lead to major changes in college sports conferences, affecting team travel, school pride, and athletic revenue.",
+          "explainer": "LSU and the Southeastern Conference have a long-running feud that could lead to the school getting kicked out of the sports league. LSU president Dr. Wade Rousse sent a letter to other SEC leaders stating that the school has hired outside legal counsel to defend its membership. The threat of expulsion has brought the tense situation to a head.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/0723/r1692933_608x342_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Could LSU really get kicked out of the SEC? Everything you need to know",
+              "url": "https://www.espn.com/college-football/story/_/id/50640254/lsu-sec-fight-kicked-explained"
+            },
+            {
+              "name": "ESPN",
+              "title": "LSU hires legal counsel to defend SEC membership",
+              "url": "https://www.espn.com/college-football/story/_/id/50645259/lsu-hires-legal-counsel-defend-sec-membership"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-1",
+          "headline": "Tennessee QB Faizon Brandon to Miss Rest of Season",
+          "summary": "Tennessee quarterback Faizon Brandon needs knee surgery after an injury. He will miss the rest of the season and a likely playoff berth.",
+          "whyItMatters": "Losing a star quarterback hurts the team's chances of winning games in the postseason.",
+          "explainer": "Tennessee Volunteers quarterback Faizon Brandon will miss the rest of the season following knee surgery. A source confirmed the news on Monday ahead of the team's likely College Football Playoff berth. Brandon's absence is a major blow to the offense as they prepare for important postseason games without their starting leader on the field.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1129/r1752788_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Tennessee loses QB Faizon Brandon (knee) ahead of likely CFP berth",
+              "url": "https://www.espn.com/college-football/story/_/id/50645372/sources-vols-qb-brandon-season-ending-knee-surgery"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cbb",
+      "title": "Sports · College Basketball",
+      "bricks": [
+        {
+          "id": "sports-cbb-0",
+          "headline": "Houston Stays No. 1 in Men's Basketball Poll",
+          "summary": "Houston is still number one in the AP Top 25 men's basketball poll for the second week in a row. Meanwhile, Louisville made a big jump to the No. 7 spot after recent wins.",
+          "whyItMatters": "This ranking shows which college basketball teams are playing the best as the season moves forward.",
+          "explainer": "The Associated Press Top 25 poll is a weekly ranking of the best college men's basketball teams in the United States, voted on by sports journalists and broadcasters. Houston kept the top spot for a second straight week. Louisville made a large jump up to the seventh spot in the rankings following their recent strong performances on the court. Fans watch these rankings closely to see how teams stack up against each other.",
+          "keyTerms": [
+            {
+              "term": "AP Top 25 poll",
+              "definition": "A weekly list that ranks the best college sports teams based on votes from sports writers."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753674_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Louisville vaults to No. 7 in AP men's basketball poll; Houston holds down No. 1",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50646257/louisville-beats-4-teams-5-days-hits-no-7-ap-men-poll"
+            },
+            {
+              "name": "ESPN",
+              "title": "Breaking down the 2026-27 AP Top 25 men's basketball poll for Week 4",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50639322/ap-mens-top-25-poll-reaction-week-4"
+            }
+          ]
+        },
+        {
+          "id": "sports-cbb-1",
+          "headline": "LSU Hires Lawyers to Defend Its SEC Membership",
+          "summary": "LSU has hired outside lawyers to defend the school against the threat of being kicked out of the SEC. The school president confirmed the move in a letter sent to other leaders in the sports conference.",
+          "whyItMatters": "Being forced out of its sports conference would change who LSU plays and could hurt the school's sports money and programs.",
+          "explainer": "A long disagreement between Louisiana State University and the Southeastern Conference has reached a new stage. LSU president Dr. Wade Rousse wrote a letter to leaders of other schools in the SEC to state that the university has hired outside legal counsel. This move is meant to defend the school against the threat of losing its spot in the conference. The SEC is a major group of college sports teams that compete against each other.",
+          "keyTerms": [
+            {
+              "term": "SEC",
+              "definition": "The Southeastern Conference, a large group of universities that play sports against each other."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/0723/r1692933_608x342_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Could LSU really get kicked out of the SEC? Everything you need to know",
+              "url": "https://www.espn.com/college-football/story/_/id/50640254/lsu-sec-fight-kicked-explained"
+            },
+            {
+              "name": "ESPN",
+              "title": "LSU hires legal counsel to defend SEC membership",
+              "url": "https://www.espn.com/college-football/story/_/id/50645259/lsu-hires-legal-counsel-defend-sec-membership"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mls",
+      "title": "Sports · MLS",
+      "bricks": [
+        {
+          "id": "sports-mls-0",
+          "headline": "Columbus Crew Knocks Out Inter Miami",
+          "summary": "The Columbus Crew beat Inter Miami 1-0 on Friday night. A late goal in extra time knocked the defending champions and Lionel Messi out of the MLS playoffs.",
+          "whyItMatters": "This means Inter Miami's season is over and they cannot win the championship again this year.",
+          "explainer": "Defending champions Inter Miami and star player Lionel Messi are out of the 2026 MLS playoffs. The Columbus Crew won their second-round playoff game 1-0 on Friday night. Santiago Rodriguez scored the winning goal two minutes into stoppage time. Goalkeeper Patrick Schulte kept a clean sheet to secure the victory. Analysts point out that Inter Miami struggled this season due to coaching changes and relying too much on Messi, which caused them to lose their team identity.",
+          "keyTerms": [
+            {
+              "term": "Stoppage time",
+              "definition": "Extra minutes added to the end of a game to make up for time lost due to injuries or delays."
+            },
+            {
+              "term": "Clean sheet",
+              "definition": "A game where the opposing team does not score any goals."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1128/r1752326_1024x576_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Columbus eliminates Miami, Messi from MLS playoffs with stoppage-time winner",
+              "url": "https://www.espn.com/soccer/story/_/id/50617897/columbus-eliminates-inter-miami-messi-mls-playoffs"
+            },
+            {
+              "name": "ESPN",
+              "title": "Lionel Messi, Inter Miami's failure to retain MLS Cup due to lack of identity",
+              "url": "https://www.espn.com/soccer/story/_/id/50620427/lionel-messi-inter-miami-mls-cup"
+            },
+            {
+              "name": "ESPN",
+              "title": "Crew eliminate defending champion Inter Miami, Messi from playoffs",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401933727"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-epl",
+      "title": "Sports · Premier League",
+      "bricks": [
+        {
+          "id": "sports-epl-0",
+          "headline": "Arsenal and Manchester City draw amid referee anger",
+          "summary": "Arsenal and Manchester City tied 2-2 in a tense match. Manchester City are upset after officials did not award them a late penalty.",
+          "whyItMatters": "The result affects the top of the Premier League standings and the title race.",
+          "explainer": "Arsenal and Manchester City played to a 2-2 draw in a match filled with intense moments and high stakes. Late in the game, Manchester City felt they should have been given a penalty kick, but the video assistant referee system did not grant it. This decision sparked widespread anger from players, managers, and fans alike. Manchester City are now demanding answers and an apology from the referee organization. Meanwhile, Arsenal managed to hold on to a point, keeping them ahead in the league table as the season continues.",
+          "keyTerms": [
+            {
+              "term": "VAR",
+              "definition": "Video Assistant Referee, a team of video officials who check on-field referee decisions."
+            },
+            {
+              "term": "Penalty",
+              "definition": "A free kick taken from close range against the goal when a foul is committed in the penalty area."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753732_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Man City unhappy with lack of Pro Ref apology, outline grievances in Arsenal game - sources",
+              "url": "https://www.espn.com/soccer/story/_/id/50647456/man-city-pro-ref-arsenal-var"
+            },
+            {
+              "name": "ESPN",
+              "title": "Steven Gerrard slams VAR over 'crazy' Man City penalty call vs. Arsenal",
+              "url": "https://www.espn.com/soccer/story/_/id/50646366/steven-gerrard-man-city-arsenal-var"
+            },
+            {
+              "name": "ESPN",
+              "title": "How Man City (almost) beat Arsenal by embracing the modern Premier League style",
+              "url": "https://www.espn.com/soccer/story/_/id/50642037/manchester-city-arsenal-premier-league-tactics-analysis"
+            },
+            {
+              "name": "ESPN",
+              "title": "VAR mocked by airport security over Viktor Gyökeres 'natural position' claim",
+              "url": "https://www.espn.com/soccer/story/_/id/50644509/viktor-gyokeres-var-arsenal-man-city-airport"
+            },
+            {
+              "name": "ESPN",
+              "title": "VAR review: No Man City penalty vs. Arsenal was a big error",
+              "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man City demand answers from Pro Ref over Arsenal VAR controversy",
+              "url": "https://www.espn.com/soccer/story/_/id/50635950/man-city-apology-var-gyokeres-handball"
+            },
+            {
+              "name": "ESPN",
+              "title": "Arsenal, Man City battle in thriller that'll be remembered for controversy",
+              "url": "https://www.espn.com/soccer/story/_/id/50634488/arsenal-man-city-referee-controversy-var-penalty-thriller-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Jurriën Timber denies deliberate hair pull on Jérémy Doku in Arsenal-Man City draw",
+              "url": "https://www.espn.com/soccer/story/_/id/50636131/jurrien-timber-jeremy-doku-arsenal-man-city"
+            },
+            {
+              "name": "ESPN",
+              "title": "Mikel Arteta: 'Super worried' Arsenal would concede penalty against Man City",
+              "url": "https://www.espn.com/soccer/story/_/id/50636048/mikel-arteta-arsenal-man-city-gyokeres"
+            },
+            {
+              "name": "ESPN",
+              "title": "Erling Haaland's father fumes at 'joke' VAR call in Man City vs. Arsenal",
+              "url": "https://www.espn.com/soccer/story/_/id/50636077/erling-haaland-father-man-city-arsenal"
+            },
+            {
+              "name": "ESPN",
+              "title": "Arsenal rescue draw, Man City denied a last-gasp penalty appeal",
+              "url": "https://www.espn.com/soccer/story/_/id/50634775/arsenal-draw-man-city-gianluigi-donnarumma"
+            },
+            {
+              "name": "ESPN",
+              "title": "Micah Richards blasts 'disgrace' VAR call for Man City against Arsenal",
+              "url": "https://www.espn.com/soccer/story/_/id/50636084/arsenal-manchester-city-micah-richards-disgrace-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Timber salvages Arsenal point in feisty clash with Man City",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401878753"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-1",
+          "headline": "Liverpool ties with Everton in derby match",
+          "summary": "Liverpool tied 1-1 with Everton after an own goal by Jeremie Frimpong. Liverpool players admitted the team played too sloppily.",
+          "whyItMatters": "The dropped points are a reality check for Liverpool's hopes of winning the Premier League title.",
+          "explainer": "Liverpool faced Everton in the local rivalry known as the Merseyside derby. Despite high hopes coming into the game, Liverpool had to settle for a 1-1 draw after defender Jeremie Frimpong accidentally scored an own goal. Team captain Virgil van Dijk admitted that the squad was too sloppy during the match. The result slowed down Liverpool's momentum in the league standings.",
+          "keyTerms": [
+            {
+              "term": "Own goal",
+              "definition": "A goal scored by a player into their own team's net by accident."
+            }
+          ],
+          "disagreement": null,
+          "update": "Liverpool failed to secure a win against Everton, adding to a tough week for their title ambitions.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753517_1267x713_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Virgil Van Dijk criticises 'sloppy' Liverpool in Merseyside derby draw",
+              "url": "https://www.espn.com/soccer/story/_/id/50644024/virgil-van-dijk-liverpool-everton-derby"
+            },
+            {
+              "name": "ESPN",
+              "title": "Liverpool draw at Everton is a reality check for Premier League title ambitions",
+              "url": "https://www.espn.com/soccer/story/_/id/50633431/liverpool-everton-merseyside-derby-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Iraola backs Frimpong after Liverpool own goal: 'He played really well'",
+              "url": "https://www.espn.com/soccer/story/_/id/50632805/iraola-backs-frimpong-own-goal-everton"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-2",
+          "headline": "Manchester United struggles continue amid poor defense",
+          "summary": "Manchester United manager Mauricio Pochettino says the club cannot simply spend money to fix its problems. The team has conceded 40 goals this season.",
+          "whyItMatters": "Fans worry about the club's poor performance and defensive record in the Premier League.",
+          "explainer": "Manchester United are facing a difficult season, holding the worst defensive record in Europe's top five leagues after conceding 40 goals in 18 matches. Manager Mauricio Pochettino insists that the club cannot simply buy new players to fix all of their troubles. Police were also called to the team's training ground following a small fan protest, highlighting the growing frustration surrounding the club's poor results.",
+          "keyTerms": [
+            {
+              "term": "Transfer",
+              "definition": "The process of buying or selling a player between different sports clubs."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753577_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Mauricio Pochettino: Man United cannot spend their way out of trouble",
+              "url": "https://www.espn.com/soccer/story/_/id/50645000/mauricio-pochettino-manchester-united-january-transfer-window"
+            },
+            {
+              "name": "ESPN",
+              "title": "Mauricio Pochettino, Man United are improving: just don't look at the results",
+              "url": "https://www.espn.com/soccer/story/_/id/50640909/man-united-pochettino-man-city-arsenal-var"
+            },
+            {
+              "name": "ESPN",
+              "title": "Transfer rumors, news: Is Spurs' Richarlison the answer to Man United woes?",
+              "url": "https://www.espn.com/soccer/story/_/id/50643017/transfer-rumors-news-man-united-spurs-richarlison"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man United avoid humiliating drop to foot of Premier League as Crystal Palace lose",
+              "url": "https://www.espn.com/soccer/story/_/id/50632397/man-united-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Manchester United have the worst defense in Europe's top five leagues",
+              "url": "https://www.espn.com/soccer/story/_/id/50622501/manchester-united-worst-defense-europe"
+            },
+            {
+              "name": "ESPN",
+              "title": "Police called to Man United training ground due to 'small protest'",
+              "url": "https://www.espn.com/soccer/story/_/id/50632979/manchester-united-police-carrington-premier-league"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-3",
+          "headline": "James Maddison leads Tottenham past Sunderland",
+          "summary": "Tottenham beat Sunderland 2-0 with two goals from James Maddison. Manager Roberto De Zerbi says the club is totally different now.",
+          "whyItMatters": "The win helps Tottenham build momentum with back-to-back victories in the Premier League.",
+          "explainer": "Tottenham claimed a 2-0 victory away against 10-man Sunderland. Midfielder James Maddison scored both goals, including one scored directly from a corner kick, a rare feat in soccer. Manager Roberto De Zerbi praised the squad, stating that the club is in a totally different place compared to when he first took charge.",
+          "keyTerms": [
+            {
+              "term": "Brace",
+              "definition": "When a single player scores two goals in one match."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753502_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Roberto De Zerbi hails 'totally different' Tottenham after Sunderland win",
+              "url": "https://www.espn.com/soccer/story/_/id/50643710/roberto-de-zerbi-tottenham-sunderland"
+            },
+            {
+              "name": "ESPN",
+              "title": "Tottenham's Maddison joins U.S.'s Rapinoe, Pulisic in pantheon of Olimpico goals",
+              "url": "https://www.espn.com/soccer/story/_/id/46407078/celebrating-olimpico-one-soccers-most-audacious-goals"
+            },
+            {
+              "name": "ESPN",
+              "title": "Maddison double leads Tottenham to victory at 10-man Sunderland",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401879224"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-laliga",
+      "title": "Sports · La Liga",
+      "bricks": [
+        {
+          "id": "sports-laliga-0",
+          "headline": "Real Madrid Linked With Alexis Mac Allister Transfer",
+          "summary": "Real Madrid is reportedly linked with a move for Liverpool midfielder Alexis Mac Allister. Transfer rumors suggest the team might try to sign him.",
+          "whyItMatters": "This trade rumor could change the lineup for Real Madrid and affect the team's future games if the player moves.",
+          "explainer": "Transfer rumors are circulating that Real Madrid may attempt to sign Liverpool and Argentina midfielder Alexis Mac Allister. While no official trade has been confirmed, sports outlets report that the club is interested in adding him to the roster. Such moves are common during transfer windows as teams look to strengthen their squads for upcoming seasons.",
+          "keyTerms": [
+            {
+              "term": "Transfer rumor",
+              "definition": "An unconfirmed report about a player moving from one sports team to another."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1128/r1752603_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Transfer rumors, news: Real Madrid to sign Liverpool's Alexis Mac Allister?",
+              "url": "https://www.espn.com/soccer/story/_/id/50619950/transfer-rumors-news-fernandes-manchester-united"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-bundesliga",
+      "title": "Sports · Bundesliga",
+      "bricks": [
+        {
+          "id": "sports-bundesliga-0",
+          "headline": "Bayern Munich goalkeeper Manuel Neuer hints at retirement",
+          "summary": "Bayern Munich goalkeeper Manuel Neuer has hinted that he might retire when the season ends. Neuer changed how modern goalkeepers play the game over his long career.",
+          "whyItMatters": "This matters for fans because a legendary player and team leader may soon leave the sport.",
+          "explainer": "Bayern Munich goalkeeper Manuel Neuer has hinted that he will retire at the end of the current season. Neuer has had a long and famous career that changed the way soccer goalkeepers play. His style influenced how players in his position help their teams both save shots and start attacks from the back. If he retires, Bayern Munich will need to find a new main goalkeeper for the future. Teams must plan carefully when a star player of his level prepares to step away from professional sports.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1129/r1753192_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bayern Munich's Manuel Neuer hints at retirement at the end of the season",
+              "url": "https://www.espn.com/soccer/story/_/id/50636837/manuel-neuer-bayern-munich"
+            }
+          ]
+        },
+        {
+          "id": "sports-bundesliga-1",
+          "headline": "Bayern hopes players return for German Cup game",
+          "summary": "Bayern Munich coach Vincent Kompany hopes players Michael Olise and Luis Díaz can play in Tuesday's German Cup game. The team has many injured players right now.",
+          "whyItMatters": "Getting key players back helps the team win and gives fans a better game to watch.",
+          "explainer": "Bayern Munich is getting ready for a round of 16 German Cup game against Hertha Berlin at Allianz Arena. Head coach Vincent Kompany said he hopes Michael Olise and Luis Díaz will be ready to play on Tuesday night. The team is dealing with several injuries to other players right now. Having more healthy players available gives the coach more choices for the team's lineup.",
+          "keyTerms": [
+            {
+              "term": "German Cup",
+              "definition": "A big soccer tournament where German clubs play elimination matches."
+            }
+          ],
+          "disagreement": null,
+          "update": "Coach Vincent Kompany hopes injured players can return for Tuesday's German Cup game against Hertha Berlin.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/0907/r1712702_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bayern hope Michael Olise, Luis Díaz can ease injury crisis - Vincent Kompany",
+              "url": "https://www.espn.com/soccer/story/_/id/50644406/bayern-munich-michael-olise-luis-diaz-vincent-kompany"
+            }
+          ]
+        },
+        {
+          "id": "sports-bundesliga-2",
+          "headline": "Bayern midfielder Konrad Laimer needs ankle surgery",
+          "summary": "Bayern Munich midfielder Konrad Laimer needs surgery on his ankle. His injury adds to a growing list of missing players for the team.",
+          "whyItMatters": "Losing another player to injury makes it harder for the team to win games.",
+          "explainer": "Bayern Munich midfielder Konrad Laimer has to get surgery on his ankle. His injury makes the team's player shortage even worse. Several other players are also hurt and cannot play. This puts extra pressure on the rest of the team to perform while their teammates recover.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Konrad Laimer now needs ankle surgery as the team's player shortage grows.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1129/r1752933_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Konrad Laimer needs surgery on ankle as Bayern Munich injuries add up",
+              "url": "https://www.espn.com/soccer/story/_/id/50632536/bayern-munich-konrad-laimer-injury-bundesliga"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-seriea",
+      "title": "Sports · Serie A",
+      "bricks": [
+        {
+          "id": "sports-seriea-0",
+          "headline": "Juventus Loses and Kolo Muani Apologizes After Red Card",
+          "summary": "Juventus lost 3-0 to Como after Randal Kolo Muani got a red card early in the game. Kolo Muani later apologized to his club for hitting a rival player.",
+          "whyItMatters": "This loss hurts Juventus in the league standings and leaves them without a key player due to his red card suspension.",
+          "explainer": "Juventus suffered a heavy 3-0 defeat in their Serie A match against Como. Early in the game, Juventus forward Randal Kolo Muani was given a red card and sent off after striking Como defender Álex Valle in the face. Kolo Muani later issued an apology to his club for his actions during what he called a disastrous night for the team.",
+          "keyTerms": [
+            {
+              "term": "Red card",
+              "definition": "A penalty in soccer where a player is kicked out of the game for a bad rule violation."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753594_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Randal Kolo Muani apologizes for striking Como player after 'disastrous night'",
+              "url": "https://www.espn.com/soccer/story/_/id/50645165/randal-kolo-muani-striking-alex-valle-juventus-serie-a"
+            },
+            {
+              "name": "ESPN",
+              "title": "Randal Kolo Muani sent off for striking player as Juventus lose 3-0 at Como",
+              "url": "https://www.espn.com/soccer/story/_/id/50638068/randal-kolo-muani-juventus-como"
+            }
+          ]
+        },
+        {
+          "id": "sports-seriea-1",
+          "headline": "AC Milan Beats Cagliari to Move Up in Standings",
+          "summary": "AC Milan beat Cagliari 1-0 thanks to a major mistake by the opposing goalkeeper. The win moves AC Milan back up to fourth place in the Serie A standings.",
+          "whyItMatters": "Moving up to fourth place improves the team's standing and chances in the league competition.",
+          "explainer": "AC Milan secured a narrow 1-0 victory against Cagliari at the Unipol Domus. The game's only goal came after a glaring mistake by Cagliari goalkeeper Elia Caprile. With this win, AC Milan climbed back up to the fourth position in the Serie A league table.",
+          "keyTerms": [
+            {
+              "term": "Standings",
+              "definition": "A list showing how sports teams rank against each other based on their wins and losses."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753730_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Pulisic kept in check over 90 minutes as GK gaffe gifts Milan win",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401875019"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-ligue1",
+      "title": "Sports · Ligue 1",
+      "bricks": [
+        {
+          "id": "sports-ligue1-0",
+          "headline": "Lens Striker Scores Five Goals in One Game",
+          "summary": "Lens striker Abdallah Sima scored five goals in an away match. This rare feat matches a record set by Cristiano Ronaldo in 2015.",
+          "whyItMatters": "This historic performance is a massive boost for Lens and its fans during the season.",
+          "explainer": "In a notable football match, Lens striker Abdallah Sima achieved a rare scoring feat by netting five goals during an away game. Football experts noted that this makes him the first player in Europe's top five leagues to score five goals in a single away match since the famous player Cristiano Ronaldo accomplished the same feat back in 2015. Such high-scoring individual games are very unusual in top-tier professional leagues, bringing significant attention to the player and his club for their impressive offensive display.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "This is a continuation of yesterday's story about Abdallah Sima's five-goal match.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1129/r1752937_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Lens striker scores five goals in away game, matching Cristiano Ronaldo feat",
+              "url": "https://www.espn.com/soccer/story/_/id/50632538/abdallah-sima-cristiano-ronaldo-scored-five"
+            }
+          ]
+        },
+        {
+          "id": "sports-ligue1-1",
+          "headline": "PSG Wins Ninth Straight Match Against Lorient",
+          "summary": "Paris Saint-Germain beat Lorient 2-0 at home. Senny Mayulu and Ousmane Dembélé scored the goals to secure the victory.",
+          "whyItMatters": "This win keeps Paris Saint-Germain on a strong streak for their season standings.",
+          "explainer": "Paris Saint-Germain won a home game against Lorient with a final score of 2-0 at the Parc des Princes stadium. The team secured the victory thanks to goals scored by players Senny Mayulu and Ousmane Dembélé. This success marks the ninth straight win for Paris Saint-Germain in the Ligue 1 competition, showing their strong form as the season continues.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "This is a continuation of yesterday's report on Paris Saint-Germain's winning streak.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1128/r1752630_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Senny Mayulu and Ousmane Dembélé strike as PSG ease past Lorient",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401876387"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-ucl",
+      "title": "Sports · Champions League",
+      "bricks": []
+    },
+    {
+      "id": "sports-f1",
+      "title": "Sports · Formula 1",
+      "bricks": [
+        {
+          "id": "sports-f1-0",
+          "headline": "Kimi Antonelli Wins Qatar Grand Prix After Russell Has Trouble",
+          "summary": "Mercedes driver Kimi Antonelli won the Qatar Grand Prix for his tenth career victory. His teammate George Russell suffered car damage from a piece of track debris, letting Antonelli take the lead. Mercedes also explained why they turned down Antonelli's offer to let Russell win.",
+          "whyItMatters": "This race result changes the final standings and affects team points for Mercedes as the season nears its end.",
+          "explainer": "The Qatar Grand Prix delivered drama at the top of the race when Mercedes driver George Russell suffered car damage after hitting a block of polystyrene stuck under his vehicle. This misfortune allowed his teammate, Kimi Antonelli, to inherit the lead and secure his tenth career victory. During the race, Antonelli had offered to slow down and give the win back to Russell, but Mercedes team boss Toto Wolff explained why the team rejected the offer and kept the racing order as it was. The win highlights a strong run for Antonelli in the latter half of the season.",
+          "keyTerms": [
+            {
+              "term": "pole position",
+              "definition": "The very front spot on the starting grid, given to the fastest driver in qualifying."
+            }
+          ],
+          "disagreement": null,
+          "update": "Kimi Antonelli won the race after George Russell suffered car damage, and Mercedes explained why they rejected Antonelli's offer to gift Russell the victory.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1129/r1753123_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Mercedes explains why Kimi Antonelli offer to let George Russell win was rejected",
+              "url": "https://www.espn.com/f1/story/_/id/50603983/george-russell-kimi-antonelli-mercedes-qatar-grand-prix-formula-1"
+            },
+            {
+              "name": "ESPN",
+              "title": "Kimi Antonelli takes Qatar Grand Prix victory as George Russell suffers damage",
+              "url": "https://www.espn.com/f1/story/_/id/50603982/kimi-antonelli-george-russell-mercedes-qatar-grand-prix-formula-1"
+            },
+            {
+              "name": "ESPN",
+              "title": "Qatar Grand Prix results: Kimi Antonelli takes 10th win as George Russell's bad luck continues - as it happened",
+              "url": "https://www.espn.com/f1/story/_/id/50604069/qatar-grand-prix-2026-live-updates-results-analysis-commentary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-tennis",
+      "title": "Sports · Tennis",
+      "bricks": [
+        {
+          "id": "sports-tennis-0",
+          "headline": "Italy Wins Davis Cup Title After Defeating Spain",
+          "summary": "Italy won the Davis Cup tennis title on Sunday. Carlos Alcaraz and his partner lost the final doubles match to Italy. Italy has now won this title four times in a row.",
+          "whyItMatters": "This result ends the tennis team season for these countries and decides the world champion team.",
+          "explainer": "The Davis Cup is a major international team tennis event where countries play against each other. In the final, Italy played against Spain. The match came down to a final doubles game where two players from each team played together. Lorenzo Musetti and Andrea Vavassori won that final match for Italy against Carlos Alcaraz and Marcel Granollers with scores of 6-2 and 7-5. This victory means Italy wins the Davis Cup for the fourth straight year, showing they are currently the top tennis team in this global tournament.",
+          "keyTerms": [
+            {
+              "term": "Doubles",
+              "definition": "A tennis match where two players play on each side of the court instead of one."
+            },
+            {
+              "term": "Davis Cup",
+              "definition": "A yearly global tennis tournament played between teams of players from different countries."
+            }
+          ],
+          "disagreement": null,
+          "update": "Italy won the final against Spain to claim the championship title.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1129/r1753275_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Alcaraz bid for first Davis Cup ends in doubles loss to champion Italy",
+              "url": "https://www.espn.com/tennis/story/_/id/50638016/alcaraz-bid-first-davis-cup-ends-loss-champions-italy"
+            },
+            {
+              "name": "ESPN",
+              "title": "Italy advances to Davis Cup final with win over Czech Republic",
+              "url": "https://www.espn.com/tennis/story/_/id/50618699/italy-advances-davis-cup-final-win-czech-republic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-golf",
+      "title": "Sports · Golf",
+      "bricks": []
+    }
+  ]
+}
