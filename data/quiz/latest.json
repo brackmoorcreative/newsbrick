@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-11-30T22:48:05.471Z",
-  "weekEnding": "2026-11-30",
+  "generatedAt": "2026-12-02T07:01:53.699Z",
+  "weekEnding": "2026-12-02",
   "questions": [
     {
-      "storyId": "region-asia-0",
-      "question": "Which former world leader is on trial at the International Criminal Court for a 'war on drugs'?",
+      "storyId": "economy-world-0",
+      "question": "At what age did legendary investor Warren Buffett pass away?",
       "options": [
-        "Rodrigo Duterte",
-        "Pedro Sánchez",
-        "Benjamin Netanyahu",
-        "Jensen Huang"
+        "86",
+        "90",
+        "96",
+        "100"
       ],
-      "answer": 0,
-      "explanation": "Former Philippine President Rodrigo Duterte is on trial at the ICC for his anti-drug campaign."
+      "answer": 2,
+      "explanation": "Warren Buffett died at the age of 96."
     },
     {
       "storyId": "region-europe-0",
-      "question": "What major issue dominated the campaign leading up to Spain's snap general election?",
+      "question": "How many missiles did Russia launch in the rare daytime barrage against Kyiv?",
       "options": [
-        "High housing costs",
-        "Space exploration",
-        "Space programs",
-        "School sports"
-      ],
-      "answer": 0,
-      "explanation": "Voters and politicians in Spain focused heavily on soaring housing costs during the election."
-    },
-    {
-      "storyId": "economy-world-0",
-      "question": "By what percentage is the US proposing to increase taxes on Chinese imports in a new tariff plan?",
-      "options": [
-        "5%",
-        "10%",
-        "20%",
-        "40%"
+        "10",
+        "20",
+        "40",
+        "50"
       ],
       "answer": 2,
-      "explanation": "The US proposed an additional 20% tax on Chinese imports, bringing the total tax to 40%."
+      "explanation": "Russia launched 40 ballistic and cruise missiles in the daytime attack on Kyiv."
     },
     {
-      "storyId": "economy-world-1",
-      "question": "By how much are energy bills expected to rise for millions of UK households in January?",
+      "storyId": "politics-us-0",
+      "question": "Which popular semi-automatic rifle is at the center of the Supreme Court's Second Amendment case?",
       "options": [
-        "10 percent",
-        "26 percent",
-        "50 percent",
-        "75 percent"
-      ],
-      "answer": 1,
-      "explanation": "UK energy bills are set to rise by 26 percent following a surge in global gas prices."
-    },
-    {
-      "storyId": "region-mideast-0",
-      "question": "Which medical charity reported that two of its staff members were killed in a Gaza City strike?",
-      "options": [
-        "Médecins Sans Frontières",
-        "The Red Cross",
-        "World Health Organization",
-        "Save the Children"
+        "AR-15",
+        "AK-47",
+        "M16",
+        "Shotgun"
       ],
       "answer": 0,
-      "explanation": "Médecins Sans Frontières, also known as Doctors Without Borders, confirmed the deaths at their clinic."
+      "explanation": "The Supreme Court is reviewing state and local bans on semi-automatic rifles like the AR-15."
+    },
+    {
+      "storyId": "region-asia-0",
+      "question": "Former President Rodrigo Duterte is on trial at the International Criminal Court for his involvement in what campaign?",
+      "options": [
+        "Tax reform",
+        "Anti-drug campaign",
+        "Housing development",
+        "Climate action"
+      ],
+      "answer": 1,
+      "explanation": "Duterte faces charges for his anti-drug campaign in the Philippines."
+    },
+    {
+      "storyId": "region-africa-1",
+      "question": "More than 6,000 people have died from which disease in the Democratic Republic of the Congo?",
+      "options": [
+        "Malaria",
+        "Flu",
+        "Ebola",
+        "Cholera"
+      ],
+      "answer": 2,
+      "explanation": "Over 6,000 people died from Ebola during the outbreak in the DR Congo."
     }
   ]
 }
