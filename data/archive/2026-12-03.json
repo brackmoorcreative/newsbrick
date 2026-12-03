@@ -1,0 +1,2738 @@
+{
+  "version": 1,
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T11:44:44.330Z",
+  "model": "gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+  "categories": [
+    {
+      "id": "top-world",
+      "title": "Top Stories · World",
+      "bricks": [
+        {
+          "id": "top-world-0",
+          "headline": "Nvidia CEO Testifies Before US Senate Over China Ties",
+          "summary": "Nvidia CEO Jensen Huang faced questioning by US senators regarding his relationship with an alleged Chinese spy. Lawmakers previously accused him of willful blindness toward national security.",
+          "whyItMatters": "This touches national security and the global tech economy, affecting how technology companies do business worldwide.",
+          "explainer": "Nvidia CEO Jensen Huang appeared before the US Senate banking committee for a public hearing. Lawmakers questioned him about his relationship with an alleged Chinese spy named Alice Huang, who had asked him for a job. US intelligence is investigating the international espionage scandal. Senators also questioned him about selling advanced computer chips to China and how much US economic growth depends on the artificial intelligence boom.",
+          "keyTerms": [
+            {
+              "term": "Espionage",
+              "definition": "The act of spying or using spies to get secret information."
+            }
+          ],
+          "disagreement": null,
+          "update": "Jensen Huang appeared for his first public Senate hearing after previously facing closed-door questioning by House lawmakers.",
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/e5121722dadc074044cbea9f1b40b36e39348394/796_0_3964_3173/master/3964.jpg?width=140&quality=85&auto=format&fit=max&s=8cee3e845b7590799f9a022c22caba5b",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Nvidia CEO Jensen Huang to testify publicly at Senate committee over affair with alleged Chinese spy - US politics live",
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates"
+            },
+            {
+              "name": "BBC News",
+              "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+              "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Nvidia’s Jensen Huang to be grilled by US lawmakers over affair with alleged Chinese spy",
+              "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china"
+            },
+            {
+              "name": "BBC News",
+              "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+              "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake",
+              "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-1",
+          "headline": "US Supreme Court Hears Arguments on Assault Rifle Bans",
+          "summary": "The nine US Supreme Court justices are hearing arguments over whether bans on assault-style rifles, which are used in many mass shootings, are constitutional.",
+          "whyItMatters": "The court's decision will directly affect gun laws and public safety across the United States.",
+          "explainer": "The highest court in the United States is reviewing laws that ban certain types of firearms, specifically assault-style rifles like the AR-15. These weapons have been used in many recent mass shootings. The justices must decide if these bans violate the US Constitution's Second Amendment right to keep and bear arms.",
+          "keyTerms": [
+            {
+              "term": "Constitutional",
+              "definition": "Allowed by or consistent with a country's written set of laws and principles."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb6d/live/f2740e40-ee81-11f1-a647-5d854ff6b6ff.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+              "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Trump wants the ICC to change Rome Statute rules: Why that’s controversial",
+              "url": "https://www.aljazeera.com/news/2026/12/3/trump-wants-the-icc-to-change-rome-statute-rules-why-thats-controversial?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-2",
+          "headline": "Nepal Declares Thousands Missing in Floods Dead",
+          "summary": "Nepali authorities have officially declared thousands of missing people dead following severe floods in August. The announcement brings the total death toll from the disaster to over 5,000.",
+          "whyItMatters": "This brings legal closure to grieving families who were previously stuck in limbo without official death certificates.",
+          "explainer": "Nepal has officially declared thousands of people dead who went missing during catastrophic floods in August. A towering wave of water, ice, and debris swept down a valley after a collapse, causing one of the worst natural disasters in the country's history. For months, officials worked to identify bodies. This declaration ends the legal limbo for grieving families of around 4,000 victims who were previously listed as missing.",
+          "keyTerms": [
+            {
+              "term": "Legal Limbo",
+              "definition": "An uncertain situation where people are stuck waiting for a decision or official status."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/b585b3b975054b5ee413c41fd9233a84f222978c/179_0_5200_4160/master/5200.jpg?width=140&quality=85&auto=format&fit=max&s=348c36d9806db5efb0721cd8fe9e9caa",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Thousands missing since Nepal flood disaster declared dead",
+              "url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Nepal declares dead thousands of people missing after August floods",
+              "url": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Nepal confirms thousands more deaths from August floods",
+              "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-3",
+          "headline": "Germany Summons Russian Ambassador After Embassy Damage",
+          "summary": "Germany summoned the Russian ambassador after the facade and windows of its embassy in Kyiv were damaged in an attack. Meanwhile, far-right political parties in Europe are gaining momentum.",
+          "whyItMatters": "Escalating diplomatic tensions between major powers affect international safety and foreign policy.",
+          "explainer": "Germany confirmed that its embassy building in Ukraine's capital, Kyiv, suffered damage to its facade and windows during a Russian attack. In response, the German government summoned the Russian ambassador. At the same time, political shifts are occurring across Europe, as far-right parties gain influence and work to form new governments and coalitions.",
+          "keyTerms": [
+            {
+              "term": "Ambassador",
+              "definition": "An official sent by a country to represent it in a foreign nation."
+            }
+          ],
+          "disagreement": null,
+          "update": "Germany responded to the recent embassy damage by summoning Russia's ambassador.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/0bcd5cd548bea22ef3c185b422e461113ccde41c/867_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=b37154f6ebc989c5d0b7815be4a0a5d4",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Germany summons Russian ambassador after damage to embassy in Kyiv – Europe live",
+              "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Make Europe great again: how the rising far right wants to emulate America",
+              "url": "https://www.theguardian.com/business/2026/dec/03/europe-far-right-analysis"
+            }
+          ]
+        },
+        {
+          "id": "top-world-4",
+          "headline": "November Global Temperatures Reach Record Highs",
+          "summary": "Earth's average temperature for November reached warmth levels that climate models did not expect for another seven or eight years. Scientists called the readings alarming and extreme.",
+          "whyItMatters": "Extreme global temperatures affect weather patterns, agriculture, and communities worldwide.",
+          "explainer": "The United Nations weather and climate agency reported that a record-breaking El Niño contributed to making November exceptionally warm. Earth's average temperature soared to levels that many climate scientists did not anticipate seeing until the 2030s. Experts described the data as alarming, pointing to rapid changes in global climate systems.",
+          "keyTerms": [
+            {
+              "term": "El Niño",
+              "definition": "A natural climate pattern that warms ocean temperatures and affects weather around the world."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5893x3929+0+0/resize/5893x3929!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffb%2Fa4%2F1cf9f3dc47ebaf3505de5ba46bbf%2Fap26336680966191.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+              "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-world",
+      "title": "Politics · World",
+      "bricks": [
+        {
+          "id": "politics-world-0",
+          "headline": "Nvidia CEO Jensen Huang testifies before US Senate",
+          "summary": "Nvidia CEO Jensen Huang appeared before the US Senate banking committee to testify publicly. Lawmakers questioned Huang about his ties to an alleged Chinese spy and advanced chip sales. The hearing follows nearly 12 hours of closed-door questioning by House lawmakers.",
+          "whyItMatters": "This touches national security and the economy, as the US tries to control advanced technology sales to China and the tech sector relies heavily on AI investments.",
+          "explainer": "Nvidia is a massive tech company that makes powerful computer chips essential for artificial intelligence. Its leader, Jensen Huang, faced questions from US lawmakers in Washington about his interactions with an alleged Chinese spy. Investigators wanted to know if Huang showed willful blindness to national security risks and how semiconductor sales to China are handled. The high-profile hearings highlight growing political concern over how tech giants operate globally and their deep ties to foreign markets.",
+          "keyTerms": [
+            {
+              "term": "Semiconductor",
+              "definition": "A tiny computer chip used to power electronics, cars, and artificial intelligence."
+            },
+            {
+              "term": "Espionage",
+              "definition": "The act of spying, usually to gather secret information for a foreign government."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/e5121722dadc074044cbea9f1b40b36e39348394/796_0_3964_3173/master/3964.jpg?width=140&quality=85&auto=format&fit=max&s=8cee3e845b7590799f9a022c22caba5b",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Nvidia CEO Jensen Huang to testify publicly at Senate committee over affair with alleged Chinese spy - US politics live",
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates"
+            },
+            {
+              "name": "BBC News",
+              "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+              "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Nvidia’s Jensen Huang to be grilled by US lawmakers over affair with alleged Chinese spy",
+              "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china"
+            },
+            {
+              "name": "BBC News",
+              "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+              "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake",
+              "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-1",
+          "headline": "Russian drone and missile strikes hit Kyiv",
+          "summary": "A wave of Russian drones and missiles struck Ukraine's capital, Kyiv. The attacks hit a shopping center and caused explosions near the city's opera house. Air defenses were overwhelmed by the high volume of incoming weapons.",
+          "whyItMatters": "These attacks directly threaten the physical safety of ordinary residents living in Ukraine's capital.",
+          "explainer": "The conflict between Russia and Ukraine continues to cause destruction in urban centers. In this latest wave, explosive drones and missiles targeted Kyiv, damaging a shopping center and causing chaos in the streets. Dashcam footage captured a drone striking near the central opera house. Officials note that the sheer volume of weapons has repeatedly overwhelmed local air defenses, putting civilians at ongoing risk.",
+          "keyTerms": [
+            {
+              "term": "Air defense",
+              "definition": "Military weapons used to shoot down incoming enemy planes, missiles, or drones."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+              "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Watch: Moment drone strike hits near Kyiv Opera House",
+              "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-2",
+          "headline": "Nepal declares thousands of flood missing dead",
+          "summary": "Nepali authorities have officially declared thousands of missing people dead following catastrophic floods in August. The announcement raises the total death toll to more than 5,000. Grieving families can now move past a painful legal limbo.",
+          "whyItMatters": "This legal update gives closure to thousands of families trying to handle inheritance and insurance after a deadly natural disaster.",
+          "explainer": "In August, a massive wall of water, ice, and debris swept down a valley in Nepal, destroying homes and leaving thousands missing. For months, families could not get death certificates because missing persons laws require waiting periods. By officially declaring the missing dead, the government brings the total death toll past 5,000 and ends the painful legal limbo for grieving relatives.",
+          "keyTerms": [
+            {
+              "term": "Legal limbo",
+              "definition": "A state of uncertainty where people cannot move forward because official paperwork is missing."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/b585b3b975054b5ee413c41fd9233a84f222978c/179_0_5200_4160/master/5200.jpg?width=140&quality=85&auto=format&fit=max&s=348c36d9806db5efb0721cd8fe9e9caa",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Thousands missing since Nepal flood disaster declared dead",
+              "url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Nepal declares dead thousands of people missing after August floods",
+              "url": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Nepal confirms thousands more deaths from August floods",
+              "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-world",
+      "title": "Economy · World",
+      "bricks": [
+        {
+          "id": "economy-world-0",
+          "headline": "Legendary Investor Warren Buffett Dies at Age 96",
+          "summary": "Warren Buffett, one of the world's richest and most successful investors, has died at age 96. Known as the Oracle of Omaha, he led Berkshire Hathaway for decades and gave away billions of dollars to charity.",
+          "whyItMatters": "His death marks the end of an era for global financial markets and philanthropy, as his investment choices shaped the fortunes of many major companies.",
+          "explainer": "Warren Buffett was an American business leader and philanthropist who built a massive fortune through smart investments in well-known brands. He led the company Berkshire Hathaway for more than sixty years. Investors around the world closely followed his advice and financial moves. Known for his simple lifestyle and plainspoken approach, Buffett pledged to give away more than ninety-nine percent of his wealth to charitable causes, influencing how billionaires view philanthropy.",
+          "keyTerms": [
+            {
+              "term": "Investor",
+              "definition": "A person or group that puts money into a company or project to make a profit."
+            },
+            {
+              "term": "Philanthropy",
+              "definition": "The practice of giving away money to help make life better for other people."
+            }
+          ],
+          "disagreement": null,
+          "update": "Today, tributes continue to pour in from world leaders as experts reflect on his historic investing career and his plans for his massive fortune.",
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/71cd81cd7c7dba35fd78045de3a2257757e10f14/86_0_2828_2262/master/2828.jpg?width=140&quality=85&auto=format&fit=max&s=6f474fa666a801168e4d7b50e5072213",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "From candy-making to cloth: Warren Buffett’s biggest investment wins – and rare flops",
+              "url": "https://www.theguardian.com/business/2026/dec/02/warren-buffett-biggest-investment-wins-and-flops-apple-tesco-heinz"
+            },
+            {
+              "name": "BBC News",
+              "title": "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars",
+              "url": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Where will Warren Buffett's billions go?",
+              "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+              "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Warren Buffett: Not your average billionaire",
+              "url": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "DW",
+              "title": "Warren Buffett: Oracle of Omaha dies",
+              "url": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-bus-2091-rdf"
+            },
+            {
+              "name": "BBC News",
+              "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+              "url": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-1",
+          "headline": "Nvidia CEO Questioned by US Lawmakers Over China and Security",
+          "summary": "Nvidia CEO Jensen Huang faced hours of questioning by US lawmakers. Top Republicans accused him of willful blindness regarding national security and chip trade with China.",
+          "whyItMatters": "The security of advanced technology chips affects international trade relations and the safety of global digital infrastructure.",
+          "explainer": "Nvidia is a major American technology company that makes powerful computer chips used in artificial intelligence. Its chief executive, Jensen Huang, was questioned by members of the US Congress during closed-door and public hearings. Lawmakers raised concerns about national security, trade with China, and whether sensitive technology details were improperly handled.",
+          "keyTerms": [
+            {
+              "term": "Lawmakers",
+              "definition": "People who have the legal right to make laws, such as members of Congress."
+            }
+          ],
+          "disagreement": "Lawmakers accused Huang of willful blindness regarding national security risks, while Huang told Congress he does not believe he gave confidential information to an alleged spy.",
+          "update": "Today, Jensen Huang is set to appear for a livestreamed public hearing after enduring nearly twelve hours of closed-door questioning earlier in the week.",
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f701/live/9f60ef70-eefe-11f1-a094-5fdc692f3e33.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+              "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+              "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+              "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+              "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
+              "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-2",
+          "headline": "Surveillance Firm Flock Lays Off Hundreds After Backlash",
+          "summary": "Surveillance camera maker Flock Safety is laying off 350 employees, making up twenty-eight percent of its staff. The company faced a year of intense public backlash over privacy concerns.",
+          "whyItMatters": "This job loss highlights how public pushback against privacy invasions can directly damage the business of tech companies.",
+          "explainer": "Flock Safety makes automated license plate readers and surveillance cameras used by police and private groups. Advocacy groups raised strong concerns that these devices infringe on people's personal privacy. After a year of intense public criticism, the company's chief executive described the period as its most challenging to date, leading to hundreds of job cuts.",
+          "keyTerms": [
+            {
+              "term": "Surveillance",
+              "definition": "The close observation of people, often using cameras or tracking equipment."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/ca0460f5d763f5a70b3ae4473c03cf05686812fa/639_0_6393_5117/master/6393.jpg?width=140&quality=85&auto=format&fit=max&s=42e41c301189b9b586e50f247004c422",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Flock lays off hundreds after nationwide backlash to AI-powered surveillance cameras",
+              "url": "https://www.theguardian.com/technology/2026/dec/02/flock-job-cuts-surveillance-backlash"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-3",
+          "headline": "Business Insider to Cut Quarter of Staff Due to AI Shift",
+          "summary": "Business Insider plans to cut about twenty-five percent of its workforce. The media company cited decreased website traffic and the rise of artificial intelligence as major factors.",
+          "whyItMatters": "Changes in how people find news online can cost media workers their jobs and alter the kinds of information available to the public.",
+          "explainer": "Business Insider is a digital news publication owned by a German media group. The company told staff it is making major organizational changes after seeing a drop in website traffic. This marks the third round of job cuts at the publisher, as the rise of artificial intelligence tools changes how people search for and read news on the internet.",
+          "keyTerms": [
+            {
+              "term": "Workforce",
+              "definition": "All the people who work for a particular company or in a specific industry."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/e4ed5a904818dc632ffad076819084c3ec7ed226/565_558_3780_3025/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=8004538ecdc4e5ee26c2e1c751b34049",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Business Insider to cut a quarter of staff as AI disrupts website traffic",
+              "url": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-4",
+          "headline": "Petrol Prices See Record Monthly Drop in November",
+          "summary": "Petrol and diesel prices fell significantly in November, marking the biggest monthly drop on record. However, fuel costs remain much higher than they were before recent conflicts in the Middle East.",
+          "whyItMatters": "Lower fuel prices put more money back into ordinary people's pockets when paying for everyday travel and goods.",
+          "explainer": "Drivers saw a sharp decrease in the cost of petrol at fuel stations over the course of November. Even with this record drop, overall energy prices remain elevated compared to the period before the conflict involving the US, Israel, and Iran began to disrupt global markets.",
+          "keyTerms": [
+            {
+              "term": "Petrol",
+              "definition": "A liquid fuel used in cars, commonly known as gasoline in some countries."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4597/live/facb5ae0-eead-11f1-b6e0-4d13b04cbf05.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+              "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-africa",
+      "title": "World · Africa",
+      "bricks": [
+        {
+          "id": "region-africa-0",
+          "headline": "Botswana Investigates Elephant Deaths After Water Pump Fails",
+          "summary": "Botswana is investigating the deaths of more than 40 elephants. Officials say a water pump failure caused the tragedy. The country is home to the world's largest elephant population.",
+          "whyItMatters": "This affects the safety and conservation of endangered wildlife in the region.",
+          "explainer": "Botswana holds the largest elephant population in the world, with over 130,000 animals roaming its lands. Protecting these animals is vital for local ecosystems and tourism. When essential infrastructure like water pumps fail during dry periods, wildlife can quickly face life-threatening conditions. Authorities are now investigating how the failure happened to prevent future losses in the country's vulnerable animal populations.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6811/live/042fd820-eee2-11f1-a0b9-812e845d8664.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+              "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-1",
+          "headline": "Malawi Motorists Face Long Lines Amid Fuel Shortages",
+          "summary": "Motorists in Malawi are spending days waiting in long queues for fuel. The country has faced recurring fuel shortages for over a decade. These shortages are largely linked to a lack of foreign currency.",
+          "whyItMatters": "Daily travel, business operations, and the cost of goods are disrupted by fuel shortages.",
+          "explainer": "Malawi has struggled with recurring fuel shortages for more than ten years. The primary cause is an insufficient supply of foreign currency, which the country needs to buy fuel from international suppliers. Without reliable access to petrol and diesel, ordinary drivers spend days waiting at service stations, making it difficult to commute to work, transport goods, and keep local businesses running smoothly.",
+          "keyTerms": [
+            {
+              "term": "foreign currency",
+              "definition": "Money from other countries that is needed to pay for imported goods like fuel."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9bf1/live/1c9f5240-ee25-11f1-99a1-253766e7ad8b.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Malawi motorists spend days in queues as shortages drive up prices",
+              "url": "https://www.bbc.co.uk/news/articles/cqdr1nnjmde7o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-2",
+          "headline": "South Africa Police Find 122 Bodies in Funeral Parlour Fraud Probe",
+          "summary": "South African police found 122 bodies at a Cape Town funeral parlour. Investigators believe some bodies should have been cremated years ago. Police are treating the case as potential fraud.",
+          "whyItMatters": "This investigation touches public safety and brings distress to grieving families.",
+          "explainer": "Police in South Africa launched a fraud investigation after discovering 122 bodies inside a funeral parlour in Cape Town. Investigators believe that some of these bodies were supposed to have been cremated up to two years ago. The shocking discovery raises serious questions about the regulation of funeral businesses and causes deep emotional pain for families who trusted the facility with their loved ones.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff63/live/46050140-ee55-11f1-b874-cd6f22e3a956.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+              "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-3",
+          "headline": "Hakimi and Chawinga Named African Players of the Year",
+          "summary": "Achraf Hakimi and Temwa Chawinga won top African football honors. They were named men's and women's players of the year. The awards ceremony took place in Lagos.",
+          "whyItMatters": "Fans celebrate the recognition of top sports talent from the continent.",
+          "explainer": "Achraf Hakimi and Temwa Chawinga have been crowned as the men's and women's African footballers of the year, respectively. The prestigious awards were handed out during a ceremony in Lagos, Nigeria. The honors recognize the standout athletic achievements of both players over the past season, bringing pride to their fans and national teams.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62f7/live/31157170-ee96-11f1-a094-5fdc692f3e33.png",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Hakimi and Temwa Chawinga named African players of the year",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cmzx9gk5991ko?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-4",
+          "headline": "Gambian Voters Prepare for Unique Marble Voting System",
+          "summary": "Voters in the Gambia use glass marbles instead of paper ballots. Voters drop marbles into metal drums to cast their votes. This simple system dates back to the colonial era.",
+          "whyItMatters": "This tradition shapes how citizens safely and easily participate in their democracy.",
+          "explainer": "In the Gambia, citizens vote by dropping glass marbles into metal drums marked with candidate symbols. This unique system started in 1960 during British colonial rule and has been used ever since because it is simple and transparent for a population with varying literacy rates. Nine presidential elections have successfully used the method since independence in 1965.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://i.guim.co.uk/img/media/2927bda3936aef3cb13feb7f94e4beae2022d4e5/726_0_2774_2219/master/2774.jpg?width=140&quality=85&auto=format&fit=max&s=5b793c73b26162838344a374437108bc",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
+              "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-asia",
+      "title": "World · Asia & Pacific",
+      "bricks": [
+        {
+          "id": "region-asia-0",
+          "headline": "Deadly Protests and Unrest Erupt in Indonesia's Papua",
+          "summary": "Violence broke out across Indonesia's Papua region during protests marking a historical independence anniversary. Angry crowds burned homes, shops, and vehicles, leaving at least 17 people dead.",
+          "whyItMatters": "This violence puts local residents at risk and highlights deep political tensions in the region.",
+          "explainer": "Violence broke out across Indonesia's Papua region as demonstrators marked the area's 1961 declaration of independence. Unidentified attackers set fire to buildings and vehicles in the capital city of Jayapura and other areas. Police reported that at least 17 people were killed during the unrest. Tensions remain high as groups push for independence from Indonesia.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/5b83cf26366c503661556da4aa6a4182258c3fe8/281_0_2810_2248/master/2810.jpg?width=140&quality=85&auto=format&fit=max&s=bb7b4078892d28682b2a3b6d71a9abfe",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "At least 17 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+              "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-1",
+          "headline": "Nepal Declares Thousands of Missing Flood Victims Dead",
+          "summary": "Nepal has declared thousands of people missing since severe floods in August to be dead. This decision ends years of legal limbo for grieving families waiting for answers.",
+          "whyItMatters": "This official count helps families access legal documents and support after losing loved ones.",
+          "explainer": "Nepal has officially declared thousands of people missing from severe floods in August to be dead. Previously, thousands of individuals were listed as missing following the disaster. With this new declaration, families of the victims are no longer stuck in legal limbo and can move forward with official paperwork and support.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f31d/live/1d042f80-eede-11f1-9070-231887bae8fd.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Nepal declares dead thousands of people missing after August floods",
+              "url": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Nepal confirms thousands more deaths from August floods",
+              "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-2",
+          "headline": "China Cracks Down on Vulgar AI Microdramas",
+          "summary": "China is cracking down on short online videos created by artificial intelligence. Regulators have already removed half a million shows deemed crass or repetitive.",
+          "whyItMatters": "This limits what content people can watch online and changes the fast-growing digital entertainment market.",
+          "explainer": "China's broadcasting regulators have introduced strict measures to control the flood of artificial intelligence-generated microdramas. These are very short soap-opera episodes that often feature repetitive plots about wealthy bosses or time travelers. Authorities said they have already removed half a million shows to improve content quality and stop vulgar trends.",
+          "keyTerms": [
+            {
+              "term": "Microdramas",
+              "definition": "Very short soap-opera style videos with episodes lasting less than a minute."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd79/live/426e0320-eeea-11f1-af3f-872a6c69bb08.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
+              "url": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
+              "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-3",
+          "headline": "Chinese Food Traditions Gain UNESCO Heritage Status",
+          "summary": "Traditional Chinese food techniques have been added to the UNESCO cultural heritage list. The honored traditions include making Lanzhou beef noodles, fermented tofu, and steamed buns.",
+          "whyItMatters": "This recognition celebrates cultural cooking traditions on a global stage.",
+          "explainer": "China's traditional cooking techniques have received special recognition from UNESCO. The cultural agency added methods for making Lanzhou beef noodles, fermented tofu, and steamed buns to its official heritage list. This move highlights the history and cultural importance of these everyday culinary arts.",
+          "keyTerms": [
+            {
+              "term": "UNESCO",
+              "definition": "A United Nations group that protects historical and cultural sites and traditions around the world."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e62/live/0e5e6df0-ee2b-11f1-91b4-2768c76e3792.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Chinese cuisine gains Unesco cultural heritage status",
+              "url": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-europe",
+      "title": "World · Europe",
+      "bricks": [
+        {
+          "id": "region-europe-0",
+          "headline": "New Russian Attacks Hit Kyiv As Allies Warn Of Spread",
+          "summary": "A wave of Russian missile and drone strikes hit Kyiv, damaging the German embassy and killing several people. US officials warned that the war in Ukraine risks spreading into other NATO countries.",
+          "whyItMatters": "This conflict threatens the safety of people across Europe and raises the risk of a wider war involving major global powers.",
+          "explainer": "A series of Russian drone and missile strikes hit Kyiv, causing deaths and damaging buildings including the German embassy. The heavy attacks have overwhelmed local air defenses. Meanwhile, at a NATO meeting in Brussels, officials warned that the conflict could spread beyond Ukraine's borders into NATO territory.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "New strikes hit Kyiv and officials warned that the conflict risks spreading into NATO territory.",
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/0bcd5cd548bea22ef3c185b422e461113ccde41c/867_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=b37154f6ebc989c5d0b7815be4a0a5d4",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Germany summons Russian ambassador after damage to embassy in Kyiv – Europe live",
+              "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates"
+            },
+            {
+              "name": "BBC News",
+              "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+              "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Rubio warns Ukraine war risks spreading into other countries",
+              "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Russia launches wave of deadly drone strikes on central Kyiv – video",
+              "url": "https://www.theguardian.com/world/video/2026/dec/02/russian-launches-wave-of-deadly-drone-strikes-on-central-kyiv-video"
+            },
+            {
+              "name": "BBC News",
+              "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+              "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-latam",
+      "title": "World · Latin America",
+      "bricks": [
+        {
+          "id": "region-latam-0",
+          "headline": "British charity runner in critical condition in Colombia",
+          "summary": "A British endurance athlete running the length of South America for charity is in critical condition. Mike Humphreys was hurt in a road incident in Colombia just five days from his finish line.",
+          "whyItMatters": "This affects the runner, his family, and his support team as they deal with a sudden medical emergency far from home.",
+          "explainer": "Mike Humphreys, a 40-year-old athlete from Britain, was attempting to run the entire length of South America to raise money for charity. While traveling through Riohacha, Colombia, he was involved in a serious road incident. His support team stated that he was only 150 miles away from completing his long journey when the accident happened. He is now receiving hospital treatment in critical condition.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://i.guim.co.uk/img/media/ae36a756eb840dd555e359dcc78f09d39c65bbbd/0_107_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=ba14c1c41b6ea2144b1678c7c3b51ff0",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "British charity runner in critical condition after Colombia road incident",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/03/british-charity-runner-critical-condition-colombia-road-incident-mike-humphreys"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-1",
+          "headline": "Paraguay ex-first lady charged with money laundering",
+          "summary": "Paraguay's former first lady has been charged with money laundering following a bank collapse. Leticia Ocampos denies she helped cause the financial crisis that led to the collapse.",
+          "whyItMatters": "Financial crises and banking collapses can endanger ordinary people's savings and disrupt the national economy.",
+          "explainer": "Leticia Ocampos, the wife of jailed former President Santiago Peña, has been charged with money laundering in Paraguay. Her charges follow the collapse of the Ueno bank, an event that triggered a wider financial crisis in the country. Ocampos has denied being a co-perpetrator in the collapse.",
+          "keyTerms": [
+            {
+              "term": "Money laundering",
+              "definition": "The illegal process of making large amounts of money generated by criminal activity appear to have come from a legitimate source."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b31e/live/c76c66b0-ee5f-11f1-b48a-a788ca38e8ae.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
+              "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-2",
+          "headline": "Chile judge frees French athletes held over geoglyph",
+          "summary": "A judge in Chile freed French long-distance runners who were held by police. The athletes had been accused of trespassing at an archaeological site in the Atacama desert.",
+          "whyItMatters": "This case highlights local laws protecting historical and archaeological sites from unauthorized entry.",
+          "explainer": "Police in Chile detained a group of French long-distance runners after they posed at an off-limits geoglyph in the Atacama desert. The athletes were accused of trespassing in the protected archaeological area. A judge has since ordered their release.",
+          "keyTerms": [
+            {
+              "term": "Geoglyph",
+              "definition": "A large design or motif made on the ground using durable elements such as stones, gravel, or live plants."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1a1/live/6bb98f20-ee85-11f1-abd1-5701c4c00f42.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
+              "url": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-mideast",
+      "title": "World · Middle East",
+      "bricks": [
+        {
+          "id": "region-mideast-0",
+          "headline": "Israel's Opposition Leader Works to Form New Coalition",
+          "summary": "Opposition leader Gadi Eisenkot is working to build a coalition government before a December 6 deadline. Several members of Prime Minister Benjamin Netanyahu’s current party have defected to join these talks.",
+          "whyItMatters": "This shift could change the country's government and its approach to local and international policies.",
+          "explainer": "In Israel, the leader of the party or group that can build a majority in the parliament, called the Knesset, becomes the prime minister. Gadi Eisenkot is leading a group that wants to replace Benjamin Netanyahu. They face a hard deadline to secure enough votes from other parties to form a new government. If they fail, the country might face another election. The negotiations are complex because Eisenkot must decide whether to include parties with very different views on how the country should be run.",
+          "keyTerms": [
+            {
+              "term": "Coalition",
+              "definition": "A group of different political parties that join together to form a government."
+            },
+            {
+              "term": "Knesset",
+              "definition": "The parliament of Israel, where lawmakers make the country's laws."
+            }
+          ],
+          "disagreement": null,
+          "update": "Six members of the current government's party have left to join discussions with the opposition.",
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/58f178096c15048ab474cf002052e279ea085633/87_0_2896_2317/master/2896.jpg?width=140&quality=85&auto=format&fit=max&s=91aea3f559e5d12bb50b4ff83adb9130",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Six Israeli MPs defect from Bennett’s party, enter talks with Eisenkot",
+              "url": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Gadi Eisenkot faces a historic choice in Israel: accept the support of Arab parties, or risk losing everything | Hassan Jabareen",
+              "url": "https://www.theguardian.com/commentisfree/2026/dec/02/gadi-eisenkot-historic-choice-israel-arab-parties-government"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-1",
+          "headline": "Iran Vows to Break US Naval Blockade",
+          "summary": "Iran’s parliament speaker says the country will fight back against a US naval blockade in the Strait of Hormuz. Iran is also looking to trade with neighbors to help its struggling economy.",
+          "whyItMatters": "The blockade limits Iran's ability to export oil, causing high prices and difficulty for citizens to buy basic goods.",
+          "explainer": "The United States has imposed economic sanctions on Iran, which include blocking its ability to move goods through key shipping lanes like the Strait of Hormuz. Because of these restrictions, Iran’s currency has lost much of its value, making food and supplies much more expensive for regular people. Iran is now trying to find new ways to sell its oil and trade with nearby countries through groups like the Economic Cooperation Organization (ECO) to keep its economy going.",
+          "keyTerms": [
+            {
+              "term": "Blockade",
+              "definition": "Using ships or other forces to stop goods from entering or leaving a country."
+            },
+            {
+              "term": "Sanctions",
+              "definition": "Penalties imposed by one country on another to try and change their behavior, often involving trade limits."
+            }
+          ],
+          "disagreement": null,
+          "update": "Iran's leaders say the blockade is more harmful than a military conflict and are looking for regional trade partners.",
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/afef7b8b435c76b74523d92b1417f4b27298ee05/1000_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=d7c2c886aaa53b2157de19d51b7b6435",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Can Iran break the US economic blockade using the regional ECO group?",
+              "url": "https://www.aljazeera.com/news/2026/12/3/can-iran-break-the-us-economic-blockade-using-the-regional-eco-group?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Iran says US naval blockade is worse than military conflict",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/iran-says-us-naval-blockade-is-worse-than-military-conflict?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Iran’s leaders vow to break US naval blockade as government braces for protests",
+              "url": "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-2",
+          "headline": "UN Relief Agency Fires Staff Over Security Concerns",
+          "summary": "The UN agency for Palestinians fired 70 workers in Gaza. The head of the agency said these employees were on an Israeli list, and their presence put other staff and civilians at risk.",
+          "whyItMatters": "This move impacts the availability of aid and jobs for people living in the Gaza Strip during a time of crisis.",
+          "explainer": "The United Nations Relief and Works Agency (UNRWA) provides schools, food, and medical care to Palestinian refugees. The agency's leader explained that the workers were dismissed because they were named as threats by Israel. He stated that he had to fire them to keep the rest of the aid operations safe from potential targeting. UNRWA is a major source of support for many families in Gaza, so changes to its staffing can directly affect the help they receive.",
+          "keyTerms": [
+            {
+              "term": "UNRWA",
+              "definition": "A UN agency that provides essential services like healthcare and schooling to Palestinian refugees."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/d12ea4c3c39952744657ec59b1be973c525db5ca/419_0_4012_3213/master/4012.jpg?width=140&quality=85&auto=format&fit=max&s=54196fe2980d1e2264257d2e287fed4a",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Unrwa fired 70 Gaza staff over fears of Israeli targeting, head of agency says",
+              "url": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-3",
+          "headline": "Gaza Flooding Leaves Families Without Shelter",
+          "summary": "Heavy winter storms have flooded thousands of tents in Gaza. Many families have been forced to leave their shelters as the harsh weather continues.",
+          "whyItMatters": "Families who already lack permanent homes face increased danger and a loss of safety during cold, rainy weather.",
+          "explainer": "Many people in Gaza live in temporary tents because their homes were destroyed or they were forced to leave. When heavy winter storms bring rain and flooding, these tents often cannot keep people warm or dry. A five-year-old boy drowned during the recent flooding, highlighting the safety risks that residents face when they do not have secure housing to protect them from bad weather.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Five-year-old boy drowns in Gaza as winter storm floods worsen",
+              "url": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "top-us",
+      "title": "Top Stories · United States",
+      "bricks": [
+        {
+          "id": "top-us-0",
+          "headline": "Nvidia CEO Faces Lawmakers Over China Tech Risks",
+          "summary": "Nvidia CEO Jensen Huang faced intense questioning from U.S. lawmakers about national security. Investigators asked how advanced AI computer chips reached China and about his business ties. Huang told the Senate he did not see clearly the geopolitical risks involved.",
+          "whyItMatters": "This touches national security and the economy by examining how top U.S. technology is shared with foreign rivals.",
+          "explainer": "Nvidia is a massive U.S. technology company that makes advanced computer chips needed for artificial intelligence. Recently, lawmakers called its CEO, Jensen Huang, to testify before Congress. Officials are worried that these powerful chips are ending up in China, which could pose a danger to American national security. During long hearings, investigators questioned Huang about his knowledge of these shipments and his ties to a person U.S. officials say had contact with Chinese intelligence. Huang denied knowing key details about the business or playing a role in certain vetting processes.",
+          "keyTerms": [
+            {
+              "term": "Artificial Intelligence",
+              "definition": "Computer systems designed to think and learn like humans."
+            },
+            {
+              "term": "Geopolitical",
+              "definition": "Relating to politics, geography, and relations between different countries."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb6d/live/f2740e40-ee81-11f1-a647-5d854ff6b6ff.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+              "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
+              "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
+            },
+            {
+              "name": "BBC News",
+              "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+              "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "'Willful blindness': Lawmakers accuse Huang of not taking national security seriously",
+              "url": "https://www.pbs.org/newshour/show/willful-blindness-lawmakers-accuse-huang-of-not-taking-national-security-seriously"
+            },
+            {
+              "name": "BBC News",
+              "title": "Lawmakers react to Huang's closed door testimony",
+              "url": "https://www.bbc.co.uk/news/videos/c9kgmlj6ylzzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Marco Rubio: Nvidia will be 'fully cooperative'",
+              "url": "https://www.bbc.co.uk/news/videos/cm4gn912ydlpo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Huang speaks about national security at Nvidia conference",
+              "url": "https://www.bbc.co.uk/news/videos/cq0mdp377d3lo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH LIVE: Nvidia's Jensen Huang expected to testify in Senate hearing after alleged spy affair",
+              "url": "https://www.pbs.org/newshour/politics/watch-live-nvidias-jensen-huang-expected-to-testify-in-senate-hearing-after-alleged-spy-affair"
+            }
+          ]
+        },
+        {
+          "id": "top-us-1",
+          "headline": "Supreme Court Appears Divided Over AR-15 Bans",
+          "summary": "The U.S. Supreme Court heard arguments on whether state and local bans on AR-15-style rifles are constitutional. The nine justices appeared split on whether the government has the right to restrict these firearms.",
+          "whyItMatters": "The ruling could change gun laws across the nation and affect public safety and personal rights.",
+          "explainer": "The Supreme Court is reviewing whether cities and states can legally ban semiautomatic rifles like the AR-15. These guns have been used in many recent mass shootings in the United States. During oral arguments, the nine justices asked tough questions to lawyers on both sides. Some justices seemed worried about the government taking away people's rights, while others focused on public safety and the danger of powerful weapons. A final decision from the court could set a major standard for gun laws nationwide.",
+          "keyTerms": [
+            {
+              "term": "Constitutional",
+              "definition": "Allowed by the laws and principles set down in a country's constitution."
+            }
+          ],
+          "disagreement": null,
+          "update": "The Supreme Court heard arguments in the case, with justices appearing divided on the government's power to restrict the weapons.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb6d/live/f2740e40-ee81-11f1-a647-5d854ff6b6ff.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+              "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+              "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "What justices signaled as Supreme Court hears case on AR-15 bans",
+              "url": "https://www.pbs.org/newshour/show/what-justices-signaled-as-supreme-court-hears-case-on-ar-15-bans"
+            }
+          ]
+        },
+        {
+          "id": "top-us-2",
+          "headline": "November Global Temperatures Soar to Alarming Levels",
+          "summary": "Earth's average temperature for November spiked to a level of warmth that climate models did not expect for several years. Scientists called the readings horrifying, insane, and crazy.",
+          "whyItMatters": "Extreme global heat can damage agriculture, increase health risks, and worsen severe weather events that affect daily life.",
+          "explainer": "Scientists study Earth's temperature to track climate change over time. Recently, data showed that the global average temperature for November broke previous records by a huge margin. The heat reached levels that computer models did not predict we would see until the 2030s. Researchers expressed deep concern over how fast the planet is warming, describing the new data with words like horrifying and crazy.",
+          "keyTerms": [
+            {
+              "term": "Climate Models",
+              "definition": "Computer simulations used by scientists to predict future weather and climate trends."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5893x3929+0+0/resize/5893x3929!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffb%2Fa4%2F1cf9f3dc47ebaf3505de5ba46bbf%2Fap26336680966191.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+              "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "'Crazy' November record heat was so far above normal, it hit levels not expected until the 2030s",
+              "url": "https://www.pbs.org/newshour/science/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s"
+            }
+          ]
+        },
+        {
+          "id": "top-us-3",
+          "headline": "Congress Passes Bills for Epstein Records and Lawsuits",
+          "summary": "Congress passed bills to force the release of more records related to Jeffrey Epstein. The legislation also allows survivors of Epstein to sue the Justice Department, sending the measure to the president.",
+          "whyItMatters": "This gives victims a legal path to hold the government accountable and brings more public transparency to a major abuse scandal.",
+          "explainer": "Lawmakers in both the House and the Senate voted to pass new legislation regarding Jeffrey Epstein, the convicted sex offender who died in prison. The law forces the release of additional government records related to the case. It also gives survivors the ability to sue the U.S. Justice Department. Having passed both chambers of Congress, the bills now head to President Donald Trump's desk to be signed into law.",
+          "keyTerms": [
+            {
+              "term": "Legislation",
+              "definition": "Laws that have been proposed and passed by a government."
+            }
+          ],
+          "disagreement": null,
+          "update": "The Senate passed the second transparency bill, allowing survivors to sue the Department of Justice, and sent the measures to the president.",
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrapepstein-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "News Wrap: Congress approves bill to force release of more Epstein records",
+              "url": "https://www.pbs.org/newshour/show/news-wrap-congress-approves-bill-to-force-release-of-more-epstein-records"
+            },
+            {
+              "name": "BBC News",
+              "title": "US Senate passes bill to compel release of more Epstein documents",
+              "url": "https://www.bbc.co.uk/news/articles/cm0evdypv4yno?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
+              "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress"
+            }
+          ]
+        },
+        {
+          "id": "top-us-4",
+          "headline": "Powerful Storm and Floods Strike Southern California",
+          "summary": "A powerful storm brought heavy rain, flash floods, and mudslides to Southern California. Rescue crews saved at least 200 people, while one man is missing and presumed dead.",
+          "whyItMatters": "Severe weather can destroy homes, block roads, and put the safety and livelihoods of local residents at immediate risk.",
+          "explainer": "Southern California was hit by a severe storm fueled by strong El Niño weather patterns. The heavy rainfall caused dangerous flash flooding and mudslides that swept through coastal communities. Emergency workers conducted dramatic rescues to save at least 200 people trapped by rising waters. Authorities are still searching for a 72-year-old man who was swept from his home and is presumed dead.",
+          "keyTerms": [
+            {
+              "term": "El Niño",
+              "definition": "A climate pattern involving warming ocean water that can drastically change weather worldwide."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/californiaweather-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Southern California assesses damage from powerful storm and floods",
+              "url": "https://www.pbs.org/newshour/show/southern-california-assess-damage-from-powerful-storm-and-floods"
+            },
+            {
+              "name": "NPR",
+              "title": "The El Niño storms battering California's coast are a window into its climate future",
+              "url": "https://www.npr.org/2026/12/02/nx-s1-6043186/the-el-nino-storms-battering-californias-coast-are-a-window-into-its-climate-future"
+            },
+            {
+              "name": "BBC News",
+              "title": "'Gnarly' storm causes flash flooding and prompts rescues across southern California",
+              "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-us",
+      "title": "Politics · United States",
+      "bricks": [
+        {
+          "id": "politics-us-0",
+          "headline": "Supreme Court Considers Legality of AR-15 Bans",
+          "summary": "The Supreme Court heard arguments on whether state and local bans on semi-automatic rifles like the AR-15 are legal. The justices appeared divided over the government's authority to restrict access to these firearms. The high-stakes case tests the limits of the Second Amendment.",
+          "whyItMatters": "The outcome will determine whether states and cities can enforce restrictions on certain types of semi-automatic firearms.",
+          "explainer": "The Supreme Court is reviewing whether state and local governments can ban semi-automatic rifles such as the AR-15. During oral arguments, the justices appeared split on how to balance public safety with the constitutional right to bear arms under the Second Amendment. A ruling could significantly impact gun laws across the country.",
+          "keyTerms": [
+            {
+              "term": "Second Amendment",
+              "definition": "The part of the U.S. Constitution that protects the right of people to keep and bear arms."
+            },
+            {
+              "term": "semi-automatic",
+              "definition": "A firearm that fires one bullet each time the trigger is pulled."
+            }
+          ],
+          "disagreement": null,
+          "update": "The Supreme Court heard oral arguments in the case, with justices appearing divided over government limits on firearms.",
+          "importance": 9,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1b%2Fe5%2Fcf3be0074c05bf701349a5347fb0%2Fgettyimages-2307913460.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+              "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "What justices signaled as Supreme Court hears case on AR-15 bans",
+              "url": "https://www.pbs.org/newshour/show/what-justices-signaled-as-supreme-court-hears-case-on-ar-15-bans"
+            },
+            {
+              "name": "NPR",
+              "title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans",
+              "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-1",
+          "headline": "Congress Passes Bill to Release More Epstein Files",
+          "summary": "Congress has approved a second bill to release more files related to Jeffrey Epstein. The legislation also allows survivors to sue the Justice Department. It now heads to the president's desk, though its future is uncertain.",
+          "whyItMatters": "This legislation gives abuse survivors a legal path to hold the government accountable and seek justice.",
+          "explainer": "Both the House and the Senate have passed a measure aimed at making more records related to Jeffrey Epstein public. The bill also grants survivors the ability to sue the Justice Department. While the legislation cleared Congress, it remains unclear whether the president will sign it into law, as the Justice Department has criticized the measure.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The Senate followed the House in approving the bill and sent it to the president's desk for consideration.",
+          "importance": 8,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrapepstein-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "News Wrap: Congress approves bill to force release of more Epstein records",
+              "url": "https://www.pbs.org/newshour/show/news-wrap-congress-approves-bill-to-force-release-of-more-epstein-records"
+            },
+            {
+              "name": "NPR",
+              "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
+              "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Senate passes bill allowing states and victims to sue for Epstein files and sends it to Trump",
+              "url": "https://www.pbs.org/newshour/politics/senate-passes-bill-allowing-states-and-victims-to-sue-for-epstein-files-and-sends-it-to-trump"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH: Survivors and House lawmakers urge Senate to pass 2nd Epstein Files Transparency Act",
+              "url": "https://www.pbs.org/newshour/politics/watch-survivors-and-house-lawmakers-urge-senate-to-pass-2nd-epstein-files-transparency-act"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-2",
+          "headline": "Nvidia CEO Testifies Before Congress Over Chips and Ties",
+          "summary": "Nvidia CEO Jensen Huang faced closed-door questioning from lawmakers on Capitol Hill. The hearing focused on advanced American AI chips reaching China and his relationship with a woman U.S. officials say had contact with Chinese intelligence. Lawmakers said the testimony left them with more questions.",
+          "whyItMatters": "National security and the control of advanced artificial intelligence technology affect America's technological edge and global standing.",
+          "explainer": "Nvidia CEO Jensen Huang testified before lawmakers regarding how his company's advanced artificial intelligence chips are making their way to China. Lawmakers also questioned him about his relationship with Alice Huang, whom U.S. officials state had ties to Chinese intelligence. Huang recently resigned and was swiftly reinstated amid scrutiny over the affair and chip diversion.",
+          "keyTerms": [
+            {
+              "term": "artificial intelligence",
+              "definition": "Computer systems that can perform tasks usually requiring human intelligence."
+            }
+          ],
+          "disagreement": null,
+          "update": "Huang told lawmakers he did not know his associate was a spy, and lawmakers reported the testimony raised further questions.",
+          "importance": 8,
+          "image": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/1155968404/471e708e-aba6-4ef5-80f8-bffebd4e3ebe/efdf608b-1bb3-4c3b-bbd3-588bb6397dba/1280x720/match/image.jpg",
+          "sources": [
+            {
+              "name": "Politico",
+              "title": "Huang takes the hot seat",
+              "url": "https://www.politico.com/video/2026/12/03/huang-takes-the-hot-seat-2245408"
+            },
+            {
+              "name": "NPR",
+              "title": "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
+              "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
+            },
+            {
+              "name": "NPR",
+              "title": "Sen. Elizabeth Warren speaks on Nvidia and Jensen Huang ahead of hearing",
+              "url": "https://www.npr.org/2026/12/02/nx-s1-6058318/sen-elizabeth-warren-speaks-on-nvidia-and-jensen-huang-ahead-of-hearing"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH LIVE: Nvidia's Jensen Huang expected to testify in Senate hearing after alleged spy affair",
+              "url": "https://www.pbs.org/newshour/politics/watch-live-nvidias-jensen-huang-expected-to-testify-in-senate-hearing-after-alleged-spy-affair"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Nvidia's top lawyer faces House questions after marathon interview with Jensen Huang",
+              "url": "https://www.pbs.org/newshour/politics/nvidias-top-lawyer-faces-house-questions-after-marathon-interview-with-jensen-huang"
+            },
+            {
+              "name": "NPR",
+              "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+              "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Nvidia chief Huang tells Congress he didn't know Alice Huang was a spy",
+              "url": "https://www.pbs.org/newshour/show/huang-tells-congress-he-didnt-believe-affair-partner-was-chinese-spy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-us",
+      "title": "Economy · United States",
+      "bricks": [
+        {
+          "id": "economy-us-0",
+          "headline": "Salesforce and Macy's stocks drop on weak forecasts",
+          "summary": "Salesforce and Macy's saw their stock prices fall after giving weak sales forecasts for the future. Both companies reported mixed financial results that disappointed Wall Street investors.",
+          "whyItMatters": "Swings in major retail and tech stock prices can affect retirement accounts and mutual funds held by ordinary people.",
+          "explainer": "When large companies release their financial reports, investors look closely at their forecasts for the next quarter. Even if a company performs well in the current quarter, a lower future prediction can cause its stock price to drop. Salesforce and Macy's both reported acceptable recent numbers, but their cautious outlooks for upcoming months worried market analysts, leading to sudden sell-offs by investors.",
+          "keyTerms": [
+            {
+              "term": "forecast",
+              "definition": "A company's prediction of how much money it expects to make in the future."
+            },
+            {
+              "term": "stock",
+              "definition": "A share of ownership in a company that people buy and sell on the market."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+              "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
+            },
+            {
+              "name": "CNBC",
+              "title": "We’re cutting our Salesforce price target after good, but not perfect guidance",
+              "url": "https://www.cnbc.com/investingclub/2026/12/02/were-cutting-our-salesforce-price-target-after-good-but-not-perfect-guidance.html"
+            },
+            {
+              "name": "CNBC",
+              "title": "Macy's stock drops 15% as guidance underwhelms Wall Street",
+              "url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-1",
+          "headline": "Private companies add 76,000 jobs in November",
+          "summary": "U.S. private companies added 76,000 jobs in November. The monthly report gives economists an early look at the health of the American labor market.",
+          "whyItMatters": "Job growth numbers help everyday workers understand how easy or hard it might be to find a new job or ask for a raise.",
+          "explainer": "Every month, economists track how many jobs private businesses create to measure the speed of the economy. The November jobs report came in close to what experts expected. It serves as a preview before the federal government releases its official and complete employment numbers for the entire country.",
+          "keyTerms": [
+            {
+              "term": "labor market",
+              "definition": "The supply of available workers and demand for jobs in the economy."
+            }
+          ],
+          "disagreement": null,
+          "update": "Private companies added 76,000 jobs in November following yesterday's news of rising job openings.",
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "Private companies added 76,000 jobs in November, close to expectations",
+              "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-top",
+      "title": "Sports · Top Headlines",
+      "bricks": [
+        {
+          "id": "sports-top-0",
+          "headline": "Manchester United Falls to 19th Place After Defeat",
+          "summary": "Manchester United lost 2-1 to Newcastle United. The club sits in 19th place in the Premier League. Manager Mauricio Pochettino has made the worst start for a new boss in 105 years.",
+          "whyItMatters": "Fans and local communities worry about the club's poor performance and the threat of relegation from the top league.",
+          "explainer": "Manchester United's tough season continued with a 2-1 loss away at Newcastle United. This latest defeat leaves the famous English club sitting in 19th place in the Premier League standings, three points away from safety. Manager Mauricio Pochettino has now suffered the worst start of any new Manchester United manager in 105 years. Despite the mounting pressure and questions about whether the team is good enough to stay in the league, Pochettino has urged his players to stay strong and keep believing.",
+          "keyTerms": [
+            {
+              "term": "Relegation",
+              "definition": "When sports teams finish at the bottom of a league and are moved down to a lower division."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62e7/live/c9ce59a0-eeae-11f1-99a1-253766e7ad8b.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Are Man Utd genuinely one of the worst three teams in the league?",
+              "url": "https://www.bbc.co.uk/sport/football/videos/ck3rg75gdvjwo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "'We have to keep believing' - Pochettino urges Man Utd to 'stay strong'",
+              "url": "https://www.bbc.co.uk/sport/football/videos/c64gnkvv7ejlo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Man Utd woes continue with defeat at Newcastle",
+              "url": "https://www.bbc.co.uk/sport/football/videos/ckn801y02leyo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-1",
+          "headline": "Major League Baseball Lockout Begins After Talks Fail",
+          "summary": "Major League Baseball team owners and players failed to reach a new deal. This failure starts a lockout and puts the start of the 2027 season in doubt.",
+          "whyItMatters": "Sports fans face the possibility of missing baseball games and losing entertainment if the labor dispute drags on.",
+          "explainer": "The start of the 2027 Major League Baseball season is now in doubt after team owners and the players' union failed to agree on a new labor contract. When talks break down like this, it triggers a lockout, which stops all official team business, trades, and workouts until a new agreement is reached.",
+          "keyTerms": [
+            {
+              "term": "Lockout",
+              "definition": "When business owners stop workers from doing their jobs until they agree on a new employment contract."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ca5/live/f59f6030-ee16-11f1-83d7-ad6ae28802fd.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "MLB lockout begins after failure to agree deal",
+              "url": "https://www.bbc.co.uk/sport/baseball/articles/cwp9dk7eyxkjo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-2",
+          "headline": "Barcola Secures Late Win for Liverpool Against Sunderland",
+          "summary": "Bradley Barcola scored an injury-time goal to give Liverpool a dramatic win over Sunderland. Sunderland officials expressed frustration regarding Liverpool's opening goal.",
+          "whyItMatters": "The dramatic finish directly affects the league standings and leaves the losing team frustrated by disputed calls.",
+          "explainer": "Bradley Barcola scored his first Premier League goal in stoppage time to snatch a dramatic win for Liverpool over a spirited Sunderland side. While Liverpool celebrated the last-gasp winner that helped them secure three points, Sunderland players and staff were left furious about the refereeing decisions surrounding the opening goal of the match.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5fa0/live/d4cb24f0-eef4-11f1-a094-5fdc692f3e33.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Barcola finally 'arrives' for Liverpool - but Sunderland furious at opener",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cm36gzl6g5p1o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Iraola hails 'big moment' for match-winner Barcola",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cqrmgdjzdlyyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Barcola's stoppage-time winner sinks spirited Sunderland",
+              "url": "https://www.bbc.co.uk/sport/football/videos/c6wy0pdq9y4wo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-3",
+          "headline": "Chelsea Scores Late Goals to Beat Crystal Palace",
+          "summary": "Chelsea scored two goals in stoppage time to beat Crystal Palace. The dramatic win lifts the pressure on Chelsea manager Xabi Alonso.",
+          "whyItMatters": "Supporters of both teams experience the emotional swing of a match decided in the final seconds of play.",
+          "explainer": "Crystal Palace was moments away from claiming their first Premier League victory under new manager Thomas Frank. However, Chelsea scored twice in stoppage time at Stamford Bridge to turn the game around and secure a dramatic victory. The late escape eases the pressure on Chelsea manager Xabi Alonso, while leaving Crystal Palace heartbroken after a strong performance.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b91/live/1dcfd700-eea9-11f1-99b6-a35a62fa4264.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Crystal Palace 'deserved three points' against Chelsea - Frank",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cqlyj14ze7rdo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "'It's what we needed' - Alonso praises Chelsea spirit after victory",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cq0k6dgjzr1go?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Estevao's escape act drags Chelsea's Alonso back from crisis point",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cknv4201ry9no?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Heartbreak for Palace as Chelsea end losing streak in dramatic fashion",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cr8948xy92y9o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-4",
+          "headline": "Formula 1 Champion Verstappen to Race at Daytona",
+          "summary": "Four-time Formula 1 champion Max Verstappen will race in the Daytona 24-hour event. He plans to compete during the Formula 1 off-season.",
+          "whyItMatters": "Motorsports fans get to watch one of the world's best drivers test his skills in a major American endurance race.",
+          "explainer": "Max Verstappen, a four-time Formula 1 world champion, is set to make his debut at the Daytona 24-hour race. He will test his endurance driving skills in one of American motorsport's biggest events during the Formula 1 winter off-season.",
+          "keyTerms": [
+            {
+              "term": "Endurance race",
+              "definition": "A motorsport competition where cars drive continuously for a long period, often 24 hours, testing machine reliability and driver stamina."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3493/live/1a395250-ee73-11f1-b90e-97940d1d4fba.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Verstappen to make debut at Daytona 24-hour race",
+              "url": "https://www.bbc.co.uk/sport/formula1/articles/cv4gn9yjxwdro?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nfl",
+      "title": "Sports · NFL",
+      "bricks": [
+        {
+          "id": "sports-nfl-0",
+          "headline": "Giants Claim Pass Rusher Von Miller Off Waivers",
+          "summary": "Pass rusher Von Miller is staying in the NFC East. The New York Giants claimed him off waivers on Wednesday after the Dallas Cowboys released him.",
+          "whyItMatters": "This move changes which team the experienced pass rusher will play for as the football season moves forward.",
+          "explainer": "Pass rusher Von Miller is changing teams again after being claimed off waivers by the New York Giants. This comes just a day after the Dallas Cowboys chose to waive the eight-time Pro Bowler. Because he was claimed, Miller stays in the NFC East division, meaning he will still play against familiar opponents. Teams use waivers to pick up players who have been let go by other clubs, allowing them to take over the player's existing contract.",
+          "keyTerms": [
+            {
+              "term": "waivers",
+              "definition": "A league process where a team can claim a player who was let go by another team."
+            },
+            {
+              "term": "Pro Bowler",
+              "definition": "A player chosen to play in the NFL's all-star game for having a great season."
+            }
+          ],
+          "disagreement": null,
+          "update": "Von Miller is joining the New York Giants after the Dallas Cowboys waived him earlier in the week.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/0823/r1705841_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Pass rusher Von Miller staying in NFC East after Giants claim him off waivers",
+              "url": "https://www.espn.com/nfl/story/_/id/50667780/giants-claim-pass-rusher-von-miller-waivers"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-1",
+          "headline": "Saints Will Not Put Tyler Shough on Injured Reserve",
+          "summary": "The New Orleans Saints do not plan to place quarterback Tyler Shough on injured reserve. He is currently recovering from a separated shoulder he got during a game against the Cincinnati Bengals.",
+          "whyItMatters": "This decision affects the team's quarterback options and how soon the player might be able to return to the field.",
+          "explainer": "The New Orleans Saints have decided not to place quarterback Tyler Shough on injured reserve while he recovers from a separated shoulder. Shough suffered the injury during Sunday's game against the Cincinnati Bengals. By keeping him off injured reserve, the team leaves open the possibility that he might return to action sooner than if he had been placed on the long-term list.",
+          "keyTerms": [
+            {
+              "term": "injured reserve",
+              "definition": "A special list that keeps an injured player out for a minimum number of games."
+            }
+          ],
+          "disagreement": null,
+          "update": "The team decided not to put quarterback Tyler Shough on injured reserve as he recovers from his shoulder injury.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1129/r1753167_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Saints don't plan to put Tyler Shough on IR due to shoulder injury",
+              "url": "https://www.espn.com/nfl/story/_/id/50668765/saints-plan-put-tyler-shough-shoulder-ir"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-2",
+          "headline": "Chiefs Running Back Kenneth Walker Set to Return",
+          "summary": "Kansas City Chiefs running back Kenneth Walker is ready to play against the Los Angeles Rams. He missed the team's past three games due to an injury.",
+          "whyItMatters": "His return gives the Chiefs their running back back for a key game.",
+          "explainer": "Kansas City Chiefs running back Kenneth Walker is set to return for Thursday night's game against the Los Angeles Rams. Walker did not receive an injury status on the report, meaning he is fully cleared to play. He had missed the team's previous three games while healing from an injury. His return provides a boost to the Chiefs' offense.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754576_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Chiefs RB Kenneth Walker to return against Rams after missing past three games",
+              "url": "https://www.espn.com/nfl/story/_/id/50665918/chiefs-rb-kenneth-walker-return-rams"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-3",
+          "headline": "Broncos Waive Running Back J.K. Dobbins",
+          "summary": "The Denver Broncos waived running back J.K. Dobbins. The move comes one week after the team suspended him for conduct detrimental to the team.",
+          "whyItMatters": "This ends the player's time with the team and makes him available for other clubs to claim.",
+          "explainer": "The Denver Broncos have waived running back J.K. Dobbins. The roster move comes just one week after the team suspended him for what they described as conduct detrimental. Because he has been waived, other NFL teams now have a chance to claim him.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/0921/r1720083_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Broncos waive RB J.K. Dobbins a week after suspending him",
+              "url": "https://www.espn.com/nfl/story/_/id/50666481/broncos-rb-jk-dobbins-process-parting-ways"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nba",
+      "title": "Sports · NBA",
+      "bricks": [
+        {
+          "id": "sports-nba-0",
+          "headline": "Suns and Pelicans Trade Jalen Green and Dejounte Murray",
+          "summary": "The Phoenix Suns are trading Jalen Green to the New Orleans Pelicans. In return, the Suns will receive Dejounte Murray and draft picks.",
+          "whyItMatters": "This trade changes the rosters and future draft options for both teams as they try to win games this season.",
+          "explainer": "In professional basketball, teams often trade players to improve their chances of winning. The Phoenix Suns and the New Orleans Pelicans made a deal involving key players. Jalen Green is heading to New Orleans. Dejounte Murray is going to Phoenix, along with a second-round draft pick and a pick swap. Teams use trades and draft picks to build better rosters for the rest of the season and future years.",
+          "keyTerms": [
+            {
+              "term": "Draft pick",
+              "definition": "The right to choose a new player from college or another league."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754887_608x342_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "2026-27 NBA trade grades: Pels send Murray, picks to Suns for Green",
+              "url": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams"
+            },
+            {
+              "name": "ESPN",
+              "title": "Sources: Suns trading Jalen Green to Pelicans for Dejounte Murray",
+              "url": "https://www.espn.com/nba/story/_/id/50670615/sources-suns-trading-jalen-green-pels-dejounte-murray"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-1",
+          "headline": "Timberwolves Overcome Huge Deficit to Beat Clippers",
+          "summary": "Bones Hyland scored 32 points and hit a late jump shot. The Minnesota Timberwolves overcame a 23-point halftime deficit to beat the Los Angeles Clippers 124-122.",
+          "whyItMatters": "This thrilling comeback gives the Timberwolves a dramatic win and changes the standings for both teams.",
+          "explainer": "Basketball games are divided into halves. Being behind by many points at halftime usually means a team is very unlikely to win. However, the Minnesota Timberwolves played much better in the second half against the Los Angeles Clippers. Bones Hyland scored 32 points, including the winning shot with less than a second left on the clock, completing a remarkable 23-point comeback.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910084.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Hyland hits winning jumper as Timberwolves rally past Clippers 124-122 after trailing by 23 at half",
+              "url": "http://www.espn.com/nba/recap?gameId=401910084"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-2",
+          "headline": "Luka Doncic Makes NBA History with Triple-Double",
+          "summary": "Lakers star Luka Doncic set a new NBA record. He recorded his second career game with at least 45 points, 10 rebounds, 10 assists, and five steals.",
+          "whyItMatters": "This historic performance highlights individual greatness and helps drive his team to victory.",
+          "explainer": "A triple-double is when a player reaches double digits in three main statistical categories in a single game, such as points, rebounds, and assists. Luka Doncic went even further by adding steals to high point totals. He is now the first player in the history of the National Basketball Association to have more than one career game meeting these extreme numbers.",
+          "keyTerms": [
+            {
+              "term": "Triple-double",
+              "definition": "When a player gets ten or more in three key stats, like points, rebounds, and assists, in one game."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754934_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Luka Doncic makes NBA history with 45-point triple-double as Lakers rally to win",
+              "url": "https://www.espn.com/nba/story/_/id/50672733/luka-doncic-45-point-triple-double-fuels-lakers-comeback-win"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-wnba",
+      "title": "Sports · WNBA",
+      "bricks": [
+        {
+          "id": "sports-wnba-0",
+          "headline": "Liberty Consider Coach Stephanie White",
+          "summary": "Coach Stephanie White is a candidate for the open head coaching job with the New York Liberty. She currently coaches the Fever.",
+          "whyItMatters": "This hiring decision could change how well both the New York Liberty and the Indiana Fever perform in future seasons.",
+          "explainer": "The New York Liberty are looking for a new head coach to lead their basketball team. Reports state that they are considering Stephanie White for the job. White is currently the head coach of the Indiana Fever. Coaching changes are common in professional sports when teams try to find the right leader to help them win games and championships. Fans of both teams will watch closely to see if she changes teams.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Reports confirm that Stephanie White is a leading candidate for the New York Liberty coaching job.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/0924/r1721157_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Liberty eye Fever coach Stephanie White for head coaching job",
+              "url": "https://www.espn.com/wnba/story/_/id/50656592/sources-liberty-eye-fever-coach-white-head-coaching-job"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mlb",
+      "title": "Sports · MLB",
+      "bricks": [
+        {
+          "id": "sports-mlb-0",
+          "headline": "MLB Locks Out Players After Salary Cap Talks Fail",
+          "summary": "Major League Baseball locked out its players after team owners and the union failed to agree on a salary cap. The union vowed not to be bullied, while the commissioner hopes for a full season in 2027.",
+          "whyItMatters": "This labor dispute threatens the upcoming baseball season, which could delay games and impact fans and stadium workers.",
+          "explainer": "Major League Baseball team owners and the Major League Baseball Players Association reached a deadline on their collective bargaining agreement without a new deal. The main sticking point is a proposed salary cap by the owners, which the players strongly oppose. Because talks broke down, owners initiated a lockout, stopping official team activities and contract talks until a new agreement is reached. Veterans from past work stoppages are now advising current players as the labor battle continues.",
+          "keyTerms": [
+            {
+              "term": "Lockout",
+              "definition": "When team owners stop players from using team facilities and doing official business during a labor dispute."
+            },
+            {
+              "term": "Salary Cap",
+              "definition": "A rule that limits the total amount of money teams can spend on player salaries."
+            }
+          ],
+          "disagreement": null,
+          "update": "The players union stated it will not be bullied into accepting the owners' salary cap proposal.",
+          "importance": 9,
+          "image": "https://a.espncdn.com/photo/2021/1216/r952074_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "MLBPA says it won't be bullied into salary cap amid lockout",
+              "url": "https://www.espn.com/mlb/story/_/id/50665111/mlbpa-says-bullied-salary-cap-amid-lockout"
+            },
+            {
+              "name": "ESPN",
+              "title": "MLB locks out players after reaching deadlock over salary cap",
+              "url": "https://www.espn.com/mlb/story/_/id/50657752/mlb-lock-players-reaching-impasse-salary-cap"
+            },
+            {
+              "name": "ESPN",
+              "title": "Manfred hopeful for full season but notes players' lack of 'engagement' on cap proposal",
+              "url": "https://www.espn.com/mlb/story/_/id/50660261/manfred-hopeful-2027-notes-gulf-players-cap"
+            },
+            {
+              "name": "ESPN",
+              "title": "Everything you need to know about 2026 MLB lockout",
+              "url": "https://www.espn.com/mlb/story/_/id/50647854/2026-mlb-lockout-deadline-faq-salary-cap"
+            },
+            {
+              "name": "ESPN",
+              "title": "Passan: Where negotiations stand as 2026 MLB lockout arrives",
+              "url": "https://www.espn.com/mlb/story/_/id/50654055/negotiations-ugly-battle-mlb-lockout-2026"
+            },
+            {
+              "name": "ESPN",
+              "title": "MLB labor battle: Latest updates, full coverage on CBA, salary cap, more",
+              "url": "https://www.espn.com/mlb/story/_/id/49425027/mlb-labor-cba-owners-players-union-salary-cap-draft-proposals-mlbpa-negotiations-latest-updates"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-1",
+          "headline": "Closing Arguments Delivered in Emmanuel Clase Betting Trial",
+          "summary": "Lawyers gave their final arguments in the trial of Cleveland Guardians closer Emmanuel Clase. Prosecutors called him a central part of an illegal gambling scheme, while defense lawyers said he was tricked.",
+          "whyItMatters": "The outcome of this trial could lead to severe legal penalties for the player and set a major precedent for professional sports integrity.",
+          "explainer": "Federal prosecutors and defense attorneys presented their closing arguments in the sports betting trial involving Cleveland Guardians pitcher Emmanuel Clase. Prosecutors told the jury that Clase was the key player in an illegal gambling conspiracy. On the other side, defense attorneys argued that the pitcher did not knowingly join any illegal scheme and was instead tricked by a conman. The jury must now decide the case based on the evidence presented in court.",
+          "keyTerms": [
+            {
+              "term": "Closing Arguments",
+              "definition": "The final speeches made by lawyers in a trial to summarize their case for the jury."
+            }
+          ],
+          "disagreement": "Prosecutors claim the player was a willing part of an illegal gambling scheme, while defense attorneys argue he was tricked by a conman.",
+          "update": "Attorneys delivered their final arguments to the jury in the federal sports betting trial.",
+          "importance": 7,
+          "image": "https://a.espncdn.com/photo/2026/1106/r1742194_2_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Emmanuel Clase's attorneys make closing arguments in betting trial",
+              "url": "https://www.espn.com/mlb/story/_/id/50658190/emmanuel-clase-defense-closing-arguments-trial"
+            },
+            {
+              "name": "ESPN",
+              "title": "Prosecutors make closing arguments in Emmanuel Clase sports betting trial",
+              "url": "https://www.espn.com/mlb/story/_/id/50650010/prosecutors-make-closing-arguments-emmanuel-clase-trial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nhl",
+      "title": "Sports · NHL",
+      "bricks": [
+        {
+          "id": "sports-nhl-0",
+          "headline": "Penguins Trios Ties NHL Record",
+          "summary": "Sidney Crosby, Evgeni Malkin, and Kris Letang played in their 1,040th game together on Wednesday night. This ties an NHL record for games played by three teammates.",
+          "whyItMatters": "This milestone marks a rare moment of team history and long-term loyalty for fans of the Pittsburgh Penguins.",
+          "explainer": "On Wednesday night, three long-time stars of the Pittsburgh Penguins—Sidney Crosby, Evgeni Malkin, and Kris Letang—took the ice together for the 1,040th time in their careers. This achievement ties a major NHL record for the most games played by any trio of teammates in league history. Playing together for so many years is very unusual in modern professional sports, where players frequently change teams due to trades and free agency. The milestone highlights the rare stability and enduring success of these three core players with the same franchise.",
+          "keyTerms": [
+            {
+              "term": "Trio",
+              "definition": "A group of three people working or playing together."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754920_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Penguins' Crosby, Malkin, Letang play in record-tying 1,040th game together",
+              "url": "https://www.espn.com/nhl/story/_/id/50669754/penguins-crosby-malkin-letang-match-nhl-record"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-1",
+          "headline": "Kraken Forward Berkly Catton Out for Months",
+          "summary": "Seattle Kraken forward Berkly Catton will miss at least five months. He suffered a fractured patella during a game against the Oilers.",
+          "whyItMatters": "This injury removes a key player from the Seattle Kraken lineup for most of the season, affecting the team's depth and scoring chances.",
+          "explainer": "Seattle Kraken forward Berkly Catton suffered a serious injury during a recent game against the Edmonton Oilers. Medical staff confirmed that he sustained a fractured patella, which is more commonly known as a broken kneecap. Because of the severity of the bone break and the time needed for surgical healing and physical therapy, team officials announced he will be sidelined for a minimum of five months. This long absence is a major blow to the team's roster management as they try to win games without one of their key young players.",
+          "keyTerms": [
+            {
+              "term": "Patella",
+              "definition": "The medical term for the kneecap, the bone at the front of the knee joint."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754588_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Kraken forward Berkly Catton out at least 5 months with fractured patella",
+              "url": "https://www.espn.com/nhl/story/_/id/50666641/kraken-berkly-catton-fractured-patella-least-5-months"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cfb",
+      "title": "Sports · College Football",
+      "bricks": [
+        {
+          "id": "sports-cfb-0",
+          "headline": "SEC Delays Vote on Potential LSU Expulsion",
+          "summary": "The Southeastern Conference postponed a vote on whether to remove LSU from the league until Monday. Louisiana Governor Jeff Landry said he does not plan to step into the ongoing dispute.",
+          "whyItMatters": "The decision could change which teams compete in the conference and affect the future of college football in Louisiana.",
+          "explainer": "The Southeastern Conference (SEC) is a large group of universities that compete against each other in sports. LSU is one of the schools in this group. A standoff between the school and the conference has led to discussions about whether the school should be allowed to stay. A vote was scheduled for Thursday but has been pushed to Monday to give both sides more time. Meanwhile, the governor of Louisiana said he has trust that the two groups can solve the problem on their own and will not use his position to influence the outcome. This situation creates uncertainty for the school's sports programs and fans.",
+          "keyTerms": [
+            {
+              "term": "SEC",
+              "definition": "A major sports group of universities that play against each other."
+            }
+          ],
+          "disagreement": null,
+          "update": "The SEC delayed its vote on the future of LSU in the conference until Monday.",
+          "importance": 7,
+          "image": "https://a.espncdn.com/photo/2015/0827/ncf_g_seclogo_ms_3_r4448_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "SEC postpones vote on whether to expel LSU until Monday",
+              "url": "https://www.espn.com/college-football/story/_/id/50664226/sec-postpones-vote-whether-expel-lsu-monday"
+            },
+            {
+              "name": "ESPN",
+              "title": "Louisiana Gov. Jeff Landry sees resolution in SEC vs. LSU, won't get involved",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50660421/louisiana-gov-jeff-landry-sees-resolution-sec-vs-lsu"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-1",
+          "headline": "Colorado State Fires Athletic Director",
+          "summary": "Colorado State fired athletic director John Weber on Wednesday. This happened one day after the school fired football coach Jim Mora.",
+          "whyItMatters": "The leadership changes will impact the school's sports program and the players currently on the team.",
+          "explainer": "A university's athletic department is the group of people who manage all school sports teams. The athletic director is the top leader of this department. After firing their football coach, the university decided to let go of their athletic director as well. The school said the athletic director failed to manage the coach's behavior properly. These changes show the school is trying to change how its sports programs are run after concerns about player care and staff behavior were brought to light.",
+          "keyTerms": [
+            {
+              "term": "Athletic Director",
+              "definition": "The person in charge of all sports programs at a university."
+            }
+          ],
+          "disagreement": null,
+          "update": "The university fired its athletic director one day after firing the football coach.",
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2020/0613/r708139_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Colorado State fires athletic director Weber, others in wake of Mora dismissal",
+              "url": "https://www.espn.com/college-sports/story/_/id/50670454/colorado-state-fires-athletic-director-weber-mora"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-2",
+          "headline": "Miami Football Signs Top Recruiting Class",
+          "summary": "The University of Miami signed 28 new players for its 2027 football team. It is the school's highest-ranked recruiting class since 2008.",
+          "whyItMatters": "Adding top high school players is how teams improve their chances of winning games in future seasons.",
+          "explainer": "In college football, recruiting is the process of getting high school players to join a university's team. Schools compete to sign the best young athletes to build a strong team for coming years. Miami signed many highly rated prospects, which experts say is a sign of a very successful recruiting season for their coaches. These new players are expected to join the team for the 2027 season, and their arrival is a major part of how the school plans to be more competitive on the field.",
+          "keyTerms": [
+            {
+              "term": "Recruiting",
+              "definition": "The process where coaches invite high school athletes to play for their college team."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1028/r1737676_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Miami has top-ranked recruiting class for first time since 2008",
+              "url": "https://www.espn.com/college-football/story/_/id/50669667/miami-top-ranked-recruiting-class-first-2008"
+            },
+            {
+              "name": "ESPN",
+              "title": "Signing day takeaways: Strong finishers, overachievers, impact QBs",
+              "url": "https://www.espn.com/college-football/recruiting/story/_/id/50658011/2027-signing-day-notre-dame-miami-alabama"
+            },
+            {
+              "name": "ESPN",
+              "title": "The best moments and top news from college football's early signing day",
+              "url": "https://www.espn.com/college-football/story/_/id/50649149/early-signing-day-live"
+            },
+            {
+              "name": "ESPN",
+              "title": "Ranking the top 75 college football recruiting classes for 2027",
+              "url": "https://www.espn.com/college-football/recruiting/story/_/id/48503376/2027-college-football-recruiting-class-rankings-top-teams-schools"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cbb",
+      "title": "Sports · College Basketball",
+      "bricks": [
+        {
+          "id": "sports-cbb-0",
+          "headline": "No. 22 USC Beats Washington in Big Ten Opener",
+          "summary": "The No. 22 Southern California team won its first Big Ten game against Washington. The final score was 77-72. Freshman Christian Collins led the rally with 16 points and 10 rebounds.",
+          "whyItMatters": "This win helps USC move up in the Big Ten conference standings.",
+          "explainer": "The Southern California Trojans, ranked No. 22 in the country, played their first Big Ten Conference game of the season against the University of Washington. In a close contest, USC came back to win 77-72. A key player in the victory was freshman Christian Collins. Coming off the bench, he recorded his first career double-double, which means he reached double digits in two statistical categories, specifically points and rebounds. This win is significant because it marks a successful start for USC in their new conference. Conference play is important because it helps determine which teams eventually qualify for the national post-season tournament.",
+          "keyTerms": [
+            {
+              "term": "Double-double",
+              "definition": "A feat where a player earns ten or more in two different statistics in one game."
+            },
+            {
+              "term": "Conference",
+              "definition": "A group of college teams that play each other regularly to compete for a league title."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401921879.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "No. 22 USC rallies past pesky Washington 77-72 in their Big Ten opener",
+              "url": "http://www.espn.com/ncb/recap?gameId=401921879"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mls",
+      "title": "Sports · MLS",
+      "bricks": [
+        {
+          "id": "sports-mls-0",
+          "headline": "MLS Teams Advance in Playoffs",
+          "summary": "The New England Revolution, San Jose Earthquakes, and St. Louis City all won their playoff games this week. These teams are moving forward to the next round of the MLS playoffs.",
+          "whyItMatters": "Fans will see their teams continue their journey toward the league championship.",
+          "explainer": "The MLS playoffs use a series format to decide which teams move closer to the title. After these latest matches, New England, San Jose, and St. Louis City secured their spots in the next round of competition. These games are important because only the winners can stay in the bracket to eventually compete for the MLS Cup trophy. Losing teams are eliminated from contention and their seasons come to an end, while winning teams must keep playing at a high level to stay alive in the tournament structure.",
+          "keyTerms": [
+            {
+              "term": "Playoffs",
+              "definition": "A series of games held after the regular season to determine which team becomes the league champion."
+            },
+            {
+              "term": "Bracket",
+              "definition": "A diagram showing the matchups between teams in a tournament."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://s.espncdn.com/stitcher/sports/soccer/usa.1/events/401933719.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Revs knock Union, Cavan Sullivan out of playoffs in Game 3 win",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401933719"
+            },
+            {
+              "name": "ESPN",
+              "title": "Earthquakes past Dynamo to set up semifinal clash with top-seeded Whitecaps",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401933715"
+            },
+            {
+              "name": "ESPN",
+              "title": "St. Louis City knocks out LAFC to reach first Western Conference semifinals",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401933735"
+            }
+          ]
+        },
+        {
+          "id": "sports-mls-1",
+          "headline": "Sacramento Potential MLS Team Site",
+          "summary": "Reports say Sacramento is the top choice if the Vancouver Whitecaps franchise moves to a new city. This change is currently under discussion for the professional soccer league.",
+          "whyItMatters": "A move would change the sports landscape for fans in Vancouver and Sacramento.",
+          "explainer": "In professional sports, teams sometimes relocate to new cities if a franchise decides to move its operations. Sources indicate that Sacramento is currently the leading option if the Vancouver Whitecaps decide to move their team. This kind of shift is a major business move for the league and affects players, staff, and the local fans who support the team in their current home city. No official announcement has been made yet, but the discussions highlight the ongoing interest in bringing a top-tier soccer team to the Sacramento area.",
+          "keyTerms": [
+            {
+              "term": "Franchise",
+              "definition": "A professional sports team that is part of a larger league."
+            },
+            {
+              "term": "Relocation",
+              "definition": "The act of a sports team moving from one city to another."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754765_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Sacramento top candidate for relocation of Vancouver's MLS team",
+              "url": "https://www.espn.com/soccer/story/_/id/50668476/sacramento-candidate-relocation-vancouver-mls"
+            }
+          ]
+        },
+        {
+          "id": "sports-mls-2",
+          "headline": "Jim Curtin Joins Austin FC",
+          "summary": "Jim Curtin is the new coach for Austin FC. He aims to make the team a consistent playoff contender starting next season.",
+          "whyItMatters": "New coaching staff often brings different strategies that can change a team's performance and success.",
+          "explainer": "Jim Curtin has been hired as the head coach for Austin FC. He described the team as a sleeping giant that has the potential to be much better than it has been in the past. His goal is to build a squad that reaches the playoffs regularly. Coaching changes are common in Major League Soccer when a team wants to improve its standing and find more success in the upcoming seasons. Fans of the team will be watching to see how his new methods influence player choices and team results.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754591_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Jim Curtin says 'sleeping giant' Austin FC ready to 'explode' as he takes reins",
+              "url": "https://www.espn.com/soccer/story/_/id/50665976/austin-fc-jim-curtin-new-coach-mls"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-epl",
+      "title": "Sports · Premier League",
+      "bricks": [
+        {
+          "id": "sports-epl-0",
+          "headline": "Manchester United Suffers Worst Start in 105 Years",
+          "summary": "Manchester United lost to Newcastle for their third straight defeat, leaving them winless in 11 league matches and facing relegation fears. Head coach Mauricio Pochettino said he will ask club leaders for new signings in January.",
+          "whyItMatters": "This affects millions of fans and the club's financial future as a historic team fights to avoid dropping out of the top league.",
+          "explainer": "Manchester United is experiencing one of the worst periods in its long history. Under head coach Mauricio Pochettino, the club has failed to win in 11 straight league games after a 2-1 loss to Newcastle. Players and coaches admit the team is in a serious crisis and could even face relegation, which means dropping down to a lower division. With the winter transfer window approaching in January, leaders are under pressure to fix a weak defense and struggling squad.",
+          "keyTerms": [
+            {
+              "term": "relegation",
+              "definition": "When a sports team drops down to a lower division because of poor performance."
+            }
+          ],
+          "disagreement": null,
+          "update": "Manchester United suffered another defeat against Newcastle, continuing a winless streak that leaves the team facing relegation fears.",
+          "importance": 9,
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754731_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Pochettino targets signings after making worst Man United start in 105 years",
+              "url": "https://www.espn.com/soccer/story/_/id/50668339/mauricio-pochettino-man-united-transfers-january-newcastle"
+            },
+            {
+              "name": "ESPN",
+              "title": "Luke Shaw: Man United players must 'look at themselves in the mirror'",
+              "url": "https://www.espn.com/soccer/story/_/id/50669078/luke-shaw-man-united-newcastle-players"
+            },
+            {
+              "name": "ESPN",
+              "title": "Manchester United are in free fall, and Mauricio Pochettino has no answers",
+              "url": "https://www.espn.com/soccer/story/_/id/50668931/manchester-united-pochettino-crisis-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Premier League recap: Man United lose to Newcastle, winless in 11 league matches",
+              "url": "https://www.espn.com/soccer/story/_/id/50614643/premier-league-live-updates-newcastle-united-manchester-united"
+            },
+            {
+              "name": "ESPN",
+              "title": "Pochettino makes worst Man United start in 105 years after loss at Newcastle",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401879217"
+            },
+            {
+              "name": "ESPN",
+              "title": "Relegation scraps are every player's nightmare -- and Man United are living it",
+              "url": "https://www.espn.com/soccer/story/_/id/50656787/manchester-united-relegation-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Squad market value: Manchester United are Europe's most underperforming team",
+              "url": "https://www.espn.com/soccer/story/_/id/50661820/transfer-squad-market-value-manchester-united-worst-europe"
+            },
+            {
+              "name": "ESPN",
+              "title": "Transfer rumors, news: Manchester United eye move for Mahamadou Nagida",
+              "url": "https://www.espn.com/soccer/story/_/id/50651521/transfer-rumors-news-liverpool-man-united-milan-fernandes-van-dijk"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-1",
+          "headline": "Chelsea Wins Late While Arsenal Drops More Points",
+          "summary": "Chelsea scored two goals in stoppage time to beat Crystal Palace 2-1 and end a slump. Meanwhile, Arsenal conceded a late goal to draw with Brentford for their third straight game without a win.",
+          "whyItMatters": "These results change the standings and title race for top Premier League clubs.",
+          "explainer": "Chelsea manager Xabi Alonso got a much-needed win after his team scored twice in stoppage time to beat Crystal Palace 2-1 at Stamford Bridge. The dramatic comeback helps lift Chelsea out of a tough slump. At the same time, Arsenal dropped more points in the title race after giving up an 88th-minute goal to draw 1-1 with Brentford. It is the third game in a row that Arsenal has failed to win, shrinking their lead at the top.",
+          "keyTerms": [
+            {
+              "term": "stoppage time",
+              "definition": "Extra minutes added to the end of a soccer half to make up for time lost to injuries or delays."
+            }
+          ],
+          "disagreement": null,
+          "update": "Arsenal drew with Brentford for their third straight game without a win, while Chelsea bounced back by defeating Crystal Palace.",
+          "importance": 7,
+          "image": "https://a.espncdn.com/photo/2026/1129/r1753107_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Pro Ref admits VAR error over Viktor Gyökeres handball in Arsenal-Man City - sources",
+              "url": "https://www.espn.com/soccer/story/_/id/50673497/pro-ref-var-viktor-gyokeres-handball-man-city"
+            },
+            {
+              "name": "ESPN",
+              "title": "Chelsea, Alonso get needed 'release' after dramatic comeback ends slump",
+              "url": "https://www.espn.com/soccer/story/_/id/50668758/chelsea-crystal-palace-xabi-alonso"
+            },
+            {
+              "name": "ESPN",
+              "title": "Arsenal concede late in draw with Brentford as lead over City shrinks",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401878750"
+            },
+            {
+              "name": "ESPN",
+              "title": "Estêvão completes dramatic Chelsea rally to stun Crystal Palace",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401879222"
+            },
+            {
+              "name": "ESPN",
+              "title": "Xabi Alonso confident Chelsea form will change amid run of three straight defeats",
+              "url": "https://www.espn.com/soccer/story/_/id/50655173/xabi-alonso-chelsea-premier-league"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-laliga",
+      "title": "Sports · La Liga",
+      "bricks": [
+        {
+          "id": "sports-laliga-0",
+          "headline": "Barcelona Beats Atlético Madrid to Extend League Lead",
+          "summary": "Barcelona beat Atlético Madrid 2 to 1 on Wednesday. The win extends their winning streak to seven matches and puts them six points clear at the top of the league standings.",
+          "whyItMatters": "This win strengthens Barcelona's position at the top of the table as they chase the league championship.",
+          "explainer": "In a high-profile match on Wednesday, Barcelona secured a hard-fought 2 to 1 victory against Atlético Madrid at Camp Nou. The win extends Barcelona's current winning streak to seven matches in all competitions. With this crucial three-point haul, Barcelona has now stretched its lead at the top of the La Liga standings to six points, putting pressure on the chasing pack as the season continues.",
+          "keyTerms": [
+            {
+              "term": "La Liga",
+              "definition": "The top professional football league in Spain."
+            }
+          ],
+          "disagreement": null,
+          "update": "Barcelona defeated Atlético Madrid 2 to 1 to extend their lead at the top of the standings to six points.",
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754739_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Barcelona go six points clear at LaLiga summit with win over Atlético Madrid",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401882700"
+            }
+          ]
+        },
+        {
+          "id": "sports-laliga-1",
+          "headline": "Real Madrid Bounces Back With Win Over Real Sociedad",
+          "summary": "Real Madrid bounced back from a recent defeat with a 4 to 0 win over Real Sociedad. The team played without midfielder Jude Bellingham, who served a one-game suspension after an appeal was rejected.",
+          "whyItMatters": "The victory helps Real Madrid recover in the standings after their previous surprising loss.",
+          "explainer": "Real Madrid rebounded from a shock defeat to Alavés by securing a dominant 4 to 0 victory against Real Sociedad on Wednesday. The team played without star midfielder Jude Bellingham, who had to serve a one-game ban after the Spanish football federation's appeals committee rejected Real Madrid's appeal over his red card. Manager José Mourinho praised the performance and called for justice regarding the yellow card that led to the suspension.",
+          "keyTerms": [
+            {
+              "term": "Suspension",
+              "definition": "A penalty that forces a player to miss one or more games."
+            }
+          ],
+          "disagreement": null,
+          "update": "Real Madrid bounced back from their recent loss by beating Real Sociedad 4 to 0 while playing without the suspended Jude Bellingham.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754671_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Mourinho calls Madrid win 'fantastic' with Bellingham 'in prison'",
+              "url": "https://www.espn.com/soccer/story/_/id/50666437/mourinho-real-madrid-win-bellingham"
+            },
+            {
+              "name": "ESPN",
+              "title": "Güler orchestrates four-goal second half in runaway Real Madrid win",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401882698"
+            },
+            {
+              "name": "ESPN",
+              "title": "Mourinho: Madrid want 'justice' for Bellingham over second yellow",
+              "url": "https://www.espn.com/soccer/story/_/id/50654284/real-madrid-justice-bellingham-second-yellow-mourinho"
+            },
+            {
+              "name": "ESPN",
+              "title": "Jude Bellingham one-game ban for Real Madrid upheld, appeal rejected",
+              "url": "https://www.espn.com/soccer/story/_/id/50664658/jude-bellingham-real-madrid-red-card-ban-diving-alaves"
+            }
+          ]
+        },
+        {
+          "id": "sports-laliga-2",
+          "headline": "Athletic Bilbao Players Respond to Racist Slurs",
+          "summary": "Athletic Bilbao players Iñaki and Nico Williams posted defiant messages on social media. They responded to racist slurs directed at them during their team's 4 to 3 win at Malaga.",
+          "whyItMatters": "Racism in sports directly impacts player safety and well-being, prompting strong public responses from athletes.",
+          "explainer": "Following their team's 4 to 3 victory away at Malaga on Saturday, Athletic Bilbao brothers Iñaki and Nico Williams took to social media. The players used defiant and proud messages to hit back at racist slurs that were directed at them during the match, addressing the ongoing issue of discrimination in football.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1129/r1752920_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Iñaki and Nico Williams hit back at racist slurs with defiant message",
+              "url": "https://www.espn.com/soccer/story/_/id/50632361/inaki-nico-williams-athletic-malaga"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-bundesliga",
+      "title": "Sports · Bundesliga",
+      "bricks": [
+        {
+          "id": "sports-bundesliga-0",
+          "headline": "Bayern Munich captain Joshua Kimmich gets three-game ban",
+          "summary": "Bayern Munich player Joshua Kimmich got a three-game ban. He pulled an opponent's hair during a game against Hamburg SV.",
+          "whyItMatters": "This suspension means the team will miss its captain for the next three league matches.",
+          "explainer": "Bayern Munich captain Joshua Kimmich has been suspended for three Bundesliga matches following an incident in a game against Hamburg SV. During the match, Kimmich pulled an opponent's hair, leading to the disciplinary action by league officials. Such bans are handed out to punish violent or unsportsmanlike conduct on the field, forcing teams to adjust their lineups while key players serve their time out.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "He has officially received the three-game ban that was reported yesterday.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1201/r1754063_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bayern's Kimmich gets three-game Bundesliga ban for pulling rival's hair",
+              "url": "https://www.espn.com/soccer/story/_/id/50654968/bayern-munich-kimmich-3-game-bundesliga-ban-hair-pull"
+            }
+          ]
+        },
+        {
+          "id": "sports-bundesliga-1",
+          "headline": "Werder Bremen investigates racist behavior at match",
+          "summary": "Werder Bremen is looking into racist acts at a game. Fans allegedly made racist remarks and Hitler salutes.",
+          "whyItMatters": "The club's investigation addresses hateful behavior in the stadium, affecting fan safety and inclusion.",
+          "explainer": "German soccer club Werder Bremen has launched an investigation following reports of racist and right-wing extremist behavior during one of their home matches. Several individuals allegedly directed racist remarks and performed Hitler salutes in the stands. The club strongly condemned these actions, emphasizing that such conduct has no place at their matches or within the sport.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The club is actively investigating the racist remarks and Hitler salutes reported yesterday.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1201/r1753948_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Werder Bremen investigate alleged Hitler salutes during Bundesliga match",
+              "url": "https://www.espn.com/soccer/story/_/id/50653271/werder-bremen-bundesliga-racism-fans-hitler-salutes"
+            }
+          ]
+        },
+        {
+          "id": "sports-bundesliga-2",
+          "headline": "Bayern Munich goalkeeper Manuel Neuer hints at retirement",
+          "summary": "Manuel Neuer hints he might retire soon. He is a famous goalkeeper for Bayern Munich.",
+          "whyItMatters": "His potential retirement marks the approaching end of a legendary career that changed how the goalkeeper position is played.",
+          "explainer": "Bayern Munich veteran goalkeeper Manuel Neuer has indicated that he is considering retiring at the end of the current season. Neuer has enjoyed a long and decorated career, widely recognized for revolutionizing the sweeper-keeper style where goalies aggressively come off their line to stop attacks and start plays. If he steps down, it will mark the departure of one of the most influential figures in modern soccer.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "He has given further hints about retiring at the end of the season.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1129/r1753192_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bayern Munich's Manuel Neuer hints at retirement at the end of the season",
+              "url": "https://www.espn.com/soccer/story/_/id/50636837/manuel-neuer-bayern-munich"
+            }
+          ]
+        },
+        {
+          "id": "sports-bundesliga-3",
+          "headline": "Bayern Munich midfielder Konrad Laimer needs ankle surgery",
+          "summary": "Konrad Laimer needs surgery on his ankle. His injury adds to Bayern Munich's missing players.",
+          "whyItMatters": "The loss of another player deepens the team's injury crisis, leaving fewer options for upcoming games.",
+          "explainer": "Bayern Munich's injury problems have grown worse with the news that midfielder Konrad Laimer requires surgery on his ankle. Laimer joins a growing list of sidelined players at the club, putting extra pressure on the remaining squad members to perform during a busy stretch of the soccer season. Medical staff will monitor his recovery following the procedure.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "He is confirmed to need ankle surgery as part of the team's ongoing injury crisis.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1129/r1752933_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Konrad Laimer needs surgery on ankle as Bayern Munich injuries add up",
+              "url": "https://www.espn.com/soccer/story/_/id/50632536/bayern-munich-konrad-laimer-injury-bundesliga"
+            }
+          ]
+        },
+        {
+          "id": "sports-bundesliga-4",
+          "headline": "Bayern wins German Cup game but goalie gets hurt",
+          "summary": "Bayern Munich won a German Cup game 6-1. Goalkeeper Jonas Urbig suffered bruising to his skull.",
+          "whyItMatters": "Another injury to a goalkeeper creates fresh roster concerns for the team's coaching staff.",
+          "explainer": "Bayern Munich secured a victory in the German Cup against Hertha Berlin, but the win came with a cost. Goalkeeper Jonas Urbig suffered bruising to his skull during the match, adding a new injury worry for the club just as they attempt to manage a depleted roster across multiple competitions.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Goalkeeper Jonas Urbig suffered a skull bruise during the German Cup match mentioned yesterday.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754373_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Michael Olise scores in 6-1 win but Bayern have new goalkeeper injury concern",
+              "url": "https://www.espn.com/soccer/story/_/id/50661798/bayern-munich-hertha-berlin-german-cup"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-seriea",
+      "title": "Sports · Serie A",
+      "bricks": [
+        {
+          "id": "sports-seriea-0",
+          "headline": "Juventus Loses to Como and Loses Player to Red Card",
+          "summary": "Juventus lost 3-0 to Como in a Serie A match. Forward Randal Kolo Muani got a red card early in the game for hitting an opponent. He later said sorry for his actions.",
+          "whyItMatters": "This loss hurts Juventus in the league standings and leaves them without a key player due to his red card.",
+          "explainer": "In a recent Serie A soccer match, Juventus suffered a major 3-0 defeat against Como. Early in the game, Juventus forward Randal Kolo Muani received a red card and was sent off the field for slapping Como defender Álex Valle in the face. This early ejection made it very hard for Juventus to win. After the disastrous game, Kolo Muani publicly apologized to his club for his bad behavior.",
+          "keyTerms": [
+            {
+              "term": "Red card",
+              "definition": "A card shown by the referee to signal that a player must leave the game for a bad rule violation."
+            },
+            {
+              "term": "Serie A",
+              "definition": "The top professional soccer league in Italy."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753594_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Randal Kolo Muani apologizes for striking Como player after 'disastrous night'",
+              "url": "https://www.espn.com/soccer/story/_/id/50645165/randal-kolo-muani-striking-alex-valle-juventus-serie-a"
+            },
+            {
+              "name": "ESPN",
+              "title": "Randal Kolo Muani sent off for striking player as Juventus lose 3-0 at Como",
+              "url": "https://www.espn.com/soccer/story/_/id/50638068/randal-kolo-muani-juventus-como"
+            }
+          ]
+        },
+        {
+          "id": "sports-seriea-1",
+          "headline": "AC Milan Beats Cagliari to Move Up in Standings",
+          "summary": "AC Milan beat Cagliari 1-0 in a Serie A game. A big mistake by the Cagliari goalkeeper gave Milan the winning goal. The win moves Milan back up to fourth place.",
+          "whyItMatters": "Moving up to fourth place improves AC Milan's position and chances in the league standings.",
+          "explainer": "AC Milan secured a narrow 1-0 victory playing away against Cagliari in Serie A. The game's only goal came after a glaring mistake by Cagliari goalkeeper Elia Caprile, which handed Milan the win. With these three points, AC Milan climbed back up to fourth place in the league table. Player Christian Pulisic played the full match for Milan as they successfully protected their lead until the final whistle.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753730_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Pulisic kept in check over 90 minutes as GK gaffe gifts Milan win",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401875019"
+            }
+          ]
+        },
+        {
+          "id": "sports-seriea-2",
+          "headline": "Coach Fàbregas Explains Remarks on Spain Election",
+          "summary": "Como coach Cesc Fàbregas stated he did not mean to start a political debate. His past remarks had seemed to talk about the national election in Spain.",
+          "whyItMatters": "Fans and media are watching the coach closely to see how sports figures talk about politics.",
+          "explainer": "Como head coach Cesc Fàbregas spoke out after facing criticism for comments he made. His remarks appeared to reference the recent national election in Spain. Fàbregas explained that he had no intention of starting a political debate with what he said.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Coach Cesc Fàbregas stated he did not mean to start a political debate with his recent remarks.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2025/0604/r1502409_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Fàbregas on Spain election comments: No intention to get into political debate",
+              "url": "https://www.espn.com/soccer/story/_/id/50653226/cesc-fabregas-spain-election-pp-vox-como-barcelona"
+            }
+          ]
+        },
+        {
+          "id": "sports-seriea-3",
+          "headline": "AC Milan Hires Markus Krosche as CEO of Football",
+          "summary": "AC Milan has named Markus Krosche as its new CEO of football. He used to work as a sports director for other clubs.",
+          "whyItMatters": "A new leader can change how the team picks players and runs its business.",
+          "explainer": "AC Milan has a new leader for its soccer operations. The club hired Markus Krosche to take over as the CEO of football. Krosche brings past experience from working as a sports director for Leipzig and Eintracht Frankfurt.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Markus Krosche has officially taken over his new role as AC Milan's CEO of football.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1126/r1751757_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "AC Milan name ex-Frankfurt chief Markus Krosche as CEO of football",
+              "url": "https://www.espn.com/soccer/story/_/id/50652790/ac-milan-former-frankfurt-chief-krosche-ceo-football"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-ligue1",
+      "title": "Sports · Ligue 1",
+      "bricks": [
+        {
+          "id": "sports-ligue1-0",
+          "headline": "Lens Striker Scores Five Goals in One Game",
+          "summary": "Lens striker Abdallah Sima scored five goals in an away game. He is the first player in Europe's top five leagues to do this in an away match since Cristiano Ronaldo in 2015.",
+          "whyItMatters": "This historic performance is a major career milestone for the player and brings massive excitement to the team's fans.",
+          "explainer": "In a recent soccer match, Lens striker Abdallah Sima had a rare and amazing game by scoring five goals while playing away from home. Soccer matches usually feature very few goals, so scoring five by yourself is a huge feat. Experts noted that no other player in Europe's top leagues has scored five away goals in a single match since the famous player Cristiano Ronaldo did it back in 2015. This incredible game brings a lot of positive attention to Sima and his club, Lens, as they compete in their season.",
+          "keyTerms": [
+            {
+              "term": "Striker",
+              "definition": "An attacking soccer player whose main job is to try to score goals."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1129/r1752937_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Lens striker scores five goals in away game, matching Cristiano Ronaldo feat",
+              "url": "https://www.espn.com/soccer/story/_/id/50632538/abdallah-sima-cristiano-ronaldo-scored-five"
+            }
+          ]
+        },
+        {
+          "id": "sports-ligue1-1",
+          "headline": "Premier League Teams Watch Midfielder Camara",
+          "summary": "AS Monaco midfielder Lamine Camara is catching the eye of top Premier League clubs. Chelsea and Liverpool are reportedly chasing the player.",
+          "whyItMatters": "Player transfers can change team strengths and affect how clubs perform in upcoming matches.",
+          "explainer": "AS Monaco midfielder Lamine Camara is drawing strong interest from big English teams. Reports indicate that Premier League giants Chelsea and Liverpool are keeping a close eye on him as potential transfer windows approach. While these are just rumors for now, player movement is a normal part of professional soccer where teams try to buy and sell players to improve their squads. If a deal happens, it could change where Camara plays next and how both his current team and interested clubs shape their rosters for the rest of the season.",
+          "keyTerms": [
+            {
+              "term": "Midfielder",
+              "definition": "A soccer player who plays in the middle of the field to connect defense and attack."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754946_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Transfer rumors, news: Chelsea, Liverpool chase midfielder Camara",
+              "url": "https://www.espn.com/soccer/story/_/id/50673209/transfer-rumors-news-chelsea-liverpool-lamine-camara"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-ucl",
+      "title": "Sports · Champions League",
+      "bricks": [
+        {
+          "id": "sports-ucl-0",
+          "headline": "Tottenham Player Joins Elite Group With Rare Goal",
+          "summary": "Tottenham soccer player James Maddison scored a rare goal straight from a corner kick. This special shot is known in the sport as an Olimpico.",
+          "whyItMatters": "This rare and exciting play adds a memorable highlight to the team's season for fans to enjoy.",
+          "explainer": "In soccer, scoring a goal straight from a corner kick without any other player touching the ball is very rare. This specific type of goal is known as an Olimpico. Tottenham player James Maddison recently achieved this feat during a match. By scoring this way, he joined a small group of famous players, including U.S. soccer stars Megan Rapinoe and Christian Pulisic, who have also accomplished the rare shot.",
+          "keyTerms": [
+            {
+              "term": "Olimpico",
+              "definition": "A rare goal scored directly from a corner kick without touching any other player."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1129/r1753016_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Tottenham's Maddison joins U.S.'s Rapinoe, Pulisic in pantheon of Olimpico goals",
+              "url": "https://www.espn.com/soccer/story/_/id/46407078/celebrating-olimpico-one-soccers-most-audacious-goals"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-ligamx",
+      "title": "Sports · Liga MX",
+      "bricks": [
+        {
+          "id": "sports-ligamx-0",
+          "headline": "Mexico player Israel Reyes faces doping review",
+          "summary": "Mexico player Israel Reyes is under review for a possible doping rule break. Sources say he failed a drug test during an international break.",
+          "whyItMatters": "This matters to the player and his team because a doping violation can lead to a suspension from playing games.",
+          "explainer": "Israel Reyes, a Mexico international player, is currently under review for a possible doping rule break. Sources report that he failed to pass a drug test administered by FIFA during an international window. A failed drug test means a sample showed traces of a banned substance, which triggers an official review by sports authorities to decide if rules were broken and what penalties might apply.",
+          "keyTerms": [
+            {
+              "term": "FIFA",
+              "definition": "The group that runs soccer games and tournaments around the world."
+            },
+            {
+              "term": "Doping",
+              "definition": "Using banned drugs or substances in sports to try to play better."
+            }
+          ],
+          "disagreement": null,
+          "update": "Sources confirm the player is under review for a failed FIFA drug test.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1004/r1725569_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Mexico's Reyes under review for possible doping after failed 'A' test",
+              "url": "https://www.espn.com/soccer/story/_/id/50655178/mexico-israel-reyes-fifa-doping-positive-test-sources"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-f1",
+      "title": "Sports · Formula 1",
+      "bricks": [
+        {
+          "id": "sports-f1-0",
+          "headline": "Formula 1 Season Ends in Abu Dhabi",
+          "summary": "The 2026 Formula 1 season is coming to an end in Abu Dhabi. While the drivers' title is already decided, other battles on the grid remain. Lewis Hamilton said he is ready for the killer season to finish.",
+          "whyItMatters": "Fans will see the final race standings and team battles settled as the racing year concludes.",
+          "explainer": "Formula 1 races reach their final stop in Abu Dhabi for the last race of the 2026 season. Even though the main championship winner has already been decided, drivers and teams still have a lot to race for lower down the standings. Lewis Hamilton spoke about the end of the year, calling the final stretch a hard and tiring run. The event marks the end of a busy year of racing under new rules.",
+          "keyTerms": [
+            {
+              "term": "grid",
+              "definition": "The starting order of cars lined up on the track before a race begins."
+            },
+            {
+              "term": "season finale",
+              "definition": "The very last race event held at the end of a sports league's yearly schedule."
+            }
+          ],
+          "disagreement": null,
+          "update": "Lewis Hamilton continues to express relief as the 2026 season finally reaches its last race in Abu Dhabi.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1129/r1753225_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Abu Dhabi Grand Prix 2026: Race start time, how to watch, full schedule, predictions",
+              "url": "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions"
+            },
+            {
+              "name": "ESPN",
+              "title": "Hamilton vs. Russell vs. Norris: F1 battles still to play for at Abu Dhabi GP season finale",
+              "url": "https://www.espn.com/f1/story/_/id/50662024/lewis-hamilton-george-russell-lando-norris-formula-1-abu-dhabi-grand-prix"
+            },
+            {
+              "name": "ESPN",
+              "title": "Lewis Hamilton on 'killer' end to 2026: 'Don't know how I'm still doing this'",
+              "url": "https://www.espn.com/f1/story/_/id/50603997/lewis-hamilton-ferrari-2026-season-formula-1"
+            }
+          ]
+        },
+        {
+          "id": "sports-f1-1",
+          "headline": "Max Verstappen to Make Daytona Debut",
+          "summary": "Max Verstappen will race in the 24 Hours of Daytona. The Formula 1 driver confirmed he will join the American motorsport event during the off-season.",
+          "whyItMatters": "Motorsport fans will get to watch a top Formula 1 champion compete in a famous endurance race.",
+          "explainer": "Formula 1 driver Max Verstappen is taking on a new challenge during his time away from regular F1 racing. He announced that he will take part in the 24 Hours of Daytona event in the United States. The race takes place on January 30 and 31. It is considered one of the most prestigious prizes in American motorsport, drawing top talent from around the world to test their endurance.",
+          "keyTerms": [
+            {
+              "term": "off-season",
+              "definition": "The months of the year when regular league races or games are not taking place."
+            },
+            {
+              "term": "endurance race",
+              "definition": "A long-distance sports event that tests the durability and speed of drivers and machines over many hours."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1101/r1739788_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "F1's Max Verstappen 'thrilled' to make debut at iconic 24 Hours of Daytona",
+              "url": "https://www.espn.com/f1/story/_/id/50603998/24-hours-daytona-max-verstappen-formula-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-tennis",
+      "title": "Sports · Tennis",
+      "bricks": [
+        {
+          "id": "sports-tennis-0",
+          "headline": "Italy Beats Spain to Win Davis Cup",
+          "summary": "Italy won the Davis Cup tennis tournament after beating Spain in a close doubles match. Carlos Alcaraz played for Spain, but Italy took its fourth title in a row.",
+          "whyItMatters": "This result ends the tennis season for these top players and crowns the best men's national team in the world.",
+          "explainer": "The Davis Cup is a major annual tennis tournament where players compete to represent their home countries rather than playing just for themselves. In the final, Italy faced Spain in a series of matches. The tie came down to a final doubles match where two players from each side competed on the same court. Lorenzo Musetti and Andrea Vavassori beat Spain's Carlos Alcaraz and Marcel Granollers in two sets with scores of 6-2 and 7-5. With this win, the host nation Italy claimed its fourth straight Davis Cup title.",
+          "keyTerms": [
+            {
+              "term": "Davis Cup",
+              "definition": "A big international tennis tournament where teams of players represent their home countries."
+            },
+            {
+              "term": "Doubles",
+              "definition": "A tennis match played with two players on each side of the court instead of just one."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1129/r1753275_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Alcaraz bid for first Davis Cup ends in doubles loss to champion Italy",
+              "url": "https://www.espn.com/tennis/story/_/id/50638016/alcaraz-bid-first-davis-cup-ends-loss-champions-italy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-golf",
+      "title": "Sports · Golf",
+      "bricks": [
+        {
+          "id": "sports-golf-0",
+          "headline": "Tiger Woods Returns to Play Hero World Challenge",
+          "summary": "Tiger Woods is back to play golf this week. He says his health is good and he is ready to play. This is his first news conference since his arrest in March.",
+          "whyItMatters": "Fans will see if the golf star can still compete at a high level after his time away.",
+          "explainer": "Tiger Woods is a famous golf player who has won 15 major championships. After dealing with health issues and a DUI arrest in March, he is returning to the golf course for the Hero World Challenge in the Bahamas. Fans and experts are watching closely to see how well he plays and what this means for his future in professional golf. People often place bets on his performance, but the main focus is on his athletic return.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Tiger Woods is back on the course this week for the tournament.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754367_3_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Betting on Tiger in his return? Here are two bets to make and one to pass on",
+              "url": "https://www.espn.com/betting/golf/story/_/id/50661491/bets-make-tiger-woods-pga-return"
+            },
+            {
+              "name": "ESPN",
+              "title": "What are the expectations this week and moving forward for Tiger Woods?",
+              "url": "https://www.espn.com/golf/story/_/id/50654746/tiger-woods-hero-world-challenge-expectations"
+            },
+            {
+              "name": "ESPN",
+              "title": "Tiger Woods on 'good side' of recovery, ready for Hero World Challenge",
+              "url": "https://www.espn.com/golf/story/_/id/50654462/tiger-woods-good-side-recovery-ready-return"
+            }
+          ]
+        },
+        {
+          "id": "sports-golf-1",
+          "headline": "Nicolai von Dellingshausen Wins Australian PGA Title",
+          "summary": "Golfer Nicolai von Dellingshausen won a big tournament in Australia. He beat bad weather with lightning delays to win by two strokes. This is his second big tour win.",
+          "whyItMatters": "The victory gives the German golfer a major career win and moves him up in the golf world.",
+          "explainer": "Nicolai von Dellingshausen won the Australian PGA golf tournament by two strokes. The 33-year-old German golfer had to fight through tough weather conditions, including lightning delays, and a large group of players trying to catch him. This victory marks his second win on the DP World Tour.",
+          "keyTerms": [
+            {
+              "term": "strokes",
+              "definition": "The number of times a golfer swings their club to hit the ball into the hole."
+            }
+          ],
+          "disagreement": null,
+          "update": "Details emerge on how he pushed through bad weather and lightning delays to win by two strokes.",
+          "importance": 3,
+          "image": null,
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Nicolai von Dellingshausen braves storms to capture Australian PGA title",
+              "url": "https://www.espn.com/golf/story/_/id/50630518/nicolai-von-dellingshausen-braves-storms-capture-australian-pga-title"
+            }
+          ]
+        },
+        {
+          "id": "sports-golf-2",
+          "headline": "Darrell Survey Sues PGA Tour Over Equipment Rights",
+          "summary": "A company that checks golf equipment at tournaments has filed a lawsuit against the PGA Tour. Darrell Survey has done this work for over 90 years.",
+          "whyItMatters": "It could change how golf equipment is tracked and checked at professional tournaments.",
+          "explainer": "Darrell Survey is a company that has checked and counted the equipment golfers use at tournaments for more than 90 years. The company has now filed a lawsuit against the PGA Tour. The legal action is over access and the rights to the equipment audits that the company performs at golf events.",
+          "keyTerms": [
+            {
+              "term": "lawsuit",
+              "definition": "A claim brought into a court of law by one party against another to be decided by a judge."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 2,
+          "image": "https://a.espncdn.com/photo/2024/0520/r1335341_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Darrell Survey sues PGA Tour over access, rights to equipment audits",
+              "url": "https://www.espn.com/golf/story/_/id/50669194/darrell-survey-sues-pga-tour-equipment-audits"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

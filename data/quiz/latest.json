@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-02T07:01:53.699Z",
-  "weekEnding": "2026-12-02",
+  "generatedAt": "2026-12-03T11:44:45.938Z",
+  "weekEnding": "2026-12-03",
   "questions": [
     {
       "storyId": "economy-world-0",
       "question": "At what age did legendary investor Warren Buffett pass away?",
       "options": [
-        "86",
-        "90",
-        "96",
-        "100"
+        "Age 86",
+        "Age 90",
+        "Age 96",
+        "Age 100"
       ],
       "answer": 2,
       "explanation": "Warren Buffett died at the age of 96."
     },
     {
-      "storyId": "region-europe-0",
-      "question": "How many missiles did Russia launch in the rare daytime barrage against Kyiv?",
+      "storyId": "top-world-0",
+      "question": "Which technology CEO faced questioning by the US Senate regarding ties to China?",
       "options": [
-        "10",
-        "20",
-        "40",
-        "50"
+        "Jensen Huang",
+        "Tim Cook",
+        "Elon Musk",
+        "Mark Zuckerberg"
       ],
-      "answer": 2,
-      "explanation": "Russia launched 40 ballistic and cruise missiles in the daytime attack on Kyiv."
+      "answer": 0,
+      "explanation": "Nvidia CEO Jensen Huang appeared before the US Senate for a public hearing about China and national security."
+    },
+    {
+      "storyId": "region-europe-0",
+      "question": "Which country's general election results could bring a far-right party into government for the first time in decades?",
+      "options": [
+        "France",
+        "Spain",
+        "Germany",
+        "Italy"
+      ],
+      "answer": 1,
+      "explanation": "Spain held a snap general election where conservatives sought a coalition with the far-right Vox party."
     },
     {
       "storyId": "politics-us-0",
-      "question": "Which popular semi-automatic rifle is at the center of the Supreme Court's Second Amendment case?",
+      "question": "The US Supreme Court heard arguments on whether state and local bans are legal for which type of rifle?",
       "options": [
-        "AR-15",
         "AK-47",
+        "AR-15",
         "M16",
-        "Shotgun"
-      ],
-      "answer": 0,
-      "explanation": "The Supreme Court is reviewing state and local bans on semi-automatic rifles like the AR-15."
-    },
-    {
-      "storyId": "region-asia-0",
-      "question": "Former President Rodrigo Duterte is on trial at the International Criminal Court for his involvement in what campaign?",
-      "options": [
-        "Tax reform",
-        "Anti-drug campaign",
-        "Housing development",
-        "Climate action"
+        "AR-10"
       ],
       "answer": 1,
-      "explanation": "Duterte faces charges for his anti-drug campaign in the Philippines."
+      "explanation": "The Supreme Court reviewed cases concerning bans on semi-automatic rifles like the AR-15."
     },
     {
-      "storyId": "region-africa-1",
-      "question": "More than 6,000 people have died from which disease in the Democratic Republic of the Congo?",
+      "storyId": "region-europe-0",
+      "question": "A wave of Russian missile and drone strikes hit which Ukrainian city, damaging an embassy?",
       "options": [
-        "Malaria",
-        "Flu",
-        "Ebola",
-        "Cholera"
+        "Lviv",
+        "Odesa",
+        "Kyiv",
+        "Kharkiv"
       ],
       "answer": 2,
-      "explanation": "Over 6,000 people died from Ebola during the outbreak in the DR Congo."
+      "explanation": "A series of Russian strikes hit Ukraine's capital, Kyiv, damaging the German embassy."
     }
   ]
 }
