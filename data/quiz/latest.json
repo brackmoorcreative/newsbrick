@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-03T11:44:45.938Z",
-  "weekEnding": "2026-12-03",
+  "generatedAt": "2026-12-04T18:20:11.824Z",
+  "weekEnding": "2026-12-04",
   "questions": [
     {
       "storyId": "economy-world-0",
-      "question": "At what age did legendary investor Warren Buffett pass away?",
+      "question": "Why does the OECD think the global economy might slow down next year?",
       "options": [
-        "Age 86",
-        "Age 90",
-        "Age 96",
-        "Age 100"
+        "Too many people are retiring",
+        "AI stock market crash and war in the Middle East",
+        "New taxes on international trade",
+        "A sudden drop in global coffee production"
       ],
-      "answer": 2,
-      "explanation": "Warren Buffett died at the age of 96."
+      "answer": 1,
+      "explanation": "The OECD warned that a potential AI-driven stock market crash and energy shocks from the war in the Middle East could hurt the world economy."
     },
     {
-      "storyId": "top-world-0",
-      "question": "Which technology CEO faced questioning by the US Senate regarding ties to China?",
+      "storyId": "economy-world-0",
+      "question": "What was Warren Buffett's nickname?",
       "options": [
-        "Jensen Huang",
-        "Tim Cook",
-        "Elon Musk",
-        "Mark Zuckerberg"
+        "The Money Master",
+        "The Omaha Giant",
+        "The Oracle of Omaha",
+        "The Investment King"
       ],
-      "answer": 0,
-      "explanation": "Nvidia CEO Jensen Huang appeared before the US Senate for a public hearing about China and national security."
+      "answer": 2,
+      "explanation": "Warren Buffett was famously known as the Oracle of Omaha because of his successful investing career."
     },
     {
       "storyId": "region-europe-0",
-      "question": "Which country's general election results could bring a far-right party into government for the first time in decades?",
+      "question": "Which city was hit by a wave of Russian drone and missile strikes?",
       "options": [
-        "France",
-        "Spain",
-        "Germany",
-        "Italy"
+        "London",
+        "Berlin",
+        "Paris",
+        "Kyiv"
       ],
-      "answer": 1,
-      "explanation": "Spain held a snap general election where conservatives sought a coalition with the far-right Vox party."
+      "answer": 3,
+      "explanation": "The capital city of Ukraine, Kyiv, was targeted by a series of drone and missile attacks."
     },
     {
       "storyId": "politics-us-0",
-      "question": "The US Supreme Court heard arguments on whether state and local bans are legal for which type of rifle?",
+      "question": "What is the Supreme Court currently deciding about the AR-15?",
       "options": [
-        "AK-47",
-        "AR-15",
-        "M16",
-        "AR-10"
+        "If it is the best rifle for hunting",
+        "If local bans on the rifle are legal",
+        "If it should be given to all citizens",
+        "If the rifle should be used by the military"
       ],
       "answer": 1,
-      "explanation": "The Supreme Court reviewed cases concerning bans on semi-automatic rifles like the AR-15."
+      "explanation": "The Supreme Court is reviewing whether state and local governments have the right to ban semi-automatic rifles like the AR-15."
     },
     {
-      "storyId": "region-europe-0",
-      "question": "A wave of Russian missile and drone strikes hit which Ukrainian city, damaging an embassy?",
+      "storyId": "top-us-1",
+      "question": "What happened to U.S. job numbers in November?",
       "options": [
-        "Lviv",
-        "Odesa",
-        "Kyiv",
-        "Kharkiv"
+        "Employers added 90,000 jobs",
+        "Employers hired 6,000 more people",
+        "Employers cut 6,000 jobs",
+        "The job market stayed exactly the same"
       ],
       "answer": 2,
-      "explanation": "A series of Russian strikes hit Ukraine's capital, Kyiv, damaging the German embassy."
+      "explanation": "The Labor Department reported that employers cut 6,000 jobs in November, which was unexpected."
     }
   ]
 }

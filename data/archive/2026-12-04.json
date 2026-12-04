@@ -1,0 +1,2200 @@
+{
+  "version": 1,
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T18:20:09.194Z",
+  "model": "gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+  "categories": [
+    {
+      "id": "top-world",
+      "title": "Top Stories · World",
+      "bricks": [
+        {
+          "id": "top-world-0",
+          "headline": "At Least 62 Killed in Papua Riots in Indonesia",
+          "summary": "Two days of violent riots linked to Papua's independence movement in Indonesia killed at least 62 people, including over 50 civilians. The violence erupted following an attack on a Papuan student residence.",
+          "whyItMatters": "The deadly unrest directly impacts public safety and has displaced thousands of residents across the region.",
+          "explainer": "Riots broke out in Indonesia's eastern region of Papua and other cities following an attack on a university residence for Papuan students that left one person dead. The violence coincided with the anniversary of Papua's independence declaration. Indonesian authorities reported that at least 62 people were killed, mostly civilians, while dozens of others were injured. Thousands of local residents have been forced to flee their homes as security forces work to regain control. The conflict stems from long-standing tensions surrounding the region's independence ambitions and relationships with central authorities.",
+          "keyTerms": [
+            {
+              "term": "civilian",
+              "definition": "A person who is not a member of the military or police force."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bb9/live/cf018cc0-eff4-11f1-94e8-f5fc2bd6120d.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "How deadly riots in Indonesia's Papua region unfolded",
+              "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+              "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"
+            }
+          ]
+        },
+        {
+          "id": "top-world-1",
+          "headline": "US Economy Unexpectedly Lost 6,000 Jobs in November",
+          "summary": "The United States economy lost 6,000 jobs in November, surprising economists who expected a gain. The unemployment rate stayed at 4 percent, but previous months were also revised down.",
+          "whyItMatters": "A weakening job market can make it harder for ordinary people to find work and can influence interest rates on loans.",
+          "explainer": "The United States Labor Department reported an unexpected contraction in employment, with 6,000 jobs lost in November. Economists had previously forecast that the nation's economy would add about 90,000 jobs during the month. This marks the first monthly loss of jobs in the US since July. In addition to November's decline, government officials revised down employment figures for September and October by a combined 78,000 jobs. Despite the job losses, the overall unemployment rate remained steady at 4.0%. The unexpected decline highlights growing struggles within the job market as central bank officials weigh future economic decisions.",
+          "keyTerms": [
+            {
+              "term": "unemployment rate",
+              "definition": "The percentage of people in the workforce who are actively looking for a job but do not have one."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "US job market shrinks unexpectedly as economy loses 6,000 jobs in November",
+              "url": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+              "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
+              "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november"
+            }
+          ]
+        },
+        {
+          "id": "top-world-2",
+          "headline": "Trump Defends Nvidia CEO Following US Senate Grilling",
+          "summary": "US President Donald Trump publicly defended Nvidia CEO Jensen Huang after lawmakers questioned his ties to China. Trump praised Huang as a key tech leader and called computer chips a vital weapon.",
+          "whyItMatters": "Decisions regarding major technology companies affect national security policies, stock markets, and consumer electronics prices worldwide.",
+          "explainer": "US President Donald Trump has publicly defended Nvidia chief executive Jensen Huang following a contentious US Senate hearing where lawmakers questioned Huang over national security risks and supply chain concerns related to China. Trump praised Huang's leadership in the semiconductor industry and emphasized the strategic importance of microchips to the United States economy and national defense. Meanwhile, Vice President JD Vance faces scrutiny over reports that he contacted Huang on behalf of the administration to reassure Nvidia's board of directors. The political debate highlights growing divisions in Washington over trade regulations and technology policy.",
+          "keyTerms": [
+            {
+              "term": "semiconductor",
+              "definition": "An electronic component, often called a chip, used to build computers and devices."
+            }
+          ],
+          "disagreement": null,
+          "update": "Donald Trump defended Nvidia CEO Jensen Huang a day after lawmakers questioned Huang over his ties to China.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/257842bce227436374f326ab4e2d3a0e8229a6ac/449_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=5341baa1992c0c1a6051cb298a0c5406",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Trump continues to defend Jensen Huang after senators accuse Nvidia CEO of lying to Congress – US politics live",
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Vance faces scrutiny over role in Huang’s return as Nvidia CEO",
+              "url": "https://www.theguardian.com/us-news/2026/dec/04/vance-jensen-huang-nvidia-senate"
+            },
+            {
+              "name": "BBC News",
+              "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Trump defends Jensen Huang after Senate grilling",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-3",
+          "headline": "Israeli Politician Eisenkot Races to Form Government",
+          "summary": "Israeli politician Gadi Eisenkot is working to build a new government coalition before a Sunday deadline. He has made deals with Arab and religious parties to try to replace Prime Minister Benjamin Netanyahu.",
+          "whyItMatters": "Changes in Israel's leadership could shift government policy, domestic stability, and military operations in the region.",
+          "explainer": "Israeli politician Gadi Eisenkot, leader of the Yashar party, is working to finalize a coalition government before a strict Sunday deadline. Israeli President Isaac Herzog tasked Eisenkot with forming a government after a majority of 67 lawmakers endorsed him over long-serving Prime Minister Benjamin Netanyahu. To secure the needed votes, Eisenkot negotiated political agreements with both Arab and ultra-Orthodox political parties. If Eisenkot succeeds in forming a coalition, it would end the tenure of Prime Minister Netanyahu, who has faced increasing pressure over domestic divisions, economic issues, and the ongoing war in Gaza.",
+          "keyTerms": [
+            {
+              "term": "coalition government",
+              "definition": "A government formed by several political parties joining together to create a majority."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/b410a15cb09f873253035017f6dce9efa7ba9dec/0_1079_2490_1992/master/2490.jpg?width=140&quality=85&auto=format&fit=max&s=3a2f13595f6e0e157f7cfc3ac956a2ff",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
+              "url": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Eisenkot’s party insists Netanyahu must go as Israeli PM offers concessions",
+              "url": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Israel’s Eisenkot races to form government before Sunday deadline",
+              "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline"
+            }
+          ]
+        },
+        {
+          "id": "top-world-4",
+          "headline": "Five Killed in Fire at Russian Nuclear Facility",
+          "summary": "A fire broke out at a Russian nuclear research center in Sarov, killing five people. Authorities said the incident was caused by a powder charge and posed no radiation threat to the public.",
+          "whyItMatters": "While officials report no environmental harm, accidents at high-security research facilities raise serious concerns about safety protocols.",
+          "explainer": "Five workers died following a fire and explosion at a Russian federal nuclear research facility in the central region of Nizhny Novgorod. Emergency services and facility officials reported that the fatal incident occurred at a manufacturing site when a conventional ammunition powder charge ignited. Investigators were dispatched to examine the cause of the blast. The Russian Federal Nuclear Centre and local emergency authorities reassured the public that the accident did not involve nuclear material and caused no radioactive contamination or threat to the surrounding environment or local residents.",
+          "keyTerms": [
+            {
+              "term": "facility",
+              "definition": "A building or place created for a specific purpose or work."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/8af18a1211c1e28872163b467da5d17ff125ba4c/519_0_4371_3497/master/4371.jpg?width=140&quality=85&auto=format&fit=max&s=da8c26ce262d66f111eec1762963af0f",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Five killed in fire at Russian nuclear research centre",
+              "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
+            },
+            {
+              "name": "BBC News",
+              "title": "Five killed in explosion at Russian nuclear centre, officials say",
+              "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "What we know about deadly accident at Russian nuclear centre",
+              "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-world",
+      "title": "Politics · World",
+      "bricks": [
+        {
+          "id": "politics-world-0",
+          "headline": "Israel's Eisenkot Races to Form New Government Before Deadline",
+          "summary": "Israeli political hopeful Gadi Eisenkot is working hard to form a coalition government before a Sunday deadline. His party's push to replace longtime leader Benjamin Netanyahu has gained support from several other political groups.",
+          "whyItMatters": "This political shift could change Israel's leadership for the first time in many years, directly impacting the country's policies and future direction.",
+          "explainer": "Israel's parliament, the Knesset, requires a majority coalition to form a government. Gadi Eisenkot, leader of the Yashar party, was tasked by President Isaac Herzog with building this governing group after receiving endorsements from a majority of lawmakers. To succeed before the looming Sunday deadline, Eisenkot has had to negotiate deals with a wide variety of political groups, including Arab and ultra-Orthodox parties. Meanwhile, opponents of current Prime Minister Benjamin Netanyahu insist he must step down, creating high-stakes political drama as the clock runs out.",
+          "keyTerms": [
+            {
+              "term": "Coalition government",
+              "definition": "A government formed by multiple political parties working together when no single party wins a majority."
+            },
+            {
+              "term": "Lawmaker",
+              "definition": "A member of a government body who has the power to make and change laws."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/b410a15cb09f873253035017f6dce9efa7ba9dec/0_1079_2490_1992/master/2490.jpg?width=140&quality=85&auto=format&fit=max&s=3a2f13595f6e0e157f7cfc3ac956a2ff",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Eisenkot’s party insists Netanyahu must go as Israeli PM offers concessions",
+              "url": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Israel’s Eisenkot races to form government before Sunday deadline",
+              "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-1",
+          "headline": "Venezuelan Opposition Figure Edmundo González Returns From Exile",
+          "summary": "Edmundo González has returned to Venezuela after spending more than two years living in exile in Spain. González fled the country in 2024 to avoid arrest following a disputed presidential election.",
+          "whyItMatters": "His return could spark renewed political tension and protests in Venezuela, affecting the safety and daily lives of ordinary citizens.",
+          "explainer": "Edmundo González is widely recognized by many as the actual winner of Venezuela's 2024 presidential election against Nicolás Maduro. Following that vote, Maduro launched a harsh crackdown on protesters demanding he step down, forcing González to flee to Europe for his safety. His sudden return home after two years sets up a tense political showdown in a nation already struggling with economic and political instability.",
+          "keyTerms": [
+            {
+              "term": "Exile",
+              "definition": "Being forced to live away from one's home country, usually for political reasons."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/0b338470eff279d20abe4d5ce47c2a38769747c1/559_0_5160_4128/master/5160.jpg?width=140&quality=85&auto=format&fit=max&s=0c08937ba595818c6f7e43dcd9656a78",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+              "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-world",
+      "title": "Economy · World",
+      "bricks": [
+        {
+          "id": "economy-world-0",
+          "headline": "OECD Warns of Risks from AI Market Crash and War",
+          "summary": "The OECD warned that the global economy faces major risks from a potential AI-driven stock market crash and energy price shocks caused by war in the Middle East. These threats could cut into global economic growth next year.",
+          "whyItMatters": "Global economic slowdowns and higher energy prices can raise the cost of living, affect job security, and impact retirement savings for ordinary people everywhere.",
+          "explainer": "The Organisation for Economic Co-operation and Development, an international group of leading industrial nations, tracks economic health. It warned that stock markets could crash due to high valuations in the artificial intelligence sector. At the same time, ongoing conflicts in the Middle East could disrupt energy supplies and send oil prices higher. Together, these two pressures threaten to slow down growth across the entire world economy.",
+          "keyTerms": [
+            {
+              "term": "OECD",
+              "definition": "An organization of leading countries that works to boost economic growth and world trade."
+            }
+          ],
+          "disagreement": null,
+          "update": "The OECD also warned that higher energy costs and weather volatility could undermine the UK's growth next year.",
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/8ba5835b3449eac6318f0ec45c764e3d549602f2/540_0_4492_3592/master/4492.jpg?width=140&quality=85&auto=format&fit=max&s=23115109aefe50ad77a5cb90d6bb2239",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
+              "url": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-1",
+          "headline": "US Economy Unexpectedly Loses 6,000 Jobs in November",
+          "summary": "The US economy lost 6,000 jobs in November, surprising economists who expected job growth. The labor department also lowered past employment figures for the previous two months.",
+          "whyItMatters": "Unexpected job losses and downward revisions in hiring make it harder for job seekers to find work and can signal a weakening job market.",
+          "explainer": "The United States unexpected job loss in November broke a streak of employment growth, marking the first job losses since July. Economists had predicted the economy would add 90,000 jobs. Additionally, the labor department revised down employment figures for the prior two months by a combined 78,000 jobs. Despite the job losses, the overall unemployment rate ticked down slightly to 4.0%.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+              "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
+              "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-2",
+          "headline": "Nvidia CEO Faces Lawmakers Over AI Chips and Security",
+          "summary": "Nvidia CEO Jensen Huang faced intense questioning by US lawmakers in public and private hearings. Huang acknowledged that advanced AI chips were smuggled to China, and lawmakers questioned him about national security concerns.",
+          "whyItMatters": "Decisions about tech exports and national security can impact major technology companies, stock markets, and the future availability of digital tools.",
+          "explainer": "Jensen Huang, the head of the major tech firm Nvidia, testified before US lawmakers during a bruising week of hearings. Lawmakers pressed him on national security and trade rules after it was revealed that advanced AI chips were smuggled into China. The hearings also touched on his relationship with a woman allegedly linked to Chinese intelligence, causing shares in Nvidia and broader US markets to slide.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Jensen Huang testified before US lawmakers that AI chips were smuggled into China, while tech shares and US markets slid amid ongoing concerns.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+              "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+              "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "The biggest revelations of Jensen Huang's week in Washington",
+              "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+              "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+            },
+            {
+              "name": "BBC News",
+              "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+              "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-3",
+          "headline": "Crypto Tumbles Following Tech Warnings on AI Encryption",
+          "summary": "Cryptocurrency prices and crypto-related stocks dropped sharply after major tech firms and security agencies warned about encryption standards. Organizations were urged to update their encryption systems to face new AI threats.",
+          "whyItMatters": "Fluctuations in the cryptocurrency market can heavily impact the money and investments of everyday retail traders.",
+          "explainer": "Bitcoin and other digital currencies fell to a two-year low as investors rushed to sell off their holdings. The sell-off followed urgent warnings from major technology companies and US security agencies about the encryption systems that keep digital assets safe. Organizations were told they need to upgrade their security standards to protect against emerging threats linked to artificial intelligence.",
+          "keyTerms": [
+            {
+              "term": "Encryption",
+              "definition": "The process of converting data into a secret code to prevent unauthorized access."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2055/live/192f3600-efcb-11f1-99b6-a35a62fa4264.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Bitcoin hits two-year low over AI encryption fears",
+              "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Tech companies issue urgent call for advanced security over AI threat",
+              "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "DW",
+              "title": "Bitcoin, crypto shares tumble after AI giants' encryption warning",
+              "url": "https://www.dw.com/en/bitcoin-crypto-shares-tumble-after-ai-giants-encryption-warning/a-80129587?maca=en-rss-en-bus-2091-rdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-africa",
+      "title": "World · Africa",
+      "bricks": [
+        {
+          "id": "region-africa-0",
+          "headline": "Botswana Explores Causes of Elephant Deaths After Water Pump Fails",
+          "summary": "Botswana is investigating the deaths of more than 40 elephants. Officials state that a water pump failure caused the tragedy. The nation holds the world's largest elephant population.",
+          "whyItMatters": "This incident affects the safety and conservation of a globally significant animal population in the region.",
+          "explainer": "Botswana is home to more than 130,000 elephants, making it a vital sanctuary for the species. Officials recently reported the deaths of over 40 of these animals. Authorities point to a broken water pump as the cause of the tragedy. Conservationists and officials are working to fix the water supply and prevent further losses in the area.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Investigations continue into the water pump failure that led to the deaths of over 40 elephants.",
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6811/live/042fd820-eee2-11f1-a0b9-812e845d8664.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+              "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-1",
+          "headline": "Ethiopia Backs Plan for Prime Minister to Become President",
+          "summary": "Ethiopia supports plans for Prime Minister Abiy to become president. Under the proposed changes, he would be sworn in next April. He could serve a six-year term and run for re-election once.",
+          "whyItMatters": "This political shift alters leadership structure and governance rules in a major African nation.",
+          "explainer": "Ethiopian leaders are backing plans to transition Prime Minister Abiy into the role of president. If the changes go through, he would take the oath next April for a six-year term. The new rules would also allow him to stand for re-election one time. Supporters see this as a step for stability, while critics watch closely for how power will be handled.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/83ce/live/ff1c0300-ef3f-11f1-be65-512cd77945b3.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+              "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-2",
+          "headline": "Kenya Wildlife Reserve Head Arrested Amid Rhino Deaths Audit",
+          "summary": "The chief executive of a leading Kenyan wildlife conservancy has been arrested. Police found illegal firearms and endangered species trophies during a search. The arrest follows an audit after 17 black rhinos died this year.",
+          "whyItMatters": "The case impacts wildlife protection efforts and the management of endangered species in Kenya.",
+          "explainer": "Justin Heath, the chief executive of Kenya's Ol Pejeta conservancy, was taken into custody following a police search. Authorities report finding unregistered weapons, ammunition, and wildlife trophies of endangered species. The arrest comes during an audit sparked by the deaths of 17 black rhinos at the conservancy over the course of the year. The situation has triggered a wider public debate over conservation practices in the country.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/25baeec4fecadd21c242ea5a6631fb74e459694b/408_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=ad03db6240481dda6fc5e1be43e6a621",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+              "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-3",
+          "headline": "More Than 100 Feared Dead in Senegal Migrant Boat Tragedy",
+          "summary": "An overcrowded boat carrying migrants from Senegal ran aground, and more than 100 people are feared dead. Spain reports that a record 15,754 migrants reached the Canary Islands in November. Many young people continue dangerous boat journeys seeking work in Europe.",
+          "whyItMatters": "This tragedy highlights the severe risks faced by migrants risking their lives for better economic opportunities.",
+          "explainer": "A packed boat carrying migrants from Senegal recently ran aground, leaving more than 100 people feared dead. Relatives and officials report that many young people are choosing to take dangerous sea journeys toward Europe. According to Spain's interior ministry, a record 15,754 migrants reached Spain's Canary Islands by boat in November alone. Economic pressures and a lack of local opportunities remain key drivers behind these risky attempts.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc10/live/336f42e0-ef39-11f1-99a1-253766e7ad8b.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "What we know about the Senegal migrant boat tragedy",
+              "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+              "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-4",
+          "headline": "Outrage in Nigeria Over Detention of Investigative Journalists",
+          "summary": "Two Nigerian journalists who reported on government corruption have been remanded in custody. Daniel Ojukwu and Fisayo Soyombo were arrested under a cyberstalking law. The detentions sparked outrage ahead of upcoming general elections.",
+          "whyItMatters": "This case touches on press freedom and legal rights for journalists reporting on government actions.",
+          "explainer": "Nigerian reporters Daniel Ojukwu and Fisayo Soyombo have been remanded in custody under a controversial cyberstalking law. The two journalists investigated alleged government corruption for the Foundation for Investigative Journalism. Their detention has drawn strong criticism and outrage from citizens and rights advocates as the country approaches crucial general elections in January.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/939cd5976aca74143903331f81b3b55a06f4b670/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=dfdd8291d3169a995f8cbf6dc2c5ed78",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
+              "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-asia",
+      "title": "World · Asia & Pacific",
+      "bricks": [
+        {
+          "id": "region-asia-0",
+          "headline": "Deadly Protests and Unrest Erupt in Indonesia's Papua",
+          "summary": "Violence and riots linked to Papua's independence anniversary have killed at least 64 people across Indonesia. Unidentified groups set fire to homes, shops, and vehicles, displacing thousands of residents.",
+          "whyItMatters": "The unrest directly threatens the safety and homes of people living in the region, causing major disruptions to daily life.",
+          "explainer": "Protests and riots broke out across Indonesia's easternmost region of Papua around the time of the anniversary of the region's historical independence declaration. Tensions escalated further following an attack on a university residence for Papuan students on Sulawesi island. Mobs burned buildings and vehicles in cities like Jayapura, leaving dozens dead and displacing thousands of people across multiple cities.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The death toll from the Papua unrest has risen as police report at least 64 people killed.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/4311cbd4d8b29f2bece5e806ef6ff3e37ed739a4/318_0_3176_2541/master/3176.jpg?width=140&quality=85&auto=format&fit=max&s=64452f2dfa52a52aac6bc9aab482ee44",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+              "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"
+            },
+            {
+              "name": "The Guardian",
+              "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+              "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-1",
+          "headline": "Myanmar Nationalists Protest Against ICJ Rohingya Ruling",
+          "summary": "Buddhist monks and nationalist activists have led marches in major Myanmar cities to protest the International Court of Justice's ruling on the Rohingya. The demonstrations show ongoing local tensions over the legal decision.",
+          "whyItMatters": "These protests highlight deep social divisions that affect community safety and peace in the country.",
+          "explainer": "Nationalist activists, including Buddhist monks, have taken to the streets in cities like Yangon and Mandalay. They are protesting the International Court of Justice's ruling regarding the Rohingya population. The demonstrations reflect ongoing national and ethnic tensions within Myanmar.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Myanmar nationalists protest against ICJ’s Rohingya genocide ruling",
+              "url": "https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-2",
+          "headline": "Indian Minister Uses Slur Against Muslims in Parliament",
+          "summary": "India's Home Minister Amit Shah has sparked outrage by using an Islamophobic slur during a speech in parliament. The remark has drawn strong criticism from opponents.",
+          "whyItMatters": "Such language from high-ranking leaders affects religious harmony and the rights of minority communities in the country.",
+          "explainer": "During a speech in India's parliament, Home Minister Amit Shah used a derogatory slur directed at Muslims. The comment caused immediate outrage and condemnation, highlighting sharp political and religious divides in the nation's government.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Indian minister uses derogatory slur against Muslims in parliament",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-amit-shah-derogatory-slur-muslims-parliament-india?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-3",
+          "headline": "South Korean Court Lowers Ex-President Yoon's Sentence",
+          "summary": "A South Korean court has reduced the prison sentence of former President Yoon. Prosecutors had argued he abused his authority to provoke North Korea as a pretext for martial law.",
+          "whyItMatters": "This decision marks a significant development in the political and legal accountability of the nation's former leadership.",
+          "explainer": "South Korea's court system lowered the prison sentence for former President Yoon. Prosecutors had previously accused him of misusing his power to provoke North Korea in order to justify declaring martial law in December 2024.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "South Korean court lowers ex-President Yoon’s sentence for drone incursions",
+              "url": "https://www.aljazeera.com/news/2026/12/4/south-korean-court-lowers-ex-president-yoons-sentence-for-drone-incursions?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-4",
+          "headline": "Hong Kong Court Convicts Ex-Husband and In-Laws for Murder",
+          "summary": "A Hong Kong jury has found the ex-husband and former in-laws of socialite Abby Choi guilty of her murder. The verdict comes nearly four years after parts of her dismembered body were found.",
+          "whyItMatters": "The high-profile case shocked the community with its extreme violence against a prominent public figure.",
+          "explainer": "Almost four years after the gruesome discovery of parts of influencer Abby Choi's body in a house, a Hong Kong court delivered its verdict. Choi's ex-husband, along with his father and brother, were convicted of the murder, bringing a legal end to a case that deeply shocked the city.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/962d506f4d063080e6b467704b3ebd5f23760cd7/0_29_816_653/master/816.jpg?width=140&quality=85&auto=format&fit=max&s=2163f929b0b9b782aac381b617ac7dc2",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
+              "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois"
+            },
+            {
+              "name": "BBC News",
+              "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+              "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-europe",
+      "title": "World · Europe",
+      "bricks": [
+        {
+          "id": "region-europe-0",
+          "headline": "Five Killed in Fire at Russian Nuclear Center",
+          "summary": "Five people died in a fire at a nuclear research facility in Russia. Emergency officials said the incident posed no danger to the public or the environment.",
+          "whyItMatters": "Nuclear facility accidents raise concerns about local safety and environmental protection.",
+          "explainer": "A fire broke out at a nuclear research facility in Russia's central Nizhny Novgorod region, killing five people. Local emergency services and the Russian Federal Nuclear Centre stated that investigators traced the fire to a powder charge at a facility making conventional ammunition. Officials reassured the public that the incident created no threat to the environment or nearby residents.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/8af18a1211c1e28872163b467da5d17ff125ba4c/519_0_4371_3497/master/4371.jpg?width=140&quality=85&auto=format&fit=max&s=da8c26ce262d66f111eec1762963af0f",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Five killed in fire at Russian nuclear research centre",
+              "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
+            },
+            {
+              "name": "BBC News",
+              "title": "Five killed in explosion at Russian nuclear centre, officials say",
+              "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "What we know about deadly accident at Russian nuclear centre",
+              "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-1",
+          "headline": "UK and France Condemn Russia Over Fake Transcript",
+          "summary": "The UK and France condemned Russia for claims about a leaked call between their leaders. Both governments dismissed the transcript as completely false.",
+          "whyItMatters": "Tensions between European nations and Russia can increase diplomatic strain and affect international security.",
+          "explainer": "The British and French governments have strongly criticized Moscow after Russian officials claimed there was a leaked phone call between their leaders. Both Western nations dismissed the transcript as fake and condemned the summoning of their ambassadors. Officials from the UK and France held press conferences to address what they called a new low in diplomatic relations.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+              "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Russia threatens Britain, France with ‘retaliatory actions’ over false transcript of Burnham and Macron call – as it happened",
+              "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates"
+            },
+            {
+              "name": "BBC News",
+              "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+              "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-latam",
+      "title": "World · Latin America",
+      "bricks": [
+        {
+          "id": "region-latam-0",
+          "headline": "Venezuelan opposition leader returns from exile",
+          "summary": "Edmundo González, the opposition figure widely recognized as the winner of Venezuela's 2024 election, has returned home. He had been living in exile in Spain for over two years after the government cracked down on protesters.",
+          "whyItMatters": "His return could influence the country's political future and its ongoing struggle over democratic institutions.",
+          "explainer": "Edmundo González left Venezuela in late 2024 following a disputed presidential election. While the government of Nicolás Maduro claimed victory, many international observers and opposition supporters believed González won the vote. His return to Caracas marks a significant moment for the country’s opposition movement, which has faced severe restrictions on its activities and leadership under the current administration. González stated he hopes to help restore democratic institutions in the nation.",
+          "keyTerms": [
+            {
+              "term": "Exile",
+              "definition": "The state of being forced to live away from one's own country."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/0b338470eff279d20abe4d5ce47c2a38769747c1/559_0_5160_4128/master/5160.jpg?width=140&quality=85&auto=format&fit=max&s=0c08937ba595818c6f7e43dcd9656a78",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+              "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Venezuela opposition figure Edmundo González returns from exile - video",
+              "url": "https://www.theguardian.com/world/video/2026/dec/04/venezuela-opposition-figure-edmundo-gonzalez-returns-from-exile-video"
+            },
+            {
+              "name": "BBC News",
+              "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+              "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-1",
+          "headline": "Crime groups expand control in Brazilian Amazon",
+          "summary": "A new study shows that criminal groups are now present in more than half of the municipalities in the Brazilian Amazon. Experts warn these factions now influence a large share of the region's economy.",
+          "whyItMatters": "The spread of criminal groups can threaten the safety of local residents and harm the environment of the rainforest.",
+          "explainer": "Research by the Brazilian Forum on Public Safety reveals that criminal factions have rapidly increased their reach across the Amazon region. They are now operating in 423 of the 773 cities and towns in the area, a sharp rise from the previous year. These groups are often involved in illegal activities that impact the regional economy, raising concerns about law enforcement, local governance, and the protection of natural resources in the rainforest.",
+          "keyTerms": [
+            {
+              "term": "Municipality",
+              "definition": "A city or town that has its own local government."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/545e5215e80e4bd7895cf955e5a48f6ee0cec778/190_0_3500_2800/master/3500.jpg?width=140&quality=85&auto=format&fit=max&s=d67ee6de8df1360cd260ea80e681755a",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Criminal drug groups strengthening hold on Brazilian Amazon, report finds",
+              "url": "https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-2",
+          "headline": "Corruption arrests hit Mexico local government",
+          "summary": "Authorities in Mexico have arrested several local officials, including four mayors, as part of a corruption investigation. Police chiefs and council members were also taken into custody.",
+          "whyItMatters": "Corruption in local government can weaken public trust and limit the effectiveness of city services for residents.",
+          "explainer": "The arrests are part of a broad effort to address corruption within local administrations in Mexico. By targeting multiple mayors and law enforcement officials at once, authorities are investigating how these leaders may have misused their power or public funds. Such actions are closely watched by citizens who rely on these local officials to provide safe and functional communities.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd54/live/6ca13b70-f003-11f1-9c9e-5f99ba2fa060.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Mayor of Mexico resort town among officials arrested in corruption probe",
+              "url": "https://www.bbc.co.uk/news/articles/cm0jxvyw99ygo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-mideast",
+      "title": "World · Middle East",
+      "bricks": [
+        {
+          "id": "region-mideast-0",
+          "headline": "Israel's Opposition Leader Races to Form Government Before Deadline",
+          "summary": "Israeli opposition leader Gadi Eisenkot is working hard to build a new government before a Sunday deadline. He has made deals with several parties to unseat Prime Minister Benjamin Netanyahu, though new political demands threaten the talks.",
+          "whyItMatters": "This political change could alter Israel's leadership, its government policies, and its approach to ongoing conflicts.",
+          "explainer": "Israel is currently navigating a high-stakes political transition as opposition figures try to form a governing coalition. Gadi Eisenkot, leader of the Yashar party, was tasked by President Isaac Herzog with creating a new administration before the fast-approaching Sunday deadline. To succeed, Eisenkot must bridge divides between various political factions, including Arab and ultra-Orthodox parties. However, other political figures have set strict conditions and ultimatums, complicating the path to a new coalition and threatening to unseat long-serving Prime Minister Benjamin Netanyahu.",
+          "keyTerms": [
+            {
+              "term": "Coalition Government",
+              "definition": "A government formed by multiple political parties working together when no single party wins a majority."
+            }
+          ],
+          "disagreement": null,
+          "update": "Eisenkot has met with the president and insists he will have good news soon, while facing fresh ultimatums from other politicians.",
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/b410a15cb09f873253035017f6dce9efa7ba9dec/0_1079_2490_1992/master/2490.jpg?width=140&quality=85&auto=format&fit=max&s=3a2f13595f6e0e157f7cfc3ac956a2ff",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Eisenkot’s party insists Netanyahu must go as Israeli PM offers concessions",
+              "url": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Israel’s Eisenkot races to form government before Sunday deadline",
+              "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline"
+            },
+            {
+              "name": "BBC News",
+              "title": "Race to form new Israeli governing coalition hit by ultimatum",
+              "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-1",
+          "headline": "Lebanese Protests Intensify as Hezbollah Weapons Case Goes to Court",
+          "summary": "Protests are growing in Beirut after a weapons case involving Hezbollah was sent to court. A recent grenade attack injured three soldiers, highlighting rising tensions between the Lebanese army and the group.",
+          "whyItMatters": "Escalating tensions between armed groups and state forces could threaten the safety and daily stability of ordinary people in Lebanon.",
+          "explainer": "Tensions in Lebanon have spiked following a routine military checkpoint inspection that uncovered a large stash of explosives destined for Hezbollah militants. The seizure has become a major test for the Lebanese state as it attempts to restore its authority and monopoly on violence. Recently, a grenade attack injured three soldiers amid ongoing demonstrations in Beirut, and the weapons case has now been officially referred to court, deepening the confrontation between state security forces and the Iran-backed group.",
+          "keyTerms": [
+            {
+              "term": "Hezbollah",
+              "definition": "A powerful political party and armed group based in Lebanon and backed by Iran."
+            }
+          ],
+          "disagreement": null,
+          "update": "Protests have intensified and a grenade attack has injured three soldiers as the weapons case moves to court.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/fa8464b009f731f006989e44184dd3147a8235f1/354_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=f4acde7c330ccfeeff655fa5b22b0052",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Beirut protests intensify as Hezbollah weapons case referred to court",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/beirut-protests-intensify-as-hezbollah-weapons-case-referred-to-court?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Grenade attack injures three soldiers in Lebanon amid Hezbollah protests",
+              "url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "A checkpoint stop, explosives and street protests: are Hezbollah and Lebanese state on a collision course?",
+              "url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-2",
+          "headline": "US Plans Troops for Gaza as Storms Cause More Flooding",
+          "summary": "The US military plans to send 500 international troops to Gaza by late January. Meanwhile, heavy winter rains have caused severe flooding, displacing thousands and leading to the drowning of a young boy.",
+          "whyItMatters": "Displaced families face worsening humanitarian conditions from severe weather while new military deployments raise questions about security.",
+          "explainer": "The humanitarian situation in Gaza continues to deteriorate as severe winter storms bring heavy rains and strong winds, flooding tents and displacing thousands of families for a second time in a month. Local officials reported that a young boy drowned in an agricultural pond during the harsh weather. At the same time, the US military announced plans to deploy 500 international troops to Israeli-controlled areas of Gaza by late January under a vague security mandate, offering no immediate relief to residents enduring ongoing attacks and displacement.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "New details emerged regarding a planned deployment of 500 international troops, while ongoing winter storms caused fresh flooding and a tragic drowning.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/17c5e86e7a54d223e9a318ef88999ab1332a702e/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=725b0fe9a937e443d5d5935ca611169f",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "US-backed ‘peacekeeping force’ to enter Gaza: What are the risks?",
+              "url": "https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
+              "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers"
+            },
+            {
+              "name": "BBC News",
+              "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+              "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "top-us",
+      "title": "Top Stories · United States",
+      "bricks": [
+        {
+          "id": "top-us-0",
+          "headline": "Lawmakers Question Nvidia CEO Over China Chip Smuggling",
+          "summary": "U.S. lawmakers grilled Nvidia CEO Jensen Huang about national security and advanced computer chips reaching China. Lawmakers accused him of dismissing risks, while President Trump defended Huang.",
+          "whyItMatters": "This story impacts national security, tech industry regulations, and the global supply of artificial intelligence technology.",
+          "explainer": "Lawmakers in Washington held a tense hearing with Nvidia Chief Executive Officer Jensen Huang regarding how advanced technology chips ended up in China. Members of Congress questioned the executive over national security concerns and reports of chip smuggling. The hearing highlighted growing tensions between government regulators and tech companies developing artificial intelligence tools.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Lawmakers are now calling for subpoenas of Nvidia's board and questioning Commerce Secretary Howard Lutnick's involvement.",
+          "importance": 9,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/hotseat-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Nvidia CEO grilled over chip smuggling, alleged spy ties and national security",
+              "url": "https://www.pbs.org/newshour/show/nvidia-ceo-grilled-over-chip-smuggling-alleged-spy-ties-and-national-security"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks",
+              "url": "https://www.pbs.org/newshour/show/huang-knew-chips-went-to-china-and-wants-to-sell-more-says-gop-sen-banks"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony",
+              "url": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony"
+            },
+            {
+              "name": "BBC News",
+              "title": "What we learned from Jensen Huang's tense Senate hearing",
+              "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-us-1",
+          "headline": "U.S. Job Growth Stalls as Employers Cut Jobs in November",
+          "summary": "U.S. hiring unexpectedly stalled in November as employers cut 6,000 jobs. Economists had expected the economy to add 90,000 jobs during the month.",
+          "whyItMatters": "Slowing job growth affects workers looking for employment, household budgets, and upcoming decisions by the Federal Reserve on interest rates.",
+          "explainer": "The U.S. Labor Department reported an unexpected drop in employment for November, with employers cutting 6,000 jobs instead of adding the 90,000 that experts predicted. In addition, the government revised previous job numbers downward for September and October, signaling a weaker labor market than previously thought.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/10/2021-09-03T195040Z_225214200_RC2JIP9FZ2KQ_RTRMADP_3_USA-ECONOMY-RECOVERY-UNEMPLOYMENT-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "U.S. hiring stalls as employers cut 6,000 jobs in November and wage growth was weak",
+              "url": "https://www.pbs.org/newshour/economy/u-s-hiring-stalls-as-employers-cut-6000-jobs-in-november-and-wage-growth-was-weak"
+            },
+            {
+              "name": "BBC News",
+              "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+              "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-us-2",
+          "headline": "Second Federal Judge Blocks Trump's Memorial Arch Project",
+          "summary": "A second federal judge placed a temporary ban on President Donald Trump's proposed memorial arch. The legal action adds another barrier to the controversial project meant to reshape Washington.",
+          "whyItMatters": "The legal dispute affects federal property use, government spending, and development plans in the nation's capital.",
+          "explainer": "A federal judge issued an order blocking the construction of a memorial arch proposed by President Donald Trump. This ruling creates a second legal hurdle for the administration, as another judge had already put a separate temporary ban on the project. The arch plan has faced significant legal and political pushback since it was first announced.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-07-09T182304Z_879870492_RC2HAMA4QXCP_RTRMADP_3_USA-TRUMP-ARCH-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Second federal judge blocks Trump's proposed arch, adding another barrier to the contentious project",
+              "url": "https://www.pbs.org/newshour/politics/second-federal-judge-blocks-trumps-proposed-arch-adding-another-barrier-to-the-contentious-project"
+            }
+          ]
+        },
+        {
+          "id": "top-us-3",
+          "headline": "Major Tech Firms Urge Upgrades to Guard Against AI Hacking",
+          "summary": "Major technology companies warned that current online security standards may soon be outdated. The firms urged businesses to adopt new encryption tools to protect against powerful artificial intelligence hacking risks.",
+          "whyItMatters": "People's personal data, financial accounts, and private communications depend on strong digital security to prevent cyberattacks.",
+          "explainer": "Major technology firms issued an urgent joint warning calling for stronger encryption standards across the internet. The announcement followed a warning from the National Security Agency stating that artificial intelligence capabilities are advancing so quickly that current cybersecurity protections could soon fail against automated threats.",
+          "keyTerms": [
+            {
+              "term": "Encryption",
+              "definition": "A way of scrambling data so that only authorized people can read it."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/airisks-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Tech companies issue warning on AI threats to encryption and cybersecurity",
+              "url": "https://www.pbs.org/newshour/show/tech-companies-issue-warning-on-ai-threats-to-encryption-and-cybersecurity"
+            },
+            {
+              "name": "BBC News",
+              "title": "Why are tech firms worried about our online security?",
+              "url": "https://www.bbc.co.uk/news/videos/c9rkgrxn0623o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Tech companies issue urgent call for advanced security over AI threat",
+              "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-us-4",
+          "headline": "Democrat Jake Johnson Wins Minnesota U.S. House Seat After Recount",
+          "summary": "Democrat Jake Johnson won a U.S. House seat in Minnesota after a recount. He narrowly defeated Republican Representative Brad Finstad to flip the seat.",
+          "whyItMatters": "Election outcomes in the U.S. House of Representatives determine which political party holds power and decides federal laws.",
+          "explainer": "Following a close election and a subsequent recount requested by the incumbent, Democrat Jake Johnson secured victory in a Minnesota congressional district. The narrow win flips the seat from Republican control to the Democratic party, changing the political makeup of the U.S. House.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-08-11T150728Z_1973061469_RC2CWMA5FYP8_RTRMADP_3_USA-ELECTIONS-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Democrat Jake Johnson wins Minnesota U.S. House district following recount, flipping GOP-held seat",
+              "url": "https://www.pbs.org/newshour/politics/democrat-jake-johnson-wins-minnesota-u-s-house-district-following-recount-flipping-gop-held-seat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-us",
+      "title": "Politics · United States",
+      "bricks": [
+        {
+          "id": "politics-us-0",
+          "headline": "Senators Press Nvidia CEO Over China Chip Smuggling",
+          "summary": "Nvidia CEO Jensen Huang faced tough questions from lawmakers about advanced AI chips reaching China. Huang admitted for the first time that computers with his chips are being smuggled there. Senators are now demanding further investigations into the company and top officials.",
+          "whyItMatters": "This touches national security and the global technology industry, as tighter rules on computer chips could affect tech prices and international trade.",
+          "explainer": "Nvidia is a major American technology company that makes powerful computer chips used for artificial intelligence. U.S. lawmakers called the company's chief executive, Jensen Huang, to Capitol Hill for closed-door and public hearings. Senators questioned him about how advanced American chips ended up in China despite government export controls, and asked about his personal ties to a woman officials link to Chinese intelligence. Huang acknowledged that he now believes computers containing his company's chips are being smuggled into China.",
+          "keyTerms": [
+            {
+              "term": "Artificial Intelligence",
+              "definition": "Computer systems designed to perform tasks that typically require human thinking."
+            },
+            {
+              "term": "Subpoena",
+              "definition": "A legal order requiring someone to appear in court or before a legislative committee."
+            }
+          ],
+          "disagreement": null,
+          "update": "Senators are now calling for subpoenas of Nvidia's board and questioning Commerce Secretary Howard Lutnick's involvement after CEO Jensen Huang's testimony.",
+          "importance": 8,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5112x3408+0+0/resize/5112x3408!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2F3e%2Fc5ae29784fd88e6c4a8b2e226241%2Fgettyimages-2307454220.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+              "url": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick"
+            },
+            {
+              "name": "NPR",
+              "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
+              "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Nvidia CEO grilled over chip smuggling, alleged spy ties and national security",
+              "url": "https://www.pbs.org/newshour/show/nvidia-ceo-grilled-over-chip-smuggling-alleged-spy-ties-and-national-security"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks",
+              "url": "https://www.pbs.org/newshour/show/huang-knew-chips-went-to-china-and-wants-to-sell-more-says-gop-sen-banks"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony",
+              "url": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony"
+            },
+            {
+              "name": "NPR",
+              "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+              "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH: Jensen Huang admits he now believes computers with Nvidia chips are being smuggled",
+              "url": "https://www.pbs.org/newshour/politics/watch-jensen-huang-admits-he-now-believes-computers-with-nvidia-chips-are-being-smuggled"
+            },
+            {
+              "name": "NPR",
+              "title": "Nvidia CEO Jensen Huang testifies to Senate committee",
+              "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-1",
+          "headline": "Democrat Jake Johnson Wins Minnesota House Seat",
+          "summary": "Democrat Jake Johnson won a U.S. House seat in Minnesota after a recount. He defeated Republican Representative Brad Finstad. This final race concludes the midterm congressional elections.",
+          "whyItMatters": "The outcome changes the balance of power in the U.S. House of Representatives, affecting which party holds the majority to pass laws.",
+          "explainer": "Control of the U.S. House of Representatives depends on individual local elections across the country. In Minnesota's 1st District, Democrat Jake Johnson narrowly defeated Republican Representative Brad Finstad after a close vote forced an official recount. Johnson's confirmed victory adds a final seat to the Democratic total in the House following the November elections.",
+          "keyTerms": [
+            {
+              "term": "Recount",
+              "definition": "A second counting of votes to make sure the original election result is correct."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-08-11T150728Z_1973061469_RC2CWMA5FYP8_RTRMADP_3_USA-ELECTIONS-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Democrat Jake Johnson wins Minnesota U.S. House district following recount, flipping GOP-held seat",
+              "url": "https://www.pbs.org/newshour/politics/democrat-jake-johnson-wins-minnesota-u-s-house-district-following-recount-flipping-gop-held-seat"
+            },
+            {
+              "name": "Politico",
+              "title": "Minnesota’s Jake Johnson becomes the 260th House Democrat after recount confirms his victory",
+              "url": "https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-2",
+          "headline": "Trump Signs Permitting Reform Bill for Energy Projects",
+          "summary": "President Donald Trump signed a bipartisan bill to speed up federal approvals for energy and infrastructure projects. The law aims to help the U.S. compete with China and protect consumers from rising electricity bills caused by new AI data centers.",
+          "whyItMatters": "This law could speed up construction projects in local communities and influence future energy costs for everyday consumers.",
+          "explainer": "The federal government requires various permits and environmental reviews before large energy and infrastructure projects can be built. President Donald Trump signed a new bill designed to make this approval process faster. Lawmakers backed the measure with bipartisan support, framing it as a way to boost American competitiveness, support artificial intelligence data centers, and prevent those new centers from driving up household electricity bills.",
+          "keyTerms": [
+            {
+              "term": "Permitting",
+              "definition": "Official government approval needed before starting construction or certain business activities."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-03T202434Z_2112972406_RC2K0PAN9NLC_RTRMADP_3_USA-TRUMP-1024x745.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH: Trump signs energy and infrastructure permitting reform bill at Interior Department",
+              "url": "https://www.pbs.org/newshour/politics/watch-trump-signs-energy-and-infrastructure-permitting-reform-bill-at-interior-department"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-us",
+      "title": "Economy · United States",
+      "bricks": [
+        {
+          "id": "economy-us-0",
+          "headline": "US employers cut 6,000 jobs in November",
+          "summary": "U.S. hiring unexpectedly stopped in November as employers cut 6,000 jobs. Economists had expected companies to add thousands of new positions. Government officials also lowered job growth estimates from September and October by 78,000 jobs.",
+          "whyItMatters": "A slowing job market makes finding work harder for ordinary people and could push central bankers to lower interest rates.",
+          "explainer": "U.S. hiring unexpectedly stalled in November, with employers cutting 6,000 jobs across the nation. The unexpected drop surprised economists, who had predicted that the U.S. economy would add about 90,000 positions during the month. The U.S. Labor Department also lowered its job growth numbers for September and October by a combined 78,000 jobs. Even with the job cuts, the unemployment rate fell slightly. The weak numbers show that the labor market is slowing down after months of steady growth. These figures will be carefully watched by leaders at the Federal Reserve as they decide whether to lower interest rates to help boost economic activity and protect jobs.",
+          "keyTerms": [
+            {
+              "term": "Federal Reserve",
+              "definition": "The central bank of the United States that sets interest rates to guide the economy."
+            },
+            {
+              "term": "Labor Department",
+              "definition": "The U.S. government agency that tracks jobs, wages, and working conditions."
+            }
+          ],
+          "disagreement": null,
+          "update": "While private report numbers showed job gains earlier in the week, the government reported that overall U.S. hiring fell in November.",
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/10/2021-09-03T195040Z_225214200_RC2JIP9FZ2KQ_RTRMADP_3_USA-ECONOMY-RECOVERY-UNEMPLOYMENT-1024x683.jpg",
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+              "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "U.S. hiring stalls as employers cut 6,000 jobs in November and wage growth was weak",
+              "url": "https://www.pbs.org/newshour/economy/u-s-hiring-stalls-as-employers-cut-6000-jobs-in-november-and-wage-growth-was-weak"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-1",
+          "headline": "Nvidia CEO faces harsh questioning from U.S. senators",
+          "summary": "Nvidia chief executive Jensen Huang testified before U.S. senators about computer chip exports to China. Lawmakers questioned him about advanced artificial intelligence chips being smuggled overseas. Huang admitted he now believes systems containing Nvidia chips are being smuggled.",
+          "whyItMatters": "U.S. rules on high-tech exports affect major tech companies, investor confidence, and global technology trade.",
+          "explainer": "Jensen Huang, the chief executive of technology company Nvidia, faced intense questioning during a U.S. Senate hearing. Senators from both major political parties pressed him on whether the company's powerful artificial intelligence chips are reaching China despite government export limits. Huang acknowledged that he now believes computer systems containing Nvidia chips are being smuggled into China. Lawmakers expressed concern that Nvidia was downplaying the security risks of doing business with foreign competitors. The hearing comes as U.S. officials tighten controls on advanced computer hardware to protect domestic technology advantages. Government scrutiny of chip sales is expected to continue with additional hearings scheduled for cabinet officials.",
+          "keyTerms": [
+            {
+              "term": "Export controls",
+              "definition": "Government rules that limit or restrict shipping certain goods or technologies to other countries."
+            },
+            {
+              "term": "Semiconductor",
+              "definition": "A microchip used in computers, smartphones, and artificial intelligence systems."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5421x3557+0+0/resize/5421x3557!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2F30%2F3c811f324913a3d0b057e46efe22%2Fgettyimages-2308101698.jpg",
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+              "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html"
+            },
+            {
+              "name": "CNBC",
+              "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+              "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html"
+            },
+            {
+              "name": "CNBC",
+              "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+              "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html"
+            },
+            {
+              "name": "CNBC",
+              "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+              "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+            },
+            {
+              "name": "NPR",
+              "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+              "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH: Jensen Huang admits he now believes computers with Nvidia chips are being smuggled",
+              "url": "https://www.pbs.org/newshour/politics/watch-jensen-huang-admits-he-now-believes-computers-with-nvidia-chips-are-being-smuggled"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-top",
+      "title": "Sports · Top Headlines",
+      "bricks": [
+        {
+          "id": "sports-top-0",
+          "headline": "Tiger Woods Returns to Golf at Hero World Challenge",
+          "summary": "Tiger Woods returned to competitive golf after two years away. He shot a five-over-par 77 in his first round. Woods said he felt physically fine but has mistakes to fix.",
+          "whyItMatters": "Golf fans get to see one of the sport's biggest stars back in competition after a long injury recovery.",
+          "explainer": "American golfer Tiger Woods played his first competitive tournament round in two years at the Hero World Challenge. Woods finished his opening round with a score of 77, five shots over par. Despite the high score, Woods reported that he physically felt fine after finishing the round. However, he admitted that he has a lot to fix in his game after being away from competition for so long. The tournament in the Bahamas marks his latest comeback effort following a long recovery from injuries.",
+          "keyTerms": [
+            {
+              "term": "par",
+              "definition": "The standard number of strokes a golfer is expected to take to complete a hole or course."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0eec/live/73c53d00-efd3-11f1-99a1-253766e7ad8b.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "'I need to fix it' - Woods admits mistakes after rusty return to golf",
+              "url": "https://www.bbc.co.uk/sport/golf/videos/c8g46ew79ve2o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-1",
+          "headline": "Judd Trump Defeats Ronnie O'Sullivan in UK Championship",
+          "summary": "Judd Trump beat Ronnie O'Sullivan 6-4 to reach the UK Championship semi-finals. Trump advanced after previously winning his match against Joe O'Connor.",
+          "whyItMatters": "Snooker fans will watch one of the world's top players compete in the final rounds of a major tournament.",
+          "explainer": "Judd Trump earned a 6-4 victory over eight-time champion Ronnie O'Sullivan at the UK Championship in York. The win moves Trump into the semi-finals of the tournament. Before facing O'Sullivan, Trump secured his spot in the quarter-finals by hitting consecutive impressive shots to win against Joe O'Connor. The UK Championship is one of the most prestigious events in professional snooker, bringing together top players from around the world. Trump will now play for a spot in the final match.",
+          "keyTerms": [
+            {
+              "term": "semi-finals",
+              "definition": "The round right before a championship match that determines the final two competitors."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c27/live/732a6220-f00b-11f1-99b6-a35a62fa4264.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Trump overcomes O'Sullivan to reach UK semi-finals",
+              "url": "https://www.bbc.co.uk/sport/snooker/articles/cwm2mymnzn7no?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Trump sinks 'incredible' back-to-back shots to beat O'Connor",
+              "url": "https://www.bbc.co.uk/sport/snooker/videos/c6z74yljp4lqo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-2",
+          "headline": "Olympic Gold Medallist Elinor Barker Retires From Cycling",
+          "summary": "Olympic cycling champion Elinor Barker announced her retirement from the sport. She said she had no choice after failing to recover from a summer training crash.",
+          "whyItMatters": "Barker's retirement ends the professional career of one of Great Britain's most decorated track cyclists.",
+          "explainer": "Olympic gold medallist Elinor Barker announced her retirement from professional cycling. Barker made the decision after suffering injuries in a crash while training during the summer. She stated that she was left with no choice but to step away from the sport because she has not fully recovered. Barker enjoyed a successful career on the track, winning an Olympic gold medal for Great Britain alongside multiple world championship titles. Her retirement marks the end of her competing at the highest level of international cycling.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/605a/live/4ca651b0-ef4b-11f1-8981-7532b4bad465.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Olympic cycling gold medallist Barker retires after crash",
+              "url": "https://www.bbc.co.uk/sport/olympics/articles/cq2d970k769po?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nfl",
+      "title": "Sports · NFL",
+      "bricks": [
+        {
+          "id": "sports-nfl-0",
+          "headline": "NFL, Players Union Review Jalen Hurts Medical Diagnosis",
+          "summary": "The NFL and the players union are checking how Philadelphia Eagles quarterback Jalen Hurts was diagnosed. The review looks at care given before and after a game against the Jaguars in London.",
+          "whyItMatters": "This review checks if teams follow league rules to keep star players safe and healthy.",
+          "explainer": "The NFL and the NFL Players Association launched a joint review regarding Philadelphia Eagles quarterback Jalen Hurts. The investigation centers on the medical diagnosis given to Hurts before and after Philadelphia played the Jacksonville Jaguars in London. The league and the players union regularly examine medical procedures to make sure teams follow proper health guidelines and injury rules. The review will determine if medical staff followed all required league steps during the team's trip to London. These joint evaluations help ensure player safety protocols are enforced across all thirty-two teams.",
+          "keyTerms": [
+            {
+              "term": "NFLPA",
+              "definition": "The union that protects the rights and safety of NFL players."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1019/r1732959_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "NFLPA, NFL launch review of Jalen Hurts' medical diagnosis",
+              "url": "https://www.espn.com/nfl/story/_/id/50685354/nflpa-nfl-launch-review-jalen-hurts-medical-diagnosis"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-1",
+          "headline": "Titans Receiver Chimere Dike Out for Season With Injury",
+          "summary": "Tennessee Titans wide receiver Chimere Dike will miss the rest of the season. Coach Robert Saleh said Dike needs shoulder surgery after getting hurt on a punt return.",
+          "whyItMatters": "The Titans lose a wide receiver and special teams player for the rest of their games.",
+          "explainer": "Tennessee Titans wide receiver Chimere Dike will undergo season-ending shoulder surgery. Head coach Robert Saleh announced the decision after Dike suffered an injury during a punt return against the Jacksonville Jaguars. Dike played on special teams and as a receiver for Tennessee before the injury. Shoulder injuries sustained during full-contact plays often require surgery to repair torn tissue and prevent long-term damage. The Titans will need to replace his role on both offense and special teams for the remainder of their schedule.",
+          "keyTerms": [
+            {
+              "term": "punt return",
+              "definition": "A play where a player catches a punted ball and runs down the field."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2025/1126/r1580816_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Titans shut down Chimere Dike, say WR to have shoulder surgery",
+              "url": "https://www.espn.com/nfl/story/_/id/50685450/titans-wr-chimere-dike-season-shoulder-injury"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nba",
+      "title": "Sports · NBA",
+      "bricks": [
+        {
+          "id": "sports-nba-0",
+          "headline": "Kings Fire Head Coach Doug Christie After 2-19 Start",
+          "summary": "The Sacramento Kings fired head coach Doug Christie after starting the season with a 2-19 record. General manager Scott Perry said the team was underperforming. Mike Woodson will take over as interim head coach.",
+          "whyItMatters": "Coaching changes directly impact team performance, strategy, and overall success during the basketball season.",
+          "explainer": "The Sacramento Kings decided to part ways with head coach Doug Christie following a difficult start to the regular season. Sacramento held a 2-19 record, which was the worst record in the entire NBA. General manager Scott Perry explained that the team was underperforming on the court, leading to the leadership change. Mike Woodson was named the interim head coach to lead the team moving forward. Early season coaching changes happen when team leadership feels a fresh approach is necessary to change results. The decision marks the end of Christie's time leading the bench as the organization tries to turn around its season.",
+          "keyTerms": [
+            {
+              "term": "Interim head coach",
+              "definition": "A temporary coach who leads a team until a permanent replacement is hired."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755120_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Kings fire Doug Christie after NBA-worst 2-19 start to season",
+              "url": "https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season"
+            },
+            {
+              "name": "ESPN",
+              "title": "Kings GM Scott Perry cites underperformance for Doug Christie firing",
+              "url": "https://www.espn.com/nba/story/_/id/50679612/kings-gm-perry-underperformance-christie-firing"
+            },
+            {
+              "name": "ESPN",
+              "title": "Inside the Kings' firing of Doug Christie, a mess of their own creation",
+              "url": "https://www.espn.com/nba/story/_/id/50679190/inside-kings-doug-christie-fired-vivek"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-1",
+          "headline": "Klay Thompson Reaches Third on NBA 3-Pointer List",
+          "summary": "Klay Thompson passed Ray Allen for third place on the NBA's career 3-pointers list on Thursday night. Thompson accomplished the achievement as one of the league's top shooters.",
+          "whyItMatters": "This milestone highlights a historic personal achievement in professional basketball.",
+          "explainer": "Klay Thompson achieved a major milestone in NBA history on Thursday night. He officially passed Ray Allen to move into third place on the league's all-time career 3-pointers list. Thompson is widely recognized for his long-range shooting skill throughout his professional career. Passing a famous shooter like Allen moves Thompson higher in the league's record books. Scoring three points from distance is a key strategy for modern basketball teams. Moving up on an all-time statistical list reflects years of consistent high-level performance in the league. Fans and sports analysts track these major individual milestones to measure player legacies over time.",
+          "keyTerms": [
+            {
+              "term": "3-pointer",
+              "definition": "A basketball shot made from behind a designated line that counts for three points."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1203/nba_klay_thompson_1296x729.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Klay Thompson passes Ray Allen: The sharpshooter's journey to No. 3 all time",
+              "url": "https://www.espn.com/nba/story/_/id/50678964/klay-thompson-3-pointer-list-ray-allen"
+            },
+            {
+              "name": "ESPN",
+              "title": "Klay Thompson passes Ray Allen for third on NBA's career 3-pointers list",
+              "url": "https://www.espn.com/nba/story/_/id/50680914/klay-thompson-passes-ray-allen-3rd-career-3-pointers"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-2",
+          "headline": "Trail Blazers Beat Jazz 118-109",
+          "summary": "Deni Avdija and Scoot Henderson led the Portland Trail Blazers to a 118-109 victory over the Utah Jazz on Thursday night. Avdija had 27 points, 10 assists, and eight rebounds. Henderson added 26 points.",
+          "whyItMatters": "Regular season victories help teams improve their standings in the league table.",
+          "explainer": "The Portland Trail Blazers defeated the Utah Jazz with a final score of 118-109 on Thursday night. Deni Avdija delivered a strong performance for Portland, finishing the game with 27 points, 10 assists, and eight rebounds. Scoot Henderson also contributed significantly to the team's victory by scoring 26 points. Regular season games like this one help shape team records and positions in the standings as the year continues. Individual statistical performances from key starters often determine the outcome of closely contested NBA games. Portland secured the win through scoring efficiency and team execution down the stretch of the game.",
+          "keyTerms": [
+            {
+              "term": "Assist",
+              "definition": "A pass from one player to a teammate that directly leads to a scored basket."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910089.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Avdija and Henderson lead the Trail Blazers to a 118-109 victory over the Jazz",
+              "url": "http://www.espn.com/nba/recap?gameId=401910089"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-wnba",
+      "title": "Sports · WNBA",
+      "bricks": []
+    },
+    {
+      "id": "sports-mlb",
+      "title": "Sports · MLB",
+      "bricks": [
+        {
+          "id": "sports-mlb-0",
+          "headline": "Players Union Offers Stipends During MLB Lockout",
+          "summary": "The Major League Baseball Players Association will pay players $225,000 if they sign up for a stipend during the lockout. The union said it has enough funds to last through the 2028 season.",
+          "whyItMatters": "The stipend helps players handle lost income during the labor dispute while team owners and players negotiate.",
+          "explainer": "Major League Baseball locked out its players after talks over a proposed salary cap failed. During a lockout, team owners do not allow players to use team facilities, and games or practices are paused. To help players cover living expenses while not getting paid by their teams, the players union is offering a stipend of $225,000 to those who sign up. Union leaders told players they have sufficient financial reserves to keep paying these stipends through the end of the 2028 season.",
+          "keyTerms": [
+            {
+              "term": "lockout",
+              "definition": "A work stoppage where team owners prevent players from working or using facilities."
+            },
+            {
+              "term": "stipend",
+              "definition": "A regular fixed payment given to cover living expenses."
+            }
+          ],
+          "disagreement": null,
+          "update": "The players union announced it has enough money to pay players $225,000 stipends through the 2028 season.",
+          "importance": 7,
+          "image": "https://a.espncdn.com/photo/2020/0430/r694410_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: MLBPA to start stipend payments amid lockout",
+              "url": "https://www.espn.com/mlb/story/_/id/50682472/mlbpa-start-stipend-payments-amid-lockout-2028"
+            },
+            {
+              "name": "ESPN",
+              "title": "Pitchers continuing training amid MLB lockout with hopes to play in 2027",
+              "url": "https://www.espn.com/mlb/story/_/id/50679189/pitchers-continue-training-mlb-lockout-hopes-play-2027"
+            },
+            {
+              "name": "ESPN",
+              "title": "MLB locks out players after reaching deadlock over salary cap",
+              "url": "https://www.espn.com/mlb/story/_/id/50657752/mlb-lock-players-reaching-impasse-salary-cap"
+            },
+            {
+              "name": "ESPN",
+              "title": "MLBPA says it won't be bullied into salary cap amid lockout",
+              "url": "https://www.espn.com/mlb/story/_/id/50665111/mlbpa-says-bullied-salary-cap-amid-lockout"
+            },
+            {
+              "name": "ESPN",
+              "title": "Manfred hopeful for full season but notes players' lack of 'engagement' on cap proposal",
+              "url": "https://www.espn.com/mlb/story/_/id/50660261/manfred-hopeful-2027-notes-gulf-players-cap"
+            },
+            {
+              "name": "ESPN",
+              "title": "Everything you need to know about 2026 MLB lockout",
+              "url": "https://www.espn.com/mlb/story/_/id/50647854/2026-mlb-lockout-deadline-faq-salary-cap"
+            },
+            {
+              "name": "ESPN",
+              "title": "Passan: Where negotiations stand as 2026 MLB lockout arrives",
+              "url": "https://www.espn.com/mlb/story/_/id/50654055/negotiations-ugly-battle-mlb-lockout-2026"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-1",
+          "headline": "Jury Deliberations in MLB Betting Trial Resume Monday",
+          "summary": "A federal jury paused deliberations in the betting trial of Emmanuel Clase and Luis Ortiz. The jury could not reach a verdict after two days and will try again Monday.",
+          "whyItMatters": "The trial's outcome could determine whether the players face severe legal penalties and bans from professional baseball.",
+          "explainer": "Cleveland Guardians pitcher Emmanuel Clase and player Luis Ortiz are on trial in federal court over an alleged illegal sports gambling scheme. Prosecutors claim Emmanuel Clase was a central part of the scheme, while defense lawyers argued he was tricked by a conman. After hearing final arguments from both sides, the jury spent two days discussing the evidence but was unable to reach a unanimous verdict. The judge instructed the jury to pause and resume deliberations on Monday morning to determine if the players are guilty.",
+          "keyTerms": [
+            {
+              "term": "verdict",
+              "definition": "The official decision made by a jury at the end of a trial."
+            },
+            {
+              "term": "deliberations",
+              "definition": "The private discussions a jury has to decide if a defendant is guilty."
+            }
+          ],
+          "disagreement": null,
+          "update": "Jury deliberations were paused until Monday after jurors failed to reach a verdict after two days.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1118/r1747399_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Deliberations to resume Monday in Clase-Ortiz betting trial",
+              "url": "https://www.espn.com/mlb/story/_/id/50679767/clase-ortiz-betting-trial-no-verdict-impasse-resume"
+            },
+            {
+              "name": "ESPN",
+              "title": "Emmanuel Clase's attorneys make closing arguments in betting trial",
+              "url": "https://www.espn.com/mlb/story/_/id/50658190/emmanuel-clase-defense-closing-arguments-trial"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-2",
+          "headline": "Red Sox Trade Jarren Duran to Padres",
+          "summary": "The Boston Red Sox traded outfielder Jarren Duran to the San Diego Padres. In exchange, Boston acquired three minor league prospects named Ryan Lynch, Kannon Kemp, and Alex Conover.",
+          "whyItMatters": "The move strengthens San Diego's outfield while adding young future talent to Boston's organization.",
+          "explainer": "The San Diego Padres acquired outfielder Jarren Duran in a trade with the Boston Red Sox. In exchange for Duran, the Red Sox received three minor league prospects: Ryan Lynch, Kannon Kemp, and Alex Conover. Baseball teams often make trades during the offseason to fill immediate needs on their active roster or to rebuild their minor league system with younger players. This deal gives San Diego an established player for their lineup while providing Boston with three players to develop for future seasons.",
+          "keyTerms": [
+            {
+              "term": "prospect",
+              "definition": "A young player in the minor leagues who has potential to reach the major leagues."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2025/1202/r1583809_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Red Sox trade Jarren Duran to Padres for trio of prospects",
+              "url": "https://www.espn.com/mlb/story/_/id/50658424/sources-red-sox-trade-jarren-duran-padres"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nhl",
+      "title": "Sports · NHL",
+      "bricks": [
+        {
+          "id": "sports-nhl-0",
+          "headline": "Wild Goalie Jesper Wallstedt Scores in Win Over Kings",
+          "summary": "Minnesota Wild goalie Jesper Wallstedt scored an empty-net goal in a 5-3 win against the Los Angeles Kings. He is the 19th goalie in NHL history to score a goal. Defenseman Quinn Hughes returned from injury and extended his point streak to 14 games.",
+          "whyItMatters": "For hockey fans, seeing a goaltender score a goal is a rare and historic event.",
+          "explainer": "Minnesota Wild goaltender Jesper Wallstedt made 20 saves and scored an empty-net goal during a 5-3 victory over the Los Angeles Kings on Thursday night. Wallstedt became the 19th goalkeeper in National Hockey League history to score a goal after shooting the puck into an empty net late in the third period. In the same game, Wild player Quinn Hughes returned to action for his first game since November 19. Hughes recorded an assist in the game, extending his personal point streak to 14 consecutive games.",
+          "keyTerms": [
+            {
+              "term": "empty net",
+              "definition": "A situation late in a game when a team removes its goalkeeper to add an extra offensive player."
+            },
+            {
+              "term": "point streak",
+              "definition": "A series of consecutive games in which a player records at least one goal or assist."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755412_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Wild's Quinn Hughes extends point streak to 14 games in return vs. Kings",
+              "url": "https://www.espn.com/nhl/story/_/id/50682641/wild-hughes-extends-point-streak-14-games-return-injury"
+            },
+            {
+              "name": "ESPN",
+              "title": "Wild's Jesper Wallstedt becomes 19th goalie in NHL history to score",
+              "url": "https://www.espn.com/nhl/story/_/id/50682600/wild-jesper-wallstedt-becomes-19th-goalie-nhl-history-score"
+            },
+            {
+              "name": "ESPN",
+              "title": "Wild goalie Jesper Wallstedt scores in 5-3 victory over the Kings",
+              "url": "http://www.espn.com/nhl/recap?gameId=401892854"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-1",
+          "headline": "Panthers Defeat Maple Leafs in Bobrovsky's Reunion Game",
+          "summary": "The Florida Panthers beat the Toronto Maple Leafs 2-1 on Thursday. Toronto goaltender Sergei Bobrovsky made 22 saves in his first game against his former team since leaving Florida last summer.",
+          "whyItMatters": "The win adds points to Florida's season tally as Leafs fans watched their new goalkeeper face his former team for the first time.",
+          "explainer": "The Florida Panthers defeated the Toronto Maple Leafs 2-1 in an NHL regular-season game on Thursday night. The game featured Toronto goaltender Sergei Bobrovsky facing the Panthers for the first time since leaving Florida in free agency during the summer. Bobrovsky stopped 22 shots during the contest, but Florida held on to win by one goal. Free agency in professional sports allows players whose contracts have expired to sign with new teams. The victory gave Florida two points in the standings.",
+          "keyTerms": [
+            {
+              "term": "free agency",
+              "definition": "A period when a player whose contract has ended can freely sign with any team."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755396_2_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Leafs' Sergei Bobrovsky makes 22 saves, falls in reunion with ex-team Panthers",
+              "url": "https://www.espn.com/nhl/story/_/id/50681606/leafs-sergei-bobrovsky-falls-reunion-ex-team-panthers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cfb",
+      "title": "Sports · College Football",
+      "bricks": [
+        {
+          "id": "sports-cfb-0",
+          "headline": "SEC and LSU Reach Deal to Keep Tigers in Conference",
+          "summary": "LSU and the SEC reached an agreement on Thursday. The deal allows LSU to remain in the conference. It ends the threat of removing the school over rules involving former professional players.",
+          "whyItMatters": "This resolution ensures LSU stays in the SEC, keeping its conference games and standings intact for players and fans.",
+          "explainer": "The Southeastern Conference (SEC) and Louisiana State University reached an agreement on Thursday to settle a dispute over league rules. The conflict began when the SEC raised concerns about former professional athletes competing for the school, which violated conference policies. SEC officials had postponed a vote on whether to remove LSU from the league while negotiations took place. The new agreement resolves the dispute and allows LSU to remain a member of the SEC without facing expulsion or loss of conference standing.",
+          "keyTerms": [
+            {
+              "term": "SEC",
+              "definition": "A major college sports conference made up of universities primarily in the southeastern United States."
+            },
+            {
+              "term": "expulsion",
+              "definition": "The act of officially forcing a school or member out of an organization or league."
+            }
+          ],
+          "disagreement": null,
+          "update": "LSU and the SEC reached an agreement on Thursday to keep the school in the conference.",
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2015/0811/ncf_u_lsu_ms_1_r2239_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "SEC, LSU reach resolution, ending threat of expelling school",
+              "url": "https://www.espn.com/college-football/story/_/id/50678211/sec-lsu-reach-resolution-ending-threat-expelling-school"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-1",
+          "headline": "ACC Fines Three Schools and Suspends Five Players",
+          "summary": "The ACC fined Clemson, Virginia, and Virginia Tech for unsportsmanlike actions during games last week. The conference also suspended five players for fighting.",
+          "whyItMatters": "The player suspensions could affect team lineups for upcoming games, impacting fans and team strategies.",
+          "explainer": "The Atlantic Coast Conference (ACC) issued penalties against Clemson, Virginia, and Virginia Tech following unsportsmanlike conduct during recent games. In addition to fining the three universities, the league suspended five players for participating in on-field fights. Conference officials issue fines and suspensions to punish rule violations and maintain sportsmanship during games.",
+          "keyTerms": [
+            {
+              "term": "ACC",
+              "definition": "A major college athletic league made up of universities mostly along the Eastern United States."
+            },
+            {
+              "term": "unsportsmanlike actions",
+              "definition": "Behavior during a game that breaks rules of fairness, respect, or sportsmanship."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2025/1216/r1590173_576x324_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "ACC penalizes Clemson, Virginia, Virginia Tech, suspends five players",
+              "url": "https://www.espn.com/college-football/story/_/id/50678635/acc-penalizes-clemson-virginia-va-tech-suspends-5-players"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-2",
+          "headline": "Cincinnati Hires Jay Hill as Head Coach",
+          "summary": "Cincinnati named Jay Hill as its next football coach. Hill previously served as the defensive coordinator for Michigan.",
+          "whyItMatters": "A new head coach changes team leadership and play styles, impacting how the team prepares and performs next season.",
+          "explainer": "Cincinnati has finalized a deal to make Jay Hill its next head football coach. Hill joins the program after working as the defensive coordinator at Michigan. College football teams hire new head coaches to lead their staff, recruit new players, and rebuild or improve team performance following coaching vacancies.",
+          "keyTerms": [
+            {
+              "term": "defensive coordinator",
+              "definition": "A coach who leads a team's defensive players and creates defensive strategies."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754874_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Jay Hill finalizes deal to coach Cincinnati after stint as Michigan DC",
+              "url": "https://www.espn.com/college-football/story/_/id/50678651/sources-cincinnati-targeting-michigan-jay-hill-coach"
+            },
+            {
+              "name": "ESPN",
+              "title": "Sources: Cincinnati targeting Michigan DC Jay Hill to be next football coach",
+              "url": "https://www.espn.com/college-football/story/_/id/50670756/sources-cincinnati-targeting-michigan-jay-hill-coach"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-3",
+          "headline": "Bethune-Cookman Hires DeSean Jackson as Head Coach",
+          "summary": "Bethune-Cookman agreed to hire former NFL star DeSean Jackson as its head football coach. Jackson spent the past two seasons coaching at Delaware State.",
+          "whyItMatters": "The hiring brings a former pro star to lead the college program, which can help recruit players and boost team visibility.",
+          "explainer": "Bethune-Cookman University agreed to hire former NFL wide receiver DeSean Jackson as its next head football coach. Jackson transitions to the role after spending the previous two seasons on staff at Delaware State. High-profile coaching hires often help programs attract national attention and convince top high school prospects to join their roster.",
+          "keyTerms": [
+            {
+              "term": "NFL",
+              "definition": "The National Football League, the top professional American football league in the United States."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2025/1119/r1577757_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bethune-Cookman hires ex-NFL star DeSean Jackson as head coach",
+              "url": "https://www.espn.com/college-football/story/_/id/50675574/bethune-cookman-hires-ex-nfl-star-desean-jackson-head-coach"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-4",
+          "headline": "Georgia Lineman Gabe Harris Jr. Arrested for DUI",
+          "summary": "Georgia defensive end Gabe Harris Jr. was arrested last week. He faces charges of driving under the influence and speeding.",
+          "whyItMatters": "Legal troubles can lead to player suspensions, affecting the team's defensive depth and lineup.",
+          "explainer": "Georgia defensive end Gabe Harris Jr. was arrested and charged with driving under the influence (DUI) and speeding. Driving under the influence occurs when someone operates a motor vehicle while impaired by alcohol or drugs. Players charged with crimes often face team discipline or league suspensions while their legal process plays out.",
+          "keyTerms": [
+            {
+              "term": "DUI",
+              "definition": "The crime of driving a motor vehicle while impaired by alcohol or drugs."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755534_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Georgia DE Gabe Harris Jr. arrested and charged with DUI, speeding",
+              "url": "https://www.espn.com/college-football/story/_/id/50685486/georgia-de-gabe-harris-jr-arrested-dui-speeding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cbb",
+      "title": "Sports · College Basketball",
+      "bricks": [
+        {
+          "id": "sports-cbb-0",
+          "headline": "UMass to Place Coach Frank Martin on Leave",
+          "summary": "The University of Massachusetts plans to put head basketball coach Frank Martin on leave. He will still receive his pay. The decision comes after an audio recording was leaked.",
+          "whyItMatters": "Coaching changes can affect team leadership, game preparation, and college players.",
+          "explainer": "The University of Massachusetts plans to place its head men's basketball coach, Frank Martin, on administrative leave with pay. Sources told ESPN that this decision follows the leak of an audio recording involving the coach. Administrative leave means a worker is asked to step away from their regular duties temporarily while an issue is reviewed, but they continue to receive their salary. Frank Martin has been leading the UMass men's basketball team. When a head coach is placed on leave during the basketball season, assistant coaches usually step in to manage the team. This can affect player roles, game preparation, and the overall direction of the college sports program.",
+          "keyTerms": [
+            {
+              "term": "Administrative leave",
+              "definition": "A temporary period when an employee stops working while keeping their regular pay."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755529_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: UMass to put basketball coach Frank Martin on administrative leave",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50685324/sources-umass-put-frank-martin-administrative-leave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mls",
+      "title": "Sports · MLS",
+      "bricks": [
+        {
+          "id": "sports-mls-0",
+          "headline": "MLS Announces New Calendar and Format for 2027-28",
+          "summary": "Major League Soccer announced a new format for the 2027-28 season. The league will use a fall-spring calendar. It will also group teams into five divisions.",
+          "whyItMatters": "This change will alter when MLS teams play their matches and how regular season games are scheduled for fans.",
+          "explainer": "Major League Soccer announced on Thursday a major change to its competition format for the 2027-28 season. The league will switch to a fall-to-spring calendar, changing when its games are played during the year. Under this new plan, the league will also implement a five-division lineup for its teams. This represents the first campaign for Major League Soccer under the updated schedule system. The new setup changes how soccer seasons are structured across the country, replacing the traditional summer-centered calendar that the league has used in previous years.",
+          "keyTerms": [
+            {
+              "term": "fall-spring calendar",
+              "definition": "A sports season schedule that starts in autumn and finishes in spring."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2024/0407/r1315613_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "MLS reveals new format, five-division lineup for 2027-28 season",
+              "url": "https://www.espn.com/soccer/story/_/id/50677120/mls-new-format-lineup-five-divisions-2027-28-season"
+            }
+          ]
+        },
+        {
+          "id": "sports-mls-1",
+          "headline": "LAFC Names Wilfried Nancy as New Manager",
+          "summary": "Los Angeles FC named Wilfried Nancy as its new manager on Friday. The announcement comes after the team was knocked out of the MLS playoffs.",
+          "whyItMatters": "A new manager will determine LAFC's game strategy and player roster for the upcoming season.",
+          "explainer": "Los Angeles FC has officially hired Wilfried Nancy to lead the soccer club as its new manager, the team announced on Friday. The coaching change comes shortly after LAFC was knocked out of the Major League Soccer playoffs by St. Louis City. Nancy takes over leadership responsibilities for the team as it plans for the upcoming season. Head coaches in Major League Soccer oversee team tactics, player lineups, and daily training sessions. The team made the move to bring in new leadership right after its postseason run came to an early end.",
+          "keyTerms": [
+            {
+              "term": "manager",
+              "definition": "The head coach responsible for training a team and choosing match tactics."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2025/1221/r1592378_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Los Angeles FC names Wilfried Nancy manager after MLS playoffs exit",
+              "url": "https://www.espn.com/soccer/story/_/id/50684937/los-angeles-fc-names-wilfried-nancy-manager"
+            }
+          ]
+        },
+        {
+          "id": "sports-mls-2",
+          "headline": "Lionel Messi Named to MLS Best XI Again",
+          "summary": "Inter Miami captain Lionel Messi was named to the 2026 MLS Best XI team. This is the third year in a row he has won the honor.",
+          "whyItMatters": "The selection officially recognizes Messi as one of the top-performing players in the league for fans and his club.",
+          "explainer": "Inter Miami captain Lionel Messi has been selected for Major League Soccer's Best XI team for the 2026 season. This selection marks the third consecutive year that Messi has earned a spot on the end-of-season lineup. The MLS Best XI award honors the top eleven players across the entire league based on their individual performances throughout the year. Messi's inclusion highlights his continued role as one of the premier star players in the league, serving as the team captain for Inter Miami throughout their recent MLS season.",
+          "keyTerms": [
+            {
+              "term": "Best XI",
+              "definition": "An annual award given to the top eleven players in a sports league."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754385_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Lionel Messi named in 2026 MLS Best XI for third consecutive year",
+              "url": "https://www.espn.com/soccer/story/_/id/50662265/lionel-messi-mls-best-xi-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-epl",
+      "title": "Sports · Premier League",
+      "bricks": [
+        {
+          "id": "sports-epl-0",
+          "headline": "Pochettino Says No Quick Fix for Manchester United",
+          "summary": "Mauricio Pochettino said he does not have a magic touch to fix Manchester United. The team faces growing relegation fears after losing to Newcastle. Defender Luke Shaw urged players to take responsibility for their poor results.",
+          "whyItMatters": "Manchester United's continued slide leaves the global fanbase worried about a historic fight against relegation.",
+          "explainer": "Manchester United is going through one of its worst starts in club history. After losing three games in a row and failing to win in 11 league matches, head coach Mauricio Pochettino warned fans that turning the team around will take time. He admitted he does not have a simple formula to solve their problems. To help improve fitness and performance, Pochettino is putting players through short extra training sessions called micro-doses. Defender Luke Shaw also spoke out, saying players need to look in the mirror and accept blame. Fans have grown angry, with some protesting against club leadership during recent matches.",
+          "keyTerms": [
+            {
+              "term": "Relegation",
+              "definition": "Moving down to a lower league for finishing near the bottom of the standings."
+            }
+          ],
+          "disagreement": null,
+          "update": "Head coach Mauricio Pochettino said he has no quick fix for Manchester United, while defender Luke Shaw called on players to take responsibility.",
+          "importance": 7,
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755504_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Mauricio Pochettino warns Bruno Fernandes to watch his 'manners' with referees",
+              "url": "https://www.espn.com/soccer/story/_/id/50684750/bruno-fernandes-man-united-mauricio-pochettino"
+            },
+            {
+              "name": "ESPN",
+              "title": "Pochettino says he doesn't have 'magic touch' to turn Man United around",
+              "url": "https://www.espn.com/soccer/story/_/id/50684410/pochettino-no-magic-touch-turn-manchester-united-around"
+            },
+            {
+              "name": "ESPN",
+              "title": "Mauricio Pochettino: Man United players getting 'microdoses' of preseason training",
+              "url": "https://www.espn.com/soccer/story/_/id/50674792/mauricio-pochettino-man-united-premier-league-relegation"
+            },
+            {
+              "name": "ESPN",
+              "title": "Mauricio Pochettino accepts 'reality' as poor start continues at Man United",
+              "url": "https://www.espn.com/soccer/story/_/id/50674092/mauricio-pochettino-manchester-united-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Luke Shaw: Man United players must 'look at themselves in the mirror'",
+              "url": "https://www.espn.com/soccer/story/_/id/50669078/luke-shaw-man-united-newcastle-players"
+            },
+            {
+              "name": "ESPN",
+              "title": "Manchester United are in free fall, and Mauricio Pochettino has no answers",
+              "url": "https://www.espn.com/soccer/story/_/id/50668931/manchester-united-pochettino-crisis-premier-league"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-1",
+          "headline": "Referees' Body Admits Errors in Recent League Matches",
+          "summary": "The referees' body Pro Ref admitted to mistakes in two recent games. Officials said a handball by Viktor Gyokeres in the Arsenal match against Manchester City should have been reviewed. Pro Ref also admitted Liverpool's opening goal against Sunderland was allowed by mistake.",
+          "whyItMatters": "Refereeing mistakes directly change match results, league standings, and points for top teams.",
+          "explainer": "Referees in the Premier League are facing heavy scrutiny after their governing body, Pro Ref, admitted to key errors in recent games. In the match between Arsenal and Manchester City, a handball by striker Viktor Gyokeres was missed on the field and was not sent for a Video Assistant Referee (VAR) review, which Pro Ref now acknowledges was a mistake. Separately, Sunderland stated that Pro Ref admitted an error in allowing Liverpool's opening goal during Liverpool's 2-1 victory. These admissions have led to calls from managers and clubs for clearer rules on handballs and more openness in how VAR decisions are communicated during matches.",
+          "keyTerms": [
+            {
+              "term": "VAR",
+              "definition": "A video system used to help referees review key match decisions."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755205_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sunderland: Refs' body acknowledged 'mistake' in allowing Liverpool goal",
+              "url": "https://www.espn.com/soccer/story/_/id/50677691/sunderland-pro-ref-var-liverpool-goal"
+            },
+            {
+              "name": "ESPN",
+              "title": "Pro Ref admits VAR error over Viktor Gyökeres handball in Arsenal-Man City - sources",
+              "url": "https://www.espn.com/soccer/story/_/id/50673497/pro-ref-var-viktor-gyokeres-handball-man-city"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-2",
+          "headline": "Xabi Alonso Dismisses Reports His Chelsea Job Is Threatened",
+          "summary": "Xabi Alonso called reports about his job being in danger paper talk. His comments came after Chelsea beat Crystal Palace with two late goals in stoppage time. Alonso said the dramatic victory gave the team a needed emotional boost.",
+          "whyItMatters": "Chelsea fans get clarity on the manager's standing as the team tries to turn around its season.",
+          "explainer": "Chelsea head coach Xabi Alonso rejected rumors that his job was at risk if the team failed to beat Crystal Palace. Alonso dismissed the reports as media speculation after Chelsea earned a dramatic 2-1 victory at Stamford Bridge. Chelsea had been struggling in recent weeks before scoring twice in stoppage time to claim all three points. Alonso described the late win as a necessary release for the players and staff. The result ended Chelsea's slump, but pressure remains high as the team works to stay competitive near the top of the Premier League table.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Head coach Xabi Alonso dismissed rumors about his job security following Chelsea's late win over Crystal Palace.",
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755508_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Chelsea boss Xabi Alonso dismisses job under threat: 'Paper talk than real talk'",
+              "url": "https://www.espn.com/soccer/story/_/id/50684819/chelsea-xabi-alonso-premier-league-manager"
+            },
+            {
+              "name": "ESPN",
+              "title": "Chelsea, Alonso get needed 'release' after dramatic comeback ends slump",
+              "url": "https://www.espn.com/soccer/story/_/id/50668758/chelsea-crystal-palace-xabi-alonso"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-3",
+          "headline": "Tottenham Draws With Fulham Ahead of North London Derby",
+          "summary": "Tottenham Hotspur drew 1-1 with Fulham after having a goal ruled out in a controversial call. Head coach Roberto De Zerbi asked forward Omar Marmoush to show more belief. Midfielder James Maddison is set to return for Sunday's game against Arsenal.",
+          "whyItMatters": "Spurs drop points in the league standings, but Maddison's return boosts fans ahead of their rival derby match.",
+          "explainer": "Tottenham Hotspur missed a chance to build momentum after being held to a 1-1 draw at home against Fulham. The match included a controversial decision that saw a Tottenham goal ruled out. Following the game, head coach Roberto De Zerbi urged forward Omar Marmoush to gain more confidence after the attack struggled to score. Despite the setback, Tottenham received positive news ahead of Sunday's derby against Arsenal. Midfielder James Maddison is expected to return from injury, giving Spurs a key player back for one of their biggest matches of the season.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755453_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "James Maddison set to return for Tottenham in north London derby",
+              "url": "https://www.espn.com/soccer/story/_/id/50683882/james-maddison-tottenham-arsenal-north-london-derby"
+            },
+            {
+              "name": "ESPN",
+              "title": "De Zerbi demands more from Marmoush after shot-shy Spurs held to draw",
+              "url": "https://www.espn.com/soccer/story/_/id/50679459/tottenham-roberto-de-zerbi-omar-marmoush-fulham"
+            },
+            {
+              "name": "ESPN",
+              "title": "Spurs held to draw by Fulham after goal controversially ruled out",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401878749"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-4",
+          "headline": "Aston Villa Beats Everton With Record Scorer",
+          "summary": "Aston Villa beat Everton 2-1 thanks to a late winning goal from Brian Madjo. Madjo became the youngest player to ever score a Premier League goal for Aston Villa. Manager Unai Emery praised Madjo for taking a big step forward.",
+          "whyItMatters": "The victory keeps Aston Villa moving up the league table while showcasing a rising young player.",
+          "explainer": "Aston Villa secured a 2-1 win over Everton thanks to a historic goal by Brian Madjo. By scoring the game-winner, Madjo became the youngest player ever to score a Premier League goal for Aston Villa. Villa manager Unai Emery praised the young player's development, saying the moment marked a major step forward in his career. The victory gives Aston Villa three important points in the league standings, while Everton leaves empty-handed after keeping the match close until the final minutes.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1203/r1754939_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Aston Villa's Unai Emery hails Brian Madjo after record-breaking Everton winner",
+              "url": "https://www.espn.com/soccer/story/_/id/50673117/unai-emery-brian-madjo-aston-villa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-laliga",
+      "title": "Sports · La Liga",
+      "bricks": [
+        {
+          "id": "sports-laliga-0",
+          "headline": "Lamine Yamal Sidelined With Hamstring Injury Until January",
+          "summary": "Barcelona forward Lamine Yamal injured his hamstring during Wednesday's 2-1 victory over Atlético Madrid. He will miss all remaining matches in December. Coach Hansi Flick called his absence a difficult challenge for the team.",
+          "whyItMatters": "Barcelona will have to play key league and cup matches without one of their top young attacking players.",
+          "explainer": "Lamine Yamal is a star forward for Barcelona who has helped lead the team to the top of La Liga. During Wednesday's 2-1 victory over Atlético Madrid, Yamal injured his hamstring. Medical tests confirmed he will be out of action until January. Barcelona manager Hansi Flick said managing the team's schedule in December without Yamal will not be easy. Hamstring injuries require careful recovery to prevent further damage. Barcelona currently holds a lead at the top of the league standings, but losing a key attacking player could test the squad's depth during a busy stretch of matches.",
+          "keyTerms": [
+            {
+              "term": "Hamstring",
+              "definition": "A group of muscles along the back of the thigh."
+            }
+          ],
+          "disagreement": null,
+          "update": "Lamine Yamal suffered a hamstring injury during Wednesday's match and will be out until January.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755461_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Lamine Yamal injury absence 'not easy' for Barcelona - Hansi Flick",
+              "url": "https://www.espn.com/soccer/story/_/id/50684096/lamine-yamal-injury-barcelona-hansi-flick-la-liga"
+            },
+            {
+              "name": "ESPN",
+              "title": "Yamal (hamstring) out for LaLiga leaders Barcelona until January",
+              "url": "https://www.espn.com/soccer/story/_/id/50674952/lamine-yamal-hamstring-barcelona-january"
+            }
+          ]
+        },
+        {
+          "id": "sports-laliga-1",
+          "headline": "Federico Valverde Signs Real Madrid Contract Extension Through 2031",
+          "summary": "Real Madrid captain Federico Valverde has signed a new contract extension. The deal keeps the midfielder at the club until 2031. Real Madrid officially confirmed the agreement on Friday.",
+          "whyItMatters": "The contract extension secures one of Real Madrid's key midfield leaders for the long term.",
+          "explainer": "Federico Valverde is the captain of Real Madrid and a central player in the team's midfield. On Friday, Real Madrid announced that Valverde agreed to a new contract extension that runs through 2031. The long-term deal keeps the midfielder in Spain for seven more years. Extending key players' contracts helps top football clubs maintain stability, preventing rivals from signing their top talent. Valverde has played a major role in Real Madrid's recent successes, including domestic league titles and European competitions. Securing his future ensures the club retains a trusted leader as they compete for titles.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/0723/r1692747_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Real Madrid captain Federico Valverde signs new contract, extends stay to 2031",
+              "url": "https://www.espn.com/soccer/story/_/id/50683595/real-madrid-federico-valverde-new-deal-2031"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-bundesliga",
+      "title": "Sports · Bundesliga",
+      "bricks": []
+    },
+    {
+      "id": "sports-seriea",
+      "title": "Sports · Serie A",
+      "bricks": []
+    },
+    {
+      "id": "sports-ligue1",
+      "title": "Sports · Ligue 1",
+      "bricks": []
+    },
+    {
+      "id": "sports-ucl",
+      "title": "Sports · Champions League",
+      "bricks": []
+    },
+    {
+      "id": "sports-ligamx",
+      "title": "Sports · Liga MX",
+      "bricks": []
+    },
+    {
+      "id": "sports-f1",
+      "title": "Sports · Formula 1",
+      "bricks": [
+        {
+          "id": "sports-f1-0",
+          "headline": "Norris and Verstappen Top Abu Dhabi Practice Sessions",
+          "summary": "Practice sessions began Friday for the season-ending Abu Dhabi Grand Prix. Max Verstappen set the fastest time in first practice. Lando Norris took the top spot in the second practice session.",
+          "whyItMatters": "Practice times give fans and teams an early look at which drivers have the speed to win the final race of the year.",
+          "explainer": "Formula 1 race weekends start with practice sessions. These sessions allow drivers to get comfortable on the track while teams test car setups and tires. During the first practice session for the Abu Dhabi Grand Prix, Red Bull driver Max Verstappen set the fastest lap time. In the second session held later in the day, McLaren driver Lando Norris edged out Verstappen to take the top spot. Teams use the practice data to make final adjustments before Saturday's qualifying session, which determines the starting order for Sunday's main race.",
+          "keyTerms": [
+            {
+              "term": "practice session",
+              "definition": "A timed track session where drivers test their cars before qualifying and the main race."
+            }
+          ],
+          "disagreement": null,
+          "update": "Drivers took to the track on Friday for practice sessions, with Max Verstappen and Lando Norris setting the fastest times.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755475_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Abu Dhabi Grand Prix: Lando Norris tops second practice, Mercedes off the pace",
+              "url": "https://www.espn.com/f1/story/_/id/50673265/lando-norris-second-practice-abu-dhabi-grand-prix-formula-1"
+            },
+            {
+              "name": "ESPN",
+              "title": "Abu Dhabi GP: Max Verstappen sets pace in first practice, Ferrari duo behind",
+              "url": "https://www.espn.com/f1/story/_/id/50673264/max-verstappen-first-practice-red-bullabu-dhabi-grand-prix-formula-1"
+            }
+          ]
+        },
+        {
+          "id": "sports-f1-1",
+          "headline": "Verstappen and Race Engineer Lambiase Split After Abu Dhabi",
+          "summary": "Max Verstappen and his race engineer Gianpiero Lambiase will end their partnership after Sunday's Abu Dhabi Grand Prix. The pair became one of Formula 1's most successful driver-engineer duos.",
+          "whyItMatters": "A strong relationship between a driver and race engineer is vital for quick decisions and radio communication during races.",
+          "explainer": "In Formula 1, a race engineer is the primary voice in a driver's helmet radio during a race. The engineer tracks vehicle data, advises on tire strategy, and gives updates on track conditions and opponent lap times. Max Verstappen and Gianpiero Lambiase worked together through multiple championship-winning seasons at Red Bull. Their partnership became famous among fans for direct and outspoken radio conversations during high-pressure race moments. Sunday's race in Abu Dhabi will be their final event together.",
+          "keyTerms": [
+            {
+              "term": "race engineer",
+              "definition": "A team staff member who communicates directly with the driver over the radio during track sessions."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755058_2_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Max Verstappen and Gianpiero Lambiase: F1 says farewell to one of its iconic driver-engineer duos",
+              "url": "https://www.espn.com/f1/story/_/id/50675225/max-verstappen-gianpiero-lambiase-red-bull-abu-dhabi-grand-prix"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-golf",
+      "title": "Sports · Golf",
+      "bricks": [
+        {
+          "id": "sports-golf-0",
+          "headline": "Tiger Woods Struggles in Return to Golf",
+          "summary": "Tiger Woods shot a 5-over 77 in his first tournament round in months. The score placed him in last place at the Hero World Challenge in the Bahamas.",
+          "whyItMatters": "For golf fans, the tournament shows how Woods will perform after his long break.",
+          "explainer": "Tiger Woods made his return to competitive golf at the Hero World Challenge in the Bahamas following the longest layoff of his career. In his long-awaited first round back, Woods struggled on the course and finished with a 5-over 77. That score left him in last place in the tournament field. This event is his first competitive tournament since taking an extended break from golf. Fans and observers were eager to see how his game would hold up, but his difficult round showed the challenge of coming back after so much time away from tournament play.",
+          "keyTerms": [
+            {
+              "term": "Par",
+              "definition": "The standard number of strokes a golfer should take to complete a hole or course."
+            }
+          ],
+          "disagreement": null,
+          "update": "Tiger Woods played his first round at the Hero World Challenge and finished in last place.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755286_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Tiger Woods struggles to 77 in long-awaited return at Hero World Challenge",
+              "url": "https://www.espn.com/golf/story/_/id/50678962/tiger-woods-shoots-77-return-hero-world-challenge"
+            }
+          ]
+        },
+        {
+          "id": "sports-golf-1",
+          "headline": "Niemann Takes Lead at Australian Open",
+          "summary": "Joaquín Niemann shot a 3-under 68 to take the lead after two rounds at the Australian Open. Former champion Rory McIlroy trails him by six strokes.",
+          "whyItMatters": "For golf fans, the tournament determines who wins one of Australia's most famous titles.",
+          "explainer": "Golfer Joaquín Niemann took the lead at the Australian Open after shooting a 3-under 68 in the second round at Kingston Heath Golf Club on Friday. Niemann played early in the day and set a two-round total that no afternoon players could match. Conditions became tougher later in the day for the afternoon group. Former Australian Open champion Rory McIlroy ended his second round six strokes behind Niemann. The tournament will continue over the weekend as players compete for the title.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755437_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "McIlroy 6 strokes behind leader Niemann after 2 rounds at Australian Open",
+              "url": "https://www.espn.com/golf/story/_/id/50683462/mcilroy-6-strokes-leader-niemann-australian-open"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
