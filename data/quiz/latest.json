@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-04T18:20:11.824Z",
-  "weekEnding": "2026-12-04",
+  "generatedAt": "2026-12-05T18:15:24.395Z",
+  "weekEnding": "2026-12-05",
   "questions": [
     {
       "storyId": "economy-world-0",
-      "question": "Why does the OECD think the global economy might slow down next year?",
+      "question": "What is Warren Buffett known as, having led Berkshire Hathaway for decades?",
       "options": [
-        "Too many people are retiring",
-        "AI stock market crash and war in the Middle East",
-        "New taxes on international trade",
-        "A sudden drop in global coffee production"
+        "The Wizard of Wall Street",
+        "The Oracle of Omaha",
+        "The King of Cash",
+        "The Titan of Trade"
       ],
       "answer": 1,
-      "explanation": "The OECD warned that a potential AI-driven stock market crash and energy shocks from the war in the Middle East could hurt the world economy."
+      "explanation": "Warren Buffett was famously known as the Oracle of Omaha and led Berkshire Hathaway for many years."
     },
     {
-      "storyId": "economy-world-0",
-      "question": "What was Warren Buffett's nickname?",
+      "storyId": "politics-world-0",
+      "question": "Which type of U.S. aircraft crashed near the Strait of Hormuz?",
       "options": [
-        "The Money Master",
-        "The Omaha Giant",
-        "The Oracle of Omaha",
-        "The Investment King"
+        "F-16 fighter jet",
+        "B-2 bomber",
+        "C-130 transport plane",
+        "Apache helicopter"
+      ],
+      "answer": 0,
+      "explanation": "A U.S. F-16 fighter jet crashed near the Strait of Hormuz, though the pilot was safely rescued."
+    },
+    {
+      "storyId": "region-latam-0",
+      "question": "To which country did Edmundo González return after more than two years in exile?",
+      "options": [
+        "Colombia",
+        "Spain",
+        "Venezuela",
+        "Argentina"
       ],
       "answer": 2,
-      "explanation": "Warren Buffett was famously known as the Oracle of Omaha because of his successful investing career."
-    },
-    {
-      "storyId": "region-europe-0",
-      "question": "Which city was hit by a wave of Russian drone and missile strikes?",
-      "options": [
-        "London",
-        "Berlin",
-        "Paris",
-        "Kyiv"
-      ],
-      "answer": 3,
-      "explanation": "The capital city of Ukraine, Kyiv, was targeted by a series of drone and missile attacks."
-    },
-    {
-      "storyId": "politics-us-0",
-      "question": "What is the Supreme Court currently deciding about the AR-15?",
-      "options": [
-        "If it is the best rifle for hunting",
-        "If local bans on the rifle are legal",
-        "If it should be given to all citizens",
-        "If the rifle should be used by the military"
-      ],
-      "answer": 1,
-      "explanation": "The Supreme Court is reviewing whether state and local governments have the right to ban semi-automatic rifles like the AR-15."
+      "explanation": "Edmundo González returned home to Venezuela after living in exile in Spain for over two years."
     },
     {
       "storyId": "top-us-1",
-      "question": "What happened to U.S. job numbers in November?",
+      "question": "How many jobs did U.S. employers cut in November according to the Labor Department?",
       "options": [
-        "Employers added 90,000 jobs",
-        "Employers hired 6,000 more people",
-        "Employers cut 6,000 jobs",
-        "The job market stayed exactly the same"
+        "6,000 jobs",
+        "90,000 jobs",
+        "15,000 jobs",
+        "50,000 jobs"
       ],
-      "answer": 2,
-      "explanation": "The Labor Department reported that employers cut 6,000 jobs in November, which was unexpected."
+      "answer": 0,
+      "explanation": "The U.S. Labor Department reported that employers cut 6,000 jobs in November."
+    },
+    {
+      "storyId": "region-mideast-0",
+      "question": "Who was tasked by Israel's president with building a new government coalition before a Sunday deadline?",
+      "options": [
+        "Benjamin Netanyahu",
+        "Gadi Eisenkot",
+        "Isaac Herzog",
+        "Yair Lapid"
+      ],
+      "answer": 1,
+      "explanation": "Gadi Eisenkot, leader of the Yashar party, was tasked with creating a new government administration."
     }
   ]
 }
