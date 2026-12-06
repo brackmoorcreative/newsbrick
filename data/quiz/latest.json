@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-05T18:15:24.395Z",
-  "weekEnding": "2026-12-05",
+  "generatedAt": "2026-12-06T18:01:04.986Z",
+  "weekEnding": "2026-12-06",
   "questions": [
     {
       "storyId": "economy-world-0",
-      "question": "What is Warren Buffett known as, having led Berkshire Hathaway for decades?",
+      "question": "At what age did legendary investor Warren Buffett pass away?",
       "options": [
-        "The Wizard of Wall Street",
-        "The Oracle of Omaha",
-        "The King of Cash",
-        "The Titan of Trade"
-      ],
-      "answer": 1,
-      "explanation": "Warren Buffett was famously known as the Oracle of Omaha and led Berkshire Hathaway for many years."
-    },
-    {
-      "storyId": "politics-world-0",
-      "question": "Which type of U.S. aircraft crashed near the Strait of Hormuz?",
-      "options": [
-        "F-16 fighter jet",
-        "B-2 bomber",
-        "C-130 transport plane",
-        "Apache helicopter"
-      ],
-      "answer": 0,
-      "explanation": "A U.S. F-16 fighter jet crashed near the Strait of Hormuz, though the pilot was safely rescued."
-    },
-    {
-      "storyId": "region-latam-0",
-      "question": "To which country did Edmundo González return after more than two years in exile?",
-      "options": [
-        "Colombia",
-        "Spain",
-        "Venezuela",
-        "Argentina"
+        "86",
+        "90",
+        "96",
+        "102"
       ],
       "answer": 2,
-      "explanation": "Edmundo González returned home to Venezuela after living in exile in Spain for over two years."
+      "explanation": "Warren Buffett passed away at the age of 96."
     },
     {
       "storyId": "top-us-1",
-      "question": "How many jobs did U.S. employers cut in November according to the Labor Department?",
+      "question": "What method did the U.S. military use to execute Nidal Hasan at a Texas base?",
       "options": [
-        "6,000 jobs",
-        "90,000 jobs",
-        "15,000 jobs",
-        "50,000 jobs"
-      ],
-      "answer": 0,
-      "explanation": "The U.S. Labor Department reported that employers cut 6,000 jobs in November."
-    },
-    {
-      "storyId": "region-mideast-0",
-      "question": "Who was tasked by Israel's president with building a new government coalition before a Sunday deadline?",
-      "options": [
-        "Benjamin Netanyahu",
-        "Gadi Eisenkot",
-        "Isaac Herzog",
-        "Yair Lapid"
+        "Lethal injection",
+        "Firing squad",
+        "Electric chair",
+        "Gas chamber"
       ],
       "answer": 1,
-      "explanation": "Gadi Eisenkot, leader of the Yashar party, was tasked with creating a new government administration."
+      "explanation": "The U.S. military executed Nidal Hasan by firing squad, marking its first execution since 1961."
+    },
+    {
+      "storyId": "region-asia-0",
+      "question": "Former President Rodrigo Duterte faced trial at the International Criminal Court for his war on drugs in which country?",
+      "options": [
+        "Indonesia",
+        "The Philippines",
+        "Vietnam",
+        "Thailand"
+      ],
+      "answer": 1,
+      "explanation": "Rodruterte led the Philippines and faced ICC charges for his country's anti-drug campaign."
+    },
+    {
+      "storyId": "politics-us-0",
+      "question": "Which U.S. Senate leader announced that he will retire and not seek reelection in 2028?",
+      "options": [
+        "Mitch McConnell",
+        "Chuck Schumer",
+        "Dick Durbin",
+        "John Thune"
+      ],
+      "answer": 1,
+      "explanation": "Senate Democratic leader Chuck Schumer announced he will not run for reelection in 2028."
+    },
+    {
+      "storyId": "politics-world-1",
+      "question": "Edmundo González returned to Venezuela after spending more than two years living in exile in which country?",
+      "options": [
+        "Spain",
+        "France",
+        "Portugal",
+        "Italy"
+      ],
+      "answer": 0,
+      "explanation": "Edmundo González returned to Venezuela after living in exile in Spain since 2024."
     }
   ]
 }
