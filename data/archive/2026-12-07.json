@@ -1,0 +1,2492 @@
+{
+  "version": 1,
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T23:05:13.479Z",
+  "model": "gemini-3.5-flash-lite, gemini-3.5-flash",
+  "categories": [
+    {
+      "id": "top-world",
+      "title": "Top Stories · World",
+      "bricks": [
+        {
+          "id": "top-world-0",
+          "headline": "Trump Issues Ultimatums on Ukraine Aid and Government Funding",
+          "summary": "US President Donald Trump threatened to end aid to Ukraine and withdraw US troops from NATO nations if Congress fails to extend government funding. Meanwhile, Britain announced a new missile package for Ukraine.",
+          "whyItMatters": "A US government shutdown and potential cuts to foreign aid could severely impact international security alliances and the ongoing war in Ukraine.",
+          "explainer": "President Donald Trump stated that the United States would not be in a position to fund Ukraine if Congress does not pass a stopgap funding bill to avert a government shutdown. The ultimatum also tied funding to broader demands regarding NATO. In response to shifting geopolitical dynamics, British officials reaffirmed their support for Ukraine, unveiling a new package of Storm Shadow missiles and stressing cooperation despite regional disagreements. Simultaneously, European nations continue to navigate demands from Moscow regarding regional security and military positioning.",
+          "keyTerms": [
+            {
+              "term": "NATO",
+              "definition": "An alliance of North American and European countries pledged to mutual defense."
+            },
+            {
+              "term": "Government Shutdown",
+              "definition": "A halt to non-essential US government services caused by a lack of approved funding."
+            }
+          ],
+          "disagreement": null,
+          "update": "President Trump threatened to cut Ukraine aid and troop support if Congress does not prevent a government shutdown by the end of the week.",
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/35336e97408c6e87f64ff838bb72421173a161b5/2638_0_6933_5545/master/6933.jpg?width=140&quality=85&auto=format&fit=max&s=217b6b7d1fba6969bee2edda04b41f26",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+              "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown",
+              "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy",
+              "url": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy"
+            },
+            {
+              "name": "The Guardian",
+              "title": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – as it happened",
+              "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Romania rejects Russia’s demands for NATO troops to leave Eastern Europe",
+              "url": "https://www.aljazeera.com/news/2026/12/7/romania-rejects-russias-demands-on-natos-eastern-flank-posture?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-1",
+          "headline": "Israel's Parliament Nears Vote on Gadi Eisenkot Government",
+          "summary": "Israeli opposition leader Gadi Eisenkot notified parliament that he is ready to form a new government to oust Benjamin Netanyahu. Lawmakers face a seven-day countdown to vote on the fragile coalition.",
+          "whyItMatters": "A successful vote would replace Israel's longtime leader and could shift the country's political direction during ongoing regional conflicts.",
+          "explainer": "Israel's parliament has entered a tight seven-day window to vote on a proposed government put together by opposition figure Gadi Eisenkot. Eisenkot announced he has formed a coalition in an effort to replace current Prime Minister Benjamin Netanyahu. The incoming government faces immense challenges, including managing a deeply divided society and ongoing regional conflicts. While political rivals debate the path forward, international observers and neighboring countries watch closely to see if the fragile alliance can secure enough votes in the Knesset to take power.",
+          "keyTerms": [
+            {
+              "term": "Knesset",
+              "definition": "The parliament of Israel."
+            },
+            {
+              "term": "Coalition",
+              "definition": "An alliance of political parties sharing power in a government."
+            }
+          ],
+          "disagreement": null,
+          "update": "The speaker of Israel's parliament formally notified the Knesset that a countdown has begun for a vote on Gadi Eisenkot's proposed government.",
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/3fe596f228dd31c620c353de960e5ee320d60061/1797_368_3116_2494/master/3116.jpg?width=140&quality=85&auto=format&fit=max&s=1ac25966c017063bc0b854f8821bacdb",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Gadi Eisenkot’s incoming Israeli gov’t facing myriad challenges",
+              "url": "https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – as it happened",
+              "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Eisenkot hopes parties will put aside grievances to oust Netanyahu. It’s a historic gamble",
+              "url": "https://www.theguardian.com/world/2026/dec/07/eisenkot-bid-oust-netanyahu-historic-gamble-coalition-israel"
+            },
+            {
+              "name": "BBC News",
+              "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+              "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-2",
+          "headline": "Yemen's Houthis Strike Riyadh and Saudi Island Infrastructure",
+          "summary": "Iran-backed Houthi militia hit a landmark skyscraper in Riyadh and a Red Sea power plant. A subsequent wave of attacks killed nine people in Saudi Arabia.",
+          "whyItMatters": "The attacks pierce the Gulf kingdom's sense of security and significantly escalate regional tensions involving Iran.",
+          "explainer": "Yemen's Houthi militia launched a series of attacks striking targets within Saudi Arabia, including a well-known skyscraper in the capital city of Riyadh and a power plant on Farasan Island in the Red Sea. Officials reported that subsequent waves of attacks resulted in nine deaths and sparked fresh explosions over Riyadh. The strikes represent a sharp escalation in regional conflict, testing the security infrastructure of the Gulf nation and drawing condemnation from international leaders.",
+          "keyTerms": [
+            {
+              "term": "Militia",
+              "definition": "A military force raised from the civilian population to supplement a regular army."
+            }
+          ],
+          "disagreement": null,
+          "update": "Houthi strikes hit a major skyscraper and power facility in Saudi Arabia, resulting in multiple deaths and heightened regional security alerts.",
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/35336e97408c6e87f64ff838bb72421173a161b5/2638_0_6933_5545/master/6933.jpg?width=140&quality=85&auto=format&fit=max&s=217b6b7d1fba6969bee2edda04b41f26",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+              "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown",
+              "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding"
+            }
+          ]
+        },
+        {
+          "id": "top-world-3",
+          "headline": "Germany's Far-Right AfD Nears First State Government Power",
+          "summary": "Germany's far-right Alternative for Germany party is on the brink of taking power in the state of Saxony-Anhalt. Mainstream parties are scrambling to find a candidate to block the move.",
+          "whyItMatters": "This would mark the first time the far-right party governs a German state, sparking widespread local and national protests.",
+          "explainer": "The far-right Alternative for Germany (AfD) party is close to securing control of a German state government for the first time. Following success in the Saxony-Anhalt regional parliament, party candidate Ulrich Siegmund is poised to potentially become state leader. In response, mainstream political parties are scrambling to find a candidate capable of forming a blocking coalition, while immigrants, religious groups, and citizens mobilize in widespread protests against the far-right's rise.",
+          "keyTerms": [
+            {
+              "term": "Far-right",
+              "definition": "A political stance that emphasizes strong national identity and strict restrictions on immigration."
+            }
+          ],
+          "disagreement": null,
+          "update": "Resistance groups and churches are mobilizing as the AfD prepares to potentially take control of its first German state legislature.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/44b114bde734b20727672a86ac8d28919d2cdad9/530_0_5304_4243/master/5304.jpg?width=140&quality=85&auto=format&fit=max&s=860a8c07826c3ea209576ea84138bb03",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Far-right AfD on verge of governing first German state as vote for premier looms",
+              "url": "https://www.theguardian.com/world/2026/dec/07/far-right-afd-germany-saxony-anhalt-state-premier-vote"
+            },
+            {
+              "name": "NPR",
+              "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+              "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund"
+            }
+          ]
+        },
+        {
+          "id": "top-world-4",
+          "headline": "Tesla and SpaceX Call Off Proposed Multi-Billion Merger",
+          "summary": "Elon Musk's companies, Tesla and SpaceX, have called off talks for a mega-merger. The announcement rattled investors and caused a sharp drop in Tesla shares.",
+          "whyItMatters": "Sudden shifts in major corporate valuations directly impact public investors and the wider stock market.",
+          "explainer": "Plans for a massive combination of Elon Musk's electric vehicle maker Tesla and aerospace company SpaceX have officially been called off due to a valuation roadblock. The initial announcement of merger talks had already rattled the market, and the cancellation sent Tesla shares plunging significantly, while SpaceX shares also experienced declines. Analysts noted that combining the two corporate giants would have created one of the largest business mergers in modern history.",
+          "keyTerms": [
+            {
+              "term": "Valuation",
+              "definition": "An estimation of the financial worth of a company."
+            }
+          ],
+          "disagreement": null,
+          "update": "Tesla and SpaceX have officially abandoned their merger talks after facing a valuation roadblock that rattled investors.",
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ad9/live/b9373db0-f240-11f1-a094-5fdc692f3e33.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Tesla-SpaceX merger fails to take off amid valuation roadblock",
+              "url": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+              "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-world",
+      "title": "Politics · World",
+      "bricks": [
+        {
+          "id": "politics-world-0",
+          "headline": "Israeli Opposition Leader Announces New Government Coalition",
+          "summary": "Israeli opposition leader Gadi Eisenkot says he has formed a new government coalition. The Israeli parliament now has seven days to vote on the proposal. If approved, the vote will end Prime Minister Benjamin Netanyahu's time in power.",
+          "whyItMatters": "A leadership change in Israel could reshape the country's military actions and domestic policies.",
+          "explainer": "Israeli opposition leader Gadi Eisenkot has announced the formation of a new government coalition aimed at replacing long-serving Prime Minister Benjamin Netanyahu. The announcement triggered a seven-day countdown for Israel's parliament, the Knesset, to hold a vote of confidence. Eisenkot described his move as a necessary step to address intense national divisions and security challenges. However, the new alliance remains fragile because it relies on support from political parties with deeply conflicting views. Negotiators are working quickly to secure enough votes before the deadline. If the Knesset votes against the coalition, Israel could face renewed political uncertainty or new elections.",
+          "keyTerms": [
+            {
+              "term": "Knesset",
+              "definition": "The national parliament and lawmaking body of Israel."
+            },
+            {
+              "term": "Coalition",
+              "definition": "A partnership formed between different political parties to create a majority government."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/3fe596f228dd31c620c353de960e5ee320d60061/1797_368_3116_2494/master/3116.jpg?width=140&quality=85&auto=format&fit=max&s=1ac25966c017063bc0b854f8821bacdb",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Gadi Eisenkot’s incoming Israeli gov’t facing myriad challenges",
+              "url": "https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – as it happened",
+              "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Eisenkot hopes parties will put aside grievances to oust Netanyahu. It’s a historic gamble",
+              "url": "https://www.theguardian.com/world/2026/dec/07/eisenkot-bid-oust-netanyahu-historic-gamble-coalition-israel"
+            },
+            {
+              "name": "BBC News",
+              "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+              "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-1",
+          "headline": "Trump Threatens to Cut Ukraine Aid Over US Shutdown",
+          "summary": "President Donald Trump says he may end aid to Ukraine and pull U.S. troops from NATO countries. He stated these cuts will happen if Congress fails to pass a government funding bill by Friday.",
+          "whyItMatters": "A sudden loss of American aid and troop support could weaken Western defense alliances and hurt Ukraine's war effort.",
+          "explainer": "President Donald Trump has warned that he will stop aid to Ukraine and withdraw American troops stationed in NATO countries if Congress does not extend funding for the U.S. government. Lawmakers from both parties are racing to pass a spending bill before current government funding runs out on Friday night. A shutdown occurs when Congress fails to approve money for federal agencies, causing non-essential government services to pause. By linking international aid and troop deployments to the budget battle, Trump has increased pressure on lawmakers. Opponents warn that cutting support would hurt foreign allies and disrupt global security.",
+          "keyTerms": [
+            {
+              "term": "NATO",
+              "definition": "A military alliance of Western nations formed to defend member countries."
+            },
+            {
+              "term": "Shutdown",
+              "definition": "A period when a government stops non-essential operations because funding has not been approved."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/aea52169f8e2fc491cc3e6ab440618affd39878c/0_0_3928_3144/master/3928.jpg?width=140&quality=85&auto=format&fit=max&s=e849678a5e23ec1590ced6ba52877ef1",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Trump threatens to withdraw troops and halt foreign aid if government funding lapses – US politics live",
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown",
+              "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-2",
+          "headline": "Houthi Strikes Target Skyscraper and Power Plant in Saudi Arabia",
+          "summary": "Yemen's Houthi rebels launched attacks on a skyscraper in Riyadh and a power plant on a Saudi island. A second wave of strikes killed nine people as regional fighting worsened.",
+          "whyItMatters": "Direct strikes on major Saudi cities increase the risk of a wider regional conflict and threaten energy safety.",
+          "explainer": "Iran-backed Houthi fighters in Yemen launched a series of missile and drone attacks against targets inside Saudi Arabia. Strikes hit the Al Faisaliah Tower, a landmark skyscraper in the capital city of Riyadh, along with a power station located on Farasan Island in the Red Sea. Additional attacks killed nine people and created loud explosions over the capital. The strikes mark a sharp escalation in regional tension, challenging Saudi Arabia's recent relative calm. Saudi authorities confirmed that several missiles were intercepted, but the strikes demonstrate the expanding reach of militant groups in the ongoing Middle East conflict.",
+          "keyTerms": [
+            {
+              "term": "Houthi",
+              "definition": "An Iran-backed political and military rebel group based in Yemen."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/35336e97408c6e87f64ff838bb72421173a161b5/2638_0_6933_5545/master/6933.jpg?width=140&quality=85&auto=format&fit=max&s=217b6b7d1fba6969bee2edda04b41f26",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+              "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-3",
+          "headline": "UK Promises Long-Range Missiles to Ukraine",
+          "summary": "British Prime Minister Andy Burnham met with Ukrainian President Volodymyr Zelenskyy in London. Britain promised to send more Storm Shadow long-range missiles to help Ukraine defend against Russian airstrikes.",
+          "whyItMatters": "These long-range missiles help Ukraine defend its territory and target military sites deep inside enemy lines.",
+          "explainer": "Ukrainian President Volodymyr Zelenskyy visited London to meet with British Prime Minister Andy Burnham and other officials. During the visit, the British government announced a new package of military aid, including additional Storm Shadow long-range cruise missiles. British leaders stated that the weapons demonstrate unwavering support for Ukraine as it faces continuing Russian air attacks and stalled peace talks. Zelenskyy thanked the United Kingdom for its continued defense assistance and urged allies to remain united. British defense officials noted that sending these powerful weapons helps counter Russian attempts to divide Ukraine's international partners.",
+          "keyTerms": [
+            {
+              "term": "Cruise missile",
+              "definition": "A guided missile that flies through the air at low altitudes to hit specific targets."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/afca28b70bb7849981791ba2ac06c62cee9f30bb/978_354_3361_2689/master/3361.jpg?width=140&quality=85&auto=format&fit=max&s=59296f4f4d13deca764b8352372b4714",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy",
+              "url": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy"
+            },
+            {
+              "name": "The Guardian",
+              "title": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – as it happened",
+              "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Britain to supply Ukraine with more long-range missiles, Burnham says during Zelenskyy visit",
+              "url": "https://www.pbs.org/newshour/world/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-says-during-zelenskyy-visit"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-4",
+          "headline": "Far-Right Party Close to Winning First German State",
+          "summary": "Germany's far-right AfD party is close to taking power in a state government for the first time. Mainstream political parties are trying to find a candidate to block AfD candidate Ulrich Siegmund.",
+          "whyItMatters": "A victory for a far-right party in a German state could change regional policies and influence national politics.",
+          "explainer": "The far-right Alternative for Germany, known as the AfD, is on the verge of leading a state government for the first time in modern German history. Following strong election results in the state of Saxony-Anhalt, the party is pushing to elect its local leader, Ulrich Siegmund, as state premier. Mainstream political parties in Germany are scrambling to form a coalition or back a unified rival candidate to stop the AfD from taking power. The AfD is known for its strong anti-immigrant views and criticism of the European Union. A win would mark a major shift in German politics.",
+          "keyTerms": [
+            {
+              "term": "Premier",
+              "definition": "The head of a state or regional government in certain countries."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/44b114bde734b20727672a86ac8d28919d2cdad9/530_0_5304_4243/master/5304.jpg?width=140&quality=85&auto=format&fit=max&s=860a8c07826c3ea209576ea84138bb03",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Far-right AfD on verge of governing first German state as vote for premier looms",
+              "url": "https://www.theguardian.com/world/2026/dec/07/far-right-afd-germany-saxony-anhalt-state-premier-vote"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-world",
+      "title": "Economy · World",
+      "bricks": [
+        {
+          "id": "economy-world-0",
+          "headline": "Tesla and SpaceX Call Off Talks for Mega-Merger",
+          "summary": "Tesla and SpaceX have stopped talking about a massive merger. The companies could not agree on the terms of the deal. Elon Musk had supported the plan.",
+          "whyItMatters": "A merger of these two giant companies would have created one of the biggest businesses in the world, shifting major financial power.",
+          "explainer": "Elon Musk's electric car company Tesla and his rocket company SpaceX decided to stop talking about combining into one giant business. Tesla said in a filing that the two sides could not reach an agreement on the valuation and terms of the deal. A combination would have created one of the largest corporate entities in history and given Musk even more control over both firms.",
+          "keyTerms": [
+            {
+              "term": "Valuation",
+              "definition": "How much a company or asset is estimated to be worth in money."
+            },
+            {
+              "term": "Merger",
+              "definition": "When two separate companies join together to form a single larger company."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/5ab2cb0916af2221f2996062a3e1b0ff434e3958/917_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=3f159849b7bbe357d76f85f5eb830df0",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Elon Musk’s Tesla and SpaceX end merger talks",
+              "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"
+            },
+            {
+              "name": "NPR",
+              "title": "Tesla and SpaceX call off a merger — at least for now",
+              "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off"
+            },
+            {
+              "name": "BBC News",
+              "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+              "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-1",
+          "headline": "New York Times Buys Film Platform Letterboxd for $330 Million",
+          "summary": "The New York Times Company has agreed to buy Letterboxd for $330 million. Letterboxd is a popular social network where people review and share movies. The platform will stay free to use.",
+          "whyItMatters": "Millions of film fans use Letterboxd to share movie reviews, and the app will keep its free access alongside paid subscription choices.",
+          "explainer": "The New York Times Company has reached an agreement to buy Letterboxd, a popular online platform for film lovers to log, rate, and review movies, for $330 million. Founded in 2011, Letterboxd currently serves 35 million members. The companies announced that the movie review platform will remain free to access for users while offering paid subscription models.",
+          "keyTerms": [
+            {
+              "term": "Acquire",
+              "definition": "To buy another company or property."
+            },
+            {
+              "term": "Subscriber",
+              "definition": "A person who pays a regular fee to receive a service or publication."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/c6f1e7542751b87dfa309b51f74dde02c628c863/230_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=471fa9a8dda65ff817c301a9cb7b47f1",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "New York Times agrees to acquire film platform Letterboxd for $330m",
+              "url": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-2",
+          "headline": "US Stock Exchanges Begin 23-Hour Trading Days",
+          "summary": "Major US stock exchanges have started trading 23 hours a day, five days a week. The change lets investors trade US shares during their normal working hours in places like Asia.",
+          "whyItMatters": "This change alters how and when everyday people and global investors buy and sell shares on the stock market.",
+          "explainer": "Wall Street stock markets have expanded trading to 23 hours a day, five days a week, moving away from traditional opening and closing bell hours. The shift is driven by the rise of global retail trading apps and round-the-clock trading in other assets like crypto. Investors in key Asian financial hubs can now more easily trade US shares during their own local working hours.",
+          "keyTerms": [
+            {
+              "term": "Equities",
+              "definition": "Shares of ownership in a company, also known as stocks."
+            },
+            {
+              "term": "Retail trading",
+              "definition": "Buying and selling investments by individual everyday people rather than large financial institutions."
+            }
+          ],
+          "disagreement": null,
+          "update": "Investors in Asia can now easily trade US shares during their own work day as the new schedule kicks off.",
+          "importance": 7,
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6068031",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "How 23/5 stock trading could change the markets",
+              "url": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets"
+            },
+            {
+              "name": "BBC News",
+              "title": "New 23-hour-a-day Wall Street trading kicks off",
+              "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "Why 5 major U.S. stock exchanges are extending trading hours",
+              "url": "https://www.npr.org/2026/12/07/nx-s1-6065202/why-5-major-u-s-stock-exchanges-are-extending-trading-hours"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+              "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-africa",
+      "title": "World · Africa",
+      "bricks": [
+        {
+          "id": "region-africa-0",
+          "headline": "Heavy Fighting in Somalia Kills Many People",
+          "summary": "Heavy fighting in southwestern Somalia has killed at least 20 people over two days. Rival groups continue to fight for control in the region, leaving many wounded.",
+          "whyItMatters": "This ongoing violence threatens the safety and daily lives of ordinary people living in the area.",
+          "explainer": "In Somalia, conflicts often break out between government forces and different regional groups or militias fighting for power and control over local areas. These clashes put civilians in danger and make it difficult for people to go about their normal lives safely. When fighting continues over multiple days, it frequently leads to injuries, deaths, and damage to local towns, causing people to flee their homes to escape the danger.",
+          "keyTerms": [],
+          "disagreement": "Reports of casualty figures vary widely among different sources.",
+          "update": "Fighting in Somalia has entered a second day, with the death toll rising to at least 20 people after earlier clashes left dozens wounded.",
+          "importance": 7,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Dozens reported killed in second day of clashes in Somalia",
+              "url": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-1",
+          "headline": "Gambian President Wins Third Term in Close Election",
+          "summary": "Gambia's president has won a third term in a very close election. He narrowly beat his main rival and former vice-president.",
+          "whyItMatters": "The election results decide the country's national leadership and government policies for the coming years.",
+          "explainer": "Gambia recently held a national presidential election where citizens cast their ballots to choose their leader. The race came down to a tight contest between the incumbent president and his top challenger, the former vice-president. Winning a tight election means the president will continue to lead the nation, but it also shows the country is closely divided politically between different leaders and parties.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f076/live/6c6ddc00-f19b-11f1-83d1-754153def42c.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Gambian president wins third term in tight election",
+              "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-2",
+          "headline": "Sudan Army Chief Demands Rival Force Disarm",
+          "summary": "Sudan's army chief has demanded that rival paramilitary forces disarm completely. He warned they will face military defeat if they refuse.",
+          "whyItMatters": "This ongoing military standoff directly impacts the safety and peace of people across the country.",
+          "explainer": "Sudan has been locked in a severe internal power struggle between the national army and a powerful rival group known as the Rapid Support Forces, or RSF. The head of the army has stated that the paramilitary group must lay down its weapons or face an all-out military defeat. This conflict has deep roots in competing visions for who should control the government and the nation's security forces.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Sudan’s army chief demands RSF disarm and UAE end its support",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/sudans-army-chief-demands-rsf-disarm-and-uae-end-its-support?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-3",
+          "headline": "Tanzania Road Crash Kills Members of Gospel Band",
+          "summary": "A tragic road crash in Tanzania has killed nine members of a popular local gospel band. The group was well known for its unique music style.",
+          "whyItMatters": "This sudden tragedy brings great sorrow to fans and families of the band members across the country.",
+          "explainer": "Road accidents remain a major safety hazard in many parts of the world, often leading to tragic losses. In this incident, a popular Tanzanian gospel band lost nine of its members in a crash while traveling. The group was widely recognized for blending contemporary gospel music with traditional African musical styles, making their sudden loss deeply felt by their community and supporters.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6ff/live/c28ca030-f1fa-11f1-a094-5fdc692f3e33.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Nine members of popular Tanzania gospel band killed in deadly road crash",
+              "url": "https://www.bbc.co.uk/news/articles/cme87jz06jyeo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-4",
+          "headline": "Senegal Protesters Demand Easier Access to EU Visas",
+          "summary": "Protesters in Senegal have called on their government to pressure the European Union. They want visa rules made easier after a recent migrant boat tragedy.",
+          "whyItMatters": "Visa policies affect the safety and legal travel options for young people seeking opportunities abroad.",
+          "explainer": "Following a deadly migrant boat tragedy, people in Senegal gathered to protest current travel restrictions. Many citizens feel that strict immigration policies enforced by the European Union push desperate people to take dangerous boat journeys across the ocean. The protesters are asking their local government to step in and push foreign leaders to make legal visa procedures more transparent and accessible.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9d4/live/08ba4000-f208-11f1-b710-032e260b4bb8.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+              "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-asia",
+      "title": "World · Asia & Pacific",
+      "bricks": [
+        {
+          "id": "region-asia-0",
+          "headline": "Pakistan Accuses India Over Deadly Mine Attack",
+          "summary": "Pakistan accuses India's spy agency of masterminding a deadly attack at a copper mine project in Balochistan. India has rejected the claims as baseless, leaving questions over security in the region.",
+          "whyItMatters": "This dispute between two nuclear-armed neighbors raises regional tensions and threatens the safety of workers and foreign projects in the area.",
+          "explainer": "Pakistan has accused India's intelligence agency of being behind a recent attack at a mining camp in Balochistan that left eight people dead. India strongly denied the accusation, calling it baseless. The incident has raised serious questions about whether local authorities can secure major industrial projects and prevent ongoing separatist violence in the region.",
+          "keyTerms": [
+            {
+              "term": "Balochistan",
+              "definition": "A large, resource-rich province in southwestern Pakistan facing long-running separatist violence."
+            },
+            {
+              "term": "Spy agency",
+              "definition": "A government organization that gathers secret information about other countries."
+            }
+          ],
+          "disagreement": "Pakistan claims India's spy agency masterminded the mine attack, while India calls the accusation baseless.",
+          "update": "Pakistan has accused India of masterminding the recent deadly attack on the mining project in Balochistan.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31e9/live/f1f6ef50-f200-11f1-a167-498c6a0dbb76.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Is Pakistan able to stem rising security threats in Balochistan?",
+              "url": "https://www.aljazeera.com/video/inside-story/2026/12/7/is-pakistan-struggling-to-contain-the-worsening-security?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+              "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-1",
+          "headline": "North Korea Asks Citizens to Crowdfund Warships",
+          "summary": "North Korea is asking its citizens to use a smartphone app to donate money for building new warships. Leader Kim Jong-un is pushing to expand the country's navy through these public contributions.",
+          "whyItMatters": "It shows how the government uses personal funds from ordinary citizens for military projects while the country faces economic struggles.",
+          "explainer": "North Korean state television recently aired footage showing citizens using a smartphone app to donate money for national projects. The government is asking people to help crowdfund the construction of new warships. This effort is part of a broader push by leader Kim Jong-un to expand the country's naval forces, even as many ordinary citizens struggle with basic needs.",
+          "keyTerms": [
+            {
+              "term": "Crowdfund",
+              "definition": "Raising money from a large number of people, often via the internet or mobile apps."
+            },
+            {
+              "term": "Navy",
+              "definition": "A country's military forces that fight at sea."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/a9225613edd5a6a14f220e4154373b5a1f89fd17/822_4_4154_3325/master/4154.jpg?width=140&quality=85&auto=format&fit=max&s=5e5234e486afbc718b22d85d909ecdee",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "North Korea calls on its citizens to crowdfund warship construction",
+              "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-europe",
+      "title": "World · Europe",
+      "bricks": [
+        {
+          "id": "region-europe-0",
+          "headline": "UK Offers New Missiles to Ukraine as Zelenskyy Visits",
+          "summary": "British officials announced a new missile package for Ukraine. Ukrainian President Volodymyr Zelenskyy met with leaders in London. He warned that Russia wants to target British financial markets.",
+          "whyItMatters": "This military aid directly affects the ongoing war in Europe and international safety.",
+          "explainer": "The United Kingdom has announced a new package of missiles for Ukraine. British officials say this is a direct response to Russian efforts to divide Ukraine's allies. During a visit to London, Ukrainian President Volodymyr Zelenskyy warned that Russia views the UK as an enemy and aims to harm its financial markets. The UK is also working on using frozen Russian assets to help Ukraine fund its defense.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/afca28b70bb7849981791ba2ac06c62cee9f30bb/978_354_3361_2689/master/3361.jpg?width=140&quality=85&auto=format&fit=max&s=59296f4f4d13deca764b8352372b4714",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy",
+              "url": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy"
+            },
+            {
+              "name": "The Guardian",
+              "title": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – as it happened",
+              "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates"
+            },
+            {
+              "name": "BBC News",
+              "title": "Zelensky warns UK that Russia 'hates you'",
+              "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-1",
+          "headline": "Germany's Car Industry Faces More Bad News",
+          "summary": "Car orders in Germany fell by nearly eight percent in October. The drop adds to deep worries for the country's huge auto industry. Major companies are struggling with sliding sales.",
+          "whyItMatters": "Job losses and cutbacks in the car industry affect thousands of workers and the broader European economy.",
+          "explainer": "Germany's car makers suffered a sharp drop in orders in October, falling nearly 8% compared to the previous month. This decline is the latest blow to a vital part of the nation's economy. Major automotive companies are struggling with weak demand, leading to factory suspensions and major financial stress across the sector.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "German car orders dropped nearly eight percent in October as the industry's slump deepens.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/4d2553f2b92aae86c9ecd4884f384655968aef78/209_0_1862_1490/master/1862.jpg?width=140&quality=85&auto=format&fit=max&s=7e6e041796e00659d72fc95a09ffb6ca",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Gloom deepens in German car industry as orders slump",
+              "url": "https://www.theguardian.com/business/2026/dec/07/german-car-industry-orders-slump-mercedes-35-hour-week"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-2",
+          "headline": "Notre Dame Unveils New Modern Stained-Glass Windows",
+          "summary": "Paris's Notre Dame Cathedral unveiled new stained-glass windows designed by a modern artist. The colorful windows replace pieces from the 1860s that survived the 2019 fire. The change has upset some heritage and conservative groups.",
+          "whyItMatters": "Changes to world-famous historical landmarks spark debates about preserving cultural heritage versus modern art.",
+          "explainer": "Notre Dame Cathedral in Paris has added a modern touch by unveiling new stained-glass windows designed by contemporary French painter Claire Tabouret. The bright turquoise, yellow, pink, and red windows replace 1860s glass that was untouched by the devastating 2019 fire. While officials welcomed the update, heritage groups and conservative critics expressed anger over altering the historic look of the 12th-century landmark.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/629a92487e0d2b8cb12221255a34d6d04c74f6a2/631_0_6312_5050/master/6312.jpg?width=140&quality=85&auto=format&fit=max&s=dc69fd0610128ed970cf3c039164ef01",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Notre Dame in Paris unveils controversial new stained-glass windows",
+              "url": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows"
+            },
+            {
+              "name": "BBC News",
+              "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+              "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-latam",
+      "title": "World · Latin America",
+      "bricks": [
+        {
+          "id": "region-latam-0",
+          "headline": "Canadian Pilot Missing After Crash in Florida Following Cuba Flight",
+          "summary": "A Canadian pilot who dropped anti-government leaflets over Havana is now missing after crashing a small plane in the Florida Everglades. Authorities are searching for the pilot, though a social media profile linked to him appeared active after the crash.",
+          "whyItMatters": "This strange aviation incident involves international airspace violations and cross-border safety concerns.",
+          "explainer": "A Canadian pilot named Steven Mylrea flew a small plane over Havana, Cuba, and dropped anti-government pamphlets. Cuban officials called this an illegal violation of their airspace and a provocation. Days later, the same pilot was involved in a plane crash in the Florida Everglades. Authorities launched a search for him, but a social media profile linked to the pilot showed unusual activity after the reported crash, leaving his status unclear.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The pilot who dropped anti-government leaflets over Havana has crashed in Florida and is now reported missing.",
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/60c431471fa429ecd6716ff9312bc7f9076459a7/31_0_1920_1536/master/1920.jpg?width=140&quality=85&auto=format&fit=max&s=7b923c5a56170f3391e1920ad62e26e5",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Search on for Canadian pilot who crash-landed in Florida after Cuba stunt",
+              "url": "https://www.aljazeera.com/news/2026/12/7/search-on-for-canadian-pilot-who-crash-landed-in-florida-after-cuba-stunt?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
+              "url": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-1",
+          "headline": "Thousands Protest Election Rules in Mexico",
+          "summary": "Thousands of people marched in Mexico City and other cities to protest new election rules. Demonstrators argue the rules favor the ruling political party.",
+          "whyItMatters": "Changes to election rules can impact citizens' rights to fair political representation and shape the future of the country's democracy.",
+          "explainer": "Crowds filled the streets in Mexico to protest against voting rules that critics say give an unfair advantage to the party currently in power. People gathered in Mexico City and other locations to demand changes, reflecting deep political tensions over how elections are run in the country.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Thousands protest election rules that ‘favour the ruling party’ in Mexico",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-2",
+          "headline": "Mexico Raises Minimum Wage by 10.5 Percent",
+          "summary": "Mexico's government raised the minimum wage by 10.5 percent for the upcoming year. The move aims to improve living standards, despite worries from businesses about higher labor costs.",
+          "whyItMatters": "This pay increase directly affects the paychecks and daily lives of millions of low-income workers and their families in Mexico.",
+          "explainer": "Mexico announced a 10.5 percent increase to its minimum wage, continuing a multi-year effort by the government to lift people out of poverty and improve workers' purchasing power. While supporters say the raise is necessary for better living standards, business owners have expressed concern that higher labor costs could hurt smaller companies.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Mexico raises minimum wage by 10.5 percent for 2027",
+              "url": "https://www.aljazeera.com/news/2026/12/7/mexico-raises-minimum-wage-by-10-5-percent-for-2027?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-mideast",
+      "title": "World · Middle East",
+      "bricks": [
+        {
+          "id": "region-mideast-0",
+          "headline": "Israel's Eisenkot Forms New Government to Oust Netanyahu",
+          "summary": "Israeli opposition leader Gadi Eisenkot announced he has formed a new government to replace Prime Minister Benjamin Netanyahu. The divided parliament must approve the new government in a confidence vote within seven days. Eisenkot faces a tough task uniting a fragile coalition and leading a nation at war.",
+          "whyItMatters": "A change in Israel's leadership could alter the direction of ongoing conflicts in the Middle East and its relationship with other nations.",
+          "explainer": "Israeli opposition leader Gadi Eisenkot has announced he is ready to form a new government to replace long-serving Prime Minister Benjamin Netanyahu. Eisenkot, a former head of the Israeli military, formed what he calls an emergency government and is working to secure backing from ultra-Orthodox lawmakers and former coalition partners. The Knesset, Israel's parliament, now has seven days to hold a confidence vote on the new government. If it passes, Netanyahu's decades-long political career as prime minister will come to an end, though analysts note he could return if the new coalition fails.",
+          "keyTerms": [
+            {
+              "term": "Knesset",
+              "definition": "The parliament of Israel where laws are made and voted on."
+            },
+            {
+              "term": "Coalition",
+              "definition": "A group of political parties working together to form a ruling government."
+            }
+          ],
+          "disagreement": null,
+          "update": "The Israeli parliament has formally started a seven-day countdown to vote on Gadi Eisenkot's newly announced government.",
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/3fe596f228dd31c620c353de960e5ee320d60061/1797_368_3116_2494/master/3116.jpg?width=140&quality=85&auto=format&fit=max&s=1ac25966c017063bc0b854f8821bacdb",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Gadi Eisenkot’s incoming Israeli gov’t facing myriad challenges",
+              "url": "https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – as it happened",
+              "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Eisenkot hopes parties will put aside grievances to oust Netanyahu. It’s a historic gamble",
+              "url": "https://www.theguardian.com/world/2026/dec/07/eisenkot-bid-oust-netanyahu-historic-gamble-coalition-israel"
+            },
+            {
+              "name": "BBC News",
+              "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+              "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+              "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+              "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened",
+              "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates"
+            },
+            {
+              "name": "BBC News",
+              "title": "Watch: What hurdles remain before a new Israeli government forms?",
+              "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US",
+              "url": "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Unpolished, anti-Bibi, but evasive on peace: who is Gadi Eisenkot?",
+              "url": "https://www.theguardian.com/world/2026/oct/15/israel-gadi-eisenkot-profile-netanyahu-election"
+            },
+            {
+              "name": "The Guardian",
+              "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+              "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
+              "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
+              "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-1",
+          "headline": "Severe Winter Weather Damages Tents for Displaced Gazans",
+          "summary": "Heavy rain and strong winds have hit Gaza, flooding and damaging more than 100,000 tents sheltering displaced Palestinians. Local authorities declared over 1,000 camps disaster areas as hundreds of thousands of people face harsh winter conditions.",
+          "whyItMatters": "This severe weather directly threatens the safety and shelter of hundreds of thousands of displaced families struggling to survive the winter.",
+          "explainer": "Winter weather has brought heavy rain and high winds to Gaza, making life even harder for hundreds of thousands of displaced Palestinians living in temporary camps. Local authorities report that over 1,000 displacement sites are now disaster areas. More than 103,600 tents have been flooded or damaged in recent days, worsening an already dire humanitarian crisis as families try to protect themselves from the cold and wet weather.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/99e1233375f4889725444592e94ed5b46938893e/560_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=10ea67707e530ae7142daca5c79a9ff5",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians",
+              "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-2",
+          "headline": "Houthi Militia Strikes Landmark Tower and Power Plant in Saudi Arabia",
+          "summary": "Yemen's Iran-backed Houthi militia attacked a skyscraper in Riyadh and a power plant on a Saudi island in the Red Sea. A separate wave of attacks killed nine people, escalating regional tensions.",
+          "whyItMatters": "Attacks on major Saudi cities and infrastructure threaten regional safety and disrupt security in the Gulf.",
+          "explainer": "Yemen's Houthi militia launched attacks hitting a landmark skyscraper in Saudi Arabia's capital, Riyadh, and a power plant on Farasan Island in the Red Sea. A later wave of attacks resulted in nine deaths, shattering the kingdom's sense of security. These strikes mark a major escalation in tensions as part of ongoing regional conflicts involving Iran-backed groups.",
+          "keyTerms": [
+            {
+              "term": "Militia",
+              "definition": "An army of ordinary citizens or rebel fighters outside the official national military."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/35336e97408c6e87f64ff838bb72421173a161b5/2638_0_6933_5545/master/6933.jpg?width=140&quality=85&auto=format&fit=max&s=217b6b7d1fba6969bee2edda04b41f26",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+              "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "top-us",
+      "title": "Top Stories · United States",
+      "bricks": [
+        {
+          "id": "top-us-0",
+          "headline": "Two Major League Baseball Pitchers Convicted in Betting Scheme",
+          "summary": "Two Cleveland Guardians pitchers have been convicted in a gambling conspiracy. One player threw pitches outside the strike zone on purpose, while the other was found guilty of money laundering.",
+          "whyItMatters": "This case impacts fans and the integrity of sports, as players manipulate game outcomes for illegal betting gains.",
+          "explainer": "Two professional baseball pitchers have been found guilty in a sports betting scheme. Court records show that pitcher Emmanuel Clase conspired with gamblers by intentionally throwing balls outside the strike zone to rig bets. Another pitcher, Luis Ortiz, was convicted of money laundering but cleared of other conspiracy charges. The conviction highlights ongoing concerns about corruption and illegal gambling within professional sports leagues, affecting how games are played and watched by fans.",
+          "keyTerms": [
+            {
+              "term": "Money laundering",
+              "definition": "The act of hiding the source of illegally obtained money to make it look legitimate."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26338041932163-1024x685.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Two Cleveland Guardians pitchers convicted in gambling conspiracy",
+              "url": "https://www.pbs.org/newshour/nation/two-cleveland-guardians-pitchers-convicted-in-gambling-conspiracy"
+            },
+            {
+              "name": "BBC News",
+              "title": "Two Major League Baseball pitchers convicted in six-figure gambling scheme",
+              "url": "https://www.bbc.co.uk/news/articles/cwjd78p4v98zo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-us-1",
+          "headline": "Congress Moves on Aviation Safety After Near Misses",
+          "summary": "Lawmakers in Congress have announced a bill to require location systems on all military and civilian aircraft. The rule aims to help pilots avoid midair collisions in crowded airspace.",
+          "whyItMatters": "This law affects the safety of air travelers by reducing the risk of accidental crashes between planes in busy skies.",
+          "explainer": "Following recent concerns over near-miss collisions in the air, key lawmakers have reached a compromise on aviation safety. The new bill requires almost all military and civilian aircraft flying in crowded airspace to carry tracking systems that help pilots spot nearby planes. High-security missions will be exempt from the rule. If passed, the legislation forces a technological upgrade across the board to prevent catastrophic midair accidents.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26321666743183-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Congress poised to vote on aviation safety reforms to prevent another D.C. midair collision",
+              "url": "https://www.pbs.org/newshour/nation/congress-poised-to-vote-on-aviation-safety-reforms-to-prevent-another-d-c-midair-collision"
+            }
+          ]
+        },
+        {
+          "id": "top-us-2",
+          "headline": "Tesla and SpaceX Call Off Mega-Merger Talks",
+          "summary": "Tesla and SpaceX have stopped talking about joining together into a single mega-company. The two firms led by Elon Musk failed to agree on the terms of the deal.",
+          "whyItMatters": "This decision keeps two of the world's most high-profile technology and transport companies separate instead of combining under one corporate giant.",
+          "explainer": "Talks to merge electric car maker Tesla and rocket company SpaceX have officially ended. The two massive companies, both led by billionaire Elon Musk, had explored what would have been one of the biggest corporate combinations in history. However, the discussions stalled when the two sides could not agree on the final terms, keeping the businesses operating independently for now.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-07T131805Z_1495147833_RC224W9FI33T_RTRMADP_3_TESLA-M-A-SPACEX-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Tesla and SpaceX call off merger talks after failing to agree to terms",
+              "url": "https://www.pbs.org/newshour/economy/tesla-and-spacex-call-off-merger-talks-after-failing-to-agree-to-terms"
+            },
+            {
+              "name": "NPR",
+              "title": "Tesla and SpaceX call off a merger — at least for now",
+              "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off"
+            },
+            {
+              "name": "BBC News",
+              "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+              "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-us-3",
+          "headline": "Teen Indicted in Fatal Subway Attack on New York Chef",
+          "summary": "A 17-year-old has been indicted on murder charges in the death of a Chinese immigrant. The victim was fatally beaten following an altercation on a New York City subway platform.",
+          "whyItMatters": "This violent crime raises safety concerns for everyday commuters using public transit systems.",
+          "explainer": "A grand jury has formally indicted a 17-year-old on murder charges following the death of 42-year-old chef Liang Jie Cai. The victim, a Chinese immigrant, was fatally injured during an altercation that began on a subway train and spilled onto a station platform in Brooklyn. The incident has drawn widespread attention and community marches in New York City to honor the victim and call attention to transit safety.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2798/live/b7948330-f28d-11f1-a094-5fdc692f3e33.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "How the fatal NYC subway attack on Liang Jie Cai unfolded",
+              "url": "https://www.bbc.co.uk/news/videos/cwy7r14edlv7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "What we know about New York subway killing of chef Liang Jie Cai",
+              "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "A 17-year-old is indicted on murder charges in the Chinese chef's NYC subway beating death",
+              "url": "https://www.pbs.org/newshour/nation/deadly-new-york-subway-beating-sparks-a-protest-from-china"
+            },
+            {
+              "name": "BBC News",
+              "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+              "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-us-4",
+          "headline": "Wall Street Kicks Off Extended Trading Hours",
+          "summary": "U.S. stock exchanges have launched new 23-hour trading days. Investors can now trade shares nearly around the clock to accommodate international markets.",
+          "whyItMatters": "This change alters how and when everyday investors and global markets can buy and sell stocks.",
+          "explainer": "Wall Street has started testing extended trading hours, keeping markets live for 23 hours a day. The change allows investors in overseas financial hubs, such as Asia, to trade U.S. shares easily during their local working hours. While proponents say this brings more flexibility, financial experts are watching closely to see how round-the-clock trading impacts market stability and ordinary investors.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6068031",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "How 23/5 stock trading could change the markets",
+              "url": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Wall Street was up all night as first day of 23-hour trading kicks off",
+              "url": "https://www.pbs.org/newshour/economy/wall-street-was-up-all-night-as-first-day-of-23-hour-trading-kicks-off"
+            },
+            {
+              "name": "BBC News",
+              "title": "New 23-hour-a-day Wall Street trading kicks off",
+              "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-us",
+      "title": "Politics · United States",
+      "bricks": [
+        {
+          "id": "politics-us-0",
+          "headline": "Senator Chuck Schumer Announces Retirement Plan for 2028",
+          "summary": "Democratic Senate leader Chuck Schumer says he will not run for reelection in 2028. He plans to step down after his upcoming term to pass power to new leaders.",
+          "whyItMatters": "This retirement opens up a powerful political seat in New York and shifts the future leadership of the Democratic party in the Senate.",
+          "explainer": "Senator Chuck Schumer announced he will step down at the end of 2028. Schumer, the top Democrat in the Senate, said he wants to pass power to the next generation following his party's midterm election wins. His choice leaves a major vacancy that could draw high-profile candidates in future elections.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Schumer confirmed his plans in multiple recent speeches, noting his upcoming term will be his last in public office.",
+          "importance": 7,
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6067262",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+              "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
+            },
+            {
+              "name": "NPR",
+              "title": "Senator Schumer announces plans to retire",
+              "url": "https://www.npr.org/2026/12/06/nx-s1-6067262/senator-schumer-announces-plans-to-retire"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH: Senate Democratic leader Chuck Schumer says he won't seek reelection in 2028",
+              "url": "https://www.pbs.org/newshour/politics/senate-democratic-leader-chuck-schumer-wont-seek-reelection-in-2028"
+            },
+            {
+              "name": "NPR",
+              "title": "​Democratic leader Chuck Schumer to retire at the end of 2028",
+              "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-1",
+          "headline": "White House Plans to Use TikTok Settlement for Arch",
+          "summary": "The White House plans to use $300 million from a TikTok legal settlement to fund President Trump's D.C. arch. Critics argue this use of the children's privacy funds is illegal.",
+          "whyItMatters": "The decision redirects millions of dollars meant to address privacy violations into a government construction project, raising questions about how settlement funds are spent.",
+          "explainer": "The White House has confirmed reports that it will use money from a recent settlement with TikTok to help pay for President Trump's proposed D.C. arch. The settlement funds originally came from penalties related to children's privacy violations. While the administration moves forward with the plan, critics have raised legal concerns about whether the government can use the money for this purpose.",
+          "keyTerms": [],
+          "disagreement": "The White House plans to use TikTok settlement money for a public arch, but critics call the move illegal.",
+          "update": null,
+          "importance": 6,
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6067974",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
+              "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-wants-to-fund-his-arch-with-tiktok-settlement-money-critics-call-it-illegal"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-2",
+          "headline": "Supreme Court Considers Parental Rights in Gender-Affaring Care",
+          "summary": "The Supreme Court is weighing whether parents can challenge laws regarding gender-affirming care for minors. The conservative majority appeared open to letting the lawsuit move forward.",
+          "whyItMatters": "This case could affect parental rights and state laws regulating medical care for transgender youth across the country.",
+          "explainer": "The Supreme Court heard arguments regarding whether parents have the right to challenge state restrictions or provisions on gender-affirming care for minors. During the hearing, the court's conservative majority appeared open to letting the legal challenge proceed, although they favored a narrower approach than the one requested by the parents.",
+          "keyTerms": [
+            {
+              "term": "gender-affirming care",
+              "definition": "Medical care that supports transgender and nonbinary people, such as counseling or hormone therapy."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-07T110022Z_2064143200_RC2F0JAAD9DT_RTRMADP_3_USA-COURT-TRANSGENDER-RUNAWAYS-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "LISTEN: Supreme Court considers parental rights to challenge gender-affirming care for minors",
+              "url": "https://www.pbs.org/newshour/politics/listen-live-supreme-court-considers-parental-rights-to-challenge-gender-affirming-care-for-minors"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-us",
+      "title": "Economy · United States",
+      "bricks": [
+        {
+          "id": "economy-us-0",
+          "headline": "Tesla and SpaceX End Merger Talks",
+          "summary": "Tesla and SpaceX called off plans to merge after failing to agree on terms and company value. The massive deal would have combined two companies led by Elon Musk. Some prediction market traders lost money after betting the merger would happen.",
+          "whyItMatters": "This affects investors and prediction market traders whose money moved based on the expected corporate deal.",
+          "explainer": "Tesla and SpaceX considered what would have been one of the biggest corporate mergers in history. The two companies, both led by Elon Musk, held talks to combine operations. However, special committees from both businesses failed to agree on terms and company valuation, leading them to call off the talks. Traders on prediction platforms who bet that the deal would go through before 2028 were left with worthless tickets after the announcement.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-07T131805Z_1495147833_RC224W9FI33T_RTRMADP_3_TESLA-M-A-SPACEX-1024x683.jpg",
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+              "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+            },
+            {
+              "name": "CNBC",
+              "title": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
+              "url": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Tesla and SpaceX call off merger talks after failing to agree to terms",
+              "url": "https://www.pbs.org/newshour/economy/tesla-and-spacex-call-off-merger-talks-after-failing-to-agree-to-terms"
+            },
+            {
+              "name": "NPR",
+              "title": "Tesla and SpaceX call off a merger — at least for now",
+              "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-1",
+          "headline": "U.S. Stock Exchanges Start 23-Hour Trading",
+          "summary": "Major U.S. stock exchanges started trading 23 hours a day, five days a week. The new schedule runs from Sunday evening to Friday evening with a short daily break. Supporters say it opens markets, while others worry about risks for everyday retail investors.",
+          "whyItMatters": "Extended trading hours give everyday investors more time to buy and sell stocks, but also expose them to new financial risks.",
+          "explainer": "Five major U.S. stock exchanges have launched 23-hour trading sessions. Markets now go live on Sunday evening and run nearly around the clock until Friday evening, closing for just one hour each day for maintenance. While financial experts say this gives traders more flexibility, it also raises concerns about the risks ordinary retail investors face when trading outside normal hours.",
+          "keyTerms": [
+            {
+              "term": "retail investors",
+              "definition": "Individual people who buy and sell stocks for their own personal accounts."
+            }
+          ],
+          "disagreement": null,
+          "update": "Markets finished their first full day under the new 23-hour trading schedule as Wall Street deals with the extended hours.",
+          "importance": 6,
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6068031",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "How 23/5 stock trading could change the markets",
+              "url": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Wall Street was up all night as first day of 23-hour trading kicks off",
+              "url": "https://www.pbs.org/newshour/economy/wall-street-was-up-all-night-as-first-day-of-23-hour-trading-kicks-off"
+            },
+            {
+              "name": "NPR",
+              "title": "Why 5 major U.S. stock exchanges are extending trading hours",
+              "url": "https://www.npr.org/2026/12/07/nx-s1-6065202/why-5-major-u-s-stock-exchanges-are-extending-trading-hours"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-2",
+          "headline": "Bitcoin Volatility Rises Amid Market Concerns",
+          "summary": "Bitcoin experienced heavy volatility, with major traders watching to see if prices are hitting a bottom. Meanwhile, a major 401(k) retirement provider took its systems offline following suspicious activity, prompting warnings about cyber threats.",
+          "whyItMatters": "Cryptocurrency market swings and retirement account cyber outages directly affect the safety of people's savings and investments.",
+          "explainer": "Bitcoin prices have faced sharp swings, with volatility surpassing past market meltdowns. Industry executives dismissed recent fears about digital encryption risks as unfounded rumors and suggested prices were nearing a bottom. At the same time, Principal Financial Group took its systems offline after detecting suspicious activity, leading cybersecurity experts to share advice on protecting retirement nest eggs.",
+          "keyTerms": [
+            {
+              "term": "401(k)",
+              "definition": "A common retirement savings account set up by employers for workers."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
+              "url": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html"
+            },
+            {
+              "name": "CNBC",
+              "title": "Bitcoin volatility surpasses FTX collapse turmoil",
+              "url": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html"
+            },
+            {
+              "name": "CNBC",
+              "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’",
+              "url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-3",
+          "headline": "Uncle Nearest Whiskey Founders Charged in Fraud Case",
+          "summary": "New York federal prosecutors charged the co-founders of Uncle Nearest whiskey with a $250 million fraud. Prosecutors say the founders made up revenue numbers to hit their financial forecasts by 2023.",
+          "whyItMatters": "This case highlights corporate accountability and legal consequences for executives accused of misleading financial reporting.",
+          "explainer": "Federal prosecutors in New York filed fraud charges against Fawn Weaver and Keith Weaver, the co-founders of Uncle Nearest whiskey. According to the government, the co-founders simply made up revenue figures by 2023 in order to meet their stated business forecasts. The charges bring serious legal scrutiny to the leaders of the popular spirits brand.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "Uncle Nearest whiskey founders charged in $250 million fraud",
+              "url": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-top",
+      "title": "Sports · Top Headlines",
+      "bricks": [
+        {
+          "id": "sports-top-0",
+          "headline": "Judd Trump Wins Third UK Championship Snooker Title",
+          "summary": "Judd Trump beat Wu Yize 10-6 to win the UK Championship final in York. The Englishman secured his third title in the tournament and will rise to third in the world rankings.",
+          "whyItMatters": "This victory marks a major milestone in Trump's professional snooker career, boosting his ranking and cementing his status among the sport's top players.",
+          "explainer": "Judd Trump put on a dominant display against Wu Yize at the York Barbican to claim his third UK Championship title. Despite a few lucky shots, known as flukes, Trump controlled the match and comfortably closed out a 10-6 victory. The win lifts him to third place in the official snooker rankings.",
+          "keyTerms": [
+            {
+              "term": "Fluke",
+              "definition": "A shot in billiards or snooker that is successful by luck rather than skill."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9df/live/4d4a09c0-f1d2-11f1-99a1-253766e7ad8b.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Trump wins third UK Championship title",
+              "url": "https://www.bbc.co.uk/sport/snooker/videos/ck62p5z2yqyeo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Trump hits two incredible flukes in snooker final",
+              "url": "https://www.bbc.co.uk/sport/snooker/videos/c862p46lk71zo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Trump takes opening session lead in UK Championship final",
+              "url": "https://www.bbc.co.uk/sport/snooker/videos/cmx20ed97kkjo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-1",
+          "headline": "Scottie Scheffler Wins Hero World Challenge Golf Tournament",
+          "summary": "Scottie Scheffler won the Hero World Challenge by two shots ahead of Cam Young. Tiger Woods finished in last place in his return to competitive golf.",
+          "whyItMatters": "The tournament win adds another trophy to Scheffler's career, while Tiger Woods' return to the course drew major fan attention.",
+          "explainer": "Golfer Scottie Scheffler secured a two-shot victory at the Hero World Challenge, outperforming runner-up Cam Young. The event also marked a notable return to competitive golf for Tiger Woods, who finished at the bottom of the leaderboard in last place.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a3c/live/265551f0-f22a-11f1-a094-5fdc692f3e33.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Scheffler wins Hero World Challenge",
+              "url": "https://www.bbc.co.uk/sport/golf/videos/crn4k30e9ge9o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nfl",
+      "title": "Sports · NFL",
+      "bricks": [
+        {
+          "id": "sports-nfl-0",
+          "headline": "Falcons Rule Out Quarterback Michael Penix Jr.",
+          "summary": "Atlanta Falcons quarterback Michael Penix Jr. will not play in Sunday's game. He has an injury to his throwing shoulder.",
+          "whyItMatters": "This affects the team's chances to win as they must rely on a different quarterback for the game.",
+          "explainer": "The Atlanta Falcons announced that quarterback Michael Penix Jr. is ruled out for their upcoming game against the Cleveland Browns. Penix is dealing with an injury to his throwing shoulder, which will keep him off the field for Week 14. Football teams rely heavily on their starting quarterbacks to run the offense, meaning his absence forces the team to adjust its game plan and rely on backup options.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Michael Penix Jr. has now been ruled out completely for Sunday due to a shoulder injury after previously being expected to play despite a back issue.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756917_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Falcons rule out Michael Penix Jr. (shoulder) for Week 14",
+              "url": "https://www.espn.com/nfl/story/_/id/50715286/falcons-rule-michael-penix-jr-shoulder-week-14"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-1",
+          "headline": "Eagles Quarterback Jalen Hurts Shows Progress",
+          "summary": "Philadelphia Eagles quarterback Jalen Hurts is improving. Medical tests show his blood clots have decreased.",
+          "whyItMatters": "His health progress is vital for his safety and for the team's future performance on the field.",
+          "explainer": "Philadelphia Eagles quarterback Jalen Hurts is making positive strides in his recovery from blood clots. According to his agent, recent medical testing shows that the blood clots have decreased in size. Blood clots are a serious medical condition that can block blood flow, making regular health checkups and recovery tracking essential for professional athletes before they can safely return to high-impact sports.",
+          "keyTerms": [
+            {
+              "term": "blood clots",
+              "definition": "Clumps of blood that turn into a gel-like state and can block blood flow in the body."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1020/r1733590_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Testing shows Eagles QB Jalen Hurts' blood clots have decreased, agent says",
+              "url": "https://www.espn.com/nfl/story/_/id/50716959/agent-eagles-jalen-hurts-making-positive-progress-recovery"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-2",
+          "headline": "Commanders QB Jayden Daniels' Ankle Injury Clean",
+          "summary": "Washington Commanders quarterback Jayden Daniels had an MRI on his injured ankle. The scan came back clean, and he plans to practice.",
+          "whyItMatters": "A clean test means he is likely to play, which is important for the team's success in upcoming games.",
+          "explainer": "Washington Commanders quarterback Jayden Daniels underwent an MRI exam on his injured ankle, which returned clean results. A clean MRI means there is no major structural damage, such as a severe tear. The team plans for him to practice during the week to prepare for their upcoming game against the Houston Texans.",
+          "keyTerms": [
+            {
+              "term": "MRI",
+              "definition": "A medical imaging scan that uses magnets and radio waves to look inside the body."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756420_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Commanders' Dan Quinn: QB Jayden Daniels' MRI on ankle comes back clean",
+              "url": "https://www.espn.com/nfl/story/_/id/50716323/commanders-qb-daniels-mri-ankle-comes-back-clean"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-3",
+          "headline": "Chargers Fire Offensive Coordinator Mike McDaniel",
+          "summary": "The Chargers have fired offensive coordinator Mike McDaniel. The move comes during his first season with the team.",
+          "whyItMatters": "Coaching changes can disrupt daily routines and player performance for the rest of the season.",
+          "explainer": "The Chargers announced the firing of offensive coordinator Mike McDaniel during his first season with the organization. An offensive coordinator is a coach responsible for designing plays and managing the team's offense during games. Teams usually make such changes mid-season when performance does not meet expectations.",
+          "keyTerms": [
+            {
+              "term": "offensive coordinator",
+              "definition": "A coach who creates the game plan and calls plays for the team's offense."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756900_1184x789_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Woeful Chargers fire OC Mike McDaniel amid first season with team",
+              "url": "https://www.espn.com/nfl/story/_/id/50714954/woeful-chargers-fire-oc-mike-mcdaniel"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-4",
+          "headline": "Jaguars Sign Running Back J.K. Dobbins",
+          "summary": "The Jacksonville Jaguars added running back J.K. Dobbins to their roster. He signed a one-year contract with the team.",
+          "whyItMatters": "This signing changes the team's player lineup and gives them a new option in the running game.",
+          "explainer": "The Jacksonville Jaguars signed running back J.K. Dobbins to a one-year contract. In professional football, teams sign players to short-term deals to fill immediate roster needs or add depth to specific positions. Dobbins will bring his experience to the Jaguars' backfield as the team prepares for the rest of the season.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1124/r1750794_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "RB J.K. Dobbins signs one-year deal with Jaguars",
+              "url": "https://www.espn.com/nfl/story/_/id/50714612/agents-rb-jk-dobbins-signing-one-year-deal-jaguars"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nba",
+      "title": "Sports · NBA",
+      "bricks": [
+        {
+          "id": "sports-nba-0",
+          "headline": "Knicks Owner Gives Trump Championship Ring",
+          "summary": "New York Knicks owner James Dolan visited the White House to present a championship ring and jersey to President Donald Trump. The team's players chose not to attend the visit.",
+          "whyItMatters": "This story highlights the relationship between professional sports team ownership and political figures, though it has no direct impact on fans' daily lives.",
+          "explainer": "New York Knicks owner James Dolan visited the White House to give President Donald Trump a championship ring and a Finals jersey. Team players chose not to go on the visit. The visit is a ceremonial event where sports champions traditionally meet the U.S. president, though this instance involved the team owner rather than the active roster.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756978_1111x625_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Knicks owner Dolan visits Trump without team, gives him championship ring",
+              "url": "https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-1",
+          "headline": "Michael Jordan Gives $20 Million to Legacy Fund",
+          "summary": "Retired NBA star Michael Jordan donated $20 million to the NBA Players Legacy Fund. The league and the players union announced the gift on Monday.",
+          "whyItMatters": "This donation supports programs and financial security for former basketball players in need.",
+          "explainer": "Retired basketball legend Michael Jordan has given $20 million to the NBA Players Legacy Fund. The announcement was made jointly by the National Basketball Association and the National Basketball Players Association. The fund is designed to support former players who may need financial assistance or health-related help after their playing careers end.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2021/0213/r814202_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Michael Jordan gifts $20 million to NBA Players Legacy Fund",
+              "url": "https://www.espn.com/nba/story/_/id/50713664/michael-jordan-gifts-20-million-nba-players-legacy-fund"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-wnba",
+      "title": "Sports · WNBA",
+      "bricks": [
+        {
+          "id": "sports-wnba-0",
+          "headline": "Elizabeth Williams Named New WNBPA Union President",
+          "summary": "Elizabeth Williams is the new president of the players union. She has spent four terms on the executive committee and feels a sense of duty.",
+          "whyItMatters": "This leadership role matters for the players because the union negotiates their pay, benefits, and working conditions.",
+          "explainer": "Elizabeth Williams has stepped up to lead the Women's National Basketball Players Association as its new president. She did not plan to take the job, but after spending eight years on the executive committee, the veteran player felt a strong responsibility to help guide her fellow athletes. As president, she will help lead the group that represents WNBA players in important discussions with the league about their jobs, pay, and future rules.",
+          "keyTerms": [
+            {
+              "term": "Union",
+              "definition": "An organized group of workers that works together to protect their rights and pay."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": null,
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "New WNBPA union president Elizabeth Williams looks to next steps",
+              "url": "https://www.espn.com/wnba/story/_/id/50715702/wnbpa-president-elizabeth-williams-role"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-1",
+          "headline": "Breanna Stewart and Marta Xargay Welcome Two Children",
+          "summary": "Basketball player Breanna Stewart and Marta Xargay have announced the births of their son and daughter. The couple already has two other children.",
+          "whyItMatters": "This is a personal family update about an athlete's life off the court.",
+          "explainer": "Breanna Stewart and Marta Xargay have shared joyful family news with the public. The couple announced the births of their newborn son, Liam, and newborn daughter, Esme. They are already parents to two other children. While this does not affect basketball games or league standings, it is a big personal milestone for the family.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 2,
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756954_1280x720_16-9.png",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Liberty's Breanna Stewart, Marta Xargay announce births of son, daughter",
+              "url": "https://www.espn.com/wnba/story/_/id/50715949/new-york-liberty-breanna-stewart-marta-xargay-newborns"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mlb",
+      "title": "Sports · MLB",
+      "bricks": [
+        {
+          "id": "sports-mlb-0",
+          "headline": "Guardians pitcher Emmanuel Clase found guilty in betting trial",
+          "summary": "A jury found Cleveland Guardians pitcher Emmanuel Clase guilty of conspiring with bettors to rig pitches. Some of these actions were done in exchange for kickbacks.",
+          "whyItMatters": "This case impacts the team's pitching lineup and raises major concerns about fairness and integrity in professional sports.",
+          "explainer": "A federal jury on Monday found Cleveland Guardians relief pitcher Emmanuel Clase guilty of conspiracy charges related to sports betting. The court case revealed that Clase worked with bettors to intentionally rig certain pitches during games. Prosecutors showed that some of these illegal actions were done in exchange for financial kickbacks. This verdict marks a major legal development in ongoing efforts by authorities to crack down on illegal sports betting schemes involving professional athletes.",
+          "keyTerms": [
+            {
+              "term": "kickbacks",
+              "definition": "Secret payments of money made to someone in return for a favor or service."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756932_2_1296x518_5-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Jury finds Guardians closer Clase guilty in 'rigged pitches' case",
+              "url": "https://www.espn.com/mlb/story/_/id/50715063/jury-finds-guardians-closer-clase-guilty-rigged-pitches-case"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-1",
+          "headline": "Bruce Bochy and Dusty Baker elected to Baseball Hall of Fame",
+          "summary": "Bruce Bochy and Dusty Baker were voted into the Baseball Hall of Fame. A contemporary era committee chose the two managers on Sunday.",
+          "whyItMatters": "This honors two legendary figures in baseball history who shaped the sport and won multiple championships as managers.",
+          "explainer": "Bruce Bochy and Dusty Baker are officially heading to the Baseball Hall of Fame. A special voting group known as the contemporary era committee met and chose the two renowned managers on Sunday. Both men spent decades leading Major League Baseball teams, guiding players, and winning prestigious titles. Their election celebrates their long-lasting impact and success on the field as two of the game's top leaders.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2020/0427/r693176_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bruce Bochy, Dusty Baker elected to baseball's Hall of Fame",
+              "url": "https://www.espn.com/mlb/story/_/id/50710001/bruce-bochy-dusty-baker-elected-baseball-hall-fame"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-2",
+          "headline": "MLB and players union suspend drug testing program",
+          "summary": "Major League Baseball and the players union suspended drug testing. This happened after their previous drug agreement expired.",
+          "whyItMatters": "This change removes standard anti-doping checks for athletes while the league and union work without an active agreement.",
+          "explainer": "Major League Baseball and the Major League Baseball Players Association have stopped drug testing players. According to reports, the suspension went into effect because their previous drug testing program agreement expired. Without a valid contract or agreement in place, the league and the union cannot continue the usual testing procedures until a new deal is negotiated and approved.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2022/0308/r983740_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Report: MLB, union suspend drug testing following lapse of agreement",
+              "url": "https://www.espn.com/mlb/story/_/id/50714680/mlb-union-suspend-drug-testing-according-report"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-3",
+          "headline": "MLB teams agree to long-term deferred payments for players",
+          "summary": "MLB teams are using long-term deferred payments for players like Seiya Suzuki, Carson Benge, and A.J. Ewing. Some of these payments will stretch out until the year 2050.",
+          "whyItMatters": "This financial strategy affects how teams manage their payroll budgets over many decades into the future.",
+          "explainer": "Major League Baseball teams are increasingly using deferred money in player contracts. For instance, Seiya Suzuki's contract with the Padres includes money that will not be fully paid out until December 2050. Similarly, the New York Mets have set up deferred payments stretching to 2050 for players like Carson Benge and A.J. Ewing. Deferred money lets teams delay paying portions of a player's salary to help manage yearly salary limits.",
+          "keyTerms": [
+            {
+              "term": "deferred payments",
+              "definition": "Money earned now that is scheduled to be paid out at a much later date."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755266_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Padres to pay deferred payments to Seiya Suzuki until 2050",
+              "url": "https://www.espn.com/mlb/story/_/id/50687535/padres-pay-deferred-payments-seiya-suzuki-2050"
+            },
+            {
+              "name": "ESPN",
+              "title": "Carson Benge, A.J. Ewing to get Mets deferred money through 2050",
+              "url": "https://www.espn.com/mlb/story/_/id/50678462/carson-benge-aj-ewing-get-mets-deferred-money-2050"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-4",
+          "headline": "MLB players union to provide stipends during lockout",
+          "summary": "The baseball players union told members it will pay them stipends. Players can receive $225,000 if they join the program.",
+          "whyItMatters": "This financial support helps players cover their expenses and maintain financial stability while baseball activities are shut down.",
+          "explainer": "The Major League Baseball Players Association is offering financial assistance to its members during the ongoing work stoppage. Players who choose to opt in to the union's stipend program will receive $225,000. Sources indicated that the union has secured enough funds to keep these stipend payments going through the end of the 2028 season if the labor dispute lasts that long.",
+          "keyTerms": [
+            {
+              "term": "stipends",
+              "definition": "Fixed regular sums of money paid to people for their support."
+            }
+          ],
+          "disagreement": null,
+          "update": "The union confirmed it has enough funds to sustain the stipend program through the end of the 2028 season.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2020/0430/r694410_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: MLBPA to start stipend payments amid lockout",
+              "url": "https://www.espn.com/mlb/story/_/id/50682472/mlbpa-start-stipend-payments-amid-lockout-2028"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nhl",
+      "title": "Sports · NHL",
+      "bricks": [
+        {
+          "id": "sports-nhl-0",
+          "headline": "Avalanche Win Eighth Straight Game in Shootout",
+          "summary": "The Colorado Avalanche beat the New York Islanders 2-1 in a shootout. Cale Makar scored in the shootout to secure the win. Goalie Ilya Nabokov made 27 saves to win his NHL debut.",
+          "whyItMatters": "The victory extends Colorado's winning streak to eight games as they build momentum in the regular season.",
+          "explainer": "The Colorado Avalanche defeated the New York Islanders 2-1 in a shootout to extend their unbeaten winning streak to eight games. Goalie Ilya Nabokov made 27 saves across regulation time and overtime to earn a victory in his NHL debut. Forward Nazem Kadri extended his personal goal-scoring streak during the contest. Defenseman Cale Makar scored the key goal in the shootout to secure the win for Colorado. The victory gives the Avalanche eight consecutive wins as they continue their regular season schedule.",
+          "keyTerms": [
+            {
+              "term": "shootout",
+              "definition": "A tie-breaking method where players take single shots against the goalie."
+            },
+            {
+              "term": "overtime",
+              "definition": "Extra playing time added to a game when the score is tied."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1207/r1757000_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Avalanche win 8th straight with shootout victory vs. Islanders",
+              "url": "https://www.espn.com/nhl/story/_/id/50716670/avalanche-win-8th-straight-shootout-victory-vs-islanders"
+            },
+            {
+              "name": "ESPN",
+              "title": "Avalanche win their eighth in a row by beating the Islanders 2-1 in a shootout",
+              "url": "http://www.espn.com/nhl/recap?gameId=401892877"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-1",
+          "headline": "Simon Edvinsson Details Trade Request from Red Wings",
+          "summary": "Detroit Red Wings defenseman Simon Edvinsson said a personal dispute with management led to his trade request. Seattle made an offer sheet for Edvinsson, but Detroit matched it to keep him.",
+          "whyItMatters": "Edvinsson remains with Detroit after the team matched another club's contract offer to retain him.",
+          "explainer": "Detroit Red Wings defenseman Simon Edvinsson publicly discussed his recent trade request from the organization. Edvinsson explained that a personal issue with team management caused him to ask to be traded. The Seattle Kraken attempted to sign the young player by submitting an offer sheet to him. However, Detroit chose to match the offer sheet from Seattle, which allowed the Red Wings to retain Edvinsson on their roster. As a result of matching the offer, Edvinsson stays with Detroit.",
+          "keyTerms": [
+            {
+              "term": "offer sheet",
+              "definition": "A contract offer made by one team to a player on another team."
+            },
+            {
+              "term": "defenseman",
+              "definition": "A player who primarily focuses on defending their own team's goal."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756907_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Simon Edvinsson says dispute with Red Wings was personal",
+              "url": "https://www.espn.com/nhl/story/_/id/50715118/simon-edvinsson-says-dispute-red-wings-was-personal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cfb",
+      "title": "Sports · College Football",
+      "bricks": [
+        {
+          "id": "sports-cfb-0",
+          "headline": "Indiana Coach Curt Cignetti Focuses on BYU After CFP Disagreement",
+          "summary": "Indiana football coach Curt Cignetti is moving past his complaints about the playoff rankings. He is now focused on his team's upcoming game against BYU. Playoff committee chair Hunter Yurachek said leaders must have thick skin.",
+          "whyItMatters": "This affects Indiana's chances of winning the national championship as they start the playoff tournament.",
+          "explainer": "After Indiana won the Big Ten title, the team had to play its first playoff game on the road instead of at home. Coach Curt Cignetti was upset by this decision and posted complaints online, calling the system rigged. Playoff committee chair Hunter Yurachek responded by saying that people in charge of sports rankings must have thick skin to handle criticism. Now, Cignetti says he is no longer talking about the controversy and is fully focused on preparing his players to face BYU in the first round of the postseason.",
+          "keyTerms": [
+            {
+              "term": "CFP",
+              "definition": "College Football Playoff, a tournament used to decide the national champion."
+            }
+          ],
+          "disagreement": null,
+          "update": "Indiana coach Curt Cignetti stopped talking about his complaints over the playoff bracket and turned his focus to playing BYU.",
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1129/r1752798_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Cignetti doesn't expound on CFP critique, says focus is on BYU",
+              "url": "https://www.espn.com/college-football/story/_/id/50717150/cignetti-expound-cfp-critique-says-focus-byu"
+            },
+            {
+              "name": "ESPN",
+              "title": "BYU opens as first CFP home underdog at sportsbooks",
+              "url": "https://www.espn.com/sports-betting/story/_/id/50706569/byu-opens-first-cfp-home-underdog-sportsbooks"
+            },
+            {
+              "name": "ESPN",
+              "title": "CFP chair Hunter Yurachek brushes off criticism: 'Gotta have thick skin'",
+              "url": "https://www.espn.com/college-football/story/_/id/50705350/cfp-chair-hunter-yurachek-brushes-criticism-rankings"
+            },
+            {
+              "name": "ESPN",
+              "title": "Curt Cignetti unhappy Hoosiers open CFP defense on the road",
+              "url": "https://www.espn.com/college-football/story/_/id/50704420/curt-cignetti-unhappy-hoosiers-open-cfp-defense-road"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-1",
+          "headline": "Missouri Quarterback Austin Simmons Declares for NFL Draft",
+          "summary": "Missouri quarterback Austin Simmons is leaving college to enter the NFL draft. He had a strong season in the SEC with many passing yards and touchdowns.",
+          "whyItMatters": "This changes Missouri's roster for next season, as the team will need to find a new starting quarterback.",
+          "explainer": "Missouri quarterback Austin Simmons has decided to enter the NFL draft instead of playing his final college seasons. At just twenty-one years old, Simmons had a productive year in the Southeastern Conference, throwing for three thousand seventy-eight yards and twenty-eight touchdowns with only six interceptions. His departure leaves a major opening on the Missouri offense, forcing team coaches to look for a new leader on the field for the upcoming football season.",
+          "keyTerms": [
+            {
+              "term": "SEC",
+              "definition": "Southeastern Conference, a major group of college sports teams."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1207/r1757018_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Missouri quarterback Austin Simmons, 21, declares for NFL draft",
+              "url": "https://www.espn.com/college-football/story/_/id/50717033/missouri-qb-austin-simmons-declares-nfl-draft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cbb",
+      "title": "Sports · College Basketball",
+      "bricks": [
+        {
+          "id": "sports-cbb-0",
+          "headline": "Illinois Rises to No. 2 in College Basketball Poll",
+          "summary": "Illinois moved up to No. 2 in the latest AP Top 25 men's basketball poll. The team rose after winning a big game by a large score. Houston holds the top spot in the poll.",
+          "whyItMatters": "This ranking shows which college basketball teams are playing the best as the season moves forward.",
+          "explainer": "The Associated Press Top 25 poll is a weekly list that ranks the best college basketball teams in the country. Writers and broadcasters vote on the teams based on how well they are playing. Illinois climbed to the second spot behind Houston after winning another big game by a wide margin. Other top teams in the poll include Texas, Michigan State, and Kansas. Fans follow these rankings all season to see which teams might make it to the championship tournament in the spring.",
+          "keyTerms": [
+            {
+              "term": "AP Top 25 poll",
+              "definition": "A weekly ranking of the top twenty-five college basketball teams voted on by sports journalists."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756906_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Breaking down the 2026-27 AP Top 25 men's basketball poll for Week 5",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50706341/ap-mens-top-25-poll-reaction-week-5"
+            },
+            {
+              "name": "ESPN",
+              "title": "Illinois jumps to No. 2 behind Houston in AP Top 25",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50715391/illinois-jumps-no-2-houston-ap-top-25"
+            }
+          ]
+        },
+        {
+          "id": "sports-cbb-1",
+          "headline": "NCAA Releases First NET Rankings of the Season",
+          "summary": "The NCAA released its first NET rankings for the men's basketball season on Monday. Illinois took the top spot at No. 1. Houston and Vanderbilt followed right behind.",
+          "whyItMatters": "These rankings help decide which teams get to play in the postseason tournament.",
+          "explainer": "The NCAA uses a system called the NET to help judge college basketball teams. It looks at things like game scores, where games are played, and how good the opponents are. On Monday, the first set of these rankings for the current season came out. Illinois started at the very top of the list. Houston was placed second, and Vanderbilt came in right after at third. The committee that picks teams for the big spring tournament uses these numbers to make their choices.",
+          "keyTerms": [
+            {
+              "term": "NET rankings",
+              "definition": "A sorting tool used by the NCAA to evaluate college basketball teams based on game results and stats."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2025/0829/r1538492_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Illinois, Houston, Vanderbilt sit atop NCAA's initial NET rankings",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50714146/illinois-houston-vanderbilt-atop-ncaa-initial-net-rankings"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mls",
+      "title": "Sports · MLS",
+      "bricks": [
+        {
+          "id": "sports-mls-0",
+          "headline": "Late Penalty Sends New England to Conference Final",
+          "summary": "Carles Gil scored a late penalty kick. The goal gave the New England Revolution a win over the Columbus Crew.",
+          "whyItMatters": "This win keeps the New England Revolution alive in the playoffs and moves them one step closer to winning a championship.",
+          "explainer": "The New England Revolution won their playoff match against the Columbus Crew thanks to a late goal. Carles Gil kicked a penalty shot into the net in the 89th minute of the game. That score broke a tie and gave New England a two-to-one victory. With this win, the team advances to the Eastern Conference final. Fans of the club can look forward to seeing their team play in the next round of the postseason.",
+          "keyTerms": [
+            {
+              "term": "penalty kick",
+              "definition": "A free shot at the goal given to a team because the other team broke a rule inside the penalty box."
+            }
+          ],
+          "disagreement": null,
+          "update": "New England advanced to the Eastern Conference final after defeating the Columbus Crew.",
+          "importance": 5,
+          "image": "https://s.espncdn.com/stitcher/sports/soccer/usa.1/events/401937601.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Gil's late penalty sends Revs past Columbus, to Eastern Conference final",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401937601"
+            }
+          ]
+        },
+        {
+          "id": "sports-mls-1",
+          "headline": "Los Angeles FC Hires Wilfried Nancy as Manager",
+          "summary": "Los Angeles FC has a new leader. The club announced that Wilfried Nancy will take over as manager.",
+          "whyItMatters": "A new manager can change how the team plays and affects its chances of winning games next season.",
+          "explainer": "Los Angeles FC is making changes after exiting the MLS playoffs. The club announced that Wilfried Nancy will be the new manager of the team. A manager is responsible for choosing the players, planning game strategies, and leading the team during the season. Fans will watch closely to see how Nancy changes the team's style of play in the upcoming games.",
+          "keyTerms": [
+            {
+              "term": "manager",
+              "definition": "The person in charge of training a sports team and picking who plays in games."
+            }
+          ],
+          "disagreement": null,
+          "update": "Los Angeles FC officially named Wilfried Nancy as their new manager following their playoff exit.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2025/1221/r1592378_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Los Angeles FC names Wilfried Nancy manager after MLS playoffs exit",
+              "url": "https://www.espn.com/soccer/story/_/id/50684937/los-angeles-fc-names-wilfried-nancy-manager"
+            }
+          ]
+        },
+        {
+          "id": "sports-mls-2",
+          "headline": "Müller Leads Vancouver Past San Jose in Playoffs",
+          "summary": "Thomas Müller scored two goals for Vancouver. The team beat San Jose to eliminate them from the playoffs.",
+          "whyItMatters": "This victory keeps Vancouver's championship hopes alive while ending the season for San Jose.",
+          "explainer": "The Vancouver Whitecaps won a high-scoring playoff game against the San Jose Earthquakes. Thomas Müller scored two goals to help lead the comeback. Ryan Gauld also helped by scoring a goal and setting up three more. The four-to-two victory means Vancouver moves forward in the tournament, while San Jose is knocked out and their season comes to an end.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://s.espncdn.com/stitcher/sports/soccer/usa.1/events/401937447.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Müller double inspires Vancouver comeback to oust Arena's Quakes",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401937447"
+            }
+          ]
+        },
+        {
+          "id": "sports-mls-3",
+          "headline": "St. Louis Reaches First Conference Final",
+          "summary": "St. Louis beat FC Dallas in the playoffs. Two players scored after a red card changed the game.",
+          "whyItMatters": "St. Louis is having a historic run and is now one step closer to playing for the league championship.",
+          "explainer": "St. Louis City SC won a playoff match against FC Dallas to reach its first ever Western Conference final. Dante Polvara and Simon Becher scored the goals that secured the win. The scoring happened shortly after an opposing player received a red card and had to leave the field. This milestone marks a big moment for the team and its supporters during this playoff run.",
+          "keyTerms": [
+            {
+              "term": "red card",
+              "definition": "A card shown by the referee to signal a player has broken a major rule and must leave the field."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://s.espncdn.com/stitcher/sports/soccer/usa.1/events/401937600.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "St. Louis continues dream run, beats Dallas to reach conference final",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401937600"
+            }
+          ]
+        },
+        {
+          "id": "sports-mls-4",
+          "headline": "Charlotte FC Beats Cincinnati to Reach Conference Final",
+          "summary": "Charlotte FC scored three goals in the second half. The win moves the team to the conference final.",
+          "whyItMatters": "Charlotte FC is moving deeper into the playoffs, giving fans a chance at a historic championship run.",
+          "explainer": "Charlotte FC secured a major playoff win against FC Cincinnati in the Eastern Conference semifinals. After a close first half, Charlotte took control by scoring three goals in the second half. Allan Saint-Maximin, Rodolfo Aloko, and Pep Biel each found the back of the net to seal the three-to-one victory. The win sends Charlotte to the conference final for the first time in the club's history.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://s.espncdn.com/stitcher/sports/soccer/usa.1/events/401937455.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Charlotte rolls past Cincinnati into club's first conference final",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401937455"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-epl",
+      "title": "Sports · Premier League",
+      "bricks": [
+        {
+          "id": "sports-epl-0",
+          "headline": "Manchester City Faces Severe Threat After Financial Scandal Report",
+          "summary": "The Premier League released a massive report detailing financial charges against Manchester City. The findings claim club officials tried to mislead the independent commission. The club now faces potential expulsion from the league.",
+          "whyItMatters": "This case could drastically change the standings and future of one of England's biggest soccer clubs, affecting fans, players, and league rules.",
+          "explainer": "The Premier League has published a detailed report following a guilty verdict against Manchester City for hundreds of financial rule breaches. The unredacted documents claim that former and current officials, including the chief executive, attempted to mislead the independent commission handling the case. With the Independent Football Regulator now assessing club officials, Manchester City could face harsh penalties, including potential expulsion from the league if they lose their appeal.",
+          "keyTerms": [
+            {
+              "term": "Independent Commission",
+              "definition": "A group of outside experts chosen to fairly judge whether a sports rule was broken."
+            }
+          ],
+          "disagreement": null,
+          "update": "Today, reports revealed that officials are being assessed by the Independent Football Regulator, and former manager Roberto Mancini distanced himself from the rule breaches.",
+          "importance": 9,
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756812_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Man City officials assessed for 'suitability' by Independent Football Regulator",
+              "url": "https://www.espn.com/soccer/story/_/id/50713419/independent-football-regulator-man-city-958-report"
+            },
+            {
+              "name": "ESPN",
+              "title": "Roberto Mancini: 'Not my problem, it's Man City's problem' after 958-page report",
+              "url": "https://www.espn.com/soccer/story/_/id/50712517/roberto-mancini-man-city-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Manchester City charges: Features, explainers, what's next after guilty verdict",
+              "url": "https://www.espn.com/soccer/story/_/id/50117156/manchester-city-guilty-verdict-premier-league-financial-charges-features-explainers"
+            },
+            {
+              "name": "ESPN",
+              "title": "A-League, Melbourne City executive Simon Pearce at the centre of Premier League rort",
+              "url": "https://www.espn.com/soccer/story/_/id/50708428/aleague-melbourne-executive-pearce-premier-league-rort"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man City CEO sought to 'mislead' Premier League independent commission, full report reveals",
+              "url": "https://www.espn.com/soccer/story/_/id/50701853/premier-league-man-city-guilty-verdict-breaches"
+            },
+            {
+              "name": "ESPN",
+              "title": "Mancini secretly stayed in Man City CEO's spare room, full decision on guilty verdicts reveals",
+              "url": "https://www.espn.com/soccer/story/_/id/50703724/roberto-mancini-manchester-city-charges"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man City cheating scandal: What the Premier League's 958-page report tells us, and what it doesn't",
+              "url": "https://www.espn.com/soccer/story/_/id/50702988/man-city-charges-premier-league-report"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-1",
+          "headline": "Manchester United Blames Warm-Up After Fan Protest Delay",
+          "summary": "Manchester United manager Mauricio Pochettino blamed a rushed warm-up for Leny Yoro's injury after fan protests delayed their match against Coventry. Co-chairman Avram Glazer expressed disappointment over the protests, which left two police officers injured.",
+          "whyItMatters": "Injuries to key players can hurt a team's performance for the rest of the season, and stadium safety affects everyday fans and workers.",
+          "explainer": "Manchester United fans staged a major protest by blocking the team bus, which caused a significant delay to the start of their match against Coventry. The club requested a longer warm-up time to prepare the players safely, but the Premier League rejected it. Manager Mauricio Pochettino believes this rushed preparation directly led to an injury for player Leny Yoro. Meanwhile, co-chairman Avram Glazer noted he was disappointed by the protests, which also resulted in two police officers being hurt.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Today, the club officially blamed the Premier League's refusal to grant a longer warm-up for Leny Yoro's injury.",
+          "importance": 7,
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756802_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Man United blame Leny Yoro injury on Premier League decision for short warm-up",
+              "url": "https://www.espn.com/soccer/story/_/id/50713322/leny-yoro-man-united-injury"
+            },
+            {
+              "name": "ESPN",
+              "title": "Gary Neville: Man United fan protest 'will be remembered for 50 or 100 years'",
+              "url": "https://www.espn.com/soccer/story/_/id/50712806/gary-neville-man-united-fan-protest-coventry-bus-training"
+            },
+            {
+              "name": "ESPN",
+              "title": "Pochettino blames rushed warm-up after protests for Yoro injury, calls for PL review",
+              "url": "https://www.espn.com/soccer/story/_/id/50702448/man-united-leny-yoro-injury-pochettino-protests"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man United co-chair Avram Glazer 'doesn't blame' fans for frustration",
+              "url": "https://www.espn.com/soccer/story/_/id/50701641/man-united-glazers-avram-glazer-protests-ratcliffe"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-2",
+          "headline": "Arsenal Draws with Tottenham in North London Derby",
+          "summary": "Arsenal was held to a 1-1 draw by Tottenham after a header from Gabriel. The result marks Arsenal's fourth consecutive Premier League draw. Despite the tie, Arsenal remains four points clear at the top of the table.",
+          "whyItMatters": "Draws let rival teams catch up in the standings, which directly impacts the race to win the Premier League championship.",
+          "explainer": "Arsenal traveled to play their fierce rivals Tottenham in a classic North London derby match. Tottenham took the fight to Arsenal, but a 74th-minute header from Gabriel leveled the score at 1-1. While the point helps Arsenal stay four points clear at the top of the league table, it is their fourth consecutive draw. Manager Mikel Arteta urged his squad to break this slow cycle and refocus on their upcoming games.",
+          "keyTerms": [
+            {
+              "term": "Derby",
+              "definition": "A sports match between two local rival teams."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756461_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Tottenham are 'building the soul' of the club - Roberto De Zerbi",
+              "url": "https://www.espn.com/soccer/story/_/id/50705880/roberto-de-zerbi-tottenham-arsenal-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Arteta: Madrid tie 'best way' for Arsenal to break cycle of poor results",
+              "url": "https://www.espn.com/soccer/story/_/id/50705610/arteta-real-madrid-arsenal-break-cycle"
+            },
+            {
+              "name": "ESPN",
+              "title": "Premier League recap: Spurs, Arsenal share spoils in North London derby",
+              "url": "https://www.espn.com/soccer/story/_/id/50678182/premier-league-live-updates-tottenham-arsenal-north-london-derby"
+            },
+            {
+              "name": "ESPN",
+              "title": "Arsenal held to 1-1 draw by Tottenham but Gunners go four points clear at the top",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401879209"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-laliga",
+      "title": "Sports · La Liga",
+      "bricks": [
+        {
+          "id": "sports-laliga-0",
+          "headline": "Raphinha Scores 100th Goal as Barcelona Wins",
+          "summary": "Raphinha scored two goals to reach 100 career goals for Barcelona. His strong play led the team to a 4-1 victory over Celta Vigo.",
+          "whyItMatters": "This helps Barcelona keep the top spot in the league standings.",
+          "explainer": "Raphinha reached a major milestone by scoring his 100th goal for Barcelona during a 4-1 win over Celta Vigo. Coach Hansi Flick praised the Brazilian star for his amazing performance. The victory helps Barcelona keep its lead at the top of the LaLiga standings. Raphinha scored twice in the match, continuing a strong run of form for the club even as teammates deal with injuries.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Raphinha's 100-goal milestone helped Barcelona secure a 4-1 win over Celta Vigo, extending their lead at the top of the table.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1205/r1756061_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Raphinha has scored his 100th Barcelona goal. Which is Brazil star's best so far?",
+              "url": "https://www.espn.com/soccer/story/_/id/50684948/raphinha-barcelona-100-goals-laliga-brazil"
+            },
+            {
+              "name": "ESPN",
+              "title": "Hansi Flick salutes 'amazing' Raphinha as he joins Barcelona's 100-goal club",
+              "url": "https://www.espn.com/soccer/story/_/id/50696828/hansi-flick-raphinha-barcelona-celta-vigo"
+            },
+            {
+              "name": "ESPN",
+              "title": "Raphinha reaches 100 Barcelona goals to lead emphatic win without Yamal",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401882783"
+            }
+          ]
+        },
+        {
+          "id": "sports-laliga-1",
+          "headline": "Dean Huijsen Secures Draw for 10-Man Real Madrid",
+          "summary": "Dean Huijsen scored a late goal to help Real Madrid tie 1-1 against Athletic Club. Real Madrid had to play with only 10 players on the field.",
+          "whyItMatters": "This result affects Real Madrid's position in the league race.",
+          "explainer": "Real Madrid earned a hard-fought draw against Athletic Club after falling behind. Dean Huijsen scored a late goal to rescue a point for his team. The club had to finish the match with only ten players on the field after a player was sent off. The tie keeps Real Madrid near the top of the LaLiga standings despite the tough away challenge.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Dean Huijsen scored late to secure a 1-1 draw for Real Madrid against Athletic Club after playing with 10 men.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756382_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Dean Huijsen rescues a point for 10-man Real Madrid against Athletic Club",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401882785"
+            }
+          ]
+        },
+        {
+          "id": "sports-laliga-2",
+          "headline": "Real Betis Wins 11-Goal Match Against Atletico",
+          "summary": "Real Betis beat Atletico Madrid 6-5 in a high-scoring game. Abde Ezzalzouli scored the winning goal in stoppage time.",
+          "whyItMatters": "This thrilling win shifts the standings for both clubs in the league.",
+          "explainer": "Real Betis and Atletico Madrid played a wild match that ended with eleven total goals scored. Abde Ezzalzouli scored the decisive goal in the ninth minute of stoppage time. The dramatic finish gave Real Betis a 6-5 victory over Atletico Madrid in a game that fans will remember for its wild scoring pace.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756541_3_594x334_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Real Betis snatch last-gasp winner at Atlético in 11-goal epic",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401882784"
+            }
+          ]
+        },
+        {
+          "id": "sports-laliga-3",
+          "headline": "Federico Valverde Signs New Real Madrid Contract",
+          "summary": "Real Madrid captain Federico Valverde signed a new contract. He will stay with the club until the year 2031.",
+          "whyItMatters": "This secures a key player for the team's long-term future.",
+          "explainer": "Real Madrid captain Federico Valverde has agreed to a long-term contract extension. The club confirmed that the new deal will keep him in Madrid until 2031. Valverde plays a vital role on the team as both a leader and a midfielder, ensuring stability for the club's roster over the coming years.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/0723/r1692747_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Real Madrid captain Federico Valverde signs new contract, extends stay to 2031",
+              "url": "https://www.espn.com/soccer/story/_/id/50683595/real-madrid-federico-valverde-new-deal-2031"
+            }
+          ]
+        },
+        {
+          "id": "sports-laliga-4",
+          "headline": "Real Madrid and Barcelona Face Player Injury Worries",
+          "summary": "Kylian Mbappé has a muscle issue and might miss an upcoming game. Barcelona's Lamine Yamal is also out with a hamstring injury.",
+          "whyItMatters": "Injuries to star players can hurt a team's chances in upcoming games.",
+          "explainer": "Two of Spain's biggest clubs are dealing with major player injuries. Real Madrid manager José Mourinho stated there are no guarantees Kylian Mbappé will play in an upcoming match against Arsenal due to a muscular problem. Meanwhile, Barcelona coach Hansi Flick admitted it will be tough to manage December without Lamine Yamal, who is sidelined with a hamstring injury.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756439_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "No 'guarantees' Mbappé will play in Madrid's UCL clash with Arsenal",
+              "url": "https://www.espn.com/soccer/story/_/id/50704417/kylian-mbappe-real-madird-ucl-arsenal"
+            },
+            {
+              "name": "ESPN",
+              "title": "Lamine Yamal injury absence 'not easy' for Barcelona - Hansi Flick",
+              "url": "https://www.espn.com/soccer/story/_/id/50684096/lamine-yamal-injury-barcelona-hansi-flick-la-liga"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-bundesliga",
+      "title": "Sports · Bundesliga",
+      "bricks": [
+        {
+          "id": "sports-bundesliga-0",
+          "headline": "Schalke and Dortmund Fans Clash in Stands",
+          "summary": "Fans of German clubs Schalke and Borussia Dortmund fought in the stands before their derby game started on Sunday. The clash happened ahead of kickoff.",
+          "whyItMatters": "Fan violence puts people's safety at risk and can lead to stricter security rules or punishments for the teams.",
+          "explainer": "Football rivalries in Germany often run very deep, bringing intense passion from supporters on both sides. Before a major derby match on Sunday, dozens of fans from FC Schalke 04 and Borussia Dortmund clashed right in the stadium stands. Security and police worked to separate the groups before the game could proceed. Incidents like this are taken very seriously by league officials, who must decide how to handle fan safety and potential team punishments moving forward.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756402_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Schalke 04 and Borussia Dortmund fans clash in the stands before Dortmund win derby",
+              "url": "https://www.espn.com/soccer/story/_/id/50703946/schalke-dortmund-rivalry-german-bundesliga"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-seriea",
+      "title": "Sports · Serie A",
+      "bricks": [
+        {
+          "id": "sports-seriea-0",
+          "headline": "AC Milan Wins Fifth Straight Match",
+          "summary": "AC Milan beat Parma one to zero on Sunday. A late goal helped the team win its fifth straight Serie A game.",
+          "whyItMatters": "The win moves AC Milan level on points with its rival team, Inter, in the standings.",
+          "explainer": "AC Milan played against Parma at San Siro on Sunday. The game was close until substitute Ardon Jashari scored a late goal with an overhead kick. This win is the fifth in a row for AC Milan in Serie A league play. With these three points, AC Milan has moved up to tie with its big rivals, Inter, in the league standings.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756537_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Jashari's overhead strike seals 5th straight Serie A win for AC Milan",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401874995"
+            }
+          ]
+        },
+        {
+          "id": "sports-seriea-1",
+          "headline": "Napoli Loses Home Game to Lecce",
+          "summary": "Napoli lost one to zero at home against Lecce in a Serie A match. Scott McTominay missed a penalty kick during the game.",
+          "whyItMatters": "This loss affects Napoli's standing and points in the league table.",
+          "explainer": "Napoli played a home match against Lecce on Saturday in Serie A. During the game, player Scott McTominay had a chance to score from a penalty kick but missed it. Lecce went on to win the match with a score of one to zero.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Napoli's one to zero loss at home to Lecce remains a key result after Scott McTominay missed a penalty kick.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1205/r1756079_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Scott McTominay misses penalty as Napoli beaten at home by Lecce",
+              "url": "https://www.espn.com/soccer/story/_/id/50696311/scott-mctominay-napoli-lecce"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-ligue1",
+      "title": "Sports · Ligue 1",
+      "bricks": [
+        {
+          "id": "sports-ligue1-0",
+          "headline": "Paris Saint-Germain Wins Tenth Straight Game",
+          "summary": "Paris Saint-Germain beat Toulouse two to zero. This win gives them a nine-point lead at the top of the league.",
+          "whyItMatters": "This win helps the team stay in first place as they try to win the league championship.",
+          "explainer": "Paris Saint-Germain played an away game against Toulouse and won by two goals to zero. This victory marks their tenth straight win in the league. With this success, the team has built a nine-point lead at the top of the standings. Fans and players can celebrate another strong step forward in their season as they stay ahead of other teams in the league.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755707_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Paris Saint-Germain beat Toulouse for 10th straight Ligue 1 win",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401876378"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-ucl",
+      "title": "Sports · Champions League",
+      "bricks": []
+    },
+    {
+      "id": "sports-f1",
+      "title": "Sports · Formula 1",
+      "bricks": [
+        {
+          "id": "sports-f1-0",
+          "headline": "Late Penalty Drops McLaren to Fourth in Standings",
+          "summary": "A time penalty for Lando Norris in Abu Dhabi changed the final team standings. McLaren dropped to fourth place in the constructors' championship, letting Red Bull take third.",
+          "whyItMatters": "Team standings affect prize money and resources for building next year's race cars.",
+          "explainer": "Formula 1 teams compete for two main prizes each year: the drivers' championship and the constructors' championship for the teams. At the final race in Abu Dhabi, McLaren driver Lando Norris received a postrace time penalty. This rule violation pushed him down in the final race results. Because of this change, McLaren lost points and fell from third to fourth place in the team standings, while Red Bull moved up into third.",
+          "keyTerms": [
+            {
+              "term": "Constructors' Championship",
+              "definition": "The annual competition that determines the winning Formula 1 team based on total points."
+            }
+          ],
+          "disagreement": null,
+          "update": "A postrace penalty dropped McLaren behind Red Bull in the final team standings.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756345_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "McLaren suffer $9m blow after Lando Norris' time penalty drops team to P4",
+              "url": "https://www.espn.com/f1/story/_/id/50673287/lando-norris-george-russell-mclaren-abu-dhabi-grand-prix-formula-1"
+            }
+          ]
+        },
+        {
+          "id": "sports-f1-1",
+          "headline": "Ferrari Urges Team to Work Harder for Next Year",
+          "summary": "Ferrari driver Charles Leclerc says his team must work much harder before next season. He called the end of the year poor following the final race in Abu Dhabi.",
+          "whyItMatters": "Driver morale and team improvements determine whether fans will see Ferrari winning races next season.",
+          "explainer": "The Formula 1 season has concluded, and teams are already preparing for next year. Following the season finale in Abu Dhabi, Ferrari driver Charles Leclerc expressed deep disappointment with how his team finished the year. He stated that everyone at Ferrari must work twice as hard to fix their problems before the next racing season begins.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Charles Leclerc said his team must work twice as hard to fix their problems for next season.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756371_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Charles Leclerc insists Ferrari need to work 'double as hard' ahead of 2027",
+              "url": "https://www.espn.com/f1/story/_/id/50673288/charles-leclerc-ferrari-abu-dhabi-grand-prix-formula-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-golf",
+      "title": "Sports · Golf",
+      "bricks": [
+        {
+          "id": "sports-golf-0",
+          "headline": "Tiger Woods Finishes Last at Hero World Challenge",
+          "summary": "Tiger Woods finished his tournament in last place at the Hero World Challenge. He shot a 3-over 75 in his final round after a long break from golf.",
+          "whyItMatters": "Fans of golf saw the legendary player return to the course after a long break, though he struggled with his score.",
+          "explainer": "Tiger Woods recently made his return to professional golf after taking the longest break of his career. Playing at the Hero World Challenge, he struggled to find his best form on the course. Over the course of the tournament, he shot rounds including a 5-over 77 and a 3-over 75. Despite playing hard through the weekend, these scores left him at the bottom of the leaderboard in last place. Observers and fans watched closely to see how his body and game would hold up after being away from the sport for so long, and Woods expressed optimism about his return despite the final result.",
+          "keyTerms": [
+            {
+              "term": "Hero World Challenge",
+              "definition": "An annual golf tournament hosted by Tiger Woods that features a small field of top players."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756522_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Tiger Woods closes with 75, finishes in last at Hero but still optimistic",
+              "url": "https://www.espn.com/golf/story/_/id/50706758/tiger-woods-finishes-last-return-hero-world-challenge"
+            },
+            {
+              "name": "ESPN",
+              "title": "Tiger Woods improves slightly with 3-over 75, still in last place in Bahamas",
+              "url": "https://www.espn.com/golf/story/_/id/50687277/tiger-improves-slightly-last-place-bahamas"
+            },
+            {
+              "name": "ESPN",
+              "title": "Tiger Woods struggles to 77 in long-awaited return at Hero World Challenge",
+              "url": "https://www.espn.com/golf/story/_/id/50678962/tiger-woods-shoots-77-return-hero-world-challenge"
+            }
+          ]
+        },
+        {
+          "id": "sports-golf-1",
+          "headline": "David Puig Wins Nedbank Golf Challenge",
+          "summary": "David Puig shot a final-round 3-under 69 to win the Nedbank Golf Challenge. He held off Justin Rose to secure a one-shot victory.",
+          "whyItMatters": "This win marks an important victory on the European tour for the young golfer.",
+          "explainer": "David Puig put on a strong display of golf to claim victory at the Nedbank Golf Challenge. Entering the final stretch under pressure, Puig managed to shoot a 3-under 69. That solid score was just enough to hold off veteran golfer Justin Rose, who finished close behind. Puig's composure on the final holes secured him a narrow one-shot victory in the tournament.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "David Puig secured his victory with a final-round 3-under 69 to edge out Justin Rose by a single stroke.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756304_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "David Puig wins Nedbank Challenge as ex-LIV players sweep European tour events",
+              "url": "https://www.espn.com/golf/story/_/id/50702356/david-puig-wins-nedbank-challenge-liv-sweep-euro-tour"
+            }
+          ]
+        },
+        {
+          "id": "sports-golf-2",
+          "headline": "Joaquin Niemann Wins Australian Open Title",
+          "summary": "Joaquin Niemann won the Australian Open after beating Ryo Hisatsune in a playoff. Niemann sank a clutch birdie on the first extra hole to claim his second title.",
+          "whyItMatters": "Golf fans watched a thrilling finish as top international players battled for a historic championship trophy.",
+          "explainer": "Joaquin Niemann claimed his second Australian Open title following a tense battle down the stretch at Kingston Heath. Niemann built a solid lead over multiple days of play, staying ahead of competitors like Rory McIlroy. However, Ryo Hisatsune caught up by the end of regulation play, forcing the tournament into a sudden-death playoff. Niemann ultimately secured the victory by sinking a clutch birdie on the very first extra playoff hole.",
+          "keyTerms": [
+            {
+              "term": "Playoff",
+              "definition": "An extra period of play used to decide a winner when players are tied at the end of a tournament."
+            }
+          ],
+          "disagreement": null,
+          "update": "Joaquin Niemann finished off his tournament win by defeating Ryo Hisatsune in a playoff after holding the lead through the weekend.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756217_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Joaquin Niemann holds off Ryo Hisatsune in playoff for 2nd Australian Open title",
+              "url": "https://www.espn.com/golf/story/_/id/50700672/joaquin-niemann-wins-second-australian-open-title-playoff"
+            },
+            {
+              "name": "ESPN",
+              "title": "Joaquin Niemann stretches Australian Open lead; Rory McIlroy 9 back",
+              "url": "https://www.espn.com/golf/story/_/id/50690264/joaquin-niemann-stretches-australian-open-lead-rory-mcilroy-9-back"
+            },
+            {
+              "name": "ESPN",
+              "title": "McIlroy 6 strokes behind leader Niemann after 2 rounds at Australian Open",
+              "url": "https://www.espn.com/golf/story/_/id/50683462/mcilroy-6-strokes-leader-niemann-australian-open"
+            }
+          ]
+        },
+        {
+          "id": "sports-golf-3",
+          "headline": "Six Elected to World Golf Hall of Fame",
+          "summary": "Jim Furyk, Butch Harmon, and Dottie Pepper were among six people elected to the World Golf Hall of Fame. The new class will be inducted next year at St. Andrews.",
+          "whyItMatters": "This honors the lifetime achievements of top players, coaches, and contributors to the sport of golf.",
+          "explainer": "The World Golf Hall of Fame has announced its newest class of inductees, recognizing six individuals for their major contributions to the sport. Among those chosen are Ryder Cup captain Jim Furyk, renowned swing coach Butch Harmon, and LPGA major champion and broadcaster Dottie Pepper. The group will be officially inducted into the Hall of Fame during a ceremony held next year at the historic St. Andrews golf course in Scotland.",
+          "keyTerms": [
+            {
+              "term": "Hall of Fame",
+              "definition": "An organization that honors people who have achieved great success in a specific sport."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2023/0418/r1160404_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Furyk, Harmon, Pepper among 6 elected to the World Golf HOF",
+              "url": "https://www.espn.com/golf/story/_/id/50714912/jim-furyk-butch-harmon-dottie-pepper-6-elected-world-golf-hall-fame"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
