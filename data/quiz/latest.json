@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-07T23:05:19.815Z",
-  "weekEnding": "2026-12-07",
+  "generatedAt": "2026-12-08T21:31:13.961Z",
+  "weekEnding": "2026-12-08",
   "questions": [
     {
-      "storyId": "politics-world-1",
-      "question": "What did President Donald Trump threaten to do if Congress fails to extend government funding?",
+      "storyId": "region-europe-0",
+      "question": "Which political party recently won control of a German state for the first time since 1945?",
       "options": [
-        "Stop aid to Ukraine and pull US troops from NATO nations",
-        "Raise taxes on technology companies",
-        "Close all US borders immediately",
-        "Cut funding for the Supreme Court"
+        "The Socialist Party",
+        "The Green Party",
+        "The AfD",
+        "The Christian Democrats"
       ],
-      "answer": 0,
-      "explanation": "Trump warned that he will stop aid to Ukraine and withdraw American troops from NATO countries if Congress does not extend government funding."
+      "answer": 2,
+      "explanation": "Ulrich Siegmund of the AfD party is the new premier of the German state of Saxony-Anhalt."
     },
     {
       "storyId": "region-mideast-0",
-      "question": "Who announced he has formed a new government to replace Israeli Prime Minister Benjamin Netanyahu?",
+      "question": "Who is trying to form a new government to replace Benjamin Netanyahu in Israel?",
       "options": [
-        "Nafez Sabih",
         "Gadi Eisenkot",
-        "António Guterres",
-        "Jensen Huang"
+        "The Houthi leader",
+        "The President of Qatar",
+        "An unnamed military general"
       ],
-      "answer": 1,
-      "explanation": "Israeli opposition leader Gadi Eisenkot announced he formed a new government to replace Benjamin Netanyahu."
+      "answer": 0,
+      "explanation": "Opposition leader Gadi Eisenkot has formed a coalition to replace Benjamin Netanyahu."
     },
     {
-      "storyId": "top-us-1",
-      "question": "How did the U.S. military execute Nidal Hasan, who killed 13 people at Fort Hood in 2009?",
+      "storyId": "economy-us-0",
+      "question": "Why is the Federal Reserve expected to raise interest rates?",
       "options": [
-        "Lethal injection",
-        "Electric chair",
-        "Hanging",
-        "Firing squad"
+        "To make bank accounts free",
+        "To fight inflation",
+        "To help people buy more houses",
+        "To lower the price of gas"
       ],
-      "answer": 3,
-      "explanation": "The U.S. military carried out the execution by firing squad at a Texas base."
+      "answer": 1,
+      "explanation": "Raising interest rates makes borrowing money more expensive to help slow down rising prices."
+    },
+    {
+      "storyId": "sports-top-0",
+      "question": "Where will the boxing match between Tyson Fury and Anthony Joshua take place?",
+      "options": [
+        "London, England",
+        "New York, USA",
+        "Cardiff, Wales",
+        "Paris, France"
+      ],
+      "answer": 2,
+      "explanation": "The two heavyweight boxers are scheduled to fight in Cardiff this Friday."
     },
     {
       "storyId": "economy-world-0",
-      "question": "At what age did legendary investor Warren Buffett pass away?",
+      "question": "How old was famous investor Warren Buffett when he passed away?",
       "options": [
         "86",
         "90",
         "96",
-        "100"
+        "102"
       ],
       "answer": 2,
-      "explanation": "Warren Buffett, one of the world's richest investors, died at the age of 96."
-    },
-    {
-      "storyId": "region-europe-0",
-      "question": "What did Ukrainian President Volodymyr Zelenskyy warn about during his visit to London?",
-      "options": [
-        "Russia wants to target British financial markets",
-        "Britain will run out of electricity this winter",
-        "London needs more air defense systems",
-        "British banks are hiding stolen funds"
-      ],
-      "answer": 0,
-      "explanation": "Zelenskyy warned that Russia views the UK as an enemy and aims to harm its financial markets."
+      "explanation": "Warren Buffett, who led Berkshire Hathaway for many years, died at the age of 96."
     }
   ]
 }

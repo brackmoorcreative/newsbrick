@@ -1,0 +1,2766 @@
+{
+  "version": 1,
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T21:31:11.942Z",
+  "model": "gemini-3.5-flash, gemini-3.1-flash-lite",
+  "categories": [
+    {
+      "id": "top-world",
+      "title": "Top Stories · World",
+      "bricks": [
+        {
+          "id": "top-world-0",
+          "headline": "Far-Right AfD Party Takes Power in German State",
+          "summary": "Germany's far-right Alternative for Germany party has taken power in the state of Saxony-Anhalt. Lawmakers elected Ulrich Siegmund as the state premier. German Chancellor Friedrich Merz called the vote a major turning point for the country.",
+          "whyItMatters": "This election marks the first time a far-right party leads a German state since World War II, raising concerns for migrant groups and political leaders.",
+          "explainer": "Ulrich Siegmund of the Alternative for Germany (AfD) party was elected state premier of Saxony-Anhalt by local lawmakers. The vote marks the first time a far-right party has led a German state government since the end of World War II in 1945. German Chancellor Friedrich Merz described the result as a profound turning point for the nation's political landscape. Inside the parliament, far-left lawmakers disrupted the proceedings, while protests took place outside. Migrant groups expressed alarm over the result and urged federal and state officials to protect minority rights. The AfD has previously proposed separate schooling for refugees and shifting integration funding toward deportations.",
+          "keyTerms": [
+            {
+              "term": "AfD",
+              "definition": "Alternative for Germany, a far-right political party in Germany."
+            },
+            {
+              "term": "State premier",
+              "definition": "The elected leader of a state government in Germany."
+            }
+          ],
+          "disagreement": null,
+          "update": "Lawmakers elected AfD candidate Ulrich Siegmund as premier of Saxony-Anhalt, giving the far right state power in Germany for the first time since World War II.",
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Jewish student disrupts AfD vote in German state parliament",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jewish-student-disrupts-afd-vote-in-german-state-parliament?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Germany’s far-right AfD takes power in a state, a first since WWII",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Far right takes power in German state for first time since World War Two",
+              "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
+              "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+            },
+            {
+              "name": "The Guardian",
+              "title": "German migrant organisations call for protection as far-right premier elected",
+              "url": "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Far-right politician elected as German state premier for first time since 1945",
+              "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
+            }
+          ]
+        },
+        {
+          "id": "top-world-1",
+          "headline": "Zelenskyy Urges US to Keep Troops in Europe",
+          "summary": "Ukrainian President Volodymyr Zelenskyy asked the United States to keep its troops in Europe. He said American forces help deter further aggression from Russia. His request comes after US President Donald Trump threatened to cut foreign aid and pull troops out.",
+          "whyItMatters": "Changes to US troop levels or aid to Ukraine could shift European security and affect international efforts to counter Russia.",
+          "explainer": "Ukrainian President Volodymyr Zelenskyy called on the United States to maintain its troop presence across Europe. Zelenskyy argued that American forces serve as an essential deterrent against potential future aggression from Russia. His statements follow an ultimatum issued by US President Donald Trump to American lawmakers. Trump threatened to halt foreign financial and military aid to Ukraine and reduce the number of US troops stationed in Europe if Congress does not pass government funding legislation. The debate highlights growing tension between Washington and European allies over security commitments and long-term funding for Ukraine during its ongoing war with Russia.",
+          "keyTerms": [
+            {
+              "term": "Deterrent",
+              "definition": "Something that prevents an action by making the consequences seem too risky."
+            }
+          ],
+          "disagreement": null,
+          "update": "Volodymyr Zelenskyy publicly asked the US to maintain its military presence in Europe to deter Russia following Donald Trump's threats.",
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/aa0799c01bbc1a4db48b445f52600b836fbb63fc/507_0_6192_4955/master/6192.jpg?width=140&quality=85&auto=format&fit=max&s=d24fd32f0785ac0529756ab5ada51890",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+              "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia"
+            }
+          ]
+        },
+        {
+          "id": "top-world-2",
+          "headline": "Eisenkot Drafts Deal to Form Israeli Coalition Government",
+          "summary": "Israeli opposition leader Gadi Eisenkot is drafting a coalition deal with an ultra-Orthodox party to form a new government. The support gives his alliance enough seats to win a majority in parliament. Prime Minister Benjamin Netanyahu promised to lead protests against the new coalition.",
+          "whyItMatters": "A change in Israel's leadership could reshape the country's government, domestic politics, and regional security policies.",
+          "explainer": "Opposition leader Gadi Eisenkot announced his team is working on a draft coalition agreement with the ultra-Orthodox United Torah Judaism party. The party is a long-standing political ally of Prime Minister Benjamin Netanyahu. Joining Eisenkot's coalition brings seven additional lawmakers to the opposition, providing the votes needed to secure a majority in the Israeli Knesset. Meanwhile, Benjamin Netanyahu criticized the incoming government, calling it a disaster for the nation. Netanyahu pledged to lead his supporters in public demonstrations outside parliament against Eisenkot's government. The shift threatens to end Netanyahu's current leadership as parliament prepares for a final vote on the coalition.",
+          "keyTerms": [
+            {
+              "term": "Knesset",
+              "definition": "The national parliament of Israel."
+            },
+            {
+              "term": "Coalition",
+              "definition": "An alliance of political parties joining together to form a government."
+            }
+          ],
+          "disagreement": null,
+          "update": "Gadi Eisenkot drafted a coalition agreement with an ultra-Orthodox party to secure a parliamentary majority, while Benjamin Netanyahu pledged to lead protests against it.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/8b842798f72af4adf49e41ae136f790513f55acc/635_71_3508_2807/master/3508.jpg?width=140&quality=85&auto=format&fit=max&s=6257587f08cf395ddf743487ba0d743b",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Netanyahu pledges to lead protest against Eisenkot ‘government of disaster’",
+              "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament",
+              "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel"
+            }
+          ]
+        },
+        {
+          "id": "top-world-3",
+          "headline": "US Charges Executives Over Diverting Nvidia AI Chips to China",
+          "summary": "The US Department of Justice charged three men for trying to send banned computer servers to China. The servers contained advanced AI chips made by Nvidia. Officials say one Chinese executive worked on behalf of a Singapore-based company called Megaspeed.",
+          "whyItMatters": "Strict trade rules on high-tech microchips affect global technology trade and heighten tensions between major world powers.",
+          "explainer": "The United States Department of Justice announced criminal charges against three businessmen accused of violating export control laws. Prosecutors allege the men conspired to illegally divert high-performance computer servers equipped with advanced Nvidia artificial intelligence technology to China. One of the defendants, a Chinese executive, allegedly acted on behalf of Megaspeed, a technology firm based in Singapore. US export controls restrict certain advanced AI hardware from being shipped to China due to national security concerns. The charges highlight ongoing enforcement efforts by US authorities to prevent restricted American semiconductor technology from reaching Chinese entities through third-party countries and intermediary companies.",
+          "keyTerms": [
+            {
+              "term": "Export controls",
+              "definition": "Government rules that restrict selling certain goods or technology to foreign countries."
+            },
+            {
+              "term": "Semiconductor",
+              "definition": "A key material used to make computer chips and electronics."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/39d0b4886ad6901374324fc7c924aee2cf93ed46/431_0_4316_3452/master/4316.jpg?width=140&quality=85&auto=format&fit=max&s=10f17560192b820831f3ba6a314dead0",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+              "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+            },
+            {
+              "name": "BBC News",
+              "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+              "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "US government accuses executive of diverting Nvidia AI chips to China",
+              "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-4",
+          "headline": "AOC Announces Campaign for US Senate in 2028",
+          "summary": "US Representative Alexandria Ocasio-Cortez announced she will run for the US Senate in 2028. She is seeking to replace Senate Minority Leader Chuck Schumer, who is retiring. Ocasio-Cortez chose to run for Senate instead of running for president.",
+          "whyItMatters": "The decision reshapes upcoming elections for leadership in New York state and the Democratic Party.",
+          "explainer": "Progressive leader and New York Representative Alexandria Ocasio-Cortez announced her intention to run for the United States Senate in 2028. She is seeking the seat currently held by Senate Minority Leader Chuck Schumer, who recently announced he will retire at the end of his term. By entering the Senate race, Ocasio-Cortez confirmed she will not launch a campaign for the presidency in 2028. Prominent Democratic figures quickly expressed support for her announcement. Political analysts noted that her campaign could significantly impact the age profile of national political leadership, as she would be 37 years old entering the 2028 election cycle.",
+          "keyTerms": [
+            {
+              "term": "Senate",
+              "definition": "One of the two houses of the United States Congress."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://i.guim.co.uk/img/media/851279ecb157a53faccedaef660fed2dce323d68/322_0_3001_2402/master/3001.jpg?width=140&quality=85&auto=format&fit=max&s=37075a72e77e409aaecebf093073c0cd",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates"
+            },
+            {
+              "name": "BBC News",
+              "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+              "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "AOC announces Senate bid, forgoing campaign for president",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/aoc-announces-senate-bid-forgoing-campaign-for-president?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-world",
+      "title": "Politics · World",
+      "bricks": [
+        {
+          "id": "politics-world-0",
+          "headline": "Far-Right Party Takes Power in German State",
+          "summary": "Lawmakers in the German state of Saxony-Anhalt elected Ulrich Siegmund as their state premier. He belongs to the far-right Alternative for Germany party. This is the first time a far-right party leads a German state since World War II.",
+          "whyItMatters": "This political shift in Germany could lead to changes in state rules on immigration, integration, and schooling.",
+          "explainer": "On Tuesday, lawmakers in the eastern German state of Saxony-Anhalt voted for Ulrich Siegmund to become state premier. Siegmund belongs to the Alternative for Germany party, known as the AfD. His election marks the first time a far-right party has taken power in a German state since the end of World War II in 1945. German Chancellor Friedrich Merz called the result a major turning point for the country. Migrant advocacy groups expressed concern over AfD policies, which include separating refugee children in schools and redirecting integration funds toward deportations. Protests broke out both inside and outside the state parliament building during the vote.",
+          "keyTerms": [
+            {
+              "term": "state premier",
+              "definition": "The elected head of a state government in Germany."
+            },
+            {
+              "term": "far-right",
+              "definition": "Political groups that hold extreme nationalist or conservative views."
+            }
+          ],
+          "disagreement": null,
+          "update": "Lawmakers elected Ulrich Siegmund of the far-right AfD party as state premier of Saxony-Anhalt.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Jewish student disrupts AfD vote in German state parliament",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jewish-student-disrupts-afd-vote-in-german-state-parliament?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Germany’s far-right AfD takes power in a state, a first since WWII",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Far right takes power in German state for first time since World War Two",
+              "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "A far-right party will lead a German state for the 1st time since the Nazi era",
+              "url": "https://www.pbs.org/newshour/world/a-far-right-party-will-lead-a-german-state-for-the-1st-time-since-the-nazi-era"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
+              "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+            },
+            {
+              "name": "The Guardian",
+              "title": "German migrant organisations call for protection as far-right premier elected",
+              "url": "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Far-right politician elected as German state premier for first time since 1945",
+              "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-1",
+          "headline": "Israeli Opposition Prepares to Form Government",
+          "summary": "Opposition leader Gadi Eisenkot drafted a deal with an ultra-Orthodox party to secure support in parliament. The deal gives his coalition enough votes to form a new government. Former Prime Minister Benjamin Netanyahu urged his supporters to protest the move.",
+          "whyItMatters": "A change in Israel's government leadership will affect the country's domestic laws, military decisions, and foreign policy.",
+          "explainer": "Opposition leader Gadi Eisenkot has moved closer to forming a new government in Israel after drafting an agreement with the ultra-Orthodox United Torah Judaism party. The party had long been an ally of Prime Minister Benjamin Netanyahu. The support of its seven lawmakers gives Eisenkot's coalition the majority needed in the Israeli parliament, known as the Knesset, to take power. Netanyahu strongly rejected the proposed coalition and called on his supporters to demonstrate outside the Knesset building against what he described as a disaster for the nation.",
+          "keyTerms": [
+            {
+              "term": "coalition",
+              "definition": "A partnership of political parties formed to create a government majority."
+            },
+            {
+              "term": "parliament",
+              "definition": "An elected body of officials responsible for making a country's laws."
+            }
+          ],
+          "disagreement": null,
+          "update": "Opposition leader Gadi Eisenkot drafted a coalition deal with an ultra-Orthodox party to secure a parliamentary majority.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/8b842798f72af4adf49e41ae136f790513f55acc/635_71_3508_2807/master/3508.jpg?width=140&quality=85&auto=format&fit=max&s=6257587f08cf395ddf743487ba0d743b",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Netanyahu pledges to lead protest against Eisenkot ‘government of disaster’",
+              "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament",
+              "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-2",
+          "headline": "Zelenskyy Urges U.S. to Keep European Troops",
+          "summary": "Ukrainian President Volodymyr Zelenskyy asked the U.S. to keep its military forces in Europe. He said U.S. troops prevent further Russian aggression. His request follows threats by President Donald Trump to stop foreign aid and reduce U.S. military presence.",
+          "whyItMatters": "U.S. military deployment in Europe affects the war in Ukraine and general security across the continent.",
+          "explainer": "Ukrainian President Volodymyr Zelenskyy has called on the United States to maintain its military presence in Europe. He stated that American troops serve as an essential deterrent against further Russian aggression. Zelenskyy's comments came after U.S. President Donald Trump threatened to cut aid to Kyiv and reduce American forces stationed in Europe unless U.S. lawmakers pass a government funding bill. Ukraine relies heavily on U.S. military equipment, intelligence, and air defense systems like Patriot interceptors to shield its towns from Russian missile attacks.",
+          "keyTerms": [
+            {
+              "term": "deterrent",
+              "definition": "Something that discourages an enemy from taking aggressive action."
+            }
+          ],
+          "disagreement": null,
+          "update": "Ukrainian President Volodymyr Zelenskyy publicly asked the U.S. to keep troops in Europe after President Trump threatened to withdraw them.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/aa0799c01bbc1a4db48b445f52600b836fbb63fc/507_0_6192_4955/master/6192.jpg?width=140&quality=85&auto=format&fit=max&s=d24fd32f0785ac0529756ab5ada51890",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+              "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Zelenskyy urges U.S. to pressure Russia after Trump threatens to cut aid to Ukraine",
+              "url": "https://www.pbs.org/newshour/world/zelenskyy-urges-u-s-to-pressure-russia-after-trump-threatens-to-cut-aid-to-ukraine"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-3",
+          "headline": "China and Russia Vow Deeper Security Ties",
+          "summary": "Officials from China and Russia agreed to strengthen their security ties during meetings in Beijing. Both nations expressed opposition to Japan's military build-up. Russia also called for closer cooperation with China at the United Nations.",
+          "whyItMatters": "Stronger coordination between Russia and China can shift global diplomatic power and affect international security policies.",
+          "explainer": "Chinese and Russian diplomats met in Beijing to discuss strengthening their bilateral security alignment. During the talks, Chinese officials announced that both countries oppose Japan's recent efforts to build up its military forces. Meanwhile, Russian representatives expressed a desire to coordinate more closely with China on key international issues at the United Nations. The meeting highlights growing political and defense cooperation between Moscow and Beijing as both nations face rising geopolitical tensions with Western powers and regional allies in Asia.",
+          "keyTerms": [
+            {
+              "term": "United Nations",
+              "definition": "An international organization where countries gather to promote global peace and security."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "China and Russia pledge closer security ties at Beijing talks",
+              "url": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-4",
+          "headline": "French Prime Minister Faces No-Confidence Vote",
+          "summary": "French Prime Minister Lecornu faces a no-confidence vote in parliament over the national budget. He tried to bypass normal procedures to force through budget measures before year-end. Lawmakers will now vote on whether to remove his government.",
+          "whyItMatters": "If the French government falls, it could cause political chaos and delay national financial decisions in France.",
+          "explainer": "French Prime Minister Lecornu is facing a series of no-confidence votes in the country's parliament after attempting to push through key budget measures. Lecornu used special constitutional powers to bypass a standard parliamentary vote to ensure the national budget passes before the end of the year. In response, opposition lawmakers introduced motions of no confidence. If a majority of lawmakers vote against the government, the prime minister and his cabinet will be forced to resign, leaving France's national budget and political leadership in doubt.",
+          "keyTerms": [
+            {
+              "term": "no-confidence vote",
+              "definition": "A vote by lawmakers to decide if they still support the sitting prime minister and government."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "French government faces no-confidence vote over budget provision",
+              "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-world",
+      "title": "Economy · World",
+      "bricks": [
+        {
+          "id": "economy-world-0",
+          "headline": "Nestlé Investigates Cyberattack and Ransom Demand",
+          "summary": "Food maker Nestlé is investigating a cyberattack on its computer systems. A hacker group called Emperador reportedly demanded an $80 million ransom. The hackers threatened to release secret files if Nestlé does not pay.",
+          "whyItMatters": "A major cyberattack on the world's largest food company could endanger private business data and disrupt operations.",
+          "explainer": "Cyberattacks on major international companies are becoming more common. Nestlé, the Swiss company that makes KitKat and other food products, confirmed it is looking into a cybersecurity incident. Reports state that a hacker group named Emperador broke into company systems and demanded an $80 million ransom. The hackers threatened to publish confidential files online if the payment is not made. Ransomware attacks happen when criminals lock or steal corporate data and demand money to return it. Nestlé has not publicly confirmed paying any money. Security experts warn that such attacks can disrupt business supply chains and expose sensitive information.",
+          "keyTerms": [
+            {
+              "term": "Cyberattack",
+              "definition": "An attempt by hackers to damage or gain illegal access to a computer system."
+            },
+            {
+              "term": "Ransomware",
+              "definition": "Software that locks computer files until the owner pays a ransom fee."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/a25606dd5a7b0c00c19e111ed675b3669af6b8f9/469_0_2530_2024/master/2530.jpg?width=140&quality=85&auto=format&fit=max&s=47a07251951e1255db3aa6ba6db5a715",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
+              "url": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-1",
+          "headline": "Nvidia Shares Drop Following Delayed Financial Filing",
+          "summary": "Nvidia shares fell after the computer chip maker delayed its financial report. The company found accounting weaknesses linked to an affair involving its chief executive. Nvidia is working to fix its internal controls.",
+          "whyItMatters": "Stock drops at major technology companies directly affect investors and individual retirement accounts around the world.",
+          "explainer": "Nvidia is a leading technology firm that designs microchips essential for artificial intelligence and modern computers. The company recently revealed that it found material weaknesses in its internal controls over financial reporting. Nvidia connected these accounting issues to an affair involving chief executive Jensen Huang. Because of these internal problems, the company had to delay filing its official financial results with regulators. Financial markets dislike unexpected delays and accounting issues because they create uncertainty about a company's health. Investors sold off shares following the announcement, driving down Nvidia's stock price.",
+          "keyTerms": [
+            {
+              "term": "Internal controls",
+              "definition": "Accounting procedures used by a company to ensure financial reports are accurate."
+            },
+            {
+              "term": "Microchip",
+              "definition": "A small electronic device that processes information inside computers."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+              "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-2",
+          "headline": "New York Times Sues Elon Musk’s AI Company",
+          "summary": "The New York Times has sued Elon Musk’s artificial intelligence company. The newspaper says the firm used millions of articles without permission to train its Grok chatbot. The lawsuit seeks billions of dollars in damages.",
+          "whyItMatters": "The lawsuit could change how artificial intelligence companies collect information and pay news publishers.",
+          "explainer": "Artificial intelligence systems need huge amounts of text to learn how to write and answer questions. The New York Times filed a lawsuit in federal court claiming that SpaceX Super Intelligence used its published articles without consent. The newspaper says the company used millions of stories to train its Grok chatbot. According to the lawsuit, Grok sometimes repeats Times content word for word, which directs online readers away from the newspaper's website. The Times is asking for billions of dollars in damages. This case is part of a broader debate over whether AI creators must pay media outlets for using their work.",
+          "keyTerms": [
+            {
+              "term": "Copyright",
+              "definition": "A legal right that protects creator ownership over original written or artistic work."
+            },
+            {
+              "term": "Chatbot",
+              "definition": "A computer program that uses text to converse with human users."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/e836b3c9d9a0ed03c33364b86e05b0fe9c173305/337_0_3423_2739/master/3423.jpg?width=140&quality=85&auto=format&fit=max&s=d919f3b69f16f534074bde87529dc821",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
+              "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-3",
+          "headline": "US Agency Ends Decades-Old Worker Data Rule",
+          "summary": "A U.S. government commission voted to end a rule from 1966. The rule required companies to report the race and sex of their workers. Officials used that information for decades to look for job discrimination.",
+          "whyItMatters": "The decision alters how the U.S. government tracks hiring practices and monitors workplace equality.",
+          "explainer": "Since 1966, the Equal Employment Opportunity Commission required large employers in the United States to submit reports detailing the racial and gender makeup of their staff. Officials used the data to spot patterns of discrimination across industries. In a two-to-one vote, the commission ended the mandatory collection of this information. Supporters of the decision say ending the rule cuts unnecessary government paperwork for businesses. Opponents argue that losing the data will make it harder for regulators to identify unfair hiring practices and protect workers' rights across the country.",
+          "keyTerms": [
+            {
+              "term": "Commission",
+              "definition": "An official government group given authority to oversee specific public duties."
+            },
+            {
+              "term": "Discrimination",
+              "definition": "Unfair treatment of people based on qualities like race, gender, or age."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2846x2445+0+0/resize/2846x2445!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8a%2Fe0%2F8236f59249c4bd30007ab091249a%2Fap24110463113401.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
+              "url": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-africa",
+      "title": "World · Africa",
+      "bricks": [
+        {
+          "id": "region-africa-0",
+          "headline": "Ebola Outbreak in Congo Expected to Worsen",
+          "summary": "The World Health Organization warns that an Ebola outbreak in the Democratic Republic of the Congo is getting worse. Ongoing fighting in the region has blocked medical supplies and displaced many healthcare workers.",
+          "whyItMatters": "This outbreak threatens the health and safety of people living in the conflict zone by limiting their access to life-saving medical care.",
+          "explainer": "Ebola is a serious and often deadly virus that spreads through contact with infected body fluids. The Democratic Republic of the Congo (DRC) is currently managing an outbreak while simultaneously dealing with local armed conflicts. Health experts at the World Health Organization state that these clashes make it very hard for medical teams to work. Supplies have been stuck for weeks, and many doctors and nurses have been forced to flee their homes. Because the healthcare system is struggling to reach those in need, the risk of the disease spreading further within the region is growing.",
+          "keyTerms": [
+            {
+              "term": "Ebola",
+              "definition": "A rare but severe and often fatal disease caused by a virus."
+            },
+            {
+              "term": "Outbreak",
+              "definition": "A sudden start or increase of a disease in a specific place."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
+              "url": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-1",
+          "headline": "Ethiopian Athlete Found Dead at Home",
+          "summary": "Firehiwot Gesese, a 20-year-old Ethiopian runner, was found dead in her home in Addis Ababa. Her husband, who police say later took his own life, has been named as a suspect.",
+          "whyItMatters": "This case highlights a concerning trend of violence against female athletes in East Africa.",
+          "explainer": "Firehiwot Gesese was a rising star in athletics who won a bronze medal at the 2024 World Athletics Under-20 Championships in Peru. She competed in the 3,000m steeplechase. Police in Ethiopia’s capital, Addis Ababa, discovered her body on Sunday. According to a senior police official, her husband, Getahun Eshetu, is a suspect in her death and was found to have died by suicide. This incident follows a series of recent reports regarding the murders of several female runners across East Africa.",
+          "keyTerms": [
+            {
+              "term": "Steeplechase",
+              "definition": "A long-distance running race where athletes must jump over hurdles and water pits."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ed/live/89169aa0-f2ad-11f1-b68f-dbee3135a29e.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+              "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
+              "url": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-2",
+          "headline": "Kenya Court Blocks $2.5bn Health Deal",
+          "summary": "A Kenyan court ruled that a $2.5 billion health deal with the United States is unconstitutional. Judges said the government failed to follow proper rules for public participation and data protection.",
+          "whyItMatters": "This decision impacts how the government manages national health programs and international agreements involving citizen data.",
+          "explainer": "The Kenyan government had signed a large agreement worth $2.5 billion intended to improve health services in the country. However, a local court has declared the deal invalid. The court found that officials did not allow enough public input before signing the contract. Additionally, the court noted that the agreement did not do enough to protect the private medical data of Kenyan citizens, which violated the country's laws.",
+          "keyTerms": [
+            {
+              "term": "Unconstitutional",
+              "definition": "Not following the rules or principles set out in a country's constitution."
+            },
+            {
+              "term": "Data protection",
+              "definition": "Rules and practices designed to keep personal information private and secure."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2da/live/39ac9400-f2e5-11f1-9540-23dedee026a3.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+              "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-asia",
+      "title": "World · Asia & Pacific",
+      "bricks": [
+        {
+          "id": "region-asia-0",
+          "headline": "US Charges Trio Over Illegal Exports to China",
+          "summary": "The U.S. government charged three people with smuggling computer servers containing advanced Nvidia chips to China. These exports are currently restricted under U.S. trade laws meant to control technology access.",
+          "whyItMatters": "These rules affect how global tech companies like Nvidia do business and impact the competitive balance in artificial intelligence development.",
+          "explainer": "Export controls are laws that restrict the sale or transfer of sensitive technology to other countries. The U.S. government monitors these sales to ensure that powerful computer chips, which are used to train artificial intelligence, are not used to strengthen a foreign nation's military or technical capabilities. In this case, prosecutors claim the defendants tried to bypass these rules by smuggling hardware. These actions are part of a larger, ongoing effort by the U.S. to manage the flow of high-tech goods to China. If convicted, the accused could face serious legal penalties for violating trade regulations and national security safeguards.",
+          "keyTerms": [
+            {
+              "term": "Export controls",
+              "definition": "Government laws that limit or stop the shipping of certain products to other countries."
+            },
+            {
+              "term": "Artificial Intelligence (AI)",
+              "definition": "Computer technology that can perform tasks that usually require human intelligence."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/39d0b4886ad6901374324fc7c924aee2cf93ed46/431_0_4316_3452/master/4316.jpg?width=140&quality=85&auto=format&fit=max&s=10f17560192b820831f3ba6a314dead0",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+              "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "US government accuses executive of diverting Nvidia AI chips to China",
+              "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-1",
+          "headline": "North Korea Collects Public Funds for Warships",
+          "summary": "North Korea is using a smartphone app to ask citizens to donate money for building new warships. The government does not have a formal tax system, so it often relies on public fundraising to support state projects.",
+          "whyItMatters": "Citizens are being asked to contribute their personal money to help the country build its naval military power.",
+          "explainer": "North Korea is a country with a strictly controlled economy where the government manages most financial activities. Because the country officially ended its tax system decades ago, the government often asks residents to provide money or labor for specific national goals. In this instance, the state is using modern technology to request donations for its naval expansion. For the average person living there, this is another way the government requires them to support its military ambitions, which the state leaders believe is necessary for national safety and to counter foreign threats.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "North Korea is continuing to pressure its citizens to help fund military ship construction via a mobile application.",
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66c0/live/cefe9a60-f2c4-11f1-93f6-e19f06b0e08b.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "North Koreans told to use app to donate for warships",
+              "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-2",
+          "headline": "Australian Accountant Arrested for Spying",
+          "summary": "Australian police arrested an accountant accused of spying for China. Officials say he hired a private investigator to gather personal information on a pro-democracy activist from Hong Kong.",
+          "whyItMatters": "This case highlights concerns about foreign interference and the safety of political activists living in Australia.",
+          "explainer": "Spying, or espionage, involves gathering secret information to help another country, often at the expense of someone's safety or national security. In this situation, the man is accused of working on behalf of a foreign power to monitor a specific individual. Countries often have laws against such activities to protect their citizens and residents from being tracked or harassed by other nations. This arrest is part of a larger ongoing discussion in Australia about how to manage its relationship with China while protecting the rights of people living freely within its borders.",
+          "keyTerms": [
+            {
+              "term": "Espionage",
+              "definition": "The act of spying to get secret information, usually for a foreign government."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b51/live/cbf17b10-f2bc-11f1-aa81-9b4e0421d89b.png",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Australia police arrest accountant accused of spying for China",
+              "url": "https://www.bbc.co.uk/news/articles/c6qx5ln2prvno?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-3",
+          "headline": "Vietnam Plans Massive Trump Tower Skyscraper",
+          "summary": "Vietnam revealed plans to build an 86-story skyscraper in Hanoi called Trump Tower. The project is expected to cost over $900 million as Vietnam works to secure new trade agreements with the United States.",
+          "whyItMatters": "This construction project is a major investment meant to boost Vietnam's skyline and strengthen business ties with the U.S.",
+          "explainer": "Large construction projects like this are often used by countries to show they are modernizing and to attract foreign investment. By naming the building after the U.S. President, Vietnam appears to be attempting to build closer economic and diplomatic relationships. Such trade deals are important because they can lower costs for goods, increase business opportunities, and help the local economy grow. The tower would become the tallest building in Hanoi if completed as planned.",
+          "keyTerms": [
+            {
+              "term": "Skyscraper",
+              "definition": "A very tall building with many stories."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://i.guim.co.uk/img/media/207473417d6d31e17acb61090ab7c19bab0bdbe1/502_0_4933_3946/master/4933.jpg?width=140&quality=85&auto=format&fit=max&s=c91e96be005068fa84e2af0ffabc1b79",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
+              "url": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-europe",
+      "title": "World · Europe",
+      "bricks": [
+        {
+          "id": "region-europe-0",
+          "headline": "Far-Right Party Takes Power in German State",
+          "summary": "For the first time since 1945, a far-right party has taken control of a German state government. Ulrich Siegmund of the AfD party is the new premier of Saxony-Anhalt. Chancellor Friedrich Merz called this a major turning point for the country.",
+          "whyItMatters": "This shift in leadership could lead to new local laws regarding immigration, school policies, and minority protections in Germany.",
+          "explainer": "The Alternative für Deutschland (AfD) is a far-right political party in Germany. Historically, Germany has maintained a strict separation from far-right parties following the Nazi era, often called a 'firewall.' The election of Ulrich Siegmund marks the first time since the end of World War II that the AfD has secured enough support to lead a state. Critics fear the party will push for stricter deportation rules and changes to schools, while supporters have celebrated the victory. The national government and various organizations have expressed concern about how this will impact Germany's liberal democracy and the treatment of refugees and migrant communities.",
+          "keyTerms": [
+            {
+              "term": "Far-right",
+              "definition": "A political position that often supports strong national identity and strict policies on immigration."
+            },
+            {
+              "term": "Premier",
+              "definition": "The leader of a state government in Germany."
+            },
+            {
+              "term": "Liberal democracy",
+              "definition": "A system where people choose leaders through fair elections and basic human rights are protected by law."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/971f0705ae299a3d406f597dda39bd14571d43ec/538_0_4663_3733/master/4663.jpg?width=140&quality=85&auto=format&fit=max&s=93f2ba80b58b5fa9e4d1b4475a85f275",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Why Germany’s past makes this AfD breakthrough a shocking moment | Katja Hoyer",
+              "url": "https://www.theguardian.com/commentisfree/2026/dec/08/germany-afd-nazi-past-far-right-party-europe"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Share your views on the AfD taking power in a German state",
+              "url": "https://www.theguardian.com/world/2026/dec/08/callout-afd-taking-power-germany-state-europe"
+            },
+            {
+              "name": "BBC News",
+              "title": "Far right takes power in German state for first time since World War Two",
+              "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
+              "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+            },
+            {
+              "name": "The Guardian",
+              "title": "German migrant organisations call for protection as far-right premier elected",
+              "url": "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Far-right politician elected as German state premier for first time since 1945",
+              "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Ulrich Siegmund: new far-right German state leader’s smiling image masks extremist agenda",
+              "url": "https://www.theguardian.com/world/2026/dec/08/ulrich-siegmund-far-right-german-state-leader-afd-masks-extremist-agenda"
+            },
+            {
+              "name": "The Guardian",
+              "title": "In Germany we’ve forgotten how democracy crumbles. My Turkish friends know all the signs| Carolin Würfel",
+              "url": "https://www.theguardian.com/commentisfree/2026/dec/08/in-germany-weve-forgotten-how-democracy-crumbles-my-turkish-friends-know-all-the-signs"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-1",
+          "headline": "Zelenskyy Warns of Russian Threats During UK Visit",
+          "summary": "Ukrainian President Volodymyr Zelenskyy visited the UK to discuss military aid. He warned that Russia plans to target global financial markets. Meanwhile, the US is considering ending aid if a national budget deal is not reached soon.",
+          "whyItMatters": "Any change in US or UK support directly impacts Ukraine's ability to defend itself against the ongoing Russian invasion.",
+          "explainer": "President Zelenskyy met with British leaders to secure further assistance for Ukraine's war effort. The UK has pledged additional long-range Storm Shadow missiles. At the same time, there is international concern regarding US support. The Pentagon has indicated it may be forced to halt aid and withdraw troops from Europe if the US government does not pass a budget bill by its mid-December deadline. Zelenskyy cautioned that Russia intends to use hybrid attacks to destabilize Western financial systems, adding urgency to his requests for continued military and economic partnership.",
+          "keyTerms": [
+            {
+              "term": "Hybrid attack",
+              "definition": "A type of attack that uses a mix of tactics, such as cyber warfare, propaganda, and economic pressure, rather than just soldiers."
+            },
+            {
+              "term": "Deterrent",
+              "definition": "Something meant to discourage or prevent an enemy from taking aggressive action."
+            }
+          ],
+          "disagreement": null,
+          "update": "Zelenskyy is in the UK to secure support while US funding faces a new threat of suspension due to potential government shutdowns.",
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/aa0799c01bbc1a4db48b445f52600b836fbb63fc/507_0_6192_4955/master/6192.jpg?width=140&quality=85&auto=format&fit=max&s=d24fd32f0785ac0529756ab5ada51890",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+              "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia"
+            },
+            {
+              "name": "BBC News",
+              "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+              "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – as it happened",
+              "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates"
+            },
+            {
+              "name": "BBC News",
+              "title": "Zelensky comes to UK with 'stark warning' on Russia",
+              "url": "https://www.bbc.co.uk/news/videos/ckvg201xz731o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Zelensky warns UK that Russia 'hates you'",
+              "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-latam",
+      "title": "World · Latin America",
+      "bricks": [
+        {
+          "id": "region-latam-0",
+          "headline": "Search continues for pilot after crash in Florida",
+          "summary": "A Canadian pilot who flew over Cuba recently is missing after his plane crashed in Florida. Authorities are searching for him, but social media accounts linked to the pilot showed activity after the crash was reported.",
+          "whyItMatters": "The case highlights concerns regarding unauthorized flights and safety protocols in international airspace.",
+          "explainer": "Steven Mylrea, a 37-year-old Canadian pilot, is the subject of a search after his small plane went down in the Florida Everglades. The incident follows an earlier flight where he dropped leaflets over Havana, Cuba. The situation has become unusual because a social media profile connected to the pilot showed activity after the plane was reported crashed, raising questions about his whereabouts and current status. Official agencies continue to investigate the crash site and the pilot's movements.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "There is no confirmed update on the pilot's status or the reason for the post-crash social media activity.",
+          "importance": 4,
+          "image": "https://i.guim.co.uk/img/media/60c431471fa429ecd6716ff9312bc7f9076459a7/31_0_1920_1536/master/1920.jpg?width=140&quality=85&auto=format&fit=max&s=7b923c5a56170f3391e1920ad62e26e5",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
+              "url": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-1",
+          "headline": "New map shows racial segregation in Brazil",
+          "summary": "A new online map shows how race affects access to jobs and services in Brazil. Data indicates that white citizens generally have better access to infrastructure than Black citizens.",
+          "whyItMatters": "This project helps people understand inequality and how geography can limit opportunities for some families.",
+          "explainer": "A digital platform has released data that details how racial segregation persists across Brazil. The project shows that white families are more likely to live in areas with good jobs, strong infrastructure, and better services. In contrast, Black families often face barriers that keep them on the outskirts of these benefits. The project aims to provide a clear picture of how historical and social factors shape where people live and what opportunities they can access in their daily lives.",
+          "keyTerms": [
+            {
+              "term": "Segregation",
+              "definition": "The separation of groups of people, often based on race, in their daily lives."
+            },
+            {
+              "term": "Infrastructure",
+              "definition": "The basic systems a community needs to function, such as roads, public transportation, and utilities."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/5aba4d8e7606d18d8d06519ce540afb50895ad28/720_0_4419_3536/master/4419.jpg?width=140&quality=85&auto=format&fit=max&s=e7b327f0a92f917c8e6b7f919654f314",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
+              "url": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-mideast",
+      "title": "World · Middle East",
+      "bricks": [
+        {
+          "id": "region-mideast-0",
+          "headline": "Israel's Parliament Begins Countdown to Vote on New Government",
+          "summary": "Opposition leader Gadi Eisenkot has formed a coalition to replace Prime Minister Benjamin Netanyahu. The parliament now has one week to hold a confidence vote on the new government. Eisenkot secured support from a former Netanyahu ally to build a majority.",
+          "whyItMatters": "The change in government could shift Israel's national policies and its approach to the ongoing war.",
+          "explainer": "Israel's parliament, called the Knesset, must approve a new government in a vote of confidence. Gadi Eisenkot is working to lead a new coalition after a long period of political uncertainty. To succeed, he needs to unite different political parties that have often disagreed. This transition is seen as a major shift in leadership, ending the long tenure of Benjamin Netanyahu. The process is a complex political gamble that will determine the future direction of the country's policies, both internally and regarding the current conflict.",
+          "keyTerms": [
+            {
+              "term": "Coalition",
+              "definition": "A group of different political parties that join together to form a government."
+            },
+            {
+              "term": "Knesset",
+              "definition": "The name for Israel's parliament, where laws are made and the government is chosen."
+            },
+            {
+              "term": "Confidence vote",
+              "definition": "A formal vote where lawmakers decide if they still support the current or proposed government."
+            }
+          ],
+          "disagreement": null,
+          "update": "The seven-day countdown for the parliamentary vote has officially begun following confirmation of the coalition agreement.",
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/6bd653e38fa20b9dad5c4dd8db271af21c5000c3/0_797_2490_1992/master/2490.jpg?width=140&quality=85&auto=format&fit=max&s=548ecf8cf0df07b06bae0f98f6915972",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "The Guardian view on Gadi Eisenkot: ending Netanyahu’s rule is only a start | Editorial",
+              "url": "https://www.theguardian.com/commentisfree/2026/dec/08/the-guardian-view-on-gadi-eisenkot-ending-netanyahu-rule-is-only-a-start"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament",
+              "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Israel’s anti-Netanyahu government takes shape – podcast",
+              "url": "https://www.theguardian.com/news/audio/2026/dec/08/israels-anti-netanyahu-government-takes-shape-podcast"
+            },
+            {
+              "name": "BBC News",
+              "title": "Israel is on the verge of a new government. What next?",
+              "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – as it happened",
+              "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Eisenkot hopes parties will put aside grievances to oust Netanyahu. It’s a historic gamble",
+              "url": "https://www.theguardian.com/world/2026/dec/07/eisenkot-bid-oust-netanyahu-historic-gamble-coalition-israel"
+            },
+            {
+              "name": "BBC News",
+              "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+              "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-1",
+          "headline": "Severe Winter Weather Damages Thousands of Tents in Gaza",
+          "summary": "Heavy rain and high winds have flooded or destroyed over 100,000 tents used by displaced Palestinians. Authorities have named more than 1,000 camps as disaster areas. Thousands of families are currently without adequate shelter during harsh winter conditions.",
+          "whyItMatters": "The destruction of shelter significantly threatens the health and safety of hundreds of thousands of people already facing a humanitarian crisis.",
+          "explainer": "Gaza has experienced its most intense winter weather so far this season. The combination of strong winds and heavy rainfall has caused widespread damage to temporary shelters, such as tents, where many people who fled their homes are living. Because so many people are displaced, the impact on these camps is severe, leading officials to categorize them as disaster areas. This situation highlights the ongoing challenges of finding safe and warm living conditions for families during the winter months amidst the current conflict.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/99e1233375f4889725444592e94ed5b46938893e/560_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=10ea67707e530ae7142daca5c79a9ff5",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians",
+              "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-2",
+          "headline": "Houthi Militia Attacks Saudi Skyscraper and Power Plant",
+          "summary": "Yemen's Houthi militia targeted a major tower in Riyadh and a power station on a Saudi island. Saudi Arabia responded with airstrikes on Yemen, reportedly killing nine people. These attacks escalate tensions in the ongoing regional conflict.",
+          "whyItMatters": "This escalation threatens regional stability and puts energy infrastructure at risk, which can influence global fuel supply and prices.",
+          "explainer": "The Houthi militia, based in Yemen and supported by Iran, has expanded its reach by attacking sites deep inside Saudi Arabia. By targeting a prominent skyscraper in the Saudi capital and a power plant in the Red Sea, the group is intensifying its role in the regional war. The Saudi military has launched counterattacks in response. These events show how the fighting in Yemen continues to affect neighboring nations and the security of key infrastructure, including the systems used to produce electricity.",
+          "keyTerms": [
+            {
+              "term": "Militia",
+              "definition": "A military force that is not part of a country's official regular army."
+            },
+            {
+              "term": "Infrastructure",
+              "definition": "The basic physical systems of a country, such as power plants and roads, needed for it to operate."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/35336e97408c6e87f64ff838bb72421173a161b5/2638_0_6933_5545/master/6933.jpg?width=140&quality=85&auto=format&fit=max&s=217b6b7d1fba6969bee2edda04b41f26",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+              "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "top-us",
+      "title": "Top Stories · United States",
+      "bricks": [
+        {
+          "id": "top-us-0",
+          "headline": "Teenagers Charged With Murder in NYC Subway Killing",
+          "summary": "Charges were upgraded to murder for three teenagers accused of beating a Chinese immigrant chef to death on a New York subway platform. New York officials have increased police and National Guard patrols in the transit system following the attack.",
+          "whyItMatters": "This case has sparked global outrage and intensified discussions about safety and racial violence in American public transit.",
+          "explainer": "Liang Jie Cai, a 42-year-old chef and immigrant, was fatally beaten while returning home from work. The incident has drawn widespread attention and condemnation, leading to protests and calls for greater security. In response to public concern, local officials deployed additional police and National Guard members to patrol subway stations to prevent further violence. The legal system is currently processing the case against the three teenage suspects involved in the altercation. The event has also prompted high-level tributes and expressions of sympathy from international figures and communities.",
+          "keyTerms": [
+            {
+              "term": "Indicted",
+              "definition": "Formally charged with a serious crime by a legal process."
+            }
+          ],
+          "disagreement": null,
+          "update": "Teenage suspects now face murder charges following the fatal subway attack.",
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-07T233744Z_2113826499_RC293PAT9KJU_RTRMADP_3_USA-CRIME-NEW-YORK-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "NYPD and National Guard increase subway presence after fatal attack on Chinese chef",
+              "url": "https://www.pbs.org/newshour/nation/nypd-and-national-guard-increase-subway-presence-after-fatal-attack-on-chinese-chef"
+            },
+            {
+              "name": "NPR",
+              "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
+              "url": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute"
+            },
+            {
+              "name": "BBC News",
+              "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+              "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "'We cannot accept this' - Cousin of NYC subway attack victim decries assault",
+              "url": "https://www.bbc.co.uk/news/videos/c6742vk2q898o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "How the fatal NYC subway attack on Liang Jie Cai unfolded",
+              "url": "https://www.bbc.co.uk/news/videos/cwy7r14edlv7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "What we know about New York subway killing of chef Liang Jie Cai",
+              "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-us-1",
+          "headline": "Alexandria Ocasio-Cortez Announces 2028 Senate Run",
+          "summary": "Representative Alexandria Ocasio-Cortez announced she will run for the U.S. Senate in 2028. She plans to seek the seat currently held by Chuck Schumer, choosing this over a possible presidential campaign.",
+          "whyItMatters": "This decision reshapes the future of Democratic leadership in the Senate and affects which candidates might run for president in the next election.",
+          "explainer": "Alexandria Ocasio-Cortez is a prominent member of Congress known for her progressive policy positions. By announcing her intention to run for the Senate in 2028, she has signaled a shift in her political strategy. This move removes her from the pool of potential presidential candidates for that election cycle while creating a high-profile contest for the seat held by veteran Senator Chuck Schumer. Political observers are watching this development closely as it impacts the balance of power and future leadership within the Democratic Party.",
+          "keyTerms": [
+            {
+              "term": "Senate",
+              "definition": "A chamber of the U.S. Congress where two representatives from each state make national laws."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-08T134903Z_2032024542_RC24LJASM9F2_RTRMADP_3_USA-SENATE-CORTEZ-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer",
+              "url": "https://www.pbs.org/newshour/politics/ocasio-cortez-announces-2028-senate-campaign-to-replace-schumer"
+            },
+            {
+              "name": "NPR",
+              "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
+              "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate"
+            },
+            {
+              "name": "BBC News",
+              "title": "AOC puts White House ambitions on hold with safer bet on Senate run",
+              "url": "https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-us-2",
+          "headline": "Indictment Alleges Illegal Diversion of Nvidia Chips",
+          "summary": "U.S. officials charged a Chinese executive with conspiring to send restricted Nvidia artificial intelligence chips to China. Testimony also revealed that Nvidia agreed to secret conditions with Chinese regulators to secure a recent business deal.",
+          "whyItMatters": "These events involve sensitive technology that could affect international competition and national security if the chips are used for military purposes.",
+          "explainer": "Nvidia is a major U.S. company that produces powerful computer chips used for artificial intelligence. Because this technology is valuable for advanced military and scientific work, the U.S. government restricts its export to certain countries, including China. Recent legal actions allege that individuals used a Singaporean firm to bypass these rules. Separately, testimony from a company lawyer suggests Nvidia entered into private agreements with Chinese officials to ensure its business interests were protected, highlighting the complexities of international tech trade.",
+          "keyTerms": [
+            {
+              "term": "Artificial Intelligence",
+              "definition": "Computer systems designed to perform tasks that typically require human intelligence, such as learning and problem-solving."
+            },
+            {
+              "term": "Indictment",
+              "definition": "A formal accusation that a person has committed a crime."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+              "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges",
+              "url": "https://www.pbs.org/newshour/nation/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-u-s-indictment-alleges"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Nvidia and China agreed to 'non-public' conditions for key technology, testimony shows",
+              "url": "https://www.pbs.org/newshour/politics/nvidia-and-china-agreed-to-non-public-conditions-for-key-technology-testimony-shows"
+            },
+            {
+              "name": "BBC News",
+              "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+              "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-us",
+      "title": "Politics · United States",
+      "bricks": [
+        {
+          "id": "politics-us-0",
+          "headline": "White House Plans to Fund Arch With TikTok Money",
+          "summary": "The White House intends to use $300 million from a legal settlement with TikTok to fund a triumphal arch in Washington. Critics argue that using funds meant for children's privacy for a building project is illegal.",
+          "whyItMatters": "This dispute involves how the government uses money gained from consumer protection settlements, potentially setting a precedent for future legal payouts.",
+          "explainer": "The Trump administration is looking to redirect $300 million originally collected from a settlement with TikTok, which was meant to address issues regarding children's privacy. The money is intended to help pay for a planned triumphal arch in Washington, D.C. Members of Congress and other critics contend that using these specific funds for construction is against the law. Because the arch is currently tied up in court, the debate centers on whether the administration has the authority to move this money to its own building projects instead of using it for the intended purposes of user privacy protections.",
+          "keyTerms": [
+            {
+              "term": "Settlement",
+              "definition": "An official agreement intended to resolve a legal dispute, often involving a payment of money."
+            },
+            {
+              "term": "Triumphal Arch",
+              "definition": "A large, monumental structure built to commemorate a victory or an event."
+            }
+          ],
+          "disagreement": "The White House defends the use of the funds, while critics and some lawmakers argue that using privacy settlement money for a building project is illegal.",
+          "update": "The White House has officially confirmed the plan to use the $300 million from the TikTok settlement for the arch, sparking further criticism from lawmakers.",
+          "importance": 8,
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6068144",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
+              "url": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors"
+            },
+            {
+              "name": "NPR",
+              "title": "Trump administration wants to use TikTok settlement money to fund D.C. arch",
+              "url": "https://www.npr.org/2026/12/08/nx-s1-6068144/trump-administration-wants-to-use-tiktok-settlement-money-to-fund-d-c-arch"
+            },
+            {
+              "name": "NPR",
+              "title": "Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent'",
+              "url": "https://www.npr.org/2026/12/08/nx-s1-6068099/don-beyer-trump-arch-congress"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump seeks to divert TikTok settlement funds to build his triumphal arch",
+              "url": "https://www.pbs.org/newshour/show/trump-seeks-to-divert-tiktok-settlement-funds-to-build-his-triumphal-arch"
+            },
+            {
+              "name": "NPR",
+              "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
+              "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-1",
+          "headline": "Alexandria Ocasio-Cortez Announces 2028 Senate Run",
+          "summary": "Representative Alexandria Ocasio-Cortez announced she will run for the U.S. Senate in 2028. She plans to seek the seat currently held by Senator Chuck Schumer.",
+          "whyItMatters": "As a prominent progressive figure, her decision to run for the Senate rather than the presidency changes the landscape for both New York politics and national Democratic campaigns.",
+          "explainer": "Representative Alexandria Ocasio-Cortez, a well-known Democrat from New York, has confirmed she will run for a seat in the U.S. Senate in 2028. This announcement puts an end to speculation about whether she might instead seek the U.S. presidency. Because she is a high-profile leader in the progressive movement, her choice to focus on the Senate is forcing other Democratic candidates to rethink their own campaign plans. Many political observers expect her to be the front-runner for the New York seat as she seeks to succeed current Senate leader Chuck Schumer.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "This is a new development following Senator Chuck Schumer's earlier announcement that he would not seek reelection in 2028.",
+          "importance": 6,
+          "image": "https://static.politico.com/51/17/8db3db154687bf350994b1177031/u-s-congress-164-2.jpg",
+          "sources": [
+            {
+              "name": "Politico",
+              "title": "AOC’s Senate bid has the progressive left scrambling",
+              "url": "https://www.politico.com/news/2026/12/08/alexandria-ocasio-cortez-progressive-scramble-01199440"
+            },
+            {
+              "name": "NPR",
+              "title": "How AOC 'exploded the possibility' of who can be in politics",
+              "url": "https://www.npr.org/2026/12/08/nx-s1-6069485/how-aoc-exploded-the-possibility-of-who-can-be-in-politics"
+            },
+            {
+              "name": "NPR",
+              "title": "Alexandria Ocasio-Cortez announces plans for 2028 Senate bid",
+              "url": "https://www.npr.org/2026/12/08/nx-s1-6069461/alexandria-ocasio-cortez-announces-plans-for-2028-senate-bid"
+            },
+            {
+              "name": "Politico",
+              "title": "‘I think she cruises’: AOC starts to clear the New York Senate field",
+              "url": "https://www.politico.com/news/2026/12/08/alexandria-ocasio-cortez-senate-new-york-field-01198479"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer",
+              "url": "https://www.pbs.org/newshour/politics/ocasio-cortez-announces-2028-senate-campaign-to-replace-schumer"
+            },
+            {
+              "name": "NPR",
+              "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
+              "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate"
+            },
+            {
+              "name": "Politico",
+              "title": "AOC announces run for the Senate",
+              "url": "https://www.politico.com/news/2026/12/08/aoc-2028-senate-new-york-01197823"
+            },
+            {
+              "name": "Politico",
+              "title": "Progressives are waiting on AOC",
+              "url": "https://www.politico.com/video/2026/12/07/progressives-are-waiting-on-aoc-2249070"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-2",
+          "headline": "Supreme Court Hears Arizona Voter Registration Case",
+          "summary": "The Supreme Court is reviewing a strict Arizona law that requires proof of citizenship for voter registration. The case examines a state's power to purge voter rolls close to an election.",
+          "whyItMatters": "The court's decision will clarify how much authority states have to set their own rules for who can register to vote in federal elections.",
+          "explainer": "The Supreme Court is currently examining an Arizona law that requires people to provide proof of citizenship when registering to vote. The case also looks at the state's ability to remove names from voter rolls, a process known as purging, even shortly before an election occurs. At the heart of the dispute is the balance between a state's right to manage its own elections and federal requirements for voting access. The ruling could affect how other states conduct voter registration and manage their records for future federal elections.",
+          "keyTerms": [
+            {
+              "term": "Voter Rolls",
+              "definition": "The official list of people who are registered to vote in a specific area."
+            },
+            {
+              "term": "Purge",
+              "definition": "The act of removing names of people from the list of registered voters."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-08T170131Z_710752932_RC2P3PAOJOES_RTRMADP_3_USA-COURT-VOTING-ARIZONA-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "LISTEN: Supreme Court hears RNC appeal over Arizona citizenship proof and voter-roll purges",
+              "url": "https://www.pbs.org/newshour/politics/listen-supreme-court-hears-rnc-appeal-over-arizona-citizenship-proof-and-voter-roll-purges"
+            },
+            {
+              "name": "NPR",
+              "title": "A Supreme Court case tests the limits of a state's power over voter registration",
+              "url": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-3",
+          "headline": "Supreme Court Reviews Gender-Affirming Care Lawsuit",
+          "summary": "The Supreme Court is considering whether parents have the right to challenge state laws that limit gender-affirming care for minors. The court's conservative majority appeared open to letting the legal challenge proceed.",
+          "whyItMatters": "This case impacts the ability of families to use the court system to contest government policies concerning medical care for children.",
+          "explainer": "The Supreme Court is evaluating a case where parents are attempting to challenge laws that restrict gender-affirming care for people under the age of 18. During the arguments, the justices discussed whether parents should be legally allowed to sue over these state-level policies. The conservative majority of the court signaled they might allow the case to go forward, though they may limit how broad the challenge can be. The final decision will determine the future of legal efforts to overturn or support these specific health care regulations.",
+          "keyTerms": [
+            {
+              "term": "Gender-affirming care",
+              "definition": "Medical or social support that helps people transition to a gender that matches their identity."
+            }
+          ],
+          "disagreement": null,
+          "update": "The court is continuing to weigh whether the parents' specific lawsuit can move forward after earlier discussions on the topic.",
+          "importance": 5,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-07T110022Z_2064143200_RC2F0JAAD9DT_RTRMADP_3_USA-COURT-TRANSGENDER-RUNAWAYS-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "LISTEN: Supreme Court considers parental rights to challenge gender-affirming care for minors",
+              "url": "https://www.pbs.org/newshour/politics/listen-live-supreme-court-considers-parental-rights-to-challenge-gender-affirming-care-for-minors"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-us",
+      "title": "Economy · United States",
+      "bricks": [
+        {
+          "id": "economy-us-0",
+          "headline": "Federal Reserve Expected to Raise Interest Rates",
+          "summary": "The Federal Reserve is expected to raise interest rates this week to fight inflation. Experts believe the Fed may signal more increases for next year as concerns about rising prices remain widespread.",
+          "whyItMatters": "Higher interest rates make it more expensive for you to borrow money for things like homes, cars, and credit cards.",
+          "explainer": "The Federal Reserve is the central bank of the United States. Its job is to keep the economy stable by managing interest rates. When the Fed raises rates, it becomes more expensive for banks to borrow money, which usually causes interest rates on loans for everyday people and businesses to go up. The goal is to slow down spending to stop prices from rising too quickly, a process called fighting inflation. If the Fed continues to hike rates next year, the cost of debt could remain high for a long time, affecting household budgets across the country.",
+          "keyTerms": [
+            {
+              "term": "Inflation",
+              "definition": "The rate at which prices for goods and services rise over time."
+            },
+            {
+              "term": "Federal Reserve",
+              "definition": "The central bank of the U.S. that manages the country's money supply and interest rates."
+            }
+          ],
+          "disagreement": null,
+          "update": "The Federal Reserve is holding a new round of meetings with expectations for a rate hike to be confirmed this week.",
+          "importance": 9,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-13T110045Z_1230959261_RC2ICOA01MMA_RTRMADP_3_USA-FED-AI-1024x689.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
+              "url": "https://www.pbs.org/newshour/economy/watch-live-fed-chair-warsh-holds-news-conference-after-latest-interest-rate-decision-2"
+            },
+            {
+              "name": "CNBC",
+              "title": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
+              "url": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html"
+            },
+            {
+              "name": "CNBC",
+              "title": "Peterson: Why this could be the last boring Fed meeting",
+              "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
+            },
+            {
+              "name": "CNBC",
+              "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+              "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+            },
+            {
+              "name": "CNBC",
+              "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+              "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-1",
+          "headline": "Tesla and SpaceX Call Off Merger Plans",
+          "summary": "Tesla and SpaceX stopped talks to join their two companies together. They could not agree on the value of the businesses or the terms of a deal. The two companies are both led by Elon Musk.",
+          "whyItMatters": "This decision impacts investors who were watching the companies' future growth plans and market value.",
+          "explainer": "A merger happens when two separate companies agree to combine into one single entity. Investors often watch mergers closely because they can change how much a company is worth and how it operates. Tesla is a car maker, while SpaceX focuses on space travel. Both companies have the same leader, Elon Musk. Because a deal between these two would have been very large, its cancellation changes the outlook for Tesla investors who were looking for new ways for the company to grow.",
+          "keyTerms": [
+            {
+              "term": "Merger",
+              "definition": "When two companies join together to form one larger company."
+            }
+          ],
+          "disagreement": null,
+          "update": "Tesla and SpaceX have officially ended merger talks after failing to reach an agreement.",
+          "importance": 7,
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6068287",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "The merger between Tesla and SpaceX has been called off",
+              "url": "https://www.npr.org/2026/12/08/nx-s1-6068287/the-merger-between-tesla-and-spacex-has-been-called-off"
+            },
+            {
+              "name": "CNBC",
+              "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
+              "url": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Tesla and SpaceX call off merger talks after failing to agree to terms",
+              "url": "https://www.pbs.org/newshour/economy/tesla-and-spacex-call-off-merger-talks-after-failing-to-agree-to-terms"
+            },
+            {
+              "name": "NPR",
+              "title": "Tesla and SpaceX call off a merger — at least for now",
+              "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-2",
+          "headline": "U.S. Stock Exchanges Start 23-Hour Trading",
+          "summary": "Major U.S. stock exchanges have started trading 23 hours a day, five days a week. The schedule allows trading almost around the clock with a short break for maintenance each day.",
+          "whyItMatters": "Extended hours allow more people to trade at any time, but experts warn it may increase risks for individual investors.",
+          "explainer": "Traditionally, the U.S. stock market had set hours during the day. By extending these to 23 hours a day, exchanges allow trades to happen during more time zones. Supporters argue this makes the market more accessible. Others worry that trading overnight can be risky for everyday investors because there are fewer professional traders active, which can lead to wilder price swings and less protection during unexpected events.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Trading has officially begun under the new 23-hour schedule following the initial launch.",
+          "importance": 7,
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6068031",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "How 23/5 stock trading could change the markets",
+              "url": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Wall Street was up all night as first day of 23-hour trading kicks off",
+              "url": "https://www.pbs.org/newshour/economy/wall-street-was-up-all-night-as-first-day-of-23-hour-trading-kicks-off"
+            },
+            {
+              "name": "NPR",
+              "title": "Why 5 major U.S. stock exchanges are extending trading hours",
+              "url": "https://www.npr.org/2026/12/07/nx-s1-6065202/why-5-major-u-s-stock-exchanges-are-extending-trading-hours"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-3",
+          "headline": "EEOC Ends Requirement for Employee Demographic Reporting",
+          "summary": "The Equal Employment Opportunity Commission voted to stop a 60-year-old rule. Companies no longer have to report data on the race and sex of their workers to the government.",
+          "whyItMatters": "This data was used to spot patterns of job discrimination, and ending it may make it harder to track fair hiring practices.",
+          "explainer": "The Equal Employment Opportunity Commission (EEOC) is a federal agency that enforces laws against workplace discrimination. Since 1966, companies were required to provide information about the race and gender of their employees to help the agency track if certain groups were being treated unfairly or kept out of jobs. By ending this reporting, the agency will no longer collect this demographic data, which changes how the government looks for potential bias in hiring and promotions.",
+          "keyTerms": [
+            {
+              "term": "Discrimination",
+              "definition": "Unfair treatment of a person or group based on things like their race or gender."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2846x2445+0+0/resize/2846x2445!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8a%2Fe0%2F8236f59249c4bd30007ab091249a%2Fap24110463113401.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
+              "url": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-top",
+      "title": "Sports · Top Headlines",
+      "bricks": [
+        {
+          "id": "sports-top-0",
+          "headline": "Tyson Fury and Anthony Joshua set for boxing showdown",
+          "summary": "Heavyweight boxers Tyson Fury and Anthony Joshua are preparing for their long-awaited fight in Cardiff this Friday. The two rivals have exchanged years of public barbs before finally meeting in the ring.",
+          "whyItMatters": "This highly anticipated match is a major event for boxing fans and represents a long-standing rivalry in the heavyweight division.",
+          "explainer": "Tyson Fury and Anthony Joshua are two of the most famous British heavyweight boxers. Fans have waited years for them to face each other in a professional bout. The fight will take place this Friday in Cardiff, Wales. Both fighters have spoken to the media about their training and their expectations for the match. Experts and boxing figures continue to analyze how each fighter might perform, especially given the history of their public rivalry, which has played out through interviews and social media for several years.",
+          "keyTerms": [
+            {
+              "term": "Heavyweight",
+              "definition": "A weight class in boxing for the heaviest fighters."
+            },
+            {
+              "term": "Bout",
+              "definition": "A short period of intense activity, in this case, a boxing match."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f420/live/8000b380-f332-11f1-99a1-253766e7ad8b.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Klitschko predicts victory for 'powerhouse' Joshua",
+              "url": "https://www.bbc.co.uk/sport/boxing/articles/cm5y1r66725no?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Fury wary of flu but predicts 'early night' against Joshua",
+              "url": "https://www.bbc.co.uk/sport/boxing/articles/cjn50pww5qvzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "'Fury's biggest fight was overcoming his demons' - Warren",
+              "url": "https://www.bbc.co.uk/sport/boxing/articles/c51k9vvdj98mo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Years of internet beef, now it's about to get real - Joshua",
+              "url": "https://www.bbc.co.uk/sport/boxing/videos/cm3rg3y2e7l2o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Fury v Joshua - who wins at their best?",
+              "url": "https://www.bbc.co.uk/sport/boxing/videos/cqlye1jk2v2lo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Watch Fury & Joshua's earliest BBC interviews",
+              "url": "https://www.bbc.co.uk/sport/boxing/videos/c5kg7v7vpw7yo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-1",
+          "headline": "Manchester City appeal against financial rule charges",
+          "summary": "Manchester City is preparing an appeal against charges for breaking over 100 Premier League financial rules. The club maintains that its defense against the claims is strong.",
+          "whyItMatters": "The outcome of this case could impact the club's future and how financial rules are enforced across professional football.",
+          "explainer": "The Premier League has accused Manchester City of violating its financial rules over a period of many years. These rules are designed to ensure teams manage their money fairly. The club faces more than 100 separate charges. An independent report detailing these findings spans nearly 1,000 pages. Manchester City plans to challenge these charges through a legal appeal process, arguing that the evidence against them is incorrect. The final decision could have major consequences for the team's standing in English football.",
+          "keyTerms": [
+            {
+              "term": "Financial Rules",
+              "definition": "Regulations that set limits on how much money a sports team can spend."
+            },
+            {
+              "term": "Appeal",
+              "definition": "A formal request to a higher authority to change a decision."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7d4/live/eb3d5d90-f31b-11f1-b94d-ad6c8e568ee6.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Manchester City say their defence is irrefutable - this is their argument",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Premier League",
+              "url": "https://www.bbc.co.uk/iplayer/episode/m0036dhq?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "The unexpected and surprising details in the 958-page Man City document",
+              "url": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-2",
+          "headline": "Ethiopian athlete found dead in home",
+          "summary": "Ethiopian runner Gesese has been found dead at the age of 20. Police discovered her body hidden under a bed.",
+          "whyItMatters": "The death of a rising young athlete is a shock to the global sports community and her home country.",
+          "explainer": "Gesese was a talented athlete who gained fame in 2024. She achieved a bronze medal in the 3,000-meter steeplechase at a world-level youth competition in Peru. Her death is currently a subject of investigation, and officials confirmed her body was discovered concealed under a bed. She was considered a promising talent for Ethiopia’s future in track and field.",
+          "keyTerms": [
+            {
+              "term": "Steeplechase",
+              "definition": "A running race that includes jumping over obstacles and water pits."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ed/live/89169aa0-f2ad-11f1-b68f-dbee3135a29e.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Ethiopian athlete Gesese killed and body hidden under bed",
+              "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-3",
+          "headline": "Jockey Billy Loughnane sets new British record",
+          "summary": "Billy Loughnane has broken a 79-year-old record for the most flat horse racing wins in a single year. He beat the previous record set by Sir Gordon Richards.",
+          "whyItMatters": "Breaking a long-standing historical record marks a significant milestone in the sport of horse racing.",
+          "explainer": "Billy Loughnane is a professional jockey who competes in flat racing, a type of horse racing without hurdles. By winning more races than anyone else in a calendar year, he surpassed a record that had stood since 1946. Sir Gordon Richards, a famous jockey, previously held the record, making Loughnane's achievement a notable piece of sporting history.",
+          "keyTerms": [
+            {
+              "term": "Jockey",
+              "definition": "A person who rides horses in professional races."
+            },
+            {
+              "term": "Flat Racing",
+              "definition": "Horse races that take place on a track without any jumps or obstacles."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd0f/live/b4753f30-f2f8-11f1-b2f5-7586a7efd2e4.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Loughnane breaks record for Flat wins in calendar year",
+              "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c3grep0z8y7wo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nfl",
+      "title": "Sports · NFL",
+      "bricks": [
+        {
+          "id": "sports-nfl-0",
+          "headline": "Vikings Linebacker Andrew Van Ginkel Out For Season",
+          "summary": "Minnesota Vikings linebacker Andrew Van Ginkel will miss the rest of the season. He has a shoulder injury that requires surgery.",
+          "whyItMatters": "This injury removes a key defensive player from the Vikings lineup for the remainder of the season.",
+          "explainer": "In the NFL, players who suffer significant injuries often undergo surgery to repair damaged tissue or bone. When a season-ending injury occurs, the team must move the player to a reserve list, which frees up a spot on the active roster for another player. For the Vikings, the loss of a starting linebacker forces the team to rely on backup players to fill the void during critical games as they push toward the playoffs. Surgery is typically chosen when recovery times are too long for a return within the current season schedule.",
+          "keyTerms": [
+            {
+              "term": "Linebacker",
+              "definition": "A defensive football player who plays behind the line of scrimmage to stop runs and defend against passes."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2025/1106/r1571458_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Vikings LB Andrew Van Ginkel (shoulder) out for season",
+              "url": "https://www.espn.com/nfl/story/_/id/50722679/vikings-andrew-van-ginkel-shoulder-year-sources-say"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-1",
+          "headline": "Former NFL Stars Advance In Hall Of Fame Voting",
+          "summary": "Twenty-five former players moved to the next round of Pro Football Hall of Fame voting. This group includes first-time candidates like Ben Roethlisberger and Rob Gronkowski.",
+          "whyItMatters": "This process determines which legendary players will receive the highest honor in professional football.",
+          "explainer": "The Pro Football Hall of Fame honors players, coaches, and contributors who had exceptional careers in the NFL. To be eligible, a player must be retired for five consecutive seasons. The voting process involves a selection committee that gradually narrows down a list of candidates. Being selected for the Hall of Fame is widely considered the pinnacle of an individual's professional football career, cementing their status among the greatest players in the history of the sport.",
+          "keyTerms": [
+            {
+              "term": "Hall of Fame",
+              "definition": "A place that honors the most accomplished and influential people in the history of a specific sport."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2018/1218/r479144_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Roethlisberger, Peterson, Gronkowski, Brown, Sherman advance in HOF voting",
+              "url": "https://www.espn.com/nfl/story/_/id/50723014/pro-football-hall-fame-trims-2027-player-nominees-25"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nba",
+      "title": "Sports · NBA",
+      "bricks": [
+        {
+          "id": "sports-nba-0",
+          "headline": "Buss Family Expected To Sell Lakers Stake",
+          "summary": "The Buss family plans to sell its remaining 17.8% share of the Los Angeles Lakers to Josh Kushner and Bob Iger. A judge recently delayed a hearing in a lawsuit involving family members who wanted to sell the stake without permission.",
+          "whyItMatters": "This change in ownership will bring new leadership to one of the most famous franchises in professional sports.",
+          "explainer": "The Los Angeles Lakers are a historic NBA team currently owned by the Buss family. Recently, there has been internal disagreement within the family regarding the future of their interest in the team. Jeanie Buss, who is part of the family, sued her siblings after they moved to sell a portion of the team's ownership stake without her agreement. Now, reports indicate the family intends to sell their remaining 17.8% stake to a group including Josh Kushner and Bob Iger. If the NBA approves this deal, Kushner would become the new controlling owner of the team. A court has delayed a hearing regarding the ongoing family legal dispute while these negotiations move forward.",
+          "keyTerms": [
+            {
+              "term": "Stake",
+              "definition": "A share or financial interest in a business or company."
+            },
+            {
+              "term": "Controlling owner",
+              "definition": "The person who has the most power to make decisions for a professional sports team."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757134_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Buss family expected to sell Lakers stake to Josh Kushner, Bob Iger",
+              "url": "https://www.espn.com/nba/story/_/id/50719313/buss-family-expected-agree-sell-lakers-stake-josh-kushner-bob-iger"
+            },
+            {
+              "name": "ESPN",
+              "title": "Continuance in Jeanie Buss lawsuit against siblings in Lakers sale",
+              "url": "https://www.espn.com/nba/story/_/id/50723732/buss-siblings-agree-sell-lakers-stake-amid-suit"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-1",
+          "headline": "Stephen Curry Returns With 47 Points In Warriors Win",
+          "summary": "Stephen Curry returned to the court after missing nine games with a muscle injury. He scored 47 points to help the Golden State Warriors beat the New Orleans Pelicans by one point.",
+          "whyItMatters": "Curry's return and scoring performance are major boosts for the Warriors as they compete in a tough Western Conference.",
+          "explainer": "Stephen Curry had been sidelined for nine games due to a torn right oblique muscle, which is a muscle in the side of the torso. His absence was a significant challenge for the Golden State Warriors, a team that relies heavily on his scoring and leadership. In his first game back, Curry performed well, scoring 47 points to lead his team to a narrow 120-119 victory over the New Orleans Pelicans. This win is important for the Warriors as they look to maintain their position in the standings during the middle of the NBA season.",
+          "keyTerms": [
+            {
+              "term": "Oblique muscle",
+              "definition": "A muscle located along the side of the abdomen that helps with twisting and bending."
+            },
+            {
+              "term": "Sidelined",
+              "definition": "When a player is unable to participate in games due to an injury or other reason."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757141_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Curry, 'national treasure,' returns from 9-game absence, nets 47 in Warriors' win",
+              "url": "https://www.espn.com/nba/story/_/id/50719655/stephen-curry-scores-47-return-warriors-top-pelicans"
+            },
+            {
+              "name": "ESPN",
+              "title": "Stephen Curry scores 47 in his return from injury and the Warriors hold off the Pelicans 120-119",
+              "url": "http://www.espn.com/nba/recap?gameId=401937106"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-2",
+          "headline": "NBA Disputes Claims Regarding Jontay Porter",
+          "summary": "The NBA denies Jontay Porter’s claims that league officials knew about his gambling addiction. The league says Porter violated its main rule against integrity by participating in a plan to fix betting results.",
+          "whyItMatters": "This dispute highlights the league's strict efforts to keep betting scandals from hurting the fairness of its games.",
+          "explainer": "Jontay Porter was banned from the NBA after an investigation found he provided private information to sports bettors and limited his own participation in games to influence betting outcomes. This is known as a prop-fixing scheme. Porter later claimed that the league was aware of his gambling addiction before these events happened. The NBA has officially disputed this statement, maintaining that it was not aware of his addiction and that Porter’s actions were a clear violation of the league's fundamental rules meant to protect the fairness of every game.",
+          "keyTerms": [
+            {
+              "term": "Prop-fixing",
+              "definition": "An act where a player intentionally affects specific statistics in a game to help people who placed bets on those stats."
+            },
+            {
+              "term": "Integrity",
+              "definition": "The quality of being honest and fair in a way that keeps the sport trusted by fans."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757056_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "NBA disputes Jontay Porter's claims that league knew about gambling addiction",
+              "url": "https://www.espn.com/nba/story/_/id/50717780/nba-disputes-porter-claims-league-knew-gambling"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-3",
+          "headline": "Nancy Walton Laurie Leads Bid For Las Vegas Team",
+          "summary": "Sources say Nancy Walton Laurie and Bill Laurie are the top candidates to own a future NBA expansion team in Las Vegas. The league has not yet officially named the winning group.",
+          "whyItMatters": "Adding a new team in Las Vegas would change the structure of the NBA and add a major professional sports market.",
+          "explainer": "The NBA is currently considering adding new teams to the league, a process known as expansion. Las Vegas has frequently been mentioned as a top city for a potential new franchise. Reports indicate that a group led by Nancy Walton Laurie and Bill Laurie is the frontrunner to secure the rights to bring an NBA team to that city. If the deal proceeds, it would bring a new team to the league, which would require changes to the current conference and division setups to accommodate the new club.",
+          "keyTerms": [
+            {
+              "term": "Expansion",
+              "definition": "The process of a league adding new teams to its roster."
+            },
+            {
+              "term": "Franchise",
+              "definition": "A professional sports team that is part of a larger league."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757083_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Nancy Walton Laurie group favorite to win bid for NBA's Las Vegas team",
+              "url": "https://www.espn.com/nba/story/_/id/50721156/sources-walmart-heiress-favorite-win-bid-nba-vegas-team"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-wnba",
+      "title": "Sports · WNBA",
+      "bricks": [
+        {
+          "id": "sports-wnba-0",
+          "headline": "Fever Hire Becky Bonner as New General Manager",
+          "summary": "The Indiana Fever hired Becky Bonner as the team's new general manager. She previously worked as an executive for the Orlando Magic.",
+          "whyItMatters": "The general manager makes important decisions about team players and coaching that impact the Fever's future success.",
+          "explainer": "In professional sports, a general manager acts as the person in charge of building a team. They are responsible for hiring coaches, scouting players, and making trades to improve the roster. Becky Bonner will now lead these efforts for the Indiana Fever, moving from her previous role with the Orlando Magic.",
+          "keyTerms": [
+            {
+              "term": "General Manager",
+              "definition": "The person responsible for managing team staff and selecting the players who compete for the team."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757368_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Fever hiring Magic executive Becky Bonner as GM",
+              "url": "https://www.espn.com/wnba/story/_/id/50724174/fever-hiring-magic-executive-becky-bonner-gm-sources-say"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mlb",
+      "title": "Sports · MLB",
+      "bricks": [
+        {
+          "id": "sports-mlb-0",
+          "headline": "Clase found guilty in baseball betting trial",
+          "summary": "A jury found Cleveland Guardians pitcher Emmanuel Clase guilty of rigging pitches. He worked with bettors to influence game results in exchange for money.",
+          "whyItMatters": "This case highlights risks to the fairness and integrity of professional sports.",
+          "explainer": "A federal jury has reached a verdict in the case involving Emmanuel Clase, a professional baseball pitcher. The court found that Clase participated in a scheme to influence the outcome of pitches during games. By coordinating these actions with outside bettors, he was able to receive secret payments, known as kickbacks. This type of activity is strictly forbidden in professional sports because it undermines the honesty and competitive fairness that fans expect. Legal consequences for such actions can include prison time and permanent bans from the sport. The case serves as a major reminder of how sports organizations try to monitor and prevent illegal gambling influence within their games.",
+          "keyTerms": [
+            {
+              "term": "Kickbacks",
+              "definition": "An illegal payment of money made to someone in return for an action that favors the person paying."
+            },
+            {
+              "term": "Conspiring",
+              "definition": "Secretly planning with others to do something illegal or harmful."
+            }
+          ],
+          "disagreement": null,
+          "update": "The jury has now returned a guilty verdict following the conclusion of their deliberations.",
+          "importance": 9,
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756932_2_1296x518_5-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Jury finds Guardians closer Clase guilty in 'rigged pitches' case",
+              "url": "https://www.espn.com/mlb/story/_/id/50715063/jury-finds-guardians-closer-clase-guilty-rigged-pitches-case"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-1",
+          "headline": "Managers Bochy and Baker enter Hall of Fame",
+          "summary": "Bruce Bochy and Dusty Baker were elected to the Baseball Hall of Fame. A committee of experts chose the two managers for this honor on Sunday.",
+          "whyItMatters": "This recognizes the long careers and leadership of two of baseball's most successful managers.",
+          "explainer": "Bruce Bochy and Dusty Baker have been officially voted into the Baseball Hall of Fame. The Contemporary Era Committee, which consists of various baseball experts and historians, selected these two men for their outstanding careers as managers. Managers are the leaders who guide players during games, make decisions about strategy, and help organize the team. Both Bochy and Baker have earned many wins over their long careers, earning the respect of players and fans across the country. Being elected to the Hall of Fame is the highest honor a person in baseball can receive, ensuring their history is remembered forever.",
+          "keyTerms": [
+            {
+              "term": "Hall of Fame",
+              "definition": "A place that honors people who have made the biggest contributions to a specific sport."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2020/0427/r693176_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bruce Bochy, Dusty Baker elected to baseball's Hall of Fame",
+              "url": "https://www.espn.com/mlb/story/_/id/50710001/bruce-bochy-dusty-baker-elected-baseball-hall-fame"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-2",
+          "headline": "MLB suspends drug testing program",
+          "summary": "Major League Baseball and its players' union have stopped drug testing. This occurred because their previous agreement on the rules ended.",
+          "whyItMatters": "The lack of testing changes how the league monitors player health and fair play until a new deal is reached.",
+          "explainer": "Major League Baseball has paused its drug testing program. This decision follows the expiration of the previous contract between the league and the players' union. Drug testing is used to ensure that players do not use substances that provide an unfair physical advantage or put their long-term health at risk. Without an active agreement in place, there are no current rules requiring athletes to undergo these tests. Both sides will need to negotiate a new contract before the program can resume. This pause is part of larger labor discussions between team owners and the athletes.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "This follows yesterday's report that testing has been suspended due to an expired agreement.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2022/0308/r983740_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Report: MLB, union suspend drug testing following lapse of agreement",
+              "url": "https://www.espn.com/mlb/story/_/id/50714680/mlb-union-suspend-drug-testing-according-report"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-3",
+          "headline": "Padres use deferred payments in player contract",
+          "summary": "The San Diego Padres signed Seiya Suzuki to a contract that pays money until 2050. Part of the $110 million total will be paid long after he retires.",
+          "whyItMatters": "Deferred payments allow teams to manage their budgets differently while players receive money well into their future.",
+          "explainer": "Some MLB teams are using a strategy called deferred payments to pay their players. In a recent contract, the San Diego Padres agreed to pay outfielder Seiya Suzuki over a long period. While the contract is worth $110 million, some of that money will not be given to him until the year 2050. By delaying these payments, teams can balance their current finances more easily. This allows teams to sign players while spreading out the costs over several decades, which can impact how much money the team has available for other players or stadium improvements in the future.",
+          "keyTerms": [
+            {
+              "term": "Deferred payments",
+              "definition": "Money that is earned now but will be paid out to the person at a much later date."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": null,
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Padres to pay deferred payments to Seiya Suzuki until 2050",
+              "url": "https://www.espn.com/mlb/story/_/id/50687535/padres-pay-deferred-payments-seiya-suzuki-2050"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-4",
+          "headline": "Writer Scott Miller wins baseball honor",
+          "summary": "The late reporter Scott Miller was awarded the BBWAA Career Excellence Award. He was honored for his writing about baseball throughout his life.",
+          "whyItMatters": "This award recognizes the role journalists play in sharing the history and stories of baseball with fans.",
+          "explainer": "The Baseball Writers' Association of America (BBWAA) has honored Scott Miller with the Career Excellence Award. Miller, who passed away in 2025, was a reporter and author known for his detailed coverage of the sport. The award recognizes writers who have shown great dedication to the game through their storytelling and reporting. By documenting the successes, failures, and daily lives of players, writers like Miller help connect fans to the sport's deep history. This honor is given to those who have significantly shaped how the public understands baseball over their careers.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2015/0802/mlb_baseball_b1_600x400.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Writer Scott Miller, who died in 2025, wins BBWAA Career Excellence Award",
+              "url": "https://www.espn.com/mlb/story/_/id/50723479/late-writer-scott-miller-wins-bbwaa-career-excellence-award"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nhl",
+      "title": "Sports · NHL",
+      "bricks": [
+        {
+          "id": "sports-nhl-0",
+          "headline": "Devils Win Eighth Straight, Score Nine Goals",
+          "summary": "The New Jersey Devils beat the New York Rangers 9-2 on Monday. The team tied a franchise record for most goals in one game. Luke Evangelista set a season record with six points in the match.",
+          "whyItMatters": "This win shows the Devils are currently one of the strongest teams, which could help them reach the playoffs and impact their season standing.",
+          "explainer": "The New Jersey Devils showed strong offensive play by scoring nine goals against the New York Rangers. This score is quite high for an NHL game, where scores are usually much lower. By winning this game, the Devils have now won eight games in a row. This streak ties a team record for the franchise, showing that the team is performing at a very high level right now. Luke Evangelista played a key role by getting six points in this one game, which means he either scored a goal or helped another player score six separate times.",
+          "keyTerms": [
+            {
+              "term": "Franchise",
+              "definition": "A professional sports team that is part of a league."
+            },
+            {
+              "term": "Points",
+              "definition": "A stat that adds up a player's total goals and assists."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757154_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Devils win eighth straight, tie franchise record with 9 goals in rout of Rangers",
+              "url": "https://www.espn.com/nhl/story/_/id/50719997/devils-tie-franchise-record-goals-9-2-rout-rangers"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-1",
+          "headline": "Capitals Defeat Canucks 4-2",
+          "summary": "The Washington Capitals beat the Vancouver Canucks 4-2 on Monday. Player Cole Hutson scored a goal and had an assist. This keeps his seven-game point streak going.",
+          "whyItMatters": "Winning or losing individual games affects how teams rank in their division and their chance of making the playoffs.",
+          "explainer": "The Washington Capitals won their game against the Vancouver Canucks on Monday night. A key part of the game was the performance of Cole Hutson. Hutson scored one goal himself and helped a teammate score another. With these two plays, he extended his point streak to seven games, meaning he has helped his team score in every game for over a week. These consistent individual efforts are important for helping the Capitals keep their winning record during the long regular season schedule.",
+          "keyTerms": [
+            {
+              "term": "Point Streak",
+              "definition": "When a player earns at least one goal or assist in several games in a row."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892880.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Capitals beat the Canucks 4-2 as Cole Hutson posts a goal and an assist",
+              "url": "http://www.espn.com/nhl/recap?gameId=401892880"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cfb",
+      "title": "Sports · College Football",
+      "bricks": [
+        {
+          "id": "sports-cfb-0",
+          "headline": "Heisman Trophy Finalists Named for 2026 Season",
+          "summary": "Ohio State receiver Jeremiah Smith leads a group of four finalists for the Heisman Trophy. The other finalists are quarterbacks Devon Dampier, Gio Lopez, and Darian Mensah.",
+          "whyItMatters": "The Heisman Trophy is the most famous individual award in college football, honoring the season's most outstanding player.",
+          "explainer": "The Heisman Trophy is awarded annually to the best player in college football. This year's finalists include standout receiver Jeremiah Smith from Ohio State, who is considered the favorite. He is joined by three quarterbacks: Devon Dampier from Utah, Gio Lopez from Wake Forest, and Darian Mensah from Miami. Voters choose from these finalists to decide who had the best impact on their team during the regular season. The winner is announced in a televised ceremony, capping off what many consider the most prestigious honor an individual college athlete can receive.",
+          "keyTerms": [
+            {
+              "term": "Heisman Trophy",
+              "definition": "A yearly award given to the best player in college football."
+            },
+            {
+              "term": "Finalist",
+              "definition": "One of the few people chosen to have a chance to win a final prize."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://a.espncdn.com/photo/2026/1118/r1747795_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Jeremiah Smith joined by QBs Dampier, Lopez and Mensah as Heisman finalists",
+              "url": "https://www.espn.com/college-football/story/_/id/50717795/heisman-finalists-jeremiah-smith-dampier-lopez-mensah"
+            },
+            {
+              "name": "ESPN",
+              "title": "Ohio State's Jeremiah Smith favorite to win Heisman Trophy",
+              "url": "https://www.espn.com/college-football/story/_/id/50721968/ohio-state-jeremiah-smith-favorite-win-heisman-trophy"
+            },
+            {
+              "name": "ESPN",
+              "title": "Heisman race: Utah's Devon Dampier makes strong closing argument",
+              "url": "https://www.espn.com/college-football/story/_/id/50714697/heisman-race-utah-devon-dampier"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-1",
+          "headline": "Kalen DeBoer Stays at Alabama; OC Ryan Grubb Fired",
+          "summary": "Alabama head coach Kalen DeBoer announced he is staying with the team. Shortly after, the school fired offensive coordinator Ryan Grubb.",
+          "whyItMatters": "Changes in coaching staff can impact team performance and future recruiting for the Alabama program.",
+          "explainer": "Alabama football faced uncertainty regarding its coaching staff this week. Head coach Kalen DeBoer addressed rumors by confirming he is staying at the university, denying reports that he might move to Michigan. However, the team's leadership changed immediately after when Alabama announced that offensive coordinator Ryan Grubb had been fired. These staff shifts are significant for college programs as they look to maintain momentum during the postseason and prepare for next year's roster.",
+          "keyTerms": [
+            {
+              "term": "Offensive Coordinator",
+              "definition": "The coach in charge of a team's offense and game plan."
+            }
+          ],
+          "disagreement": null,
+          "update": "Kalen DeBoer confirmed he is staying at Alabama, and the school fired offensive coordinator Ryan Grubb shortly after.",
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1207/r1757042_2_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Kalen DeBoer says he's staying at Alabama, has not had talks with other schools",
+              "url": "https://www.espn.com/college-football/story/_/id/50717546/kalen-deboer-confirms-staying-alabama"
+            },
+            {
+              "name": "ESPN",
+              "title": "Alabama fires offensive coordinator Ryan Grubb",
+              "url": "https://www.espn.com/college-football/story/_/id/50718667/alabama-fires-offensive-coordinator-ryan-grubb"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-2",
+          "headline": "College Football Playoff and Bowl Schedule Released",
+          "summary": "The full schedule for the 2026 bowl season is now official. It includes 37 bowl games and 11 games for the College Football Playoff.",
+          "whyItMatters": "These postseason games determine the final national champion and offer fans a chance to see top teams play one another.",
+          "explainer": "The college football postseason is a series of games held after the regular season concludes. This year, the schedule includes 37 standard bowl games and a total of 11 playoff games. The playoff series decides which team will be crowned the national champion. These games are important because they generate significant interest for schools and their fan bases, and they serve as the final test for teams to prove their ranking.",
+          "keyTerms": [
+            {
+              "term": "College Football Playoff",
+              "definition": "A tournament to determine the national championship team."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756117_608x342_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "College Football Playoff 2026: First round first look",
+              "url": "https://www.espn.com/college-football/story/_/id/50697026/college-football-playoff-2026-first-round-first-look"
+            },
+            {
+              "name": "ESPN",
+              "title": "2026 College Football Playoff and bowl game schedule: When and where to watch",
+              "url": "https://www.espn.com/college-football/story/_/page/CFPBowls26/2026-college-football-playoff-bowl-schedule-48-games"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cbb",
+      "title": "Sports · College Basketball",
+      "bricks": [
+        {
+          "id": "sports-cbb-0",
+          "headline": "A.J. Williams Commits to Georgia Basketball",
+          "summary": "Top recruit A.J. Williams has decided to play for the Georgia Bulldogs. He is one of the five best players in his high school class.",
+          "whyItMatters": "Top recruits often help college teams win more games and improve their chances of making the NCAA tournament.",
+          "explainer": "In college basketball, recruiting is the process where teams sign talented high school players to join their programs. A.J. Williams is considered one of the best players in the country for his age group. By joining Georgia, he becomes one of the most significant signees for the team in two decades. Colleges use these high-level recruits to build winning teams, gain national attention, and compete for championships. Fans often follow these announcements closely to see how their school's future roster is shaping up and whether the team will be more successful in upcoming seasons.",
+          "keyTerms": [
+            {
+              "term": "Recruit",
+              "definition": "A high school athlete chosen by a college to play on its sports team."
+            },
+            {
+              "term": "Commit",
+              "definition": "A promise made by a high school athlete to attend a specific college."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/0527/r1664386_600x400_3-2.png",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "A.J. Williams, No. 5 recruit in '27 class, commits to Georgia",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50724051/top-five-senior-aj-williams-commits-mike-white-georgia"
+            }
+          ]
+        },
+        {
+          "id": "sports-cbb-1",
+          "headline": "Jimmy V Classic Features Major Matchups",
+          "summary": "The Jimmy V Classic takes place Tuesday at Madison Square Garden. The event features two games including Houston against Alabama and Georgia against Duke.",
+          "whyItMatters": "These games are important for teams to prove their skill against top competition early in the season.",
+          "explainer": "The Jimmy V Classic is a popular college basketball event held each year. It is named after Jim Valvano, a former coach who worked to raise money for cancer research. The games are usually played at big arenas like Madison Square Garden in New York City. Because these games match high-ranked teams against each other, they are often used to see which schools are the best in the country. Fans watch these games to see top talent compete before the season moves into conference play and later, the postseason tournament.",
+          "keyTerms": [
+            {
+              "term": "Doubleheader",
+              "definition": "Two games played back-to-back at the same location."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756998_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Jimmy V Classic: Analyzing Houston-Alabama, Georgia-Duke",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50714899/jimmy-v-classic-houston-alabama-duke-georgia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mls",
+      "title": "Sports · MLS",
+      "bricks": [
+        {
+          "id": "sports-mls-0",
+          "headline": "Four Teams Reach MLS Conference Finals",
+          "summary": "Vancouver, St. Louis, Charlotte, and New England won their semifinal games. These teams are now one step away from the MLS Cup final. None of these clubs have won the league trophy before.",
+          "whyItMatters": "Fans of these four teams are now closer to seeing their clubs win a major championship for the first time in team history.",
+          "explainer": "Major League Soccer (MLS) playoffs are currently in the conference final stage. In the Western Conference, Vancouver and St. Louis advanced after recent wins. In the Eastern Conference, Charlotte and New England moved forward. A conference final is a game played to decide the winner of one side of the league's playoff bracket. The winners of these two conference final games will advance to the MLS Cup final, which decides the overall league champion for the season. This stage of the tournament is high-stakes because every remaining team is hoping to lift the league trophy for the first time, making this a historic playoff run for all four clubs involved.",
+          "keyTerms": [
+            {
+              "term": "MLS Cup",
+              "definition": "The championship trophy given to the winner of the Major League Soccer playoffs."
+            },
+            {
+              "term": "Conference final",
+              "definition": "A playoff game between the last two teams left in a specific side of the league."
+            }
+          ],
+          "disagreement": null,
+          "update": "Four teams have now advanced to the conference finals following the completion of the semifinal round.",
+          "importance": 6,
+          "image": "https://s.espncdn.com/stitcher/sports/soccer/usa.1/events/401937447.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Müller double inspires Vancouver comeback to oust Arena's Quakes",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401937447"
+            },
+            {
+              "name": "ESPN",
+              "title": "St. Louis continues dream run, beats Dallas to reach conference final",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401937600"
+            },
+            {
+              "name": "ESPN",
+              "title": "Charlotte rolls past Cincinnati into club's first conference final",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401937455"
+            },
+            {
+              "name": "ESPN",
+              "title": "Gil's late penalty sends Revs past Columbus, to Eastern Conference final",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401937601"
+            }
+          ]
+        },
+        {
+          "id": "sports-mls-1",
+          "headline": "LA Galaxy Hires Firm for Team Audit",
+          "summary": "The LA Galaxy hired a consulting company to review the team's operations. This follows a difficult season for the club. The audit aims to find ways to improve the team's performance.",
+          "whyItMatters": "This move suggests major changes could be coming for the Galaxy, which may affect how the team is built and how it performs next season.",
+          "explainer": "The LA Galaxy has decided to bring in an outside company called Sportsology to perform an audit of their sports operations. An audit in this context is a detailed review of how a team is run. The club is taking this step after experiencing a significant decline in results recently. By looking closely at their current processes, staff, and strategies, the team hopes to identify what went wrong and how to fix it for future seasons. Such reviews are common when professional sports clubs want to reset their approach to finding players and winning games.",
+          "keyTerms": [
+            {
+              "term": "Audit",
+              "definition": "An official inspection of an organization's work and methods to see how things can be improved."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757075_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Galaxy hire firm to audit team after plummet from MLS Cup win",
+              "url": "https://www.espn.com/soccer/story/_/id/50708417/galaxy-firm-team-audit-plummet-mls-cup"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-epl",
+      "title": "Sports · Premier League",
+      "bricks": [
+        {
+          "id": "sports-epl-0",
+          "headline": "Manchester City Scandal Deepens After Damning Report",
+          "summary": "An official report says Manchester City leaders misled a commission regarding financial rules. The club faces possible expulsion from the league. Leaders remain defiant as the team faces scrutiny over past payments and secret agreements.",
+          "whyItMatters": "The outcome of this case could change the league standings and impact the future of one of the world's biggest soccer clubs.",
+          "explainer": "Manchester City has been found guilty of breaking hundreds of Premier League financial rules. A new 958-page report claims that senior club officials, including the CEO, actively tried to deceive investigators about how the club was funded. The report details how the team hid payments and made secret deals to bypass rules meant to keep competition fair. Manchester City is currently challenging these findings. If they lose their appeal, the club faces severe penalties, including potential expulsion from the Premier League. The findings have damaged the club's reputation and led to investigations by independent regulators.",
+          "keyTerms": [
+            {
+              "term": "Commission",
+              "definition": "A group of people chosen to investigate and decide on a specific issue."
+            },
+            {
+              "term": "Expulsion",
+              "definition": "The act of forcing someone or something to leave a group or organization."
+            }
+          ],
+          "disagreement": null,
+          "update": "New findings reveal that club leadership actively misled the investigation commission.",
+          "importance": 10,
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757390_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Man City chief Ferran Soriano issues defiant response to damning report",
+              "url": "https://www.espn.com/soccer/story/_/id/50724243/man-city-ceo-ferran-soriano-premier-league-report-financial"
+            },
+            {
+              "name": "ESPN",
+              "title": "Manchester City charges: Features, explainers, what's next after guilty verdict",
+              "url": "https://www.espn.com/soccer/story/_/id/50117156/manchester-city-guilty-verdict-premier-league-financial-charges-features-explainers"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man City officials assessed for 'suitability' by Independent Football Regulator",
+              "url": "https://www.espn.com/soccer/story/_/id/50713419/independent-football-regulator-man-city-958-report"
+            },
+            {
+              "name": "ESPN",
+              "title": "Welcome to Manchester: The Premier League's capital of chaos",
+              "url": "https://www.espn.com/soccer/story/_/id/50712567/manchester-united-city-protest-glazer-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Roberto Mancini: 'Not my problem, it's Man City's problem' after 958-page report",
+              "url": "https://www.espn.com/soccer/story/_/id/50712517/roberto-mancini-man-city-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "A-League, Melbourne City executive Simon Pearce at the centre of Premier League rort",
+              "url": "https://www.espn.com/soccer/story/_/id/50708428/aleague-melbourne-executive-pearce-premier-league-rort"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man City CEO sought to 'mislead' Premier League independent commission, full report reveals",
+              "url": "https://www.espn.com/soccer/story/_/id/50701853/premier-league-man-city-guilty-verdict-breaches"
+            },
+            {
+              "name": "ESPN",
+              "title": "Mancini secretly stayed in Man City CEO's spare room, full decision on guilty verdicts reveals",
+              "url": "https://www.espn.com/soccer/story/_/id/50703724/roberto-mancini-manchester-city-charges"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man City cheating scandal: What the Premier League's 958-page report tells us, and what it doesn't",
+              "url": "https://www.espn.com/soccer/story/_/id/50702988/man-city-charges-premier-league-report"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-1",
+          "headline": "Manchester United Blames Warm-Up for Player Injury",
+          "summary": "Manchester United manager Mauricio Pochettino says a rushed warm-up caused Leny Yoro's injury. This happened after fan protests delayed their match against Coventry. The club is asking the Premier League to review its rules for match delays.",
+          "whyItMatters": "Injuries to key players can hurt a team's performance for the rest of the season.",
+          "explainer": "A protest by Manchester United fans delayed the start of their recent match against Coventry, resulting in a shortened warm-up period for the players. The team's manager, Mauricio Pochettino, argues that this lack of preparation directly caused an injury to Leny Yoro. While the club's leadership acknowledged fan frustrations, they are now calling for the Premier League to change its policies on how to handle similar delays in the future to keep players safe.",
+          "keyTerms": [
+            {
+              "term": "Warm-up",
+              "definition": "Light exercise done before a game to prepare muscles for hard work."
+            },
+            {
+              "term": "Protocol",
+              "definition": "A set of official rules for how things should be done in certain situations."
+            }
+          ],
+          "disagreement": null,
+          "update": "The club is now formally requesting a review of Premier League match-day protocols.",
+          "importance": 7,
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756802_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Man United blame Leny Yoro injury on Premier League decision for short warm-up",
+              "url": "https://www.espn.com/soccer/story/_/id/50713322/leny-yoro-man-united-injury"
+            },
+            {
+              "name": "ESPN",
+              "title": "Gary Neville: Man United fan protest 'will be remembered for 50 or 100 years'",
+              "url": "https://www.espn.com/soccer/story/_/id/50712806/gary-neville-man-united-fan-protest-coventry-bus-training"
+            },
+            {
+              "name": "ESPN",
+              "title": "Pochettino blames rushed warm-up after protests for Yoro injury, calls for PL review",
+              "url": "https://www.espn.com/soccer/story/_/id/50702448/man-united-leny-yoro-injury-pochettino-protests"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man United co-chair Avram Glazer 'doesn't blame' fans for frustration",
+              "url": "https://www.espn.com/soccer/story/_/id/50701641/man-united-glazers-avram-glazer-protests-ratcliffe"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-2",
+          "headline": "Arsenal Remains Top Despite North London Derby Draw",
+          "summary": "Arsenal tied 1-1 with Tottenham in the North London derby after a goal from Gabriel. This is the fourth draw in a row for Arsenal. Despite the tie, the club remains in first place in the league standings.",
+          "whyItMatters": "This result keeps Arsenal in the lead for the title, but their repeated draws may allow other teams to close the gap.",
+          "explainer": "In the latest match between rivals Arsenal and Tottenham, the two teams finished in a 1-1 draw. Arsenal fell behind early but managed to level the score in the second half thanks to a header by Gabriel. Although Arsenal maintains a four-point lead at the top of the league, this is their fourth consecutive draw, which has raised questions about their ability to keep winning as the season progresses.",
+          "keyTerms": [
+            {
+              "term": "Derby",
+              "definition": "A sports match between two teams from the same city or area."
+            },
+            {
+              "term": "Standings",
+              "definition": "A list showing the rank of teams based on their wins, losses, and draws."
+            }
+          ],
+          "disagreement": null,
+          "update": "The draw keeps Arsenal at the top of the table for another week.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756406_2_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Premier League recap: Spurs, Arsenal share spoils in North London derby",
+              "url": "https://www.espn.com/soccer/story/_/id/50678182/premier-league-live-updates-tottenham-arsenal-north-london-derby"
+            },
+            {
+              "name": "ESPN",
+              "title": "Arsenal held to 1-1 draw by Tottenham but Gunners go four points clear at the top",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401879209"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-laliga",
+      "title": "Sports · La Liga",
+      "bricks": [
+        {
+          "id": "sports-laliga-0",
+          "headline": "Real Madrid President Florentino Pérez Injured",
+          "summary": "Real Madrid president Florentino Pérez recently had surgery. He suffered a torn Achilles tendon. The club shared this news on Tuesday.",
+          "whyItMatters": "This affects the leadership and management of one of the world's most famous sports clubs.",
+          "explainer": "Florentino Pérez is the president of Real Madrid, a major professional football club in Spain. An Achilles tendon injury occurs when the large tendon that connects the calf muscle to the heel bone is torn or ruptured. This type of injury often requires surgery and a long recovery time. As the head of the club, Pérez is responsible for making high-level decisions regarding players, coaches, and the business side of the organization. While this injury is a personal medical issue for him, fans and stakeholders will be watching to see how it might impact the club's administrative operations while he recovers.",
+          "keyTerms": [
+            {
+              "term": "Achilles tendon",
+              "definition": "A large, strong cord that connects your calf muscle to your heel bone."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2025/0119/r1440490_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Real Madrid president Florentino Pérez ruptures Achilles, undergoes surgery",
+              "url": "https://www.espn.com/soccer/story/_/id/50721192/real-madrid-florentino-perez-achilles"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-bundesliga",
+      "title": "Sports · Bundesliga",
+      "bricks": [
+        {
+          "id": "sports-bundesliga-0",
+          "headline": "Bayern Munich Wins Against Paderborn",
+          "summary": "Bayern Munich beat Paderborn 1-0 in a football match on Friday. Their third-choice goalkeeper, Sven Ulreich, played very well to help his team win.",
+          "whyItMatters": "This win keeps Bayern Munich competitive in the league standings, which is important for their fans.",
+          "explainer": "Bayern Munich is one of the most successful football clubs in Germany. In this match, they were missing some of their regular players, which made the game harder. Sven Ulreich, who usually sits on the bench as a backup, had to step in as the goalkeeper. He played so well that he was named the best player of the match. His performance helped the team secure a narrow 1-0 victory against Paderborn, a club that was recently promoted to the top division.",
+          "keyTerms": [
+            {
+              "term": "Goalkeeper",
+              "definition": "The player on a football team whose main job is to stop the ball from entering their net."
+            },
+            {
+              "term": "Promoted",
+              "definition": "When a team moves up to a higher league because they did well the previous year."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755681_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Third-choice GK Ulreich's heroics lift depleted Bayern against Paderborn",
+              "url": "https://www.espn.com/soccer/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga"
+            }
+          ]
+        },
+        {
+          "id": "sports-bundesliga-1",
+          "headline": "Bundesliga Players Linked to Transfer Rumors",
+          "summary": "Several Bundesliga players are being talked about for potential moves to other teams. These reports involve clubs like Bayern Munich and Bayer Leverkusen.",
+          "whyItMatters": "Transfer news can change which players are on a fan's favorite team, affecting how the team performs next season.",
+          "explainer": "In professional football, teams often look to trade or buy players from other clubs. This process is called a transfer. Currently, there are rumors that Bayern Munich is interested in signing a player named Eduardo Pape. Another player, Rio Ngumoha, is also being watched by the club. Meanwhile, Malik Tillman of Bayer Leverkusen is reportedly being scouted by teams in the English Premier League. These reports are based on news talk and suggest that roster changes could happen in the future, though nothing is official yet.",
+          "keyTerms": [
+            {
+              "term": "Transfer",
+              "definition": "The act of a player moving from one sports team to another."
+            },
+            {
+              "term": "Premier League",
+              "definition": "The top level of the professional football league system in England."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1207/r1757024_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Transfer rumors, news: Liverpool, Bayern eye Cruzeiro midfielder Eduardo Pape",
+              "url": "https://www.espn.com/soccer/story/_/id/50712374/transfer-rumors-news-igor-thiago-rayan-manchester-united"
+            },
+            {
+              "name": "ESPN",
+              "title": "Transfer rumors, news: Liverpool want to extend Rio Ngumoha amid Bayern interest",
+              "url": "https://www.espn.com/soccer/story/_/id/50690750/transfer-rumors-news-liverpool-rio-ngumoha-bayern-munich"
+            },
+            {
+              "name": "ESPN",
+              "title": "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move",
+              "url": "https://www.espn.com/soccer/story/_/id/50682709/transfer-rumors-news-premier-league-united-city-arsenal-paz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-seriea",
+      "title": "Sports · Serie A",
+      "bricks": [
+        {
+          "id": "sports-seriea-0",
+          "headline": "AC Milan Wins Fifth Straight Match",
+          "summary": "AC Milan beat Parma one to zero on Sunday. A late goal helped the team win its fifth straight Serie A game to tie with Inter.",
+          "whyItMatters": "The win moves AC Milan higher in the standings, making them more competitive for the league title.",
+          "explainer": "AC Milan has secured five wins in a row after defeating Parma. The game ended one to zero thanks to a goal from Ardon Jashari. This victory is important for the club because it puts them level on points with their rivals, Inter. The team is currently climbing the Serie A standings, which is the top soccer league in Italy. Playing at their home stadium, the San Siro, they continue to put pressure on the teams at the top of the table.",
+          "keyTerms": [
+            {
+              "term": "Serie A",
+              "definition": "The top league for professional soccer teams in Italy."
+            },
+            {
+              "term": "Standings",
+              "definition": "A list showing how teams are ranked based on their wins and losses."
+            }
+          ],
+          "disagreement": null,
+          "update": "AC Milan maintains their winning streak and has now tied Inter in the league rankings.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756537_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Jashari's overhead strike seals 5th straight Serie A win for AC Milan",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401874995"
+            }
+          ]
+        },
+        {
+          "id": "sports-seriea-1",
+          "headline": "Napoli Loses Home Game to Lecce",
+          "summary": "Napoli lost one to zero at home against Lecce on Saturday. During the game, Scott McTominay missed a penalty kick.",
+          "whyItMatters": "This loss impacts Napoli's position in the league standings, making it harder for them to stay near the top.",
+          "explainer": "In a surprise result, Napoli was defeated one to zero by Lecce in a Serie A match. The game was difficult for Napoli, especially after Scott McTominay failed to score on a penalty kick. Penalty kicks are rare chances to score without any defenders in the way, and missing one can often change the outcome of a close game. For Napoli, this loss marks a setback as they compete against other top teams in the Italian league.",
+          "keyTerms": [
+            {
+              "term": "Penalty kick",
+              "definition": "A free shot at the goal from a short distance away given after a foul."
+            }
+          ],
+          "disagreement": null,
+          "update": "This is a follow-up to yesterday's report regarding the team's loss and the missed opportunity to score.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1205/r1756079_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Scott McTominay misses penalty as Napoli beaten at home by Lecce",
+              "url": "https://www.espn.com/soccer/story/_/id/50696311/scott-mctominay-napoli-lecce"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-ligue1",
+      "title": "Sports · Ligue 1",
+      "bricks": []
+    },
+    {
+      "id": "sports-ucl",
+      "title": "Sports · Champions League",
+      "bricks": [
+        {
+          "id": "sports-ucl-0",
+          "headline": "Champions League Matchday Six Begins",
+          "summary": "Matchday six of the UEFA Champions League is underway. Big games include Barcelona versus Manchester City and Paris Saint-Germain against Aston Villa.",
+          "whyItMatters": "These matches help decide which teams move closer to winning the tournament.",
+          "explainer": "The UEFA Champions League is an annual club football competition organized by the Union of European Football Associations. It features the top-division European clubs. The group stage involves teams playing several matches to earn points, which determine their standings in the tournament. Only the top performing teams advance to the knockout stages, where losing a single two-leg tie results in elimination. As the tournament reaches its later group stages, every match becomes critical for teams hoping to qualify for the final rounds and eventually lift the trophy.",
+          "keyTerms": [
+            {
+              "term": "Matchday",
+              "definition": "A specific day or period when several scheduled games in a tournament take place."
+            },
+            {
+              "term": "Group stage",
+              "definition": "The opening part of the tournament where teams are put into small groups to play each other for points."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757405_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Champions League live updates: Barcelona score first vs. Man City",
+              "url": "https://www.espn.com/soccer/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city"
+            },
+            {
+              "name": "ESPN",
+              "title": "Luis Enrique ahead of Aston Villa Champions League clash: 'Pity' to lose Ibrahim Mbaye",
+              "url": "https://www.espn.com/soccer/story/_/id/50715425/psg-aston-villa-ibrahim-mbaye-luis-enrique"
+            }
+          ]
+        },
+        {
+          "id": "sports-ucl-1",
+          "headline": "Manchester United Prepares for Leipzig Match",
+          "summary": "Manchester United is preparing for their Champions League game against RB Leipzig. Fan groups confirmed they will not protest before the match.",
+          "whyItMatters": "Team preparation changes due to off-field events can affect how players perform on the pitch.",
+          "explainer": "Manchester United has been adjusting their pre-game routines following recent protests by supporters. While there were concerns that protests might disrupt team preparations as they did before a recent domestic game, fan leaders have stated they will not demonstrate before the upcoming match against RB Leipzig. The team management has maintained focus on their tactical plans for the European fixture despite the surrounding atmosphere.",
+          "keyTerms": [],
+          "disagreement": "There is a disagreement regarding team plans: one source reported the team changed preparations, while another reported the manager said plans remain unchanged.",
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757362_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Man United arrive early for RB Leipzig match in response to fan protests",
+              "url": "https://www.espn.com/soccer/story/_/id/50724003/man-united-rb-leipzig-champions-league-fan-protests-delay"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man United fan group: No protest before Leipzig game",
+              "url": "https://www.espn.com/soccer/story/_/id/50721399/man-united-fan-group-protest-leipzig"
+            },
+            {
+              "name": "ESPN",
+              "title": "Mauricio Pochettino: Man United pre-match plans unchanged after fan protest",
+              "url": "https://www.espn.com/soccer/story/_/id/50714433/mauricio-pochettino-man-united-match-plans-fan-protest"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-f1",
+      "title": "Sports · Formula 1",
+      "bricks": [
+        {
+          "id": "sports-f1-0",
+          "headline": "McLaren Loses Millions After Abu Dhabi Penalty",
+          "summary": "A penalty given to Lando Norris in the final race of the year dropped McLaren to fourth in the team standings. This loss cost the team $9 million in prize money.",
+          "whyItMatters": "The drop in rankings directly impacts the team's yearly earnings, which could change how much they spend on car improvements next year.",
+          "explainer": "In Formula 1, teams compete for the constructors' championship, which is a trophy for the best team based on how well both of their drivers perform throughout the season. Finishing higher in the standings earns teams more prize money from the sport, which they use to pay for better technology and faster cars for the following year. Because Lando Norris received a time penalty for his driving in the final race at Abu Dhabi, his team, McLaren, fell behind Red Bull in the final points tally. This one change in placement resulted in a $9 million difference in team funds, illustrating how small errors on the track can lead to significant financial consequences for professional sports organizations.",
+          "keyTerms": [
+            {
+              "term": "Constructors' Championship",
+              "definition": "A yearly prize awarded to the Formula 1 team that earns the most total points."
+            }
+          ],
+          "disagreement": null,
+          "update": "This follows yesterday's news by confirming the specific financial impact of the points shift.",
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756345_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "McLaren suffer $9m blow after Lando Norris' time penalty drops team to P4",
+              "url": "https://www.espn.com/f1/story/_/id/50673287/lando-norris-george-russell-mclaren-abu-dhabi-grand-prix-formula-1"
+            }
+          ]
+        },
+        {
+          "id": "sports-f1-1",
+          "headline": "Max Verstappen Wins Abu Dhabi Grand Prix",
+          "summary": "Max Verstappen finished the Formula 1 season with a victory in Abu Dhabi. He passed Oscar Piastri on the final laps to win the race for his family.",
+          "whyItMatters": "This victory ends the season on a strong note for Verstappen and gives fans an exciting finish to the year.",
+          "explainer": "The Abu Dhabi Grand Prix serves as the final event on the Formula 1 calendar. In this year's race, driver Max Verstappen trailed Oscar Piastri for most of the event. However, Verstappen moved into the lead during the very end of the race, known as the penultimate lap, to secure the win. Beyond the sport, Verstappen shared that he wanted to win the race to honor his uncle, who recently passed away. This victory concludes a season marked by changing rules and intense competition between the different racing teams.",
+          "keyTerms": [
+            {
+              "term": "Penultimate",
+              "definition": "The one immediately before the last."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756306_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Abu Dhabi Grand Prix: Max Verstappen pips Oscar Piastri to win season-finale",
+              "url": "https://www.espn.com/f1/story/_/id/50673285/max-verstappen-abu-dhabi-grand-prix-formula-1"
+            },
+            {
+              "name": "ESPN",
+              "title": "Max Verstappen fulfills promise to win Abu Dhabi GP to honour late uncle",
+              "url": "https://www.espn.com/f1/story/_/id/50673286/max-verstappen-abu-dhabi-grand-prix-formula-1"
+            },
+            {
+              "name": "ESPN",
+              "title": "Abu Dhabi Grand Prix results: Max Verstappen claims lead from Oscar Piastri to win - as it happened",
+              "url": "https://www.espn.com/f1/story/_/id/50673302/max-verstappen-abu-dhabi-grand-prix-2026-live-updates-results-analysis-commentary"
+            }
+          ]
+        },
+        {
+          "id": "sports-f1-2",
+          "headline": "Leclerc Urges Ferrari to Improve After Poor Finish",
+          "summary": "Ferrari driver Charles Leclerc said his team must work much harder to be ready for next season. He expressed disappointment with how the team finished the final race.",
+          "whyItMatters": "Fans of Ferrari will be looking to see if the team can make the big changes Leclerc is asking for before the next season starts.",
+          "explainer": "Formula 1 teams use the time between the end of one season and the start of another to rebuild their cars and adjust their strategies. After the final race of the year, driver Charles Leclerc stated that the team's recent performance was not good enough. He believes that the organization needs to work twice as hard to compete for championships in the future. Leclerc's comments highlight the constant pressure drivers and mechanics face to improve their performance as they prepare for a new year of competition.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "This continues the conversation about Ferrari's need for improvement mentioned yesterday.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756371_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Charles Leclerc insists Ferrari need to work 'double as hard' ahead of 2027",
+              "url": "https://www.espn.com/f1/story/_/id/50673288/charles-leclerc-ferrari-abu-dhabi-grand-prix-formula-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-golf",
+      "title": "Sports · Golf",
+      "bricks": [
+        {
+          "id": "sports-golf-0",
+          "headline": "Joaquin Niemann Wins Australian Open Title",
+          "summary": "Joaquin Niemann won the Australian Open after beating Ryo Hisatsune in a playoff. He sank a birdie on the first extra hole to claim his second title.",
+          "whyItMatters": "This victory adds to Niemann's professional record and confirms his standing as a top competitor in international golf.",
+          "explainer": "A professional golf tournament often ends in a playoff if two or more players are tied for the lead after all scheduled holes are finished. The players then compete in extra holes until someone has a better score on a specific hole. In this event, Niemann and Hisatsune ended the regular rounds with the same score. They went to a playoff hole, where Niemann successfully made a birdie. A birdie means the player finished the hole in one stroke fewer than the number expected for that hole. This win is Niemann's second time taking the Australian Open title, highlighting his strong performance in professional golf.",
+          "keyTerms": [
+            {
+              "term": "Playoff",
+              "definition": "An extra round or holes played to decide a winner when two people are tied."
+            },
+            {
+              "term": "Birdie",
+              "definition": "Completing a hole in one stroke less than the number of strokes usually expected."
+            }
+          ],
+          "disagreement": null,
+          "update": "Joaquin Niemann completed his win after holding the lead going into the final round.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756217_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Joaquin Niemann holds off Ryo Hisatsune in playoff for 2nd Australian Open title",
+              "url": "https://www.espn.com/golf/story/_/id/50700672/joaquin-niemann-wins-second-australian-open-title-playoff"
+            },
+            {
+              "name": "ESPN",
+              "title": "Joaquin Niemann stretches Australian Open lead; Rory McIlroy 9 back",
+              "url": "https://www.espn.com/golf/story/_/id/50690264/joaquin-niemann-stretches-australian-open-lead-rory-mcilroy-9-back"
+            }
+          ]
+        },
+        {
+          "id": "sports-golf-1",
+          "headline": "David Puig Wins Nedbank Golf Challenge",
+          "summary": "David Puig won the Nedbank Golf Challenge with a final score of 3-under 69. He beat Justin Rose by one stroke.",
+          "whyItMatters": "This win is important for Puig's career and shows the competitive strength of players who previously participated in LIV Golf events.",
+          "explainer": "The Nedbank Golf Challenge is a professional tournament where players compete to finish a series of holes in the fewest number of total strokes. David Puig secured his victory by finishing the final round strongly, shooting three strokes under the course's par. He finished one shot ahead of Justin Rose, an experienced professional golfer. The event was part of a series of successful performances by players formerly associated with the LIV Golf tour in European events. Winning such a tournament helps a golfer's standing in international rankings and rewards them with prize money.",
+          "keyTerms": [
+            {
+              "term": "Par",
+              "definition": "The number of strokes an expert golfer is expected to need to complete a hole."
+            }
+          ],
+          "disagreement": null,
+          "update": "David Puig secured the victory following the final round.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756304_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "David Puig wins Nedbank Challenge as ex-LIV players sweep European tour events",
+              "url": "https://www.espn.com/golf/story/_/id/50702356/david-puig-wins-nedbank-challenge-liv-sweep-euro-tour"
+            }
+          ]
+        },
+        {
+          "id": "sports-golf-2",
+          "headline": "Six Elected to World Golf Hall of Fame",
+          "summary": "Jim Furyk, Butch Harmon, and Dottie Pepper were among six people chosen for the World Golf Hall of Fame. They will be honored next year at St. Andrews.",
+          "whyItMatters": "This recognizes the major contributions these individuals have made to golf through playing, coaching, and broadcasting.",
+          "explainer": "The World Golf Hall of Fame honors people who have reached the highest levels of success in golf. This includes professional players who have won major tournaments, as well as those who have made significant impacts on the sport as coaches or media personalities. The group elected includes Jim Furyk, a successful player and Ryder Cup captain, Butch Harmon, a well-known swing coach, and Dottie Pepper, a former champion golfer and television analyst. They will have a formal induction ceremony next year at the historic St. Andrews golf course in Scotland, which is often called the home of golf.",
+          "keyTerms": [
+            {
+              "term": "Induction",
+              "definition": "A formal ceremony where someone is officially added to a group or organization."
+            }
+          ],
+          "disagreement": null,
+          "update": "This follows up on the previous report regarding the election of new members to the Hall of Fame.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2023/0418/r1160404_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Furyk, Harmon, Pepper among 6 elected to the World Golf HOF",
+              "url": "https://www.espn.com/golf/story/_/id/50714912/jim-furyk-butch-harmon-dottie-pepper-6-elected-world-golf-hall-fame"
+            }
+          ]
+        },
+        {
+          "id": "sports-golf-3",
+          "headline": "Tiger Woods Finishes Last at Hero World Challenge",
+          "summary": "Tiger Woods finished his tournament in last place at the Hero World Challenge. He shot a 3-over 75 in his final round.",
+          "whyItMatters": "As a prominent figure in golf, Tiger Woods' performance is closely watched by fans to see how he plays after recovering from long breaks.",
+          "explainer": "The Hero World Challenge is a professional golf tournament that invites a small, select group of top players to compete. Tiger Woods participated in this event following a long break from professional golf. Over the course of the tournament, he faced challenges with his performance, ultimately finishing in last place. His final round score was 3-over par, meaning he used three more strokes than the set par for the course. Despite the result, the tournament serves as a test of his physical readiness and form as he returns to professional competition.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Tiger Woods completed his tournament play in last place.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756522_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Tiger Woods closes with 75, finishes in last at Hero but still optimistic",
+              "url": "https://www.espn.com/golf/story/_/id/50706758/tiger-woods-finishes-last-return-hero-world-challenge"
+            },
+            {
+              "name": "ESPN",
+              "title": "Tiger Woods improves slightly with 3-over 75, still in last place in Bahamas",
+              "url": "https://www.espn.com/golf/story/_/id/50687277/tiger-improves-slightly-last-place-bahamas"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
