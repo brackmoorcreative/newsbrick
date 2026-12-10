@@ -1,58 +1,46 @@
 {
-  "generatedAt": "2026-12-08T21:31:13.961Z",
-  "weekEnding": "2026-12-08",
+  "generatedAt": "2026-12-10T00:18:31.005Z",
+  "weekEnding": "2026-12-09",
   "questions": [
     {
       "storyId": "region-europe-0",
-      "question": "Which political party recently won control of a German state for the first time since 1945?",
+      "question": "Which far-right political party recently took control of a German state government for the first time since World War II?",
       "options": [
-        "The Socialist Party",
-        "The Green Party",
-        "The AfD",
-        "The Christian Democrats"
+        "Alternative for Germany (AfD)",
+        "Social Democratic Party",
+        "Christian Democratic Union",
+        "Free Democratic Party"
       ],
-      "answer": 2,
-      "explanation": "Ulrich Siegmund of the AfD party is the new premier of the German state of Saxony-Anhalt."
+      "answer": 0,
+      "explanation": "Ulrich Siegmund of the Alternative for Germany party was elected premier of Saxony-Anhalt."
     },
     {
       "storyId": "region-mideast-0",
-      "question": "Who is trying to form a new government to replace Benjamin Netanyahu in Israel?",
+      "question": "Who is the opposition leader working to form a new government to replace Prime Minister Benjamin Netanyahu in Israel?",
       "options": [
+        "Benjamin Netanyahu",
         "Gadi Eisenkot",
-        "The Houthi leader",
-        "The President of Qatar",
-        "An unnamed military general"
+        "Alice Huang",
+        "Ulrich Siegmund"
       ],
-      "answer": 0,
-      "explanation": "Opposition leader Gadi Eisenkot has formed a coalition to replace Benjamin Netanyahu."
+      "answer": 1,
+      "explanation": "Opposition leader Gadi Eisenkot secured a deal to form a new coalition."
     },
     {
       "storyId": "economy-us-0",
-      "question": "Why is the Federal Reserve expected to raise interest rates?",
+      "question": "What did the Federal Reserve do to its benchmark interest rate to help fight inflation?",
       "options": [
-        "To make bank accounts free",
-        "To fight inflation",
-        "To help people buy more houses",
-        "To lower the price of gas"
-      ],
-      "answer": 1,
-      "explanation": "Raising interest rates makes borrowing money more expensive to help slow down rising prices."
-    },
-    {
-      "storyId": "sports-top-0",
-      "question": "Where will the boxing match between Tyson Fury and Anthony Joshua take place?",
-      "options": [
-        "London, England",
-        "New York, USA",
-        "Cardiff, Wales",
-        "Paris, France"
+        "Lowered it to zero",
+        "Kept it exactly the same",
+        "Raised it by a quarter point",
+        "Abolished it completely"
       ],
       "answer": 2,
-      "explanation": "The two heavyweight boxers are scheduled to fight in Cardiff this Friday."
+      "explanation": "The Federal Reserve voted to raise its benchmark interest rate by a quarter point."
     },
     {
       "storyId": "economy-world-0",
-      "question": "How old was famous investor Warren Buffett when he passed away?",
+      "question": "At what age did legendary investor Warren Buffett pass away?",
       "options": [
         "86",
         "90",
@@ -60,7 +48,19 @@
         "102"
       ],
       "answer": 2,
-      "explanation": "Warren Buffett, who led Berkshire Hathaway for many years, died at the age of 96."
+      "explanation": "Warren Buffett died at the age of 96."
+    },
+    {
+      "storyId": "region-mideast-1",
+      "question": "Which building in Saudi Arabia's capital was struck by a missile launched by Yemen's Houthi militia?",
+      "options": [
+        "The Kingdom Tower",
+        "The Dubai Mall",
+        "The Riyadh Museum",
+        "The Global Oil Center"
+      ],
+      "answer": 0,
+      "explanation": "A projectile launched by Yemen's Houthi militia struck the Kingdom Tower in Riyadh."
     }
   ]
 }
