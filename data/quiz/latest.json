@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-11T02:56:22.415Z",
-  "weekEnding": "2026-12-10",
+  "generatedAt": "2026-12-11T06:12:55.295Z",
+  "weekEnding": "2026-12-11",
   "questions": [
     {
-      "storyId": "region-europe-0",
-      "question": "What is significant about Ulrich Siegmund becoming the leader of Saxony-Anhalt?",
-      "options": [
-        "He is the youngest person to lead a German state.",
-        "It is the first time a far-right party has led a German state since World War II.",
-        "He is the first person from a new party to win a state election.",
-        "He is the first leader to win without a secret ballot."
-      ],
-      "answer": 1,
-      "explanation": "Ulrich Siegmund's victory marks the first time a far-right party has taken control of a German state government since the Nazi era."
-    },
-    {
       "storyId": "top-world-0",
-      "question": "Who was sworn in as Israel's new prime minister after a vote in parliament?",
+      "question": "Who was sworn in as Israel's new prime minister after winning a 58-50 confidence vote in parliament?",
       "options": [
         "Benjamin Netanyahu",
         "Gadi Eisenkot",
-        "A leader from the Houthi movement",
-        "An official from the United States"
+        "Volodymyr Zelenskyy",
+        "Ulrich Siegmund"
       ],
       "answer": 1,
-      "explanation": "Gadi Eisenkot won the parliamentary vote to become the new prime minister, ending Benjamin Netanyahu's time in the role."
-    },
-    {
-      "storyId": "economy-us-0",
-      "question": "Why did the Federal Reserve decide to raise interest rates?",
-      "options": [
-        "To make it cheaper for people to buy houses.",
-        "To encourage banks to lend more money to businesses.",
-        "To fight inflation by slowing down spending.",
-        "To help the government pay for a new building project."
-      ],
-      "answer": 2,
-      "explanation": "The Federal Reserve raises interest rates to make borrowing more expensive, which helps slow down spending and combat rising prices."
-    },
-    {
-      "storyId": "region-mideast-1",
-      "question": "What happened to the Kingdom Tower in Riyadh?",
-      "options": [
-        "It was closed for repairs.",
-        "It was damaged in a missile strike.",
-        "It became the new home of the government.",
-        "It was sold to an international company."
-      ],
-      "answer": 1,
-      "explanation": "The Kingdom Tower was struck by a missile launched by the Houthi militia, which resulted in 13 injuries."
+      "explanation": "Former military chief Gadi Eisenkot took office as Israel's new prime minister, ending Benjamin Netanyahu's long rule."
     },
     {
       "storyId": "region-europe-0",
-      "question": "What did Russian President Vladimir Putin say about the war in Ukraine?",
+      "question": "Which far-right political party recently took power in the German state of Saxony-Anhalt?",
       "options": [
-        "He plans to end the war by next spring.",
-        "He wants to start peace talks immediately.",
-        "He will keep fighting until Russia wins.",
-        "He is ready to remove his troops from Ukraine."
+        "Alternative for Germany (AfD)",
+        "United Torah Judaism",
+        "Storm Shadow",
+        "Houthi Movement"
+      ],
+      "answer": 0,
+      "explanation": "Ulrich Siegmund of the Alternative for Germany (AfD) party was elected premier of Saxony-Anhalt."
+    },
+    {
+      "storyId": "top-us-0",
+      "question": "Which tech company's CEO faced questions from U.S. lawmakers after advanced chips were smuggled into China?",
+      "options": [
+        "Apple",
+        "Microsoft",
+        "Nvidia",
+        "Google"
       ],
       "answer": 2,
-      "explanation": "During a press conference, Putin stated that Russia will continue the fight in Ukraine until a victory is achieved."
+      "explanation": "Nvidia CEO Jensen Huang answered questions from members of Congress behind closed doors after chips were smuggled into China."
+    },
+    {
+      "storyId": "region-mideast-1",
+      "question": "Why did Iran shut down several schools and universities recently?",
+      "options": [
+        "To save energy due to severe fuel shortages",
+        "To celebrate a new holiday",
+        "To protect students from severe weather storms",
+        "To upgrade computers in classrooms"
+      ],
+      "answer": 0,
+      "explanation": "Iran closed some schools and universities to conserve power during severe fuel shortages."
+    },
+    {
+      "storyId": "economy-us-0",
+      "question": "At what percentage did the U.S. yearly inflation rate stay in November?",
+      "options": [
+        "2.1 percent",
+        "3.7 percent",
+        "4.0 percent",
+        "5.5 percent"
+      ],
+      "answer": 1,
+      "explanation": "The Labor Department's report showed that the yearly inflation rate stayed at 3.7 percent in November."
     }
   ]
 }

@@ -1,0 +1,2527 @@
+{
+  "version": 1,
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T06:12:53.376Z",
+  "model": "gemini-3.5-flash, gemini-3.5-flash-lite",
+  "categories": [
+    {
+      "id": "top-world",
+      "title": "Top Stories · World",
+      "bricks": [
+        {
+          "id": "top-world-0",
+          "headline": "Israeli PM Gadi Eisenkot Holds First Cabinet Meeting",
+          "summary": "Gadi Eisenkot chaired his first cabinet meeting as Israel's prime minister after replacing Benjamin Netanyahu. He promised to heal national divisions and rebuild international relationships. World leaders welcomed the political change.",
+          "whyItMatters": "A change in Israel's leadership could shift its military actions and foreign policy, impacting regional stability and international relations.",
+          "explainer": "Former military chief Gadi Eisenkot took office as Israel's prime minister after leading a diverse political coalition to win a 58-50 confidence vote in parliament. The vote ended years of rule under Benjamin Netanyahu, Israel's longest-serving prime minister. In his first cabinet meeting, Eisenkot vowed to change the country's direction and serve all citizens. Foreign leaders expressed support for the new government following periods of diplomatic friction under the previous administration. However, analysts note that Netanyahu remains a prominent political figure facing ongoing legal challenges while leading the opposition.",
+          "keyTerms": [
+            {
+              "term": "cabinet",
+              "definition": "A group of top government officials who advise a leader and head major departments."
+            },
+            {
+              "term": "coalition",
+              "definition": "A temporary union of different political parties formed to create a government majority."
+            }
+          ],
+          "disagreement": null,
+          "update": "Prime Minister Gadi Eisenkot chaired his new government's first cabinet meeting, promising to change the country's course and heal national divisions.",
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5ca/live/a8038820-f518-11f1-9d1b-c5903865e9ad.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+              "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Israel’s new PM Eisenkot holds first cabinet meeting",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
+              "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+              "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+              "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu"
+            }
+          ]
+        },
+        {
+          "id": "top-world-1",
+          "headline": "Australia Blames AI-Equipped Gangs for Major Cyber-Attacks",
+          "summary": "Australian officials said criminal gangs using artificial intelligence were behind recent cyber-attacks on government databases and supermarkets. Prime Minister Anthony Albanese said the country is actively managing modern threats. He plans to raise the issue with international leaders.",
+          "whyItMatters": "Data breaches can expose personal information and disrupt everyday services like grocery shopping and government registries.",
+          "explainer": "A series of digital attacks in Australia compromised personal data held in a government family dispute register and disrupted operations at Woolworths, a major supermarket chain. Officials reported that hundreds of criminal actors are utilizing artificial intelligence to conduct sophisticated security breaches. Government leaders emphasized that modern digital security requires ongoing defense against both foreign states and organized criminal networks. Prime Minister Anthony Albanese reassured citizens that national security agencies were prepared for such incidents, while announcing plans to discuss cyber threats with global technology executives and leaders at an upcoming international summit.",
+          "keyTerms": [
+            {
+              "term": "cyber-attack",
+              "definition": "An attempt by hackers to damage, disrupt, or gain unauthorized access to computer networks."
+            },
+            {
+              "term": "artificial intelligence",
+              "definition": "Computer systems designed to perform complex tasks that normally require human intelligence."
+            }
+          ],
+          "disagreement": null,
+          "update": "Australian officials said criminal gangs using artificial intelligence were behind the cyber-attacks, and Prime Minister Anthony Albanese pledged to raise the issue at the G20 summit.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/04378f6e2f5179fdacf9e821b29fa83b5a20e882/295_0_2952_2363/master/2952.jpg?width=140&quality=85&auto=format&fit=max&s=84448f8fb1a3e249fce28ae652bc51b6",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
+              "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Australian government says ‘AI in the hands of criminal gangs’ behind hack attacks on supermarkets and services",
+              "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline"
+            },
+            {
+              "name": "BBC News",
+              "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
+              "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-2",
+          "headline": "Maldives Declares Disaster as Cyclone Kaani Approaches",
+          "summary": "The Maldives declared a state of national disaster ahead of Cyclone Kaani. The severe storm has already caused widespread flooding in neighboring Sri Lanka.",
+          "whyItMatters": "Severe tropical storms threaten lives, destroy homes, and disrupt essential services and tourism in island nations.",
+          "explainer": "Authorities in the Maldives issued a national disaster declaration as Cyclone Kaani moved across the Indian Ocean toward the island country. The cyclone previously struck neighboring Sri Lanka, where heavy rainfall triggered severe flooding across multiple provinces and displaced residents. Island communities throughout the Maldives are preparing for dangerous winds, torrential rain, and destructive storm surges. Emergency response teams are monitoring the cyclone's path to coordinate evacuations and protect critical infrastructure in low-lying coastal areas. Weather forecasters warned that coastal flooding could impact low-level islands and interrupt essential services like electricity, water, and local transport across the archipelago.",
+          "keyTerms": [
+            {
+              "term": "cyclone",
+              "definition": "A large, rotating tropical storm with strong winds and heavy rainfall."
+            },
+            {
+              "term": "national disaster",
+              "definition": "An emergency declared by a government when a natural event severely threatens public safety and infrastructure."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86db/live/00417380-f50f-11f1-bf2b-fbca60bc3727.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+              "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-3",
+          "headline": "EU Chief Von der Leyen Rules Out Third Term",
+          "summary": "European Commission President Ursula von der Leyen announced she will not seek a third term in office. Her current term is scheduled to end in 2029. She stated she plans to spend more time with her family.",
+          "whyItMatters": "Leadership decisions at the European Union affect trade, environmental laws, and international policy across its 27 member nations.",
+          "explainer": "Ursula von der Leyen confirmed she will step down as head of the European Union's executive branch when her current mandate ends in 2029. As president of the European Commission, she leads the body responsible for proposing EU legislation, enforcing bloc rules, and representing the 27-member union on the world stage. While she did not detail her future plans after 2029, her announcement sets a clear timeline for the eventual transition of top European leadership. The decision comes as European leaders navigate complex regional economic challenges and international security discussions.",
+          "keyTerms": [
+            {
+              "term": "European Union",
+              "definition": "A political and economic union of 27 European countries that cooperate on trade, laws, and security."
+            },
+            {
+              "term": "European Commission",
+              "definition": "The executive body of the European Union responsible for proposing laws and managing daily operations."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "DW",
+              "title": "Ursula von der Leyen rules out third term as EU chief",
+              "url": "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-world-4025-rdf"
+            }
+          ]
+        },
+        {
+          "id": "top-world-4",
+          "headline": "US and South Korea to Resume Nuclear Submarine Talks",
+          "summary": "The United States and South Korea agreed to restart stalled negotiations on nuclear submarines and nuclear fuel. The talks had been paused for six months following an initial meeting in Seoul.",
+          "whyItMatters": "Defense and nuclear agreements between the two allies shape security and military balances across East Asia.",
+          "explainer": "Officials from the United States and South Korea reached an agreement to revive formal discussions regarding nuclear-powered submarines and nuclear fuel cooperation. Negotiations had halted after an initial round of talks held in Seoul six months ago. The decision to resume dialogue reflects ongoing efforts between Washington and Seoul to strengthen their bilateral military alliance and address security challenges in East Asia. The renewed negotiations are expected to focus on technical cooperation, fuel supplies, and strategic naval defense capabilities in the region.",
+          "keyTerms": [
+            {
+              "term": "nuclear submarine",
+              "definition": "A naval vessel powered by a nuclear reactor, allowing it to stay underwater for long periods."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "US, South Korea agree to resume nuclear submarine and fuel talks",
+              "url": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-world",
+      "title": "Politics · World",
+      "bricks": [
+        {
+          "id": "politics-world-0",
+          "headline": "Israel's New Prime Minister Holds First Cabinet Meeting",
+          "summary": "Gadi Eisenkot led his first cabinet meeting as Israel's new prime minister. He took office after parliament voted to end Benjamin Netanyahu's long rule. Eisenkot promised to serve all Israelis and heal divisions.",
+          "whyItMatters": "A leadership change in Israel can alter security policies, domestic governance, and foreign relations across the Middle East.",
+          "explainer": "Gadi Eisenkot, a former military chief, has officially taken power as prime minister of Israel. His swearing-in ended the long rule of Benjamin Netanyahu after weeks of political talks to build a governing coalition. Eisenkot's coalition brings together a wide range of political parties. In his first cabinet meeting, he promised to focus on unifying the country and changing its direction. World leaders watched the change closely, as Israel faces ongoing security challenges and tensions in the region. Supporters hope the new government will improve diplomatic relations, while observers are watching to see how it will handle domestic issues and policies toward Palestinians.",
+          "keyTerms": [
+            {
+              "term": "Cabinet",
+              "definition": "A group of top government advisors and leaders who help run a country."
+            }
+          ],
+          "disagreement": null,
+          "update": "Prime Minister Gadi Eisenkot held his first cabinet meeting after replacing Benjamin Netanyahu.",
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5ca/live/a8038820-f518-11f1-9d1b-c5903865e9ad.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Can Eisenkot match Netanyahu’s closeness to Trump?",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/can-eisenkot-match-netanyahus-closeness-to?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+              "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Netanyahu is out. So what’s next for Palestinians?",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "World leaders welcome Eisenkot’s election – as it happened",
+              "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Israel’s new PM Eisenkot holds first cabinet meeting",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
+              "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+              "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Eisenkot takes power in Israel, ending Netanyahu's long rule as prime minister",
+              "url": "https://www.pbs.org/newshour/show/eisenkot-takes-power-in-israel-ending-netanyahus-long-rule-as-prime-minister"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "What Israel's leadership change means for the Middle East and U.S. relations",
+              "url": "https://www.pbs.org/newshour/show/what-israels-leadership-change-means-for-the-middle-east-and-u-s-relations"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+              "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-1",
+          "headline": "Ukraine Warns of Russian Troop Build-Up Near NATO Borders",
+          "summary": "Ukrainian President Volodymyr Zelenskyy warned that Russia is increasing its military presence near Poland and Lithuania. He cited military intelligence reports. He said Russia is preparing new operations to destabilize Europe.",
+          "whyItMatters": "Increased military activity near NATO nations raises security concerns for people living in Europe.",
+          "explainer": "Ukrainian President Volodymyr Zelenskyy stated that Russian forces are strengthening their position in Kaliningrad, a Russian territory located between Poland and Lithuania. Speaking on Thursday, Zelenskyy pointed to information from Ukrainian military intelligence suggesting that Russia plans further actions to disrupt stability across Europe. Poland and Lithuania are both members of the NATO military alliance, making troop movements near their borders especially sensitive. The warning comes as the ongoing war in Ukraine continues to affect regional security and international relations. Security analysts monitor such troop movements closely to assess potential risks to neighboring countries and global stability.",
+          "keyTerms": [
+            {
+              "term": "Exclave",
+              "definition": "A part of a country that is geographically separated from the main land."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-08T083035Z_1854681788_RC2K3PADYQNC_RTRMADP_3_UKRAINE-CRISIS-FINLAND-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Zelenskyy says Russia is boosting its forces near Poland and Lithuania",
+              "url": "https://www.pbs.org/newshour/world/zelenskyy-says-russia-is-boosting-its-forces-near-poland-and-lithuania"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-2",
+          "headline": "European Union Chief Rules Out Seeking a Third Term",
+          "summary": "European Commission President Ursula von der Leyen announced she will not run for a third term. Her current term ends in 2029. She said she wants to spend more time with her family.",
+          "whyItMatters": "Her decision sets a deadline for political transition in one of the world's largest economic unions.",
+          "explainer": "Ursula von der Leyen has announced that she will step down as President of the European Commission when her current term ends in 2029. Von der Leyen, who leads the executive branch of the 27-nation European Union, ruled out seeking a third term in office. She stated that after her term concludes, she plans to focus on spending time with her family. As head of the European Commission, she plays a central role in proposing laws, managing the EU budget, and representing the bloc in international affairs. Her decision opens up future leadership planning for the European Union as her term progresses.",
+          "keyTerms": [
+            {
+              "term": "European Union",
+              "definition": "A political and economic partnership among 27 European countries."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "DW",
+              "title": "Ursula von der Leyen rules out third term as EU chief",
+              "url": "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-world-4025-rdf"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-3",
+          "headline": "Thai Prime Minister Survives Parliamentary No-Confidence Vote",
+          "summary": "Thailand's Prime Minister Anutin Charnvirakul survived a no-confidence vote in parliament. A total of 346 lawmakers voted to support him. The victory allows his government to remain in power.",
+          "whyItMatters": "The vote allows Thailand's current government to continue running the country's laws and public services.",
+          "explainer": "Thai Prime Minister Anutin Charnvirakul successfully defended his leadership during a major vote in the country's parliament. Opposition lawmakers had challenged his administration, prompting a no-confidence vote to decide whether he should stay in office. Anutin secured the backing of 346 members of parliament, giving him enough support to defeat the challenge. A no-confidence vote is a key political tool used by parliaments to test whether a leader still holds the majority support needed to govern. By winning the vote, Anutin avoids an early election and keeps his administration in control of Thailand's government policies.",
+          "keyTerms": [
+            {
+              "term": "No-confidence vote",
+              "definition": "A vote by lawmakers to show if they still support their government leader."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Thai PM Anutin Charnvirakul survives no-confidence vote",
+              "url": "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-4",
+          "headline": "India and Canada Move to Repair Diplomatic Ties",
+          "summary": "India and Canada are quickly rebuilding their diplomatic relationship. Canadian Prime Minister Mark Carney is focusing on trade between the two nations. This marks a shift after years of political tension.",
+          "whyItMatters": "Stronger trade ties between nations can boost business growth and international travel for citizens.",
+          "explainer": "Diplomatic relations between India and Canada are undergoing a rapid repair under Canadian Prime Minister Mark Carney. Prime Minister Narendra Modi of India is visiting Canada as both countries seek to improve official cooperation. Relations had been strained for several years over serious disagreements regarding alleged crimes and security issues. Carney is shifting focus toward economic cooperation and trade agreements. The effort to mend ties aims to improve bilateral commerce, investment, and travel opportunities. Both governments hope the renewed focus on shared business interests will help move past previous diplomatic conflicts.",
+          "keyTerms": [
+            {
+              "term": "Diplomacy",
+              "definition": "The practice of managing international relationships between countries."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Modi’s Canada visit signals sharp break from Trudeau-era tensions",
+              "url": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-world",
+      "title": "Economy · World",
+      "bricks": [
+        {
+          "id": "economy-world-0",
+          "headline": "US Federal Reserve Raises Interest Rates to Curb Inflation",
+          "summary": "The U.S. Federal Reserve raised its key interest rate by a quarter-percentage point. The central bank made the move to help lower high inflation. The decision comes even after President Donald Trump called for interest rate cuts.",
+          "whyItMatters": "Higher interest rates make borrowing money more expensive for everyday needs like mortgages, car loans, and credit cards.",
+          "explainer": "The Federal Reserve is the central bank of the United States. One of its main jobs is to keep prices stable. When inflation is high, the cost of everyday items like food and housing goes up. To slow down rising prices, the central bank can raise interest rates. Higher rates make it more expensive for banks, businesses, and regular people to borrow money. When borrowing costs go up, people and companies usually spend less. Less spending can help cool down the economy and bring inflation back down. President Donald Trump asked the Federal Reserve to cut rates instead. However, the central bank voted to increase rates to target inflation.",
+          "keyTerms": [
+            {
+              "term": "Federal Reserve",
+              "definition": "The central bank of the United States that manages the country's money supply and interest rates."
+            },
+            {
+              "term": "Interest rate",
+              "definition": "The extra fee paid when borrowing money, or earned when saving it in a bank."
+            }
+          ],
+          "disagreement": null,
+          "update": "The U.S. Federal Reserve raised its key interest rate by a quarter-percentage point to help control inflation.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/e775d7c1d92457939118a449ae566f81ede4cc7d/0_0_1920_1536/master/1920.jpg?width=140&quality=85&auto=format&fit=max&s=971d86aa31af954b26a55217a21f2009",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+              "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
+            },
+            {
+              "name": "BBC News",
+              "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+              "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+              "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+              "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+              "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-africa",
+      "title": "World · Africa",
+      "bricks": [
+        {
+          "id": "region-africa-0",
+          "headline": "UK Stops All Visitor Visas for Citizens of Eritrea",
+          "summary": "The UK government has stopped issuing visitor visas to all citizens of Eritrea. British officials state this action is taken because Eritrea refuses to take back criminals and failed asylum seekers. Human rights groups have expressed concern over the unprecedented ban.",
+          "whyItMatters": "This ban directly affects families, travelers, and asylum seekers from Eritrea who hope to visit or move to the UK.",
+          "explainer": "The UK Home Office announced an unprecedented block on visitor visas for all citizens of Eritrea. British authorities say the decision is a direct response to the Eritrean government refusing to accept the return of its citizens who are criminals or whose asylum applications failed in the UK. Refugee and human rights organizations have criticized the move, noting it is the first time a blanket visa suspension has been applied to an entire country.",
+          "keyTerms": [
+            {
+              "term": "Asylum seeker",
+              "definition": "A person who has left their home country and asks another country for protection."
+            },
+            {
+              "term": "Home Office",
+              "definition": "The government department in the UK in charge of internal affairs, policing, and immigration."
+            }
+          ],
+          "disagreement": null,
+          "update": "The UK government has implemented an unprecedented total ban on visitor visas for all citizens of Eritrea due to a dispute over migrant returns.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30fe/live/86c32970-f489-11f1-82ed-d7a9ea026b70.png",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Why is the UK blocking visitor visas for Eritreans?",
+              "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Eritrean nationals blocked from visiting UK after row over migrant returns",
+              "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Tell us: are you affected by UK’s ban on entries from Eritrea?",
+              "url": "https://www.theguardian.com/world/2026/dec/10/tell-us-are-you-affected-by-uks-ban-on-entries-from-eritrea"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-1",
+          "headline": "Report Accuses Fighters of Using Hunger as a Weapon in Sudan",
+          "summary": "A new report says fighters in Sudan are using food shortages as a weapon of war. The UK's Africa minister called the practice an affront to humanity. Documents also show the UAE tried to pressure a UN investigator probing arms smuggling.",
+          "whyItMatters": "The conflict causes severe food shortages and violence that put millions of ordinary civilians at risk of hunger and displacement.",
+          "explainer": "An investigation by the Centre for Information Resilience reveals that food shortages are being deliberately inflicted on innocent civilians in Sudan's ongoing war. The Sudanese Armed Forces and their paramilitary enemies are both implicated in exploiting hunger. Meanwhile, leaked documents show that United Arab Emirates officials attempted to pressure a UN investigator who gathered evidence linking the UAE to an arms smuggling route into Sudan.",
+          "keyTerms": [
+            {
+              "term": "Paramilitary",
+              "definition": "An unofficial military group that operates like a professional army."
+            },
+            {
+              "term": "Arms smuggling",
+              "definition": "The secret and illegal moving of weapons across borders."
+            }
+          ],
+          "disagreement": null,
+          "update": "A new investigation details how food shortages are being deliberately weaponized in Sudan's conflict as international pressure mounts over alleged arms smuggling.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/06a019b5803421bb2731f707928db52e142e6fdd/244_0_4850_3880/master/4850.jpg?width=140&quality=85&auto=format&fit=max&s=eb5b2dc7ac7b0ba93b99717e6fd5f0cb",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+              "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators"
+            },
+            {
+              "name": "The Guardian",
+              "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+              "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-2",
+          "headline": "Africa's Tech Startup Boom Faces Financial Struggles",
+          "summary": "Some of Africa's most heavily funded startup businesses have shut down since 2022. The closures have left thousands of people without jobs and raised questions about the continent's tech boom.",
+          "whyItMatters": "The closure of these companies costs many workers their jobs and slows down growth in the local tech industry.",
+          "explainer": "Over the last few years, the tech sector in Africa experienced a massive investment wave, reaching a ten-billion-dollar startup boom. However, changing economic conditions have caused several high-profile companies to close their doors since 2022. This downturn has halted operations for popular businesses and forced thousands of employees out of work, casting doubt on the future of the region's startup market.",
+          "keyTerms": [
+            {
+              "term": "Startup",
+              "definition": "A newly started company designed to grow fast."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/755e/live/5ee1a8a0-de90-11f1-9afe-1f03bfe02283.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Africa's $10bn startup boom in question as firms close shop",
+              "url": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-3",
+          "headline": "Gunmen Kill Teacher and Kidnap Students in Nigeria School Raid",
+          "summary": "Armed attackers raided a school in Nigeria, killing a teacher and kidnapping students. Police say three students were rescued, but at least 23 remain missing.",
+          "whyItMatters": "These violent raids threaten the safety of children and teachers, making it dangerous to attend school in affected areas.",
+          "explainer": "Armed attackers carried out a violent raid on a school in Nigeria, resulting in the death of a teacher and the abduction of multiple students. Local police report that security forces managed to rescue three of the captured students. At least 23 students are still missing and held in captivity, prompting intense search efforts and ongoing fears for student safety.",
+          "keyTerms": [
+            {
+              "term": "Abduction",
+              "definition": "Taking someone away illegally by force or trickery; kidnapping."
+            }
+          ],
+          "disagreement": null,
+          "update": "Police report that while three students have been rescued after a deadly school raid, at least 23 remain in captivity.",
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1eba/live/8dcb8ab0-f46f-11f1-a84a-317f12e8f123.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Gunmen kill teacher and abduct students in Nigeria school raid",
+              "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-4",
+          "headline": "Kenya's Capital Imposes Water Rationing Over Drought Risk",
+          "summary": "Kenya's capital city, Nairobi, has started rationing water for its residents. Water officials warned that the city could run out of water by April 2027 if rain fails.",
+          "whyItMatters": "Residents face limited access to clean water in their daily lives as authorities try to stretch dwindling supplies.",
+          "explainer": "Nairobi Water has introduced strict new water rationing rules for residents living in Kenya's capital. Officials warned that if upcoming seasonal rains fail, the city could reach a critical point where supplies run out entirely by April 2027. The rationing is an effort to preserve remaining water reservoirs during ongoing drought risks.",
+          "keyTerms": [
+            {
+              "term": "Rationing",
+              "definition": "Allowing each person to have only a fixed amount of a resource."
+            }
+          ],
+          "disagreement": null,
+          "update": "Nairobi Water has officially begun rationing water for residents to prevent running completely out of water by April 2027.",
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ace/live/3c05bff0-f48a-11f1-8195-9b194497d3ab.png",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
+              "url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-asia",
+      "title": "World · Asia & Pacific",
+      "bricks": [
+        {
+          "id": "region-asia-0",
+          "headline": "Thai Prime Minister Survives Confidence Vote",
+          "summary": "Thai Prime Minister Anutin Charnvirakul survived a no-confidence vote in parliament. Lawmakers backed him with 346 votes.",
+          "whyItMatters": "The vote decides if the current government stays in power to run the country's daily affairs and laws.",
+          "explainer": "In parliamentary governments, a no-confidence vote is a test to see if lawmakers still support the leader. Prime Minister Anutin Charnvirakul passed this test easily when 346 lawmakers voted to keep him in office. This means his government can continue its work without interruption for now.",
+          "keyTerms": [
+            {
+              "term": "no-confidence vote",
+              "definition": "A vote by lawmakers to decide if they still trust the current leader."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Thai PM Anutin Charnvirakul survives no-confidence vote",
+              "url": "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-1",
+          "headline": "Heavy Floods Strike Northeastern Afghanistan",
+          "summary": "Severe floods have hit parts of northeastern Afghanistan. Local videos show rushing water causing damage in Badakhshan province.",
+          "whyItMatters": "Natural disasters like floods destroy homes and put families in danger of losing their shelter and food.",
+          "explainer": "Heavy rains caused sudden and destructive floods in the northeastern province of Badakhshan in Afghanistan. Local news outlets shared videos showing the power of the rushing water as it moved through the area. Disasters like this often cause major hardships for ordinary people living in the affected communities.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Raging floods deluge parts of northeast Afghanistan",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-europe",
+      "title": "World · Europe",
+      "bricks": [
+        {
+          "id": "region-europe-0",
+          "headline": "Putin Vows to Continue War in Ukraine",
+          "summary": "Russian President Vladimir Putin said Russia will keep fighting until it wins. He stated that Russian forces hold the advantage on the battlefield. Meanwhile, Russian missiles struck Kyiv and Dnipro.",
+          "whyItMatters": "The ongoing war directly threatens the safety and daily lives of millions of people in Ukraine.",
+          "explainer": "President Vladimir Putin held his annual televised press conference, where he stated that Russia's conquest of east Ukraine is inevitable and vowed to press on with the conflict. He claimed that Russian forces hold the strategic initiative on the battlefield. Hours after the press conference, Ukrainian President Volodymyr Zelenskyy reported that Russian forces struck Kyiv and Dnipro with ballistic missiles, targeting civilian infrastructure. Putin also made veiled nuclear threats and discussed plans to bolster military presence in Kaliningrad. The conflict remains a central crisis in European security, affecting civilian safety and regional stability.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Russian missiles struck Kyiv and Dnipro with ballistic missiles following Putin's annual press conference.",
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/b629c9bc1fdb8e8c1700ad4f1f7a8306985ddccf/136_0_4436_3550/master/4436.jpg?width=140&quality=85&auto=format&fit=max&s=763ce451d0557615ed36d4bfd610dd7b",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Ukraine war briefing: Russian missiles hammer Kyiv and Dnipro as Putin vows to fight on",
+              "url": "https://www.theguardian.com/world/2026/dec/11/ukraine-war-briefing-ballistic-missiles-kyiv-dnipro-putin-annual-conference"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
+              "url": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference"
+            },
+            {
+              "name": "BBC News",
+              "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+              "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-1",
+          "headline": "Far-Right Leader Attends German State Meeting",
+          "summary": "Ulrich Siegmund joined a meeting with Germany's 16 state leaders in Berlin. He is the new leader of Saxony-Anhalt and the first far-right state premier since 1945. Other leaders disagree on how to work with him.",
+          "whyItMatters": "The rise of a far-right leader in a German state changes the political landscape and affects democratic institutions.",
+          "explainer": "Ulrich Siegmund, the newly elected state leader of Saxony-Anhalt, attended a gathering of Germany's 16 state premiers in Berlin. Siegmund is the first far-right head of a German state since 1945, representing the Alternative for Germany party. His presence at the meeting marked a historic moment for the country, but other state leaders remain divided on how to interact with him. Chancellor Friedrich Merz acknowledged that people are worried about the state of the nation's liberal democracy following the election victory.",
+          "keyTerms": [
+            {
+              "term": "Far-right",
+              "definition": "A political position that often supports strict immigration controls and strong nationalist policies."
+            }
+          ],
+          "disagreement": null,
+          "update": "Ulrich Siegmund attended a meeting with Germany's state leaders in Berlin, where other premiers remained divided on how to work with him.",
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/760e2730585d63518090da7ebe64be6c8b34ab07/172_0_3986_3191/master/3986.jpg?width=140&quality=85&auto=format&fit=max&s=41d0cab0353542258aa13ffd74a8c36c",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Friedrich Merz laments the AfD’s shocking victory in Germany – but his party enabled it | Jörg Lau",
+              "url": "https://www.theguardian.com/commentisfree/2026/dec/11/afd-germany-election-win-friedrich-merz-ulrich-siegmund"
+            },
+            {
+              "name": "The Guardian",
+              "title": "AfD’s Ulrich Siegmund joins Germany’s 16 state leaders at meeting led by Merz",
+              "url": "https://www.theguardian.com/world/2026/dec/10/afd-ulrich-siegmund-germany-state-leaders-meeting-merz"
+            },
+            {
+              "name": "BBC News",
+              "title": "What can Germany's far-right AfD do with its new power in east?",
+              "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "The Guardian view on Germany’s far-right breakthrough: a broken firewall is a political gamechanger | Editorial",
+              "url": "https://www.theguardian.com/commentisfree/2026/dec/09/the-guardian-view-on-germany-far-right-breakthrough-a-broken-firewall-is-a-political-gamechanger"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-latam",
+      "title": "World · Latin America",
+      "bricks": [
+        {
+          "id": "region-latam-0",
+          "headline": "Colombia president says helicopter targeted in drone attack",
+          "summary": "Colombian President Abelardo de la Espriella says a drone attack targeted his helicopter in Pasto. One woman was killed in the incident. The president called the event a terrorist attack.",
+          "whyItMatters": "An attack targeting a national leader raises serious safety concerns and political instability for ordinary citizens.",
+          "explainer": "Colombian President Abelardo de la Espriella stated that his helicopter was the target of a drone attack while he was in Pasto, the capital of Nariño. The strike resulted in the death of one woman and left another person seriously injured. The president condemned the incident as a terrorist act in a video shared on social media. The region near the border with Ecuador has faced ongoing security challenges related to organized crime.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9633/live/056ed9d0-f45e-11f1-bb58-1d779548f79d.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+              "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Colombia president says his helicopter targeted in drone attack",
+              "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-1",
+          "headline": "Hundreds flee Haiti as forces attack gangs",
+          "summary": "Hundreds of people are fleeing the Carrefour area near Haiti's capital. Local and foreign forces are stepping up attacks against armed gangs. Rights groups say civilians are caught in the crossfire.",
+          "whyItMatters": "Ongoing violence and military operations put the safety and homes of everyday families at immediate risk.",
+          "explainer": "Hundreds of residents are leaving Carrefour, a community on the outskirts of Haiti's capital, as security forces intensify their fight against powerful criminal gangs. Families report walking for several days to escape heavy shooting and drone strikes. Human rights monitors warn that ordinary citizens are frequently caught in the middle of the crossfire as authorities try to regain control of areas dominated by gangs.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/b2e12da9cf7c97dcd4805a0c80719abd1a6932a1/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=b8ea1660033e58cfbea113a5dbe2ebfe",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
+              "url": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-2",
+          "headline": "Chilean museum buys Princess Diana's revenge dress",
+          "summary": "A fashion museum in Santiago, Chile, has bought the famous revenge dress worn by Princess Diana for $5.8 million. The museum plans to add the garment to its permanent collection.",
+          "whyItMatters": "This cultural purchase brings a famous piece of international history to a public museum in Latin America.",
+          "explainer": "The Museo de la Moda in Santiago, Chile, has confirmed it purchased the famous dress worn by Princess Diana for $5.8 million at an auction. The museum stated it acquired the garment to include it in its permanent collection and as part of a future museum collaboration.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://i.guim.co.uk/img/media/9980b467e9780e8e9acd85bc3b12f71661396980/212_0_2012_1610/master/2012.jpg?width=140&quality=85&auto=format&fit=max&s=037d41dcd5fb2e30faa2643dc97ac24c",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-mideast",
+      "title": "World · Middle East",
+      "bricks": [
+        {
+          "id": "region-mideast-0",
+          "headline": "New Israeli Prime Minister Gadi Eisenkot Holds First Cabinet Meeting",
+          "summary": "Former military chief Gadi Eisenkot held his first cabinet meeting as Israel's prime minister. He promised to heal national divisions after winning a parliamentary vote that ousted long-serving leader Benjamin Netanyahu.",
+          "whyItMatters": "Changes in Israeli leadership can shift government policies, regional security, and the daily lives of people across the Middle East.",
+          "explainer": "Gadi Eisenkot has taken over as Israel's new prime minister, ending Benjamin Netanyahu's long time in power. Eisenkot won a narrow confidence vote in the parliament, known as the Knesset, with 58 votes to 50. In his first cabinet meeting, he promised to serve all Israelis and heal the deep divisions caused by years of far-right rule. World leaders welcomed the change. Meanwhile, Netanyahu faces an ongoing corruption trial and international charges, though his political allies note he could return if the new government struggles.",
+          "keyTerms": [
+            {
+              "term": "Knesset",
+              "definition": "The parliament of Israel where lawmakers debate and pass laws."
+            },
+            {
+              "term": "Cabinet",
+              "definition": "A group of senior government leaders chosen to run different departments and advise the leader."
+            }
+          ],
+          "disagreement": null,
+          "update": "Prime Minister Eisenkot held his first cabinet meeting after being sworn in yesterday.",
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/d83b5beb5e7ca61b262de3fe98dcc4269eeb4450/0_153_4637_3709/master/4637.jpg?width=140&quality=85&auto=format&fit=max&s=c26123acba57b76c08d94c280079dea0",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Modi’s Canada visit signals sharp break from Trudeau-era tensions",
+              "url": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Lebanese army launch flares as pro-Hezbollah protests enter 10th day",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
+              "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Jerusalem bakers struggle to keep traditional bread heritage alive",
+              "url": "https://www.aljazeera.com/features/2026/12/11/jerusalem-bakers-struggle-to-keep-traditional-bread-heritage-alive?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Sudanese find refuge in Chad again as war upturns West Darfur",
+              "url": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Nine child ice-cream sellers killed in airstrike as ‘entire generation’ pays for war in Yemen",
+              "url": "https://www.theguardian.com/global-development/2026/dec/11/yemen-airstrike-turbah-children-killed-ice-cream-sellers"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Can Eisenkot match Netanyahu’s closeness to Trump?",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/can-eisenkot-match-netanyahus-closeness-to?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Netanyahu is out. So what’s next for Palestinians?",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "World leaders welcome Eisenkot’s election – as it happened",
+              "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Israel’s new PM Eisenkot holds first cabinet meeting",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
+              "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+              "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu"
+            },
+            {
+              "name": "The Guardian",
+              "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+              "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics"
+            },
+            {
+              "name": "The Guardian",
+              "title": "What we learn about violence by listening to the soldiers of NAZA | Jacqueline Rose",
+              "url": "https://www.theguardian.com/commentisfree/2026/dec/10/violence-soldiers-naza-film-israel-war-gaza"
+            },
+            {
+              "name": "BBC News",
+              "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+              "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+              "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-1",
+          "headline": "Iran Closes Schools as Energy Shortages Persist During War",
+          "summary": "Iran has closed some schools and universities to save energy. Fuel shortages have worsened during nine months of war with the United States.",
+          "whyItMatters": "Energy shortages and school closures disrupt the education and daily routines of ordinary families in Iran.",
+          "explainer": "Iran shut down several schools and universities to conserve power as severe fuel shortages grip the country. Officials ordered the closures because cold winter weather increased the demand for electricity. These shortages have grown much worse during nine months of ongoing war with the United States. Meanwhile, US lawmakers continue to debate cutting off funding for the conflict.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Schools remain closed in Iran as severe energy shortages and the ongoing war with the US continue.",
+          "importance": 8,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "US House votes again to end war on Iran, with support of four Republicans",
+              "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Iran war live: Tehran closes some schools to save energy as shortages hit",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-2",
+          "headline": "US Ends Temporary Protected Status for Lebanese Citizens",
+          "summary": "The United States is ending Temporary Protected Status for people from Lebanon. The decision removes legal permissions allowing eligible Lebanese citizens to live and work in the US.",
+          "whyItMatters": "This change affects the legal status, jobs, and safety of Lebanese individuals living in the United States.",
+          "explainer": "The United States government announced it is terminating Temporary Protected Status for Lebanon. This program previously allowed eligible Lebanese citizens to live and work legally in the United States. The Department of Homeland Security made the decision after reviewing conditions in Lebanon. Along with this change, the US State Department issued a warning telling American citizens not to travel to Lebanon for any reason.",
+          "keyTerms": [
+            {
+              "term": "Temporary Protected Status",
+              "definition": "A US immigration program that allows people from countries experiencing dangerous conflicts or disasters to live and work safely in America."
+            }
+          ],
+          "disagreement": null,
+          "update": "The US government formally confirmed the termination of protections for Lebanese nationals living in America.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/56c9a747076c49a204d1d242bc5a7c4103aaa7d7/559_0_5593_4474/master/5593.jpg?width=140&quality=85&auto=format&fit=max&s=cd09ec9f3cb25b8ddca64fd0b53eba25",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "US ends temporary protected status for eligible Lebanese people",
+              "url": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-3",
+          "headline": "Yemeni Houthi Attack Damages Kingdom Tower in Saudi Arabia",
+          "summary": "A projectile launched by Yemen's Houthi group struck Saudi Arabia's Kingdom Tower in Riyadh. The attack injured 13 people and damaged the prominent skyscraper.",
+          "whyItMatters": "Attacks on major towers and cities threaten the safety of workers and residents while escalating regional conflicts.",
+          "explainer": "Saudi Arabia's Kingdom Tower was hit by a projectile in an attack carried out by Yemen's Houthi group. The strike injured 13 people and caused damage to the famous skyscraper in the capital city of Riyadh. Officials say this is the second strike on a building in the Saudi capital within a week, as the Houthi group steps up attacks on symbols of the nation's economic development and oil facilities.",
+          "keyTerms": [
+            {
+              "term": "Houthi",
+              "definition": "An armed political and religious group based in Yemen that has been fighting government forces."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/a749f10a183cdb3bd1762ab115f5eb7f09b33123/111_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=dd64a7a69e2725b10ec7413e16fd114d",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
+              "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Why are Houthis ramping up attacks on Saudi Arabia? - The Latest",
+              "url": "https://www.theguardian.com/news/video/2026/dec/09/why-are-the-houthis-ramping-up-attacks-on-saudi-arabia-the-latest"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "top-us",
+      "title": "Top Stories · United States",
+      "bricks": [
+        {
+          "id": "top-us-0",
+          "headline": "Lawmakers Grilling Nvidia CEO Over Smuggled Chips",
+          "summary": "Nvidia CEO Jensen Huang faced more questions from U.S. lawmakers behind closed doors. Members of Congress called the situation a major security threat after the company admitted advanced chips were smuggled into China. Huang told officials the company plans to change how it sells chips.",
+          "whyItMatters": "This touches national security and the rules governing high-tech trade between global superpowers.",
+          "explainer": "Nvidia is a massive American technology company that makes advanced computer chips. These chips are vital for running modern artificial intelligence systems. Recently, the company admitted that some of its powerful AI chips were smuggled into China. This caught the attention of U.S. lawmakers, who worry that cutting-edge technology could help foreign military or intelligence efforts. The company's CEO, Jensen Huang, went to Capitol Hill to answer questions from members of Congress in a closed hearing. Lawmakers called the incident a serious security failure and questioned the company's compliance practices.",
+          "keyTerms": [
+            {
+              "term": "Artificial Intelligence",
+              "definition": "Computer systems that can perform tasks that usually require human thinking."
+            },
+            {
+              "term": "Smuggled",
+              "definition": "Brought into or taken out of a country secretly and illegally."
+            }
+          ],
+          "disagreement": null,
+          "update": "Nvidia's CEO told lawmakers that the company plans to completely change its sales model following the security concerns.",
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+              "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Congressman criticizes Trump administration's oversight of Huang and Nvidia",
+              "url": "https://www.pbs.org/newshour/show/congressman-criticizes-trump-administrations-oversight-of-huang-and-nvidia"
+            },
+            {
+              "name": "NPR",
+              "title": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
+              "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing"
+            },
+            {
+              "name": "NPR",
+              "title": "How Nvidia has tried to influence congressional regulation",
+              "url": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation"
+            }
+          ]
+        },
+        {
+          "id": "top-us-1",
+          "headline": "Israel Gets New Prime Minister, Ending Netanyahu's Rule",
+          "summary": "Gadi Eisenkot is now the prime minister of Israel. His swearing-in ends Benjamin Netanyahu's long time in power. The change follows weeks of difficult talks after an election with no clear winner.",
+          "whyItMatters": "A change in Israeli leadership can alter Middle East politics and affect relations with the United States.",
+          "explainer": "Israel has a new leader after weeks of political negotiations following an election that did not give any single party a clear majority. Gadi Eisenkot, a former military chief, took the oath of office as prime minister. His narrow victory in parliament pushes long-ruling leader Benjamin Netanyahu into the opposition. The political shift also breaks apart the most nationalist and religious government in the country's history, which could change how Israel handles foreign policy and its partnership with the United States.",
+          "keyTerms": [
+            {
+              "term": "Parliament",
+              "definition": "The group of elected lawmakers who make laws and choose the government."
+            },
+            {
+              "term": "Opposition",
+              "definition": "The political parties that are not currently in power and challenge the ruling government."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/israel-1-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Eisenkot takes power in Israel, ending Netanyahu's long rule as prime minister",
+              "url": "https://www.pbs.org/newshour/show/eisenkot-takes-power-in-israel-ending-netanyahus-long-rule-as-prime-minister"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "What Israel's leadership change means for the Middle East and U.S. relations",
+              "url": "https://www.pbs.org/newshour/show/what-israels-leadership-change-means-for-the-middle-east-and-u-s-relations"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Eisenkot sworn in as Israel's next prime minister after winning vote in parliament",
+              "url": "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"
+            }
+          ]
+        },
+        {
+          "id": "top-us-2",
+          "headline": "Cyberattacks Hit Multiple State Government Systems",
+          "summary": "Cyberattacks disrupted unemployment claims and government paychecks across multiple states. A U.S. lawmaker warned that a separate data breach of an FBI portal by hackers compromised the private data of at least 100,000 people.",
+          "whyItMatters": "These hacks can delay government financial support and put people's private personal information at risk.",
+          "explainer": "Government digital systems in several states were hit by cyberattacks that interrupted unemployment insurance portals and state payroll operations. Officials are working to fix the technical issues caused by the attacks. Meanwhile, a lawmaker warned about a separate data breach that hit an FBI portal in September. That breach, blamed on a hacking group called ShinyHunters, exposed the personal information of at least 100,000 people and was described as having potentially catastrophic consequences.",
+          "keyTerms": [
+            {
+              "term": "Cyberattack",
+              "definition": "An attempt by hackers to damage or steal data from computer systems."
+            },
+            {
+              "term": "Portal",
+              "definition": "A website that allows users to access services or information on the internet."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-03-04T153430Z_2005182863_RC2RXJABXS7H_RTRMADP_3_USA-CONGRESS-NOEM-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "FBI portal hack compromised personal data of at least 100,000 people, lawmaker says",
+              "url": "https://www.pbs.org/newshour/politics/fbi-portal-hack-compromised-personal-data-of-at-least-100000-people-lawmaker-says"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Cyberattacks hit unemployment claims and government payroll systems in multiple states",
+              "url": "https://www.pbs.org/newshour/nation/cyberattacks-hit-unemployment-claims-and-government-payroll-systems-in-multiple-states"
+            }
+          ]
+        },
+        {
+          "id": "top-us-3",
+          "headline": "U.S. Inflation Holds Steady at 3.7 Percent",
+          "summary": "The Labor Department reported that U.S. consumer prices rose 3.7 percent in November compared to last year. Lower gas prices gave drivers some relief, but the overall cost of living remains high.",
+          "whyItMatters": "Inflation affects how much everyday items like groceries and gas cost ordinary families.",
+          "explainer": "The U.S. Labor Department released new economic data showing that consumer prices rose 3.7 percent in November compared to the same time last year. This rate is the same as the previous month. While drivers saw some financial relief at gas pumps due to lower gasoline prices, the general cost of living across the country remains high. Families continue to face higher prices for everyday needs as the government tries to manage the economy.",
+          "keyTerms": [
+            {
+              "term": "Inflation",
+              "definition": "The general increase in prices over time, which lowers the value of money."
+            },
+            {
+              "term": "Consumer Prices",
+              "definition": "The typical costs that everyday people pay for goods and services."
+            }
+          ],
+          "disagreement": null,
+          "update": "Prices held steady at 3.7 percent in November, matching the previous month's figures as cheaper gas helped balance out other rising expenses.",
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrap-3-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "News Wrap: Labor Department says inflation remains high",
+              "url": "https://www.pbs.org/newshour/show/news-wrap-labor-department-says-inflation-remains-high"
+            },
+            {
+              "name": "BBC News",
+              "title": "US inflation steady at 3.7% - here's what is happening with prices",
+              "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+              "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve"
+            }
+          ]
+        },
+        {
+          "id": "top-us-4",
+          "headline": "American Pie Singer Don McLean Dies at 81",
+          "summary": "Don McLean, the American folk singer known for his 1971 hit song American Pie, has died at the age of 81. His famous song served as a nostalgic anthem about the American dream.",
+          "whyItMatters": "Fans of classic American folk music mourn the loss of a famous songwriter.",
+          "explainer": "Don McLean, a well-known U.S. folk singer and songwriter, has died at 81. He is best remembered for his 1971 masterpiece American Pie, a long and reflective song that captured a changing America and became a massive cultural touchstone for generations of listeners.",
+          "keyTerms": [
+            {
+              "term": "Anthem",
+              "definition": "A song that holds deep meaning for a group of people or a culture."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac6b/live/373840a0-f4fe-11f1-822d-57100dd59d2c.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Don McLean, singer of American Pie, dies at 81",
+              "url": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Don McLean, who penned the masterpiece eulogy 'American Pie,' dies at 81",
+              "url": "https://www.pbs.org/newshour/arts/don-mclean-who-penned-the-masterpiece-eulogy-american-pie-dies-at-81"
+            },
+            {
+              "name": "BBC News",
+              "title": "Looking back at the career of American Pie singer Don McLean",
+              "url": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-us",
+      "title": "Politics · United States",
+      "bricks": [
+        {
+          "id": "politics-us-0",
+          "headline": "Nvidia CEO Faces More Questions in Congress Over China Chip Sales",
+          "summary": "Nvidia CEO Jensen Huang faced lawmakers in a closed-door hearing. Both parties are questioning the company's security and advanced chip sales related to China. Nvidia also cut Huang's pay to one dollar and reported he forfeited millions in shares amid ongoing investigations.",
+          "whyItMatters": "This touches national security and the future of the technology industry, as lawmakers worry American microchips may be helping a foreign rival.",
+          "explainer": "Nvidia is a massive American company that makes advanced computer chips needed for artificial intelligence. Its leader, Jensen Huang, returned to Capitol Hill for a third time to answer questions from the House Intelligence Committee behind closed doors. Lawmakers from both political parties are worried that the company's business practices and security measures may have given China access to sensitive American technology. At the same time, Nvidia announced it was cutting Huang's pay to a single dollar and that he forfeited millions of dollars in shares as federal and state investigations grow.",
+          "keyTerms": [
+            {
+              "term": "Artificial Intelligence",
+              "definition": "Computer systems designed to perform tasks that usually require human thinking."
+            },
+            {
+              "term": "Classified",
+              "definition": "Secret government information that is not shared with the general public."
+            }
+          ],
+          "disagreement": null,
+          "update": "Jensen Huang returned to Capitol Hill for a closed-door hearing as Nvidia cut his pay to one dollar and multiple federal investigations continued.",
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/hotseat-1-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Congressman criticizes Trump administration's oversight of Huang and Nvidia",
+              "url": "https://www.pbs.org/newshour/show/congressman-criticizes-trump-administrations-oversight-of-huang-and-nvidia"
+            },
+            {
+              "name": "NPR",
+              "title": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
+              "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Jensen Huang returns to Capitol Hill as probes deepen into AI chip sales",
+              "url": "https://www.pbs.org/newshour/politics/jensen-huang-returns-to-capitol-hill-as-probes-deepen-into-ai-chip-sales"
+            },
+            {
+              "name": "NPR",
+              "title": "How Nvidia has tried to influence congressional regulation",
+              "url": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation"
+            },
+            {
+              "name": "NPR",
+              "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+              "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "A look Trump's relationship with Nvidia and his personal financial gains",
+              "url": "https://www.pbs.org/newshour/show/a-look-trumps-relationship-with-nvidia-and-his-personal-financial-gains"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-1",
+          "headline": "Congress Nears Deadline to Pass Funding Bill and Prevent Shutdown",
+          "summary": "Lawmakers are running out of time to pass a funding bill and avoid a government shutdown. The House passed a short-term plan, but the Senate remains stuck on how to proceed. House and Senate Republican leaders have very different ideas on how to fund the government.",
+          "whyItMatters": "A government shutdown can halt many federal services, delay paychecks for government workers, and disrupt public safety operations.",
+          "explainer": "The United States government relies on a series of funding laws passed by Congress to keep its agencies and programs running. When lawmakers fail to agree on a budget before a deadline, it results in a government shutdown where non-essential workers are sent home without pay. The House of Representatives recently passed a narrow, temporary plan to keep the government open, but the Senate has struggled to agree on a broader funding strategy, leaving leaders divided just hours before funding runs out.",
+          "keyTerms": [
+            {
+              "term": "Government Shutdown",
+              "definition": "A temporary halt to non-essential federal government services due to a lack of approved funding."
+            },
+            {
+              "term": "Stopgap",
+              "definition": "A temporary measure designed to fill a gap until a permanent solution is found."
+            }
+          ],
+          "disagreement": null,
+          "update": "With only hours left before the deadline, the House passed a narrow stopgap plan while the Senate remained stuck on a broader funding strategy.",
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/highstakes-1-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Congress races to avert government shutdown as Friday deadline looms",
+              "url": "https://www.pbs.org/newshour/show/congress-races-to-avert-government-shutdown-as-friday-deadline-looms"
+            },
+            {
+              "name": "NPR",
+              "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+              "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "GOP Sen. Capito on shutdown talks and benefits of permitting reform",
+              "url": "https://www.pbs.org/newshour/show/gop-sen-capito-on-shutdown-talks-and-benefits-of-permitting-reform"
+            },
+            {
+              "name": "NPR",
+              "title": "Republicans are on divergent paths as they try to avoid another government shutdown",
+              "url": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-2",
+          "headline": "Supreme Court Considers Legality of Third-Country Deportations",
+          "summary": "The Supreme Court heard arguments on a controversial immigration policy. The plan has allowed the government to deport nearly 30,000 migrants to third countries where they have never lived. The court previously allowed the deportations temporarily.",
+          "whyItMatters": "This policy directly impacts thousands of migrants facing deportation to foreign nations they have no prior connection to.",
+          "explainer": "The United States Supreme Court is reviewing a major immigration policy implemented by the Trump administration. Under this rule, nearly 30,000 migrants have been sent away to third countries—places where they have never lived or held citizenship. While the high court previously allowed these flights to proceed on a temporary basis, the justices have now heard full legal arguments on whether the practice is allowed under the law.",
+          "keyTerms": [
+            {
+              "term": "Deportation",
+              "definition": "The formal removal of a foreign person from a country back to their home nation or another location."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/immigration-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Supreme Court weighs Trump's third-country deportations",
+              "url": "https://www.pbs.org/newshour/show/supreme-court-weighs-trumps-third-country-deportations"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-3",
+          "headline": "Dispute Arises Over Plan to Fund D.C. Projects With TikTok Settlement",
+          "summary": "President Trump plans to use $300 million from a TikTok legal settlement for construction projects in Washington. Critics argue the transfer of money is illegal and ignores a major maintenance backlog in national parks.",
+          "whyItMatters": "This decision redirects millions of federal settlement dollars away from national parks toward local construction projects.",
+          "explainer": "The administration wants to take $300 million obtained from a legal settlement with TikTok by the Justice Department and use it to pay for construction projects in Washington, D.C. Critics have strongly objected, arguing the secret transfer of funds to a National Park Service account breaks the law. Opponents point out that the money should instead be used to address a growing backlog of maintenance needs across national parks.",
+          "keyTerms": [
+            {
+              "term": "Legal Settlement",
+              "definition": "An official agreement reached between two parties to resolve a legal dispute without a full court trial."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2025-07-09T165303Z_1633965786_RC2NIFAKZ12I_RTRMADP_3_USA-TRUMP-PARKS-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump's plan to fund DC projects with TikTok settlement leaves national parks behind, advocates say",
+              "url": "https://www.pbs.org/newshour/politics/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-leaves-national-parks-behind-advocates-say"
+            },
+            {
+              "name": "NPR",
+              "title": "The new BAAJA law gets its first test — in the fight over Trump's D.C. golf course",
+              "url": "https://www.npr.org/2026/12/10/nx-s1-6069629/baaja-east-potomac-golf-course-doj"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-4",
+          "headline": "Administration Ends Temporary Protected Status for Lebanese Immigrants",
+          "summary": "The Department of Homeland Security is ending Temporary Protected Status for immigrants from Lebanon. The decision makes affected Lebanese citizens living in the United States eligible for deportation.",
+          "whyItMatters": "This policy change puts thousands of immigrants from Lebanon at risk of losing their legal safety net and facing deportation.",
+          "explainer": "Temporary Protected Status is a designation given by the U.S. government to foreign nationals whose home countries are unsafe due to armed conflict or natural disasters. The Department of Homeland Security announced it is ending this status for people who came to the United States from Lebanon. As a result, affected individuals will lose their temporary legal protections and become eligible to be deported back to their home country.",
+          "keyTerms": [
+            {
+              "term": "Temporary Protected Status",
+              "definition": "A legal immigration status given to people whose home countries are too dangerous for them to return safely."
+            }
+          ],
+          "disagreement": null,
+          "update": "The Department of Homeland Security formally finalized the decision to end temporary protections for Lebanese immigrants.",
+          "importance": 5,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-01-24T222029Z_1379151287_RC2Y7JATDSB1_RTRMADP_3_USA-WEATHER-FEMA-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump administration ends Temporary Protected Status for Lebanon",
+              "url": "https://www.pbs.org/newshour/world/trump-administration-ends-temporary-status-for-lebanon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-us",
+      "title": "Economy · United States",
+      "bricks": [
+        {
+          "id": "economy-us-0",
+          "headline": "US Inflation Stays at 3.7% in November as Costs Rise",
+          "summary": "Consumer prices dropped a bit in November because gasoline got cheaper. However, prices for food and rent kept going up. The yearly inflation rate stayed at 3.7 percent.",
+          "whyItMatters": "High inflation makes everyday items like food and housing more expensive for ordinary families.",
+          "explainer": "The Labor Department released its consumer price report, showing that inflation remained at 3.7 percent in November. While falling gas prices gave drivers a small break, the cost of essential goods like food and rent continued to climb. This means families are still feeling the squeeze of high prices on their daily budgets.",
+          "keyTerms": [
+            {
+              "term": "Inflation",
+              "definition": "The rate at which the general prices for goods and services are rising."
+            }
+          ],
+          "disagreement": null,
+          "update": "Falling gas prices brought a slight monthly dip, but the yearly inflation rate stayed stuck at 3.7 percent.",
+          "importance": 8,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-09T165816Z_1264385886_RC2IYJAJZEDF_RTRMADP_3_USA-OIL-REFINING-RESTARTS-1024x684.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert",
+              "url": "https://www.pbs.org/newshour/economy/inflation-stayed-high-last-month-even-as-gas-prices-eased-keeping-the-federal-reserve-on-alert"
+            },
+            {
+              "name": "NPR",
+              "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+              "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve"
+            },
+            {
+              "name": "NPR",
+              "title": "Labor Department releases cost-of-living report",
+              "url": "https://www.npr.org/2026/12/10/nx-s1-6070646/labor-department-releases-cost-of-living-report"
+            },
+            {
+              "name": "CNBC",
+              "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+              "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+            },
+            {
+              "name": "CNBC",
+              "title": "Here's the inflation breakdown for November 2026 — in one chart",
+              "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-1",
+          "headline": "Federal Reserve Raises Interest Rates Again to Fight Prices",
+          "summary": "The Federal Reserve raised its key interest rate by a quarter point. Fed leaders took this step to fight high prices, even though the White House wanted rates to go down.",
+          "whyItMatters": "Higher interest rates mean consumers will pay more to borrow money for things like credit cards and loans.",
+          "explainer": "The Federal Reserve voted to raise its benchmark interest rate by a quarter of a point, pushing it above 4 percent. The move is meant to slow down inflation by making borrowing more expensive. The central bank went ahead with the hike despite pressure from the White House, and leaders hint that more rate increases could happen next year.",
+          "keyTerms": [
+            {
+              "term": "Federal Reserve",
+              "definition": "The central bank of the United States that manages the country's money and interest rates."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/interest-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Why the Fed raised interest rates despite White House pressure",
+              "url": "https://www.pbs.org/newshour/show/why-the-fed-raised-interest-rates-despite-white-house-pressure"
+            },
+            {
+              "name": "CNBC",
+              "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+              "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Here's how the Federal Reserve's latest rate hike could affect you",
+              "url": "https://www.pbs.org/newshour/economy/heres-how-the-federal-reserves-latest-rate-hike-could-affect-you"
+            },
+            {
+              "name": "NPR",
+              "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+              "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation"
+            },
+            {
+              "name": "NPR",
+              "title": "How the Fed's interest rate hike could affect consumer prices",
+              "url": "https://www.npr.org/2026/12/10/nx-s1-6070667/how-the-feds-interest-rate-hike-could-affect-consumer-prices"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-2",
+          "headline": "US Budget Deficit Jumps Up 28 Percent in November",
+          "summary": "The U.S. budget deficit grew larger in November. It is now up 28 percent compared to last year. High interest payments on government debt helped push the total past half a trillion dollars.",
+          "whyItMatters": "A growing government deficit can impact the nation's economic health and future public spending decisions.",
+          "explainer": "Just two months into the fiscal year, the U.S. government's budget hole has grown deeper. The total deficit surpassed half a trillion dollars, driven largely by the high cost of paying interest on government debt. The deficit is now 28 percent higher than it was at this same point last year.",
+          "keyTerms": [
+            {
+              "term": "Budget Deficit",
+              "definition": "The amount by which government spending exceeds government revenue in a given period."
+            }
+          ],
+          "disagreement": null,
+          "update": "High interest payments on government debt pushed the deficit past half a trillion dollars just two months into the fiscal year.",
+          "importance": 7,
+          "image": null,
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+              "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-3",
+          "headline": "US Retail Sales Growth Slows Down for the Holidays",
+          "summary": "Retail sales in the United States grew by just 0.2 percent in November. That is the slowest growth rate in 18 months. Still, shoppers spent more than last year.",
+          "whyItMatters": "Retail sales numbers show how strongly consumers are spending money, which drives a big part of the economy.",
+          "explainer": "U.S. retail sales rose by only 0.2 percent in November, marking the slowest growth rate seen in a year and a half. Even with the slowdown, holiday shoppers still managed to spend 3.4 percent more than they did at the exact same time last year as the holiday shopping season kicked off.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Retail sales growth hit an 18-month low in November, though holiday shoppers still spent 3.4 percent more than last year.",
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
+              "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-top",
+      "title": "Sports · Top Headlines",
+      "bricks": [
+        {
+          "id": "sports-top-0",
+          "headline": "Tyson Fury Weighs In Heavier and Refuses Handshake",
+          "summary": "Tyson Fury weighed 17 pounds more than Anthony Joshua at their official weigh-in. Fury used bad language and refused to shake Joshua's hand before their fight.",
+          "whyItMatters": "This affects the mood and excitement for one of the biggest boxing matches of the year.",
+          "explainer": "Heavyweight boxers Tyson Fury and Anthony Joshua are set to face off in a major bout. At their official weigh-in, tensions rose when Fury weighed significantly more than his opponent. He also used harsh language and declined to shake Joshua's hand, adding extra drama to the high-profile match.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The fighters completed their weigh-in with added tension as Fury refused a handshake.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e44f/live/87a414f0-f4c8-11f1-9328-4b2948afd13d.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Fired-up Fury refuses to shake Joshua's hand at weigh-in",
+              "url": "https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-1",
+          "headline": "Former UFC Fighters Face Federal Match-Fixing Charges",
+          "summary": "Former UFC fighter and coach James Krause along with fighters Darrick Minner and Jeff Molina face federal charges. Authorities accused them of fixing fights in an American court.",
+          "whyItMatters": "This impacts the fairness and trust in professional mixed martial arts competitions.",
+          "explainer": "Federal authorities have brought charges against former UFC fighters and a coach for allegedly fixing fights. The case is moving through an American court, highlighting ongoing concerns about integrity and corruption in professional combat sports.",
+          "keyTerms": [
+            {
+              "term": "UFC",
+              "definition": "Ultimate Fighting Championship, a large mixed martial arts organization."
+            }
+          ],
+          "disagreement": null,
+          "update": "The legal process continues as former fighters face formal charges in court.",
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbe7/live/ad98dbc0-f4da-11f1-9690-a19d81317bb9.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Ex-UFC fighters charged with match-fixing",
+              "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c3vg2qd49488o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-2",
+          "headline": "Study Links Pro Football to Motor Neurone Disease Risk",
+          "summary": "A new study shows professional football players face double the risk of developing motor neurone disease. Most athletes never get the condition, but top players may be more vulnerable.",
+          "whyItMatters": "This raises health and safety concerns for current and retired professional athletes.",
+          "explainer": "Researchers have found that people who play professional football at a high level face twice the risk of developing motor neurone disease compared to the general population. While most athletes will never contract the illness, the findings suggest that the physical demands or traits of elite players may make them more susceptible.",
+          "keyTerms": [
+            {
+              "term": "Motor Neurone Disease",
+              "definition": "A rare condition that progressively damages the nervous system."
+            }
+          ],
+          "disagreement": null,
+          "update": "New research reinforces concerns about long-term health risks for professional athletes.",
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc06/live/2021cfe0-f494-11f1-95e4-7551c3b45a6e.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Professional footballers face 'double the risk' of motor neurone disease",
+              "url": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nfl",
+      "title": "Sports · NFL",
+      "bricks": [
+        {
+          "id": "sports-nfl-0",
+          "headline": "Vikings Beat Patriots in Low-Scoring Game",
+          "summary": "Jordan Mason scored a touchdown as the Minnesota Vikings beat the New England Patriots 10-9 on Thursday night. The Vikings won despite quarterback Kirk Cousins turning the ball over three times.",
+          "whyItMatters": "This regular-season win helps shape the playoff standings and affects the teams' postseason chances.",
+          "explainer": "The Minnesota Vikings earned a close 10-9 victory over the New England Patriots on Thursday night. Minnesota running back Jordan Mason scored the game's key touchdown. Even though Vikings quarterback Kirk Cousins threw three turnovers, the team's defense helped secure the win in the low-scoring game.",
+          "keyTerms": [
+            {
+              "term": "Turnover",
+              "definition": "When a team loses control of the ball to the other team by a fumble or interception."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873109.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Jordan Mason rushes for TD, Vikings survive 3 turnovers by Kirk Cousins to beat Patriots 10-9",
+              "url": "http://www.espn.com/nfl/recap?gameId=401873109"
+            },
+            {
+              "name": "ESPN",
+              "title": "Week 14 TNF Vikings at Patriots: Highlights, key plays",
+              "url": "https://www.espn.com/nfl/story/_/id/50742425/nfl-thursday-night-football-vikings-patriots-devito-cousins"
+            },
+            {
+              "name": "ESPN",
+              "title": "Vikings prevail over Patriots in tight defensive battle",
+              "url": "https://www.espn.com/nfl/story/_/id/50742398/patriots-vikings-tommy-devito-kirk-cousins-tnf"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-1",
+          "headline": "Cornerback Tyrique Stevenson Signing With Dolphins",
+          "summary": "Cornerback Tyrique Stevenson Sr. is joining the Miami Dolphins. He is signing with the team after being released by the Chicago Bears.",
+          "whyItMatters": "Player signings can change a team's defensive strength and impact the player's career path.",
+          "explainer": "Cornerback Tyrique Stevenson Sr. is joining the Miami Dolphins. Sources reported the move on Thursday. Stevenson is signing with Miami shortly after being released by the Chicago Bears.",
+          "keyTerms": [
+            {
+              "term": "Cornerback",
+              "definition": "A defensive football player who guards the opposing team's pass catchers."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757456_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Tyrique Stevenson signing with Dolphins after being released by Bears",
+              "url": "https://www.espn.com/nfl/story/_/id/50745907/sources-cb-tyrique-stevenson-signing-dolphins"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nba",
+      "title": "Sports · NBA",
+      "bricks": [
+        {
+          "id": "sports-nba-0",
+          "headline": "Nets and Pelicans Make Big Trade",
+          "summary": "The Brooklyn Nets are trading for Trey Murphy III and Jordan Poole. They are sending Michael Porter Jr., Terance Mann, and draft picks to the New Orleans Pelicans.",
+          "whyItMatters": "This trade changes the rosters and future plans for both teams as they prepare for the trade deadline.",
+          "explainer": "Basketball teams often trade players and draft picks to improve their rosters. The Brooklyn Nets are acquiring Trey Murphy III and Jordan Poole from the New Orleans Pelicans. In return, the Pelicans will receive Michael Porter Jr., Terance Mann, and several draft picks. These choices give teams a chance to bring in new college players in future years. The moves happen as teams look toward the upcoming trade deadline to build better squads for the rest of the season.",
+          "keyTerms": [
+            {
+              "term": "Draft picks",
+              "definition": "The right to select new players entering the league from college or other places."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1211/r1758497_608x342_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "NBA trade grades: Trey Murphy to Nets, Michael Porter Jr. and picks to Pelicans",
+              "url": "https://www.espn.com/nba/story/_/id/50747479/trade-grades-nets-pelicans-porter-murphy"
+            },
+            {
+              "name": "ESPN",
+              "title": "Nets acquiring Trey Murphy, Jordan Poole from Pelicans for Michael Porter, Terance Mann, two 1st-rounders, sources say",
+              "url": "https://www.espn.com/nba/story/_/id/50748959/sources-nets-acquiring-poole-murphy-pelicans-porter-two-1st-round-picks"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-1",
+          "headline": "Cavaliers Hold Meeting After Big Loss",
+          "summary": "The Cleveland Cavaliers held a long team meeting after a 50-point loss to the Miami Heat. Player James Harden called for less talk and more action from the team.",
+          "whyItMatters": "Team meetings after heavy defeats can impact player morale and future team performance.",
+          "explainer": "The Cleveland Cavaliers suffered a severe defeat, losing 139-89 to the Miami Heat. This matched the third-worst loss in the team's history. Following the game, the struggling team held a lengthy meeting behind closed doors. James Harden spoke out during the gathering, telling his teammates that the group needs less talk and more action to turn their season around.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1211/r1758556_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Cavs' 50-point loss sparks team meeting; Harden calls for less talk, more action",
+              "url": "https://www.espn.com/nba/story/_/id/50748890/james-harden-calls-action-cavs-50-point-loss-heat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-wnba",
+      "title": "Sports · WNBA",
+      "bricks": [
+        {
+          "id": "sports-wnba-0",
+          "headline": "Indiana Fever Hire Becky Bonner as New General Manager",
+          "summary": "The Indiana Fever hired Becky Bonner as their new general manager. She previously worked as an executive for the Orlando Magic.",
+          "whyItMatters": "This matters for fans because the general manager makes key choices about team roster moves and future seasons.",
+          "explainer": "The Indiana Fever have named Becky Bonner as their new general manager. Bonner comes to the team after previously working as an executive for the Orlando Magic. As general manager, she will be in charge of building the team roster and making important management decisions for the franchise going forward.",
+          "keyTerms": [
+            {
+              "term": "general manager",
+              "definition": "A team official who is in charge of hiring coaches and picking players."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757372_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "What are Becky Bonner's priorities as new Indiana Fever GM?",
+              "url": "https://www.espn.com/wnba/story/_/id/50724642/wnba-indiana-fever-gm-becky-bonner"
+            },
+            {
+              "name": "ESPN",
+              "title": "Fever hiring Magic executive Becky Bonner as GM",
+              "url": "https://www.espn.com/wnba/story/_/id/50724174/fever-hiring-magic-executive-becky-bonner-gm-sources-say"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-1",
+          "headline": "New York Liberty Hire James Wade as Head Coach",
+          "summary": "The New York Liberty hired James Wade as their new head coach. He previously coached the Chicago Sky.",
+          "whyItMatters": "This matters for fans because a new head coach will lead the team's strategy and gameplay for the upcoming season.",
+          "explainer": "The New York Liberty announced that James Wade is their new head coach. Wade brings past experience from his time as the head coach of the Chicago Sky. He takes over leadership of the Liberty as the team prepares for future games and sets new goals.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The team officially announced the hiring of James Wade as head coach on Thursday.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2022/0507/r1009467_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Why James Wade is a good fit as the New York Liberty's next coach",
+              "url": "https://www.espn.com/wnba/story/_/id/50745054/new-york-liberty-hire-james-wade-coach"
+            },
+            {
+              "name": "ESPN",
+              "title": "New York Liberty hire former Chicago Sky coach James Wade as new head coach",
+              "url": "https://www.espn.com/wnba/story/_/id/50744396/sources-liberty-hiring-ex-sky-coach-james-wade-new-coach"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-2",
+          "headline": "Elizabeth Williams Discusses Goals as New WNBPA President",
+          "summary": "Elizabeth Williams is the new president of the players union. The 12-year league veteran takes on the role after serving on the executive committee.",
+          "whyItMatters": "This matters because the union president helps represent player interests, contracts, and working conditions in the league.",
+          "explainer": "Elizabeth Williams is stepping into her new role as president of the Women's National Basketball Players Association. Although being president was not her initial goal, the 12-year league veteran felt a strong sense of responsibility after spending four terms on the executive committee. She is now looking ahead to the next steps for the union.",
+          "keyTerms": [
+            {
+              "term": "union",
+              "definition": "An organization that helps workers protect their rights and work conditions."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": null,
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "New WNBPA union president Elizabeth Williams looks to next steps",
+              "url": "https://www.espn.com/wnba/story/_/id/50715702/wnbpa-president-elizabeth-williams-role"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-3",
+          "headline": "Breanna Stewart and Marta Xargay Welcome Two Children",
+          "summary": "New York Liberty player Breanna Stewart and Marta Xargay welcomed a son and a daughter named Liam and Esme. The couple already share two other children.",
+          "whyItMatters": "This is a personal update about a prominent player's family life off the court.",
+          "explainer": "New York Liberty player Breanna Stewart and her partner, Marta Xargay, announced the births of their son, Liam, and daughter, Esme. The couple already shares two other children. The family recently welcomed the newest additions to their home.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1207/r1756954_1280x720_16-9.png",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Liberty's Breanna Stewart, Marta Xargay announce births of son, daughter",
+              "url": "https://www.espn.com/wnba/story/_/id/50715949/new-york-liberty-breanna-stewart-marta-xargay-newborns"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mlb",
+      "title": "Sports · MLB",
+      "bricks": [
+        {
+          "id": "sports-mlb-0",
+          "headline": "MLB and Players Meet But Make No Progress",
+          "summary": "Major League Baseball and the players' union met for the first time since the lockout started. They made no progress on a salary cap or shortening the season. Leaders in Arizona also warned that missing spring games could hurt their economy.",
+          "whyItMatters": "This labor battle threatens the upcoming baseball season and could disrupt games for millions of fans.",
+          "explainer": "Major League Baseball team owners and the players' association are locked in a major dispute over a new labor agreement. Team owners enacted a lockout, which stops normal team operations and player contract talks. During their first meeting since the shutdown began, the two sides failed to agree on key issues like a salary cap or cutting the number of regular season games. Meanwhile, politicians and local business leaders are worried that a long delay to spring training will hurt local economies that rely on fans visiting for games.",
+          "keyTerms": [
+            {
+              "term": "lockout",
+              "definition": "When management stops workers from doing their jobs until they agree to a new contract."
+            },
+            {
+              "term": "salary cap",
+              "definition": "A rule that limits the total amount of money a team can spend on player salaries."
+            }
+          ],
+          "disagreement": null,
+          "update": "Lawmakers sent a letter to the commissioner, and both sides met but still failed to agree on key issues.",
+          "importance": 8,
+          "image": "https://a.espncdn.com/photo/2022/0309/r984171_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "MLB, MLBPA meet for 1st time since lockout, make no progress on salary cap issue",
+              "url": "https://www.espn.com/mlb/story/_/id/50743637/mlb-players-union-meet-make-no-headway-salary-cap"
+            },
+            {
+              "name": "ESPN",
+              "title": "Major League Baseball, MLBPA set to resume bargaining meetings Thursday",
+              "url": "https://www.espn.com/mlb/story/_/id/50726030/mlb-players-union-set-resume-labor-talks-thursday"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nhl",
+      "title": "Sports · NHL",
+      "bricks": [
+        {
+          "id": "sports-nhl-0",
+          "headline": "Rangers Trade For Center Ryan McLeod",
+          "summary": "The New York Rangers traded for center Ryan McLeod. The Buffalo Sabres received defenseman Braden Schneider in the trade.",
+          "whyItMatters": "This trade changes the rosters for both teams, which could impact their performance and playoff chances for the rest of the season.",
+          "explainer": "Hockey teams often trade players with each other to improve their chances of winning. In this deal, the New York Rangers brought in center Ryan McLeod to help their forward lines. Meanwhile, the Buffalo Sabres received defenseman Braden Schneider to help shore up their defense. Trades can happen at almost any point during the NHL season, and they affect not just the players who have to pack up and move to a new city, but also the team chemistry and strategy on the ice.",
+          "keyTerms": [
+            {
+              "term": "Center",
+              "definition": "A forward hockey position whose main job is to cover the middle of the ice and take faceoffs."
+            },
+            {
+              "term": "Defenseman",
+              "definition": "A hockey player whose primary job is to help stop the other team from scoring."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/0507/r1654544_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sabres trade Ryan McLeod to Rangers, get back Braden Schneider",
+              "url": "https://www.espn.com/nhl/story/_/id/50748500/sabres-rangers-trade-braden-schneider-ryan-mcleod"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-1",
+          "headline": "NHL Board Discusses Possible Texas Expansion",
+          "summary": "The NHL board of governors met on Thursday to talk about a potential expansion team in Texas. No final decision was reached, but the entry fee has gone up.",
+          "whyItMatters": "Adding a new team would change the league's layout and create new jobs, but fans in Texas will have to wait longer for a final choice.",
+          "explainer": "The NHL board of governors is a group made up of representatives from every team in the league. They make major business and rule decisions for the sport. When the group talks about league expansion, they are considering adding a brand new team to the league in a new city. If a city wants to join, it must pay a large entry fee to the existing teams. While the leaders discussed the idea of putting a team in Texas, they did not make a final choice yet, though they did note that the entry fee has risen.",
+          "keyTerms": [
+            {
+              "term": "Expansion team",
+              "definition": "A brand new sports team added to a professional league."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1111/r1744273_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "'No conclusion' on expansion at NHL board of governors meeting",
+              "url": "https://www.espn.com/nhl/story/_/id/50746585/nhl-board-governors-meeting-no-conclusion-expansion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cfb",
+      "title": "Sports · College Football",
+      "bricks": [
+        {
+          "id": "sports-cfb-0",
+          "headline": "Wake Forest Coach Jake Dickert Accepted Michigan Job",
+          "summary": "Wake Forest has confirmed that coach Jake Dickert accepted the head coaching job at Michigan. He is expected to stay with Wake Forest through the College Football Playoff.",
+          "whyItMatters": "This big coaching change alters the leadership and future direction of two major college football programs.",
+          "explainer": "Wake Forest confirmed that football coach Jake Dickert has accepted the head coaching position at Michigan. Sources indicate he plans to stay with the Demon Deacons through their upcoming playoff run before moving to Ann Arbor. Dickert previously led Wake Forest to an ACC title and a high playoff seed.",
+          "keyTerms": [
+            {
+              "term": "College Football Playoff",
+              "definition": "A postseason tournament used to determine the national champion of NCAA Division I FBS college football."
+            }
+          ],
+          "disagreement": null,
+          "update": "Wake Forest confirmed that Jake Dickert has officially accepted the Michigan job and will stay through the CFP.",
+          "importance": 7,
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756130_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Jake Dickert accepts Michigan job; expected to stay at Wake for CFP, sources say",
+              "url": "https://www.espn.com/college-football/story/_/id/50744343/sources-michigan-finalizing-deal-wake-forest-dickert"
+            },
+            {
+              "name": "ESPN",
+              "title": "What's next for Michigan, Wake Forest with Jake Dickert heading to Ann Arbor?",
+              "url": "https://www.espn.com/college-football/story/_/id/50744531/jake-dickert-michigan-wake-forest-questions"
+            },
+            {
+              "name": "ESPN",
+              "title": "Source: Wake Forest's Jake Dickert gets offer from Michigan",
+              "url": "https://www.espn.com/college-football/story/_/id/50743761/source-wake-forest-jake-dickert-gets-offer-michigan"
+            },
+            {
+              "name": "ESPN",
+              "title": "Sources: Jake Dickert meets with Wake players, acknowledges Michigan interest",
+              "url": "https://www.espn.com/college-football/story/_/id/50736108/jake-dickert-acknowledges-michigan-interest-wake"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-1",
+          "headline": "U.S. House Votes Against Protect College Sports Act",
+          "summary": "The U.S. House of Representatives voted against moving forward with the Protect College Sports Act. The negative vote likely brings an end to the proposed legislation.",
+          "whyItMatters": "Federal laws can impact the rules and business structure of college sports across the country.",
+          "explainer": "The U.S. House of Representatives voted against moving forward with the Protect College Sports Act on Thursday. The decision likely puts an end to the bill, which could have played a role in reshaping the college sports industry. Lawmakers rejected the measure during key votes on the House floor.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2023/0720/r1199860_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "U.S. House votes against moving forward with Protect College Sports Act",
+              "url": "https://www.espn.com/college-sports/story/_/id/50744368/us-house-votes-moving-forward-pcsa"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-2",
+          "headline": "Review Finds Colorado State Football Endangered Player Safety",
+          "summary": "An independent review found that Colorado State football coaches and athletic department officials put players' safety at risk. The report says officials undermined medical personnel.",
+          "whyItMatters": "This report raises serious concerns about athlete health, safety protocols, and university oversight in college sports.",
+          "explainer": "An independent review claims that Colorado State football coaches and athletic department officials put players' health and safety at risk. The review found that officials undermined medical personnel. The findings highlight potential issues within the university's athletic program management.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2020/0613/r708139_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Review claims CSU football put players' health, safety at risk",
+              "url": "https://www.espn.com/college-football/story/_/id/50736711/review-says-csu-football-put-players-health-safety-risk"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-3",
+          "headline": "South Carolina Star Edge Rusher Dylan Stewart Declares for NFL Draft",
+          "summary": "South Carolina edge rusher Dylan Stewart is declaring for the NFL draft. The move brings one of the top defensive players in college football to the professional level.",
+          "whyItMatters": "Losing a star player significantly impacts South Carolina's defensive strength for the next season.",
+          "explainer": "South Carolina star edge rusher Dylan Stewart announced he is declaring for the NFL draft. He informed reporters of his decision, marking the end of his college career. Stewart departs as one of the best defensive talents in college football, moving on to the professional ranks.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/0805/r1698141_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "South Carolina star edge rusher Dylan Stewart declaring for NFL draft",
+              "url": "https://www.espn.com/nfl/story/_/id/50743012/south-carolina-star-dylan-stewart-declaring-nfl-draft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cbb",
+      "title": "Sports · College Basketball",
+      "bricks": [
+        {
+          "id": "sports-cbb-0",
+          "headline": "U.S. House Votes Down Protect College Sports Act",
+          "summary": "The U.S. House of Representatives voted against moving forward with the Protect College Sports Act. This vote likely brings an end to the proposed sports bill.",
+          "whyItMatters": "This law could have changed the rules and future of college sports across the country.",
+          "explainer": "The U.S. House of Representatives voted against moving forward with the Protect College Sports Act. Lawmakers decided not to advance the proposed sports bill, which likely brings an end to the legislative effort. Such bills can impact how college sports are run, how athletes are treated, and how universities manage their athletic programs. Because the House voted against it, the rules for college sports will stay as they are for now.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The House officially voted against the bill, confirming the end of its progress.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2023/0720/r1199860_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "U.S. House votes against moving forward with Protect College Sports Act",
+              "url": "https://www.espn.com/college-sports/story/_/id/50744368/us-house-votes-moving-forward-pcsa"
+            }
+          ]
+        },
+        {
+          "id": "sports-cbb-1",
+          "headline": "Kansas Coach Bill Self Returns After Heart Procedure",
+          "summary": "Kansas basketball coach Bill Self has rejoined his team. He missed a recent game to undergo a heart procedure after feeling unwell.",
+          "whyItMatters": "Fans and players care about the health of their team leader as the basketball season continues.",
+          "explainer": "Kansas basketball coach Bill Self has rejoined the team after missing a game against Missouri. Coach Self had to undergo a heart procedure after he started feeling unwell and felt off. His return is good news for the team and its fans as they move forward with their season schedule.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Coach Self has officially rejoined the team after missing a game against Missouri last week.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1205/r1756086_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Kansas' Bill Self returns after absence for heart procedure",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50744930/kansas-bill-self-returns-absence-heart-procedure"
+            }
+          ]
+        },
+        {
+          "id": "sports-cbb-2",
+          "headline": "Cal Beats SE Louisiana 77-62",
+          "summary": "Michael Cooper scored 19 points coming off the bench. His strong game helped lead Cal to a 77-62 win over SE Louisiana.",
+          "whyItMatters": "This win changes Cal's record and builds momentum for the rest of their season.",
+          "explainer": "Michael Cooper had a great game for Cal, scoring 19 points while coming off the bench. His strong performance helped push his team past SE Louisiana with a final score of 77-62. Regular season wins help teams improve their standings and build confidence.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401918060.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Cooper scores 19 off the bench, Cal downs SE Louisiana 77-62",
+              "url": "http://www.espn.com/ncb/recap?gameId=401918060"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mls",
+      "title": "Sports · MLS",
+      "bricks": [
+        {
+          "id": "sports-mls-0",
+          "headline": "Final Four Teams Eye First MLS Cup Win",
+          "summary": "The MLS playoffs are down to the final four teams. None of these teams have ever won the MLS Cup before. Analysts are making predictions on who will reach the final match.",
+          "whyItMatters": "Fans of the remaining teams have a chance to see their club win a historic first championship.",
+          "explainer": "The Major League Soccer season is reaching its final stage. Only four teams are left fighting for the championship trophy known as the MLS Cup. A unique part of this year's final four is that none of the remaining clubs have ever won this specific title before. This means a brand new champion will be crowned soon. Experts and fans are currently debating which teams have the best chance to advance and lift the trophy.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1209/r1757817_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "MLS conference finals predictions: Who's going to MLS Cup?",
+              "url": "https://www.espn.com/soccer/story/_/id/50733725/mls-playoff-conference-finals-predictions"
+            },
+            {
+              "name": "ESPN",
+              "title": "Conference semifinal talking points: Final four on the verge of first MLS Cup",
+              "url": "https://www.espn.com/soccer/story/_/id/50714379/mls-conference-semifinals-final-four-mls-cup"
+            }
+          ]
+        },
+        {
+          "id": "sports-mls-1",
+          "headline": "Inter Miami Talks New Deal With Luis Suárez",
+          "summary": "Inter Miami is still in talks with Luis Suarez about a new contract. His old deal ended after the 2026 MLS playoffs.",
+          "whyItMatters": "This contract decision affects the team's star lineup and its chances of winning games next season.",
+          "explainer": "Inter Miami CF is working on the future of its team by negotiating with veteran player Luis Suarez. Suarez finished his previous contract after the 2026 MLS playoffs ended. The club and the player are still discussing whether he will stay for another year. Decisions like this are important for soccer teams as they plan their rosters and prepare for upcoming seasons.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2025/0624/r1510550_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Inter Miami still in negotiations with Luis Suárez over new deal for 2027",
+              "url": "https://www.espn.com/soccer/story/_/id/50746442/inter-miami-negotiations-luis-suarez-new-contract"
+            }
+          ]
+        },
+        {
+          "id": "sports-mls-2",
+          "headline": "Inter Miami Star Lionel Messi Gets Barbie Doll",
+          "summary": "Inter Miami star Lionel Messi now has his very own Barbie doll. He was added to the Kenbassador Collection.",
+          "whyItMatters": "This is a fun pop culture item for fans who collect sports merchandise.",
+          "explainer": "Fans of Inter Miami player Lionel Messi can now purchase a toy version of the soccer star. He has been turned into a Barbie doll as part of the Kenbassador Collection. This gives supporters a new way to bring home merchandise of the famous athlete.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 2,
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757367_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Lionel Messi has his own Barbie: Inter Miami star joins Kenbassador Collection",
+              "url": "https://www.espn.com/soccer/story/_/id/50724347/lionel-messi-barbie-kenbassador"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-epl",
+      "title": "Sports · Premier League",
+      "bricks": [
+        {
+          "id": "sports-epl-0",
+          "headline": "Manchester City Chiefs Defiant Over Financial Report",
+          "summary": "Manchester City leaders say they are not worried about potential punishments after a large report detailed alleged financial rule-breaking. Former staff members are distancing themselves from the findings as officials face reviews from regulators.",
+          "whyItMatters": "This case could lead to severe penalties that change the standing and future of a major football club.",
+          "explainer": "Manchester City is facing intense scrutiny following the release of an extensive report detailing alleged financial rule-breaking by the club. Chief Executive Officer Ferran Soriano stated he is unconcerned about potential sanctions, while former staff members like Roberto Mancini have distanced themselves from the findings. Meanwhile, independent regulators are assessing club officials for suitability, and the club faces possible severe actions if it cannot overturn the rulings on appeal.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Chief Executive Officer Ferran Soriano stated he is unconcerned about potential sanctions as regulators assess club officials.",
+          "importance": 8,
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757390_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Man City chief Ferran Soriano issues defiant response to damning report",
+              "url": "https://www.espn.com/soccer/story/_/id/50724243/man-city-ceo-ferran-soriano-premier-league-report-financial"
+            },
+            {
+              "name": "ESPN",
+              "title": "Manchester City charges: Features, explainers, what's next after guilty verdict",
+              "url": "https://www.espn.com/soccer/story/_/id/50117156/manchester-city-guilty-verdict-premier-league-financial-charges-features-explainers"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man City officials assessed for 'suitability' by Independent Football Regulator",
+              "url": "https://www.espn.com/soccer/story/_/id/50713419/independent-football-regulator-man-city-958-report"
+            },
+            {
+              "name": "ESPN",
+              "title": "Roberto Mancini: 'Not my problem, it's Man City's problem' after 958-page report",
+              "url": "https://www.espn.com/soccer/story/_/id/50712517/roberto-mancini-man-city-premier-league"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-1",
+          "headline": "Manchester United Faces Pressure Amid Transfer and Injury Concerns",
+          "summary": "Manchester United must make smart moves in the upcoming transfer window to fight off the threat of relegation. The club also blamed a short warm-up ordered by the Premier League for an injury to player Leny Yoro.",
+          "whyItMatters": "On-field struggles and injuries directly impact the team's chances of survival and success in the Premier League.",
+          "explainer": "Manchester United is experiencing a difficult period, dealing with both on-field performance pressure and off-field controversies. The club must navigate the upcoming transfer window carefully to address its needs and avoid relegation threats. Additionally, club representatives expressed frustration with the Premier League after a request for a longer warm-up was denied, which they believe contributed to an injury suffered by player Leny Yoro during a delayed match.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1109/r1743466_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Man United, Omar Berrada, Mauricio Pochettino must get January transfers right",
+              "url": "https://www.espn.com/soccer/story/_/id/50715981/man-united-january-transfers-mauricio-pochettino"
+            },
+            {
+              "name": "ESPN",
+              "title": "For Manchester United, Premier League survival trumps European nights",
+              "url": "https://www.espn.com/soccer/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man United blame Leny Yoro injury on Premier League decision for short warm-up",
+              "url": "https://www.espn.com/soccer/story/_/id/50713322/leny-yoro-man-united-injury"
+            },
+            {
+              "name": "ESPN",
+              "title": "Gary Neville: Man United fan protest 'will be remembered for 50 or 100 years'",
+              "url": "https://www.espn.com/soccer/story/_/id/50712806/gary-neville-man-united-fan-protest-coventry-bus-training"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-laliga",
+      "title": "Sports · La Liga",
+      "bricks": [
+        {
+          "id": "sports-laliga-0",
+          "headline": "Real Madrid President Florentino Pérez Has Surgery",
+          "summary": "Real Madrid president Florentino Pérez had surgery after breaking his Achilles tendon. The club shared the news on Tuesday.",
+          "whyItMatters": "This affects the leadership of one of the biggest soccer clubs in the world.",
+          "explainer": "Real Madrid announced that club president Florentino Pérez successfully underwent surgery after rupturing his Achilles tendon. As the president of Real Madrid, Pérez is one of the most powerful and well-known figures in global soccer. The club did not share details on how long his recovery will take, but the injury happened while he leads the day-to-day business operations of the historic Spanish team.",
+          "keyTerms": [
+            {
+              "term": "Achilles tendon",
+              "definition": "A strong band of tissue that connects the calf muscles to the heel bone."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2025/0119/r1440490_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Real Madrid president Florentino Pérez ruptures Achilles, undergoes surgery",
+              "url": "https://www.espn.com/soccer/story/_/id/50721192/real-madrid-florentino-perez-achilles"
+            }
+          ]
+        },
+        {
+          "id": "sports-laliga-1",
+          "headline": "Raphinha Scores 100th Goal for Barcelona",
+          "summary": "Soccer star Raphinha reached a major milestone by scoring his 100th goal for Barcelona. He is a key player for the LaLiga champions.",
+          "whyItMatters": "This highlights the strong performance of a star player for a major team.",
+          "explainer": "Brazil star Raphinha has achieved a major milestone in his career by scoring his 100th goal for Barcelona. As a key forward for the LaLiga champions, his scoring ability remains vital to the team's success in domestic and European matches. Experts and fans have celebrated the milestone by looking back at his top goals since joining the historic club.",
+          "keyTerms": [
+            {
+              "term": "LaLiga",
+              "definition": "The top professional soccer league in Spain."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1205/r1756061_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Raphinha has scored his 100th Barcelona goal. Which is Brazil star's best so far?",
+              "url": "https://www.espn.com/soccer/story/_/id/50684948/raphinha-barcelona-100-goals-laliga-brazil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-bundesliga",
+      "title": "Sports · Bundesliga",
+      "bricks": [
+        {
+          "id": "sports-bundesliga-0",
+          "headline": "Bayern and Liverpool Watch Midfielder Eduardo Pape",
+          "summary": "Reports say Bayern Munich and Liverpool want to sign Eduardo Pape. Both top soccer clubs are watching the midfielder from Cruzeiro.",
+          "whyItMatters": "This matters because a transfer could change which team the player helps win games for next season.",
+          "explainer": "Soccer teams often try to sign new players to make their squads stronger. Reports indicate that midfielder Eduardo Pape is catching the attention of big clubs like Bayern Munich and Liverpool. Both teams are watching him closely at his current club, Cruzeiro, to see if they want to try to buy him.",
+          "keyTerms": [
+            {
+              "term": "Midfielder",
+              "definition": "A soccer player who plays in the middle of the field and helps both attack and defend."
+            },
+            {
+              "term": "Transfer",
+              "definition": "When a player moves from one sports team to another."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1207/r1757024_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Transfer rumors, news: Liverpool, Bayern eye Cruzeiro midfielder Eduardo Pape",
+              "url": "https://www.espn.com/soccer/story/_/id/50712374/transfer-rumors-news-igor-thiago-rayan-manchester-united"
+            }
+          ]
+        },
+        {
+          "id": "sports-bundesliga-1",
+          "headline": "AC Milan Eyes RB Leipzig Defender David Raum",
+          "summary": "AC Milan is reportedly looking to sign defender David Raum. The Italian club wants him from RB Leipzig to help their defense.",
+          "whyItMatters": "This could change how well the team stops opponents from scoring goals in future matches.",
+          "explainer": "Soccer teams always look for ways to improve their players. Reports say AC Milan wants to add David Raum to their team. They hope the RB Leipzig defender can help make their defensive line stronger.",
+          "keyTerms": [
+            {
+              "term": "Defender",
+              "definition": "A soccer player whose main job is to stop the other team from scoring."
+            },
+            {
+              "term": "Club",
+              "definition": "A sports team."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1210/r1758392_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Transfer rumors, news: AC Milan looking at Leipzig's Raum to improve defense",
+              "url": "https://www.espn.com/soccer/story/_/id/50739315/transfer-rumors-news-arsenal-nusa-vinicius-jr-leipzig-madrid"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-seriea",
+      "title": "Sports · Serie A",
+      "bricks": []
+    },
+    {
+      "id": "sports-ligue1",
+      "title": "Sports · Ligue 1",
+      "bricks": []
+    },
+    {
+      "id": "sports-ucl",
+      "title": "Sports · Champions League",
+      "bricks": [
+        {
+          "id": "sports-ucl-0",
+          "headline": "Slavia Prague Stuns Bayern Munich 5-3 in Champions League",
+          "summary": "Slavia Prague scored five goals to defeat Bayern Munich in a shocking Champions League match. The surprising loss ended Bayern Munich's long home unbeaten record in the tournament. Bayern's defense struggled as Slavia Prague secured the historic victory.",
+          "whyItMatters": "This shocking upset changes the standings and proves that even top European soccer clubs are vulnerable.",
+          "explainer": "In the latest round of Champions League matches, German powerhouse Bayern Munich suffered a stunning 5-3 defeat at home against Slavia Prague. The loss shocked fans and experts alike, ending a long-standing home unbeaten streak for the club in the European tournament. Bayern will need to quickly fix its defensive issues as the league phase nears its final weeks.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Bayern Munich suffered a stunning 5-3 home defeat to Slavia Prague, ending their long unbeaten home run in the tournament.",
+          "importance": 7,
+          "image": "https://a.espncdn.com/photo/2026/1210/r1758193_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Soccer's main characters: Arsenal, Bayern Munich have issues that need fixing",
+              "url": "https://www.espn.com/soccer/story/_/id/50741954/champions-league-arsenal-bayern-munich-main-characters"
+            },
+            {
+              "name": "ESPN",
+              "title": "Champions League talking points: Bayern Munich stunned by Slavia, Mbappé runs riot",
+              "url": "https://www.espn.com/soccer/story/_/id/50732988/champions-league-talking-points-bayern-munich-kylian-mbappe"
+            },
+            {
+              "name": "ESPN",
+              "title": "Bayern humiliated 5-3 by Slavia Prague as historic UCL marks crumble",
+              "url": "https://www.espn.com/soccer/story/_/id/50726016/bayern-munich-humiliated-home-champions-league-historic"
+            },
+            {
+              "name": "ESPN",
+              "title": "Champions League recap: Barça defeat Man City, Bayern fall at home to Slavia",
+              "url": "https://www.espn.com/soccer/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city"
+            }
+          ]
+        },
+        {
+          "id": "sports-ucl-1",
+          "headline": "Porto Defeats Liverpool 2-1 with Late Goals",
+          "summary": "FC Porto came from behind to beat Liverpool 2-1 in the Champions League. The late goals handed Porto their very first Champions League victory on English soil. Liverpool defenders admitted the team made the same mistakes again.",
+          "whyItMatters": "The loss hurts Liverpool's momentum in the tournament and highlights ongoing worries about their attack and defense.",
+          "explainer": "Porto secured a historic 2-1 win against Liverpool in England during the latest Champions League matchday. Despite a good performance from Florian Wirtz, Liverpool's attack remained wasteful, allowing Porto to mount a late comeback. Liverpool defenders pointed out that repetitive mistakes cost them the match, raising concerns ahead of their upcoming fixtures.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Liverpool lost 2-1 to Porto after conceding late goals, marking Porto's first-ever Champions League win in England.",
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/0916/r1717362_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Virgil van Dijk injury update: Andoni Iraola didn't 'risk' Liverpool defender",
+              "url": "https://www.espn.com/soccer/story/_/id/50739618/virgil-van-dijk-injury-andoni-iraola-liverpool"
+            },
+            {
+              "name": "ESPN",
+              "title": "Kostas Tsimikas: Liverpool kept making 'same mistake' in defeat to Porto",
+              "url": "https://www.espn.com/soccer/story/_/id/50735817/kostas-tsimikas-liverpool-porto"
+            },
+            {
+              "name": "ESPN",
+              "title": "Wirtz shines, but Liverpool's attacking dysfunction remains a concern",
+              "url": "https://www.espn.com/soccer/story/_/id/50735872/liverpools-inconsistent-attack-struggles-continue"
+            },
+            {
+              "name": "ESPN",
+              "title": "Liverpool stunned by late goals as Porto get first ever win in England",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401915369"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-ligamx",
+      "title": "Sports · Liga MX",
+      "bricks": [
+        {
+          "id": "sports-ligamx-0",
+          "headline": "Palmeiras Defeats Toluca in Intercontinental Cup",
+          "summary": "Brazilian club Palmeiras beat Mexico's Toluca 2-1. The game was called the Derby of the Americas.",
+          "whyItMatters": "This loss ends Toluca's run in the tournament and affects how Mexican teams rank globally.",
+          "explainer": "In a recent soccer match known as the Derby of the Americas, the Brazilian club Palmeiras played against Mexico's Toluca team. Palmeiras won the game with a final score of 2 to 1. This victory takes the Brazilian team one step closer to the final of the Intercontinental Cup, while Toluca is eliminated from this stage of the tournament. International matches let clubs from different countries test their skills against one another on a global stage.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1209/r1757806_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Palmeiras beat Toluca in 'Derby of the Americas,' move step closer to PSG final",
+              "url": "https://www.espn.com/soccer/story/_/id/50733844/intercontinental-cup-2026-palmeiras-toluca-psg-derby-americas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-f1",
+      "title": "Sports · Formula 1",
+      "bricks": [
+        {
+          "id": "sports-f1-0",
+          "headline": "McLaren Fights Penalty Over Final Standings",
+          "summary": "McLaren is trying to overturn a time penalty given to Lando Norris. The penalty dropped the team to fourth place and cost them money.",
+          "whyItMatters": "This decision changes millions of dollars in prize money and final team standings for McLaren.",
+          "explainer": "Formula 1 is the highest class of international auto racing for single-seater formula racing cars. At the end of the season-ending Abu Dhabi Grand Prix, a postrace time penalty was given to McLaren driver Lando Norris. This penalty changed the final team standings, dropping McLaren from third place down to fourth place in the constructors' championship. The shift also promoted Red Bull to third place and cost McLaren $9 million in prize money. McLaren is now attempting to formally overturn the stewards' decision that led to the penalty.",
+          "keyTerms": [
+            {
+              "term": "Constructors' Championship",
+              "definition": "The official competition for Formula 1 teams, based on the total points earned by both drivers throughout the season."
+            }
+          ],
+          "disagreement": null,
+          "update": "McLaren is officially trying to overturn the time penalty that cost them millions in prize money and third place in the standings.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756283_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "McLaren seeking to overturn Lando Norris' pivotal five-second penalty in Abu Dhabi",
+              "url": "https://www.espn.com/f1/story/_/id/50725388/mclaren-lando-norris-f1-abu-dhabi-grand-prix"
+            },
+            {
+              "name": "ESPN",
+              "title": "McLaren suffer $9m blow after Lando Norris' time penalty drops team to P4",
+              "url": "https://www.espn.com/f1/story/_/id/50673287/lando-norris-george-russell-mclaren-abu-dhabi-grand-prix-formula-1"
+            }
+          ]
+        },
+        {
+          "id": "sports-f1-1",
+          "headline": "Max Verstappen Wins Season Finale in Abu Dhabi",
+          "summary": "Max Verstappen won the final race of the Formula 1 season. He finished the year strong and said he is ready to move on from his current car.",
+          "whyItMatters": "It shows which drivers and teams hold the momentum heading into next year's racing season.",
+          "explainer": "The Formula 1 racing season has concluded with the Abu Dhabi Grand Prix. Max Verstappen won the final race, capping off a strong finish with five wins in the final eight races of the year. Despite the victory, Verstappen expressed relief that he would no longer have to drive this year's Red Bull car. His strong late-season performance positions him as a major driver to watch when the next racing year begins.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Verstappen finished his year with five wins in the final eight races and stated he is ready to move on from his current car.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756395_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Max Verstappen's Abu Dhabi win makes clear: He's the man to beat in F1 in 2027",
+              "url": "https://www.espn.com/racing/f1/story/_/id/50703550/max-verstappen-abu-dhabi-f1-win"
+            },
+            {
+              "name": "ESPN",
+              "title": "Max Verstappen relieved he never has to drive Red Bull's 2026 car again",
+              "url": "https://www.espn.com/f1/story/_/id/50673294/max-verstappen-red-bull-formula-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-tennis",
+      "title": "Sports · Tennis",
+      "bricks": [
+        {
+          "id": "sports-tennis-0",
+          "headline": "Top Tennis Players Heading to Australian Open",
+          "summary": "Almost all of the world's best tennis players will play in the Australian Open this January. The event is held at Melbourne Park.",
+          "whyItMatters": "Tennis fans can watch nearly all of the top-ranked players compete in a major tournament.",
+          "explainer": "Tennis Australia announced that nearly all of the top one hundred men and women tennis players are signed up to play in the upcoming Australian Open. This major tennis tournament takes place at Melbourne Park every January and draws the biggest names in the sport from all around the world. Fans will have the chance to watch the highest-ranked athletes compete in both the men's and women's singles events.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1209/r1757531_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Australian Open releases entry list for men's and women's singles",
+              "url": "https://www.espn.com/tennis/story/_/id/50726685/australian-open-releases-entry-list-men-women-singles"
+            }
+          ]
+        },
+        {
+          "id": "sports-tennis-1",
+          "headline": "Men's Tennis Tour Cuts Doubles Prize Money",
+          "summary": "The men's tennis tour made official cuts to prize money for doubles players. It also reduced the number of teams allowed to play in certain big events.",
+          "whyItMatters": "This change affects how much money professional doubles tennis players can earn and limits their chances to enter certain tournaments.",
+          "explainer": "The men's tennis tour officially announced changes that lower the prize money paid out to doubles players. The tour is also reducing the size of the player fields for doubles teams at specific large tournaments known as Masters 1000 events. These cuts have been feared by players for a long time and change how professional doubles tennis operates.",
+          "keyTerms": [
+            {
+              "term": "doubles",
+              "definition": "A tennis match played with two players on each side of the court instead of one."
+            },
+            {
+              "term": "prize money",
+              "definition": "The cash reward given to athletes for winning matches or doing well in a tournament."
+            }
+          ],
+          "disagreement": null,
+          "update": "The men's tennis tour made official the cuts to doubles prize money and tournament sizes.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1209/r1757873_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "ATP Tour cuts doubles prize money, reduces field sizes at Masters 1000 events",
+              "url": "https://www.espn.com/tennis/story/_/id/50734863/atp-tour-cuts-doubles-prize-money-reduces-field-sizes-masters-1000-events"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-golf",
+      "title": "Sports · Golf",
+      "bricks": [
+        {
+          "id": "sports-golf-0",
+          "headline": "Justin Thomas Pulls Out of PNC Championship Again",
+          "summary": "Golfer Justin Thomas will not play in the PNC Championship. He is still dealing with a back injury that hurt him last week.",
+          "whyItMatters": "Fans will not get to see the golfer play in this upcoming tournament.",
+          "explainer": "Golfer Justin Thomas has officially pulled out of the PNC Championship. He is still dealing with a back injury that forced his early withdrawal from the Hero World Challenge last week. The injury continues to keep him away from the golf course as he recovers.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "He is still out with the same back injury that forced him to leave the Hero World Challenge early last week.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/0516/r1659059_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Justin Thomas withdraws from PNC Championship with back injury",
+              "url": "https://www.espn.com/golf/story/_/id/50733430/justin-thomas-back-withdraws-pnc-championship"
+            }
+          ]
+        },
+        {
+          "id": "sports-golf-1",
+          "headline": "Six People Elected to World Golf Hall of Fame",
+          "summary": "Six new members were chosen for the World Golf Hall of Fame. The group includes Jim Furyk, Butch Harmon, and Dottie Pepper.",
+          "whyItMatters": "This is a big honor that celebrates the hard work and success of these people in the sport of golf.",
+          "explainer": "Six people have been chosen for the World Golf Hall of Fame. The new group includes Ryder Cup captain Jim Furyk, swing coach Butch Harmon, and LPGA major champion and broadcaster Dottie Pepper. They will be inducted next year at St. Andrews in a special ceremony to celebrate their careers.",
+          "keyTerms": [
+            {
+              "term": "Hall of Fame",
+              "definition": "A special place that honors the most important and successful people in a sport."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2023/0418/r1160404_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Jim Furyk, Butch Harmon, Dottie Pepper among 6 elected to World Golf HOF",
+              "url": "https://www.espn.com/golf/story/_/id/50714912/jim-furyk-butch-harmon-dottie-pepper-6-elected-world-golf-hall-fame"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
