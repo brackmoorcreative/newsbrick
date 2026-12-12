@@ -1,0 +1,2808 @@
+{
+  "version": 1,
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T06:31:36.667Z",
+  "model": "gemini-3.8-flash, gemini-3.5-flash",
+  "categories": [
+    {
+      "id": "top-world",
+      "title": "Top Stories · World",
+      "bricks": [
+        {
+          "id": "top-world-0",
+          "headline": "Russia and Ukraine Support Holiday Ceasefire Plan",
+          "summary": "Russia and Ukraine agreed to support holiday ceasefires proposed by US President Donald Trump. Leaders held separate calls with Trump about temporary pauses over New Year and Christmas. The leaders also discussed plans for a prisoner swap.",
+          "whyItMatters": "A break in fighting could temporarily protect civilian lives and lead to the release of captured prisoners.",
+          "explainer": "Donald Trump said both Russian President Vladimir Putin and Ukrainian President Volodymyr Zelenskyy agreed to temporary ceasefires for the upcoming New Year and Orthodox Christmas holidays. Both leaders held separate phone calls with Trump to discuss the proposed pauses in fighting. The plan also includes talks regarding a prisoner exchange between the two warring nations. While both sides signaled support for the holiday truce, fighting has continued on the ground, and neither country has finalized a permanent peace agreement to end the war.",
+          "keyTerms": [
+            {
+              "term": "Ceasefire",
+              "definition": "A temporary stop to fighting agreed upon by enemies in a war."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+              "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+              "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-1",
+          "headline": "US Senate Passes Spending Bill to Avoid Shutdown",
+          "summary": "The US Senate voted 82 to 14 to approve a short-term funding bill. The measure keeps the federal government open until March 19. It now goes to President Trump to be signed into law.",
+          "whyItMatters": "A government shutdown would have paused federal agency operations, national park services, and paychecks for government workers.",
+          "explainer": "The United States narrowly avoided a federal government shutdown on Friday. The Senate approved a short-term spending bill with a bipartisan vote of 82 to 14. The House of Representatives had already passed the measure earlier in the week. The bill keeps government offices running and funded through March 19. Passing the temporary extension postpones difficult budget arguments until early next year, when Democrats will take control of Congress. The legislation now heads to President Donald Trump for his final signature.",
+          "keyTerms": [
+            {
+              "term": "Government shutdown",
+              "definition": "A halt to non-essential federal operations when lawmakers fail to approve budget funding."
+            },
+            {
+              "term": "Bipartisan",
+              "definition": "An agreement or action supported by members of two opposing political parties."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Senate passes funding bill to avert US government shutdown",
+              "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Senate passes short-term spending bill to avert government shutdown – as it happened",
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates"
+            },
+            {
+              "name": "The Guardian",
+              "title": "US Senate passes short-term measure to avoid government shutdown",
+              "url": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown"
+            }
+          ]
+        },
+        {
+          "id": "top-world-2",
+          "headline": "One Killed in Targeted Attack at Milwaukee Mosque",
+          "summary": "A gunman wearing body armor with a swastika attacked an Islamic center in Milwaukee. One person was killed and another was wounded. Police said an armed bystander then shot and killed the 19-year-old attacker.",
+          "whyItMatters": "The shooting raises urgent safety concerns for Muslim communities and places of worship facing hate-motivated violence.",
+          "explainer": "Police responded to a deadly shooting at the Islamic Da'wa Center in Milwaukee, Wisconsin, following Friday prayers. Authorities stated that a 19-year-old suspect wearing ballistic armor decorated with a swastika launched what police called a targeted attack on the Muslim community. The attacker killed a 21-year-old volunteer and injured another person. An armed individual on the scene fatally shot the attacker, stopping further violence. Local Muslim leaders and community members expressed grief and shock while police investigate the hate-motivated assault.",
+          "keyTerms": [
+            {
+              "term": "Swastika",
+              "definition": "A symbol adopted by the German Nazi party, now widely recognized as a sign of hate."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/2f6f8b4c006276b8713d0db13610f853f2ed3907/416_0_1965_1574/master/1965.jpg?width=140&quality=85&auto=format&fit=max&s=f56b545d2e00b62928fe5685003ec316",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Muslim leaders respond to Milwaukee shooting",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_muslim-leaders-respond-to-milwaukee-shooting-111226?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Milwaukee mosque attack: What we know about the victims, suspected gunman",
+              "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
+              "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Eyewitness recounts surviving the Milwaukee mosque shooting",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_eyewitness-milwaukee-mosque-shooting-111226?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+              "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Scene inside mosque moments after Milwaukee shooter stopped",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_moments-after-milwaukee-shooter-taken-down-_3-111226?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "At least one killed in shooting at Milwaukee Islamic centre",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Police swarm scene of Milwaukee mosque shooting",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/police-swarm-scene-of-milwaukee-mosque-shooting?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "One killed in shooting at Milwaukee Islamic centre in US; suspect shot dead",
+              "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-3",
+          "headline": "Israeli Strikes Kill 10 in Gaza Under New Leader",
+          "summary": "Israeli strikes killed at least 10 people across Gaza. The attacks happened on Gadi Eisenkot's first full day as Israel's prime minister. Eisenkot took office after lawmakers approved his new government.",
+          "whyItMatters": "The continued attacks show that leadership changes in Israel have not immediately brought relief or safety to civilians in Gaza.",
+          "explainer": "Israeli military strikes killed at least 10 Palestinians across the Gaza Strip on Saturday, according to local medical sources. The casualties included a former national basketball player and a married couple. The strikes occurred during Gadi Eisenkot's first full day in office as prime minister. Israel's parliament, the Knesset, approved Eisenkot's government in a close vote of 58 to 50, ending Benjamin Netanyahu's tenure. While Eisenkot has pledged to work with international partners on peace plans, the new government continued combat operations in Gaza immediately upon taking power.",
+          "keyTerms": [
+            {
+              "term": "Knesset",
+              "definition": "The national parliament and lawmaking body of Israel."
+            }
+          ],
+          "disagreement": null,
+          "update": "Israeli strikes killed 10 people in Gaza during Gadi Eisenkot's first full day in office as prime minister.",
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/23a377b80976bafd587f1fd75fa2e4443f9a9834/39_0_3752_3000/master/3752.jpg?width=140&quality=85&auto=format&fit=max&s=db1788ccec1ef4ef632b16239e31b4ac",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+              "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm"
+            }
+          ]
+        },
+        {
+          "id": "top-world-4",
+          "headline": "Flaws in Border Systems Expose Millions of Passports",
+          "summary": "A computer security researcher found flaws in immigration systems across six countries. The security gaps exposed millions of passport and visa records. Exposed files included details for Britain's Prince Harry and India's Prime Minister Narendra Modi.",
+          "whyItMatters": "Exposed passport and personal details can put people at risk of identity theft, travel fraud, and tracking.",
+          "explainer": "Security researcher Eaton Zveare discovered major vulnerabilities inside online immigration and border systems used by six different countries. The security weaknesses made it possible to view millions of passport numbers, visa applications, and personal travel records. The exposed information included files belonging to high-profile figures, such as Britain's Prince Harry, Meghan Markle, and Indian Prime Minister Narendra Modi, as well as ordinary travelers. Officials have been notified of the digital loopholes, which allowed unauthorized access to sensitive government databases without requiring specialized hacking tools.",
+          "keyTerms": [
+            {
+              "term": "Vulnerability",
+              "definition": "A flaw or weakness in computer software that lets outsiders access private systems."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Harry, Meghan, Altman: What we know about the global passport data exposure",
+              "url": "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+              "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-world",
+      "title": "Politics · World",
+      "bricks": [
+        {
+          "id": "politics-world-0",
+          "headline": "Russia and Ukraine Back Temporary Holiday Ceasefire Plan",
+          "summary": "Russia and Ukraine agreed to support holiday ceasefires mediated by US President Donald Trump. The plan covers the New Year and Orthodox Christmas. It also includes an exchange of thousands of prisoners.",
+          "whyItMatters": "A pause in fighting could temporarily protect civilian lives and bring captured soldiers home to their families.",
+          "explainer": "United States President Donald Trump held separate phone conversations with Russian President Vladimir Putin and Ukrainian President Volodymyr Zelenskyy to discuss pauses in the war. According to Trump, both nations backed plans for two short truces over the upcoming New Year and Orthodox Christmas holidays. The agreement also arranges for thousands of Ukrainian and Russian prisoners of war to be exchanged next week. If honored, the move would provide a rare temporary break in the fighting, though long-term peace talks remain unresolved.",
+          "keyTerms": [
+            {
+              "term": "ceasefire",
+              "definition": "An agreed pause in fighting during a war."
+            },
+            {
+              "term": "prisoner exchange",
+              "definition": "A deal where opposing countries swap captured soldiers."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+              "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+              "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
+              "url": "https://www.pbs.org/newshour/world/putin-says-trump-informed-him-of-the-decision-to-free-russian-journalist-arrested-in-the-u-s-earlier-this-month"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-1",
+          "headline": "Deadly Attacks Hit Ukrainian Cities and Kill Top Officers",
+          "summary": "Russian strikes on buses in Zaporizhzhia killed at least 20 people. In Kyiv, a car bomb killed four people, including senior Ukrainian military officers. Ukrainian officials launched a terror investigation.",
+          "whyItMatters": "The strikes endanger ordinary civilians using public transport and show an escalation in violence deep inside Ukrainian territory.",
+          "explainer": "A wave of deadly violence struck Ukraine on Friday. In the southeastern city of Zaporizhzhia, Russian strikes hit municipal buses, leaving dozens of civilians dead in what Ukrainian President Volodymyr Zelenskyy condemned as a savage attack. Meanwhile, in the capital city of Kyiv, a targeted car explosion killed four people, including three high-ranking Ukrainian military commanders. Prosecutors have opened an investigation, provisionally classifying the Kyiv blast as a terrorist act, as aerial bombardments across the country continue to intensify.",
+          "keyTerms": [],
+          "disagreement": "Items conflict on the exact death toll from the Zaporizhzhia bus strikes, with some reports citing 20 dead and others citing 25.",
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+              "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Kyiv car bomb kills 4, including a senior military commander, and Russian bus attack kills 20",
+              "url": "https://www.pbs.org/newshour/world/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20"
+            },
+            {
+              "name": "BBC News",
+              "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+              "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
+              "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-2",
+          "headline": "Indian Prime Minister Visits Canada Amid Protests and Tensions",
+          "summary": "Indian Prime Minister Narendra Modi visited Canada to focus on trade ties. The visit divided Canada's diaspora. Many Sikh protesters demonstrated outside, accusing Canada of ignoring safety concerns.",
+          "whyItMatters": "The diplomatic trip influences trade relationships between both countries while highlighting safety and free-speech tensions among immigrant communities.",
+          "explainer": "Indian Prime Minister Narendra Modi traveled to Canada to rebuild diplomatic and economic relationships. While supporters welcomed the effort to expand bilateral business and trade, the visit prompted demonstrations from members of the Sikh community. Activists protested Modi's arrival following the 2023 killing of a Sikh leader in Canada, arguing that the Canadian government is prioritizing trade over the protection and rights of its citizens. The dispute highlights continuing divisions within the Indian diaspora in Canada.",
+          "keyTerms": [
+            {
+              "term": "diaspora",
+              "definition": "A group of people living outside their ancestral homeland."
+            }
+          ],
+          "disagreement": null,
+          "update": "Indian Prime Minister Narendra Modi arrived in Canada for meetings, sparking demonstrations by Sikh activists over safety concerns.",
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Why some Sikhs say Modi isn’t welcome in Canada",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/why-some-sikhs-say-modi-isnt-welcome-in-canada?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Outside Modi rally in Canada, Sikh protesters demand accountability",
+              "url": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Why India’s Modi visit to Canada is dividing the diaspora",
+              "url": "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-3",
+          "headline": "Israeli Strikes Hit Gaza During New Leader's First Day",
+          "summary": "Israeli strikes killed 10 Palestinians across Gaza, local medical officials reported. The attacks occurred on Gadi Eisenkot's first full day as Israel's prime minister. Eisenkot leads a newly formed government.",
+          "whyItMatters": "Continuing military strikes mean residents in Gaza remain in extreme danger despite leadership changes in Israel.",
+          "explainer": "A series of Israeli military strikes in the Gaza Strip killed 10 people, including a former national basketball player and a married couple, according to local medical officials. The strikes took place during Gadi Eisenkot's first full day in office as prime minister. Israel's parliament approved his government by a vote of 58 to 50, ending Benjamin Netanyahu's tenure. Eisenkot has promised to implement US President Donald Trump's proposals, but ongoing operations show the war continues without immediate pause.",
+          "keyTerms": [
+            {
+              "term": "Knesset",
+              "definition": "The national parliament of Israel."
+            }
+          ],
+          "disagreement": null,
+          "update": "Israeli strikes killed 10 Palestinians in Gaza during Gadi Eisenkot's first full day as prime minister.",
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/23a377b80976bafd587f1fd75fa2e4443f9a9834/39_0_3752_3000/master/3752.jpg?width=140&quality=85&auto=format&fit=max&s=db1788ccec1ef4ef632b16239e31b4ac",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+              "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-4",
+          "headline": "Germany's Ruling Conservatives Move to Expel Former State Leader",
+          "summary": "Germany's Christian Democrats voted to expel a former regional leader. Mike Mohring accepted a job under a far-right state leader. The party leadership unanimously rejected working with the far-right populist.",
+          "whyItMatters": "The decision shows mainstream German leaders trying to keep a strict wall against far-right influence in government.",
+          "explainer": "The leadership of Germany's Christian Democratic Union (CDU), the party of Chancellor Friedrich Merz, voted unanimously to expel former regional party chair Mike Mohring. The move followed Mohring's decision to accept a state secretary post in a regional administration headed by Ulrich Siegmund, a politician from the far-right Alternative for Germany (AfD). The expulsion enforces the party's policy of refusing to cooperate with or join governments led by the far right.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://i.guim.co.uk/img/media/3ca761ff0bd949cd25a8d1e407e2f24f232e83fc/647_82_4078_3262/master/4078.jpg?width=140&quality=85&auto=format&fit=max&s=b984946c07b600a91f8b2f000e28e427",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
+              "url": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-world",
+      "title": "Economy · World",
+      "bricks": [
+        {
+          "id": "economy-world-0",
+          "headline": "US Stocks Tumble Over Inflation and Tech Concerns",
+          "summary": "Major U.S. stock indexes fell about 3% on Thursday. Fresh data showed annual inflation stayed high at 3.7%, raising worries about higher interest rates. Investors also pulled money away from artificial intelligence companies.",
+          "whyItMatters": "A steep drop in stock markets can shrink retirement savings and make companies more cautious about hiring.",
+          "explainer": "The Dow Jones Industrial Average dropped more than 1,500 points on Thursday, while the S&P 500 and the Nasdaq fell around 3%. The market drop followed government figures showing that consumer prices rose at an annual rate of 3.7% in November. Because inflation remained elevated, investors worried that the Federal Reserve would keep borrowing costs high or raise interest rates again. Higher interest rates make loans more expensive for businesses and consumers. At the same time, investors grew nervous about massive spending on artificial intelligence infrastructure, such as data centers. As a result, many traders moved their money out of high-growth tech firms and into companies that provide cybersecurity tools.",
+          "keyTerms": [
+            {
+              "term": "Inflation",
+              "definition": "A general increase in prices that makes money buy less than before."
+            },
+            {
+              "term": "Index",
+              "definition": "A measurement tool that tracks the price changes of a group of stocks."
+            }
+          ],
+          "disagreement": null,
+          "update": "New data showing 3.7% inflation renewed fears of higher interest rates, driving major stock indexes down about 3%.",
+          "importance": 7,
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6072191",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Senior economist discusses latest stock market downturn",
+              "url": "https://www.npr.org/2026/12/11/nx-s1-6072191/senior-economist-discusses-latest-stock-market-downturn"
+            },
+            {
+              "name": "NPR",
+              "title": "Stocks tumble as investors shift away from AI",
+              "url": "https://www.npr.org/2026/12/11/nx-s1-6072184/stocks-tumble-as-investors-shift-away-from-ai"
+            },
+            {
+              "name": "The Guardian",
+              "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
+              "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-1",
+          "headline": "Oil Prices Drop to Lowest Level Since August",
+          "summary": "Global oil prices fell to their lowest level since August. Traders expect tensions in the Middle East might calm down following recent political moves. Lower crude oil prices usually mean cheaper fuel for drivers.",
+          "whyItMatters": "Cheaper oil can help lower the cost of gasoline, heating, and everyday goods around the world.",
+          "explainer": "Benchmark crude oil prices dropped to their lowest levels since August following political developments in the United States and Israel. The U.S. House of Representatives voted for a fourth time to restrict military action against Iran unless Congress grants approval. At the same time, the departure of Israeli Prime Minister Benjamin Netanyahu led traders to hope that Middle East fighting might decrease. Energy prices have a widespread effect on the global economy because businesses rely on oil for shipping, farming, and manufacturing. When fuel costs drop, it can help lower the price of delivering goods to grocery stores and reduce the cost of running factories.",
+          "keyTerms": [
+            {
+              "term": "Benchmark",
+              "definition": "A standard price used by traders to track the market value of oil."
+            },
+            {
+              "term": "Congress",
+              "definition": "The group of elected lawmakers who make national laws in the United States."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+              "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+              "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-2",
+          "headline": "System Outage Locks Millions Out of Retirement Accounts",
+          "summary": "Millions of Americans have been unable to log into their retirement accounts for nine days. The investment company Principal has not explained what caused the outage. Customers have criticized the company for the lack of clear information.",
+          "whyItMatters": "When people are locked out of their accounts, they cannot manage their life savings, move funds, or withdraw money.",
+          "explainer": "Millions of workers in the United States have been unable to access their retirement savings due to a prolonged outage at Principal Financial Group. The system failure has lasted for nine days, preventing savers from viewing account balances, reallocating investments, or making withdrawals. Principal is a major financial company that runs workplace retirement plans for thousands of businesses across the nation. Customers and financial experts have criticized the firm for not being transparent about the nature of the breakdown or providing an estimate for when the service will be restored. The extended problem has created serious stress for families who rely on steady access to their personal savings.",
+          "keyTerms": [
+            {
+              "term": "Retirement account",
+              "definition": "A special account where workers invest money to support themselves after they stop working."
+            },
+            {
+              "term": "Outage",
+              "definition": "A period when a computer system or network stops functioning."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x2240+0+0/resize/3360x2240!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F67%2Fd8%2F6f6d44974cc7ad6fbfa116a4977f%2Fap22203539067633.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+              "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage"
+            },
+            {
+              "name": "NPR",
+              "title": "Millions of Americans locked out of their retirement accounts",
+              "url": "https://www.npr.org/2026/12/11/nx-s1-6071905/millions-of-americans-locked-out-of-their-retirement-accounts"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-3",
+          "headline": "Nvidia CEO Faces Lawmaker Anger Over China Chips",
+          "summary": "Nvidia boss Jensen Huang faced tough questions from U.S. lawmakers. The hearing followed his admission that company computer chips were smuggled into China. Lawmakers expressed strong concerns about national security and export rules.",
+          "whyItMatters": "Government rules on computer chips can affect tech jobs, global trade, and relations between major world powers.",
+          "explainer": "Nvidia chief executive Jensen Huang testified before United States lawmakers following revelations that the company's advanced artificial intelligence chips had been smuggled into China. Lawmakers expressed anger over the sales, arguing that the technology could undermine American national security. During the hearing, Huang was questioned about whether he held a government security clearance, but he was unsure of his status. Although Huang promised to overhaul how the firm manages its chip sales, the testimony drew intense political scrutiny to the company. Nvidia is the world's leading maker of AI chips, and the controversy highlights the growing battle between government security rules and international technology commerce.",
+          "keyTerms": [
+            {
+              "term": "Artificial intelligence",
+              "definition": "Computer programs designed to perform smart tasks like learning, writing, and problem-solving."
+            },
+            {
+              "term": "Security clearance",
+              "definition": "Special government permission that lets someone view protected national secrets."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+              "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "Can Jensen Huang survive as Nvidia CEO?",
+              "url": "https://www.npr.org/2026/12/11/nx-s1-6070727/can-jensen-huang-survive-as-nvidia-ceo"
+            },
+            {
+              "name": "BBC News",
+              "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+              "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-africa",
+      "title": "World · Africa",
+      "bricks": [
+        {
+          "id": "region-africa-0",
+          "headline": "Angola's Ruling Party Chooses Interior Minister as Presidential Successor",
+          "summary": "Angola's ruling party has chosen the country's interior minister to succeed President João Lourenço. The president cannot run again because the constitution limits presidents to two terms.",
+          "whyItMatters": "Choosing a new leader affects how Angola is run and could change government policies for millions of citizens.",
+          "explainer": "Angola's ruling party has selected the nation's interior minister as its candidate to succeed President João Lourenço. Under Angola's constitution, presidents face term limits and cannot run for a third term in office. Lourenço must step down at the end of his current presidency. The decision by the dominant ruling party marks a key step in planning the country's future leadership. Angola is one of Africa's major nations, and changes in top government posts can impact national policies, the economy, and daily life for citizens across the country.",
+          "keyTerms": [
+            {
+              "term": "term limit",
+              "definition": "A legal rule that caps how many times a person can be elected to an office."
+            },
+            {
+              "term": "interior minister",
+              "definition": "A government official in charge of domestic security, policing, and internal affairs."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43b7/live/8e145270-f53e-11f1-8195-9b194497d3ab.png",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Angola's ruling party picks interior minister to succeed Lourenço",
+              "url": "https://www.bbc.co.uk/news/articles/ckz74550qge7o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-1",
+          "headline": "Eritrea Threatens Measures Against UK Over Visitor Visa Ban",
+          "summary": "Eritrea has condemned the United Kingdom's decision to stop issuing visitor visas to its citizens. The Eritrean government threatened reciprocal measures and said it does not accept the forced return of refugees.",
+          "whyItMatters": "The diplomatic dispute could make international travel harder for citizens of both countries and deepens tensions over asylum seekers.",
+          "explainer": "Eritrea has strongly criticized the United Kingdom after the British government suspended visitor visas for all Eritrean citizens. The UK halted visas because it said Eritrea refuses to take back criminals and rejected asylum seekers. Eritrea's government accused the UK home secretary of misrepresenting its stance. Eritrean officials stated that the country opposes the forced repatriation of refugees. In response, Eritrea warned it could take reciprocal actions against the UK. The disagreement highlights ongoing international debates over migration, deportation, and travel restrictions between nations.",
+          "keyTerms": [
+            {
+              "term": "reciprocal",
+              "definition": "An action done in return to match what someone else has done."
+            },
+            {
+              "term": "repatriation",
+              "definition": "The act of sending someone back to their country of origin."
+            }
+          ],
+          "disagreement": null,
+          "update": "Eritrea has condemned the UK visa ban and threatened reciprocal measures against the UK.",
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/717e/live/440bc720-f599-11f1-8f17-fd95af60f585.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+              "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-2",
+          "headline": "Somali Military Helicopter Crash Kills 13 People",
+          "summary": "A Somali military helicopter crashed, killing 13 people on board. The defense ministry said the aircraft went down while returning to Mogadishu from Baidoa.",
+          "whyItMatters": "The crash delivers a blow to Somalia's armed forces as they fight rebel groups in the region.",
+          "explainer": "A Somali military helicopter crashed while traveling back to the capital city of Mogadishu, killing 13 people on board. Somalia's Defence Ministry confirmed the fatal crash occurred as the aircraft was returning from Baidoa. The military has been engaged in active fighting against rebel forces in the Baidoa area. Military aircraft are vital for transporting personnel, supplies, and equipment across conflict zones in Somalia. The loss of the aircraft and the personnel on board represents a major setback for the national armed forces during ongoing security operations.",
+          "keyTerms": [
+            {
+              "term": "rebel",
+              "definition": "A person or group that fights against the established government."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Somali military helicopter crash kills 13",
+              "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-3",
+          "headline": "Eritreans Flee to Mountains to Avoid Military Call-Up",
+          "summary": "People in Eritrea are fleeing into the mountains to escape an intensified military call-up. Authorities have broadened the draft to include school dropouts and people in their 70s.",
+          "whyItMatters": "Stricter conscription forces families to separate and pushes residents to hide or flee their homes.",
+          "explainer": "Residents in Eritrea are fleeing to mountainous areas to avoid being drafted into the armed forces. The Eritrean government has intensified its military call-up, expanding the search for recruits across the country. Authorities are targeting younger individuals such as school dropouts, as well as older people in their 70s. Conscription in Eritrea has long been a source of fear and displacement, prompting many citizens to hide or attempt to leave the country. The heightened draft sweeps have disrupted community life and forced people into remote areas to evade military officials.",
+          "keyTerms": [
+            {
+              "term": "military call-up",
+              "definition": "An official government order requiring citizens to join the armed forces."
+            },
+            {
+              "term": "conscription",
+              "definition": "A law that forces people to serve in the military."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d004/live/4f6cacb0-f535-11f1-a11e-7d1d67700488.png",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Eritreans flee to the mountains as military call-up intensifies",
+              "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-4",
+          "headline": "Libya Bids to Host Africa Cup of Nations",
+          "summary": "Libya has submitted a bid to host the Africa Cup of Nations soccer tournament in 2031 or 2033. The country is currently divided and ruled by two rival governments.",
+          "whyItMatters": "Hosting a major tournament could bring international attention and economic activity to Libya despite its ongoing political divisions.",
+          "explainer": "Libya has officially entered a bid to host the Africa Cup of Nations tournament in either 2031 or 2033. The Africa Cup of Nations is the premier international men's soccer championship on the African continent. Libya has submitted the proposal despite significant political instability, as the country remains split between two competing governments. Hosting such a major sports competition requires modern infrastructure, secure venues, and substantial funding. If selected, the tournament would represent a rare international showcase for the divided nation.",
+          "keyTerms": [
+            {
+              "term": "Africa Cup of Nations",
+              "definition": "The main soccer championship played among national teams in Africa."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03e2/live/0f86ba00-f4bd-11f1-adce-d13ac0b54061.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Libya bids to host Afcon in 2031 or 2033",
+              "url": "https://www.bbc.co.uk/sport/football/articles/ck05322ln8jro?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-asia",
+      "title": "World · Asia & Pacific",
+      "bricks": [
+        {
+          "id": "region-asia-0",
+          "headline": "Japan Deploys Long-Range Missiles Near Russia",
+          "summary": "Japan put long-range hypersonic missiles on the northern island of Hokkaido. The island is near Russia. Russia called the deployment unacceptable.",
+          "whyItMatters": "This missile deployment increases military tensions near Japan and could affect regional security for local residents.",
+          "explainer": "Japan's defense ministry announced that it has deployed a long-range hypersonic missile system on Hokkaido, a large island in the north of Japan. The deployment has been planned for a long time as part of Japan's effort to boost its defense capabilities and deter potential enemy attacks. However, Hokkaido is located very close to Russia. Russia's government officially declared that Japan's missile deployment is utterly unacceptable. The missile move comes at a time of particularly high political and military tension between Japan and Moscow.",
+          "keyTerms": [
+            {
+              "term": "Hypersonic missile",
+              "definition": "A missile that travels extremely fast, making it hard to stop."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/d10c7601edb94bb748e1d6503fd353b88a76c968/347_0_5213_4170/master/5213.jpg?width=140&quality=85&auto=format&fit=max&s=3df06da5d69d5d2112427b67b64ca8be",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Japan deploys long-range missiles near Russia amid rising tensions with Moscow",
+              "url": "https://www.theguardian.com/world/2026/dec/11/japan-deploys-long-range-missiles-near-russia-amid-rising-tensions-with-moscow"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-1",
+          "headline": "Indian Prime Minister Modi Visits Canada for Talks",
+          "summary": "Indian Prime Minister Narendra Modi is visiting Canada for his first official visit in over ten years. Leaders are focusing on trade ties. Sikh activists held protests against the visit.",
+          "whyItMatters": "New trade agreements could affect economic opportunities in both countries, while protests highlight ongoing community friction.",
+          "explainer": "Indian Prime Minister Narendra Modi arrived in Canada for his first official visit to the country in more than ten years. Canadian Prime Minister Mark Carney and Prime Minister Modi are focusing on building trade ties between their two nations. However, the trip has created sharp divisions among people in Canada. Sikh activists held protests outside a rally for Modi, claiming that Canada is prioritizing trade over safety following the 2023 killing of a Sikh leader. Meanwhile, other members of the Indian community welcomed the renewed bilateral relationship.",
+          "keyTerms": [
+            {
+              "term": "Diaspora",
+              "definition": "A group of people who live outside their original homeland."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12d3/live/5a8e6b80-f583-11f1-9aeb-93c1e64a38f2.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Why some Sikhs say Modi isn’t welcome in Canada",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/why-some-sikhs-say-modi-isnt-welcome-in-canada?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+              "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Outside Modi rally in Canada, Sikh protesters demand accountability",
+              "url": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Why India’s Modi visit to Canada is dividing the diaspora",
+              "url": "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-2",
+          "headline": "Cyclone Kaani Hits Maldives After Sri Lanka Floods",
+          "summary": "The Maldives declared a state of national disaster as Cyclone Kaani hit the islands. The storm already caused heavy flooding in Sri Lanka.",
+          "whyItMatters": "Severe cyclones disrupt daily travel, damage homes, and force emergency responses across island nations.",
+          "explainer": "The government of the Maldives declared a state of national disaster ahead of Cyclone Kaani striking the country. Before moving toward the Maldives, the tropical storm brought dangerous rain and caused severe flooding in parts of nearby Sri Lanka. Weather officials monitored the cyclone as it moved through the Indian Ocean bringing powerful winds. Severe weather events like this can cause widespread flooding, damage local homes and roads, and force emergency evacuations for residents living in vulnerable coastal communities across the region.",
+          "keyTerms": [
+            {
+              "term": "Cyclone",
+              "definition": "A large storm with violent, spinning winds and heavy rain."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86db/live/00417380-f50f-11f1-bf2b-fbca60bc3727.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+              "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-3",
+          "headline": "AI Companies Ask Australia to Change Copyright Laws",
+          "summary": "Artificial intelligence companies want Australia to update its copyright laws. Local artists warn that changing the rules could hurt their earnings and rights.",
+          "whyItMatters": "Changes to copyright rules affect how creative workers get paid and how technology companies use online content.",
+          "explainer": "Artificial intelligence companies are asking the Australian government to change the nation's copyright laws. The tech firms want easier access to copyrighted materials so they can use the content to train their AI models. However, local artists and creators strongly oppose the proposed changes. They warn that weakening copyright protections would make Australia an outcast in the creative world and hurt artists' ability to earn money from their original work. The debate puts tech development against the rights of creative workers.",
+          "keyTerms": [
+            {
+              "term": "Copyright",
+              "definition": "A legal right that protects an author's original work from being copied without permission."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0ef/live/5d6d3eb0-f3a5-11f1-b64c-832f19e17473.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+              "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-4",
+          "headline": "High Inflation Forces Spending Cuts in Japan",
+          "summary": "Rising prices in Japan are making families and businesses cut back on holiday spending. Stores are offering cheaper items as consumers tighten their budgets.",
+          "whyItMatters": "Rising inflation forces everyday households to spend more on necessities and cut back on non-essential items.",
+          "explainer": "Consumer prices are rising across Japan, which is currently the world's fourth-largest economy. The higher costs are forcing households and businesses to cut back on their spending during the holiday season. Stores across the country are now selling lower-priced versions of items that used to be popular holiday treats. Higher prices for food and everyday goods are taking away seasonal cheer as people try to save money. The ongoing inflation pressures are making daily living more expensive for ordinary citizens across Japan.",
+          "keyTerms": [
+            {
+              "term": "Inflation",
+              "definition": "A general increase in prices that makes money buy less than before."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://i.guim.co.uk/img/media/ba7961067eab6406c4629e2bfdbd7742a799f8a2/115_20_1002_801/master/1002.jpg?width=140&quality=85&auto=format&fit=max&s=50db1ba7260d460d5c029b049afb415c",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices",
+              "url": "https://www.theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-europe",
+      "title": "World · Europe",
+      "bricks": [
+        {
+          "id": "region-europe-0",
+          "headline": "Putin Agrees to Short Holiday Ceasefire in Ukraine",
+          "summary": "Russian President Vladimir Putin agreed to a short ceasefire in Ukraine over the New Year and Orthodox Christmas holidays. Donald Trump said the two leaders discussed the pause in a phone call. Ukraine's president welcomed the announcement.",
+          "whyItMatters": "A temporary ceasefire can temporarily stop fighting and save lives in affected communities.",
+          "explainer": "Russian President Vladimir Putin agreed to a brief pause in fighting in Ukraine during the New Year and Orthodox Christmas holidays in early January. Former U.S. President Donald Trump said he spoke with Putin during a very productive phone call, leading to the agreement. Ukrainian President Volodymyr Zelenskyy welcomed the truce as an opportunity to stop the war. Moscow later confirmed the holiday ceasefire and a planned prisoner exchange. Both sides stated that exact details of the temporary pause will be worked out as quickly as possible.",
+          "keyTerms": [
+            {
+              "term": "ceasefire",
+              "definition": "A temporary stop in fighting agreed upon by sides in a war."
+            }
+          ],
+          "disagreement": null,
+          "update": "Russian President Vladimir Putin agreed to a short holiday ceasefire after previously vowing to keep fighting.",
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/6c6a95a3318d909afc6ab3653437cba07c1e1d4e/865_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=7305262c2409ec21f03e3ac677971d1d",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call",
+              "url": "https://www.theguardian.com/world/2026/dec/12/ukraine-war-briefing-putin-agrees-to-holiday-ceasefire-and-prisoner-swap-in-constructive-trump-call"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-1",
+          "headline": "Russian Strikes and Kyiv Explosion Kill Dozens in Ukraine",
+          "summary": "Russian air strikes hit a public bus in southeastern Ukraine, killing at least 20 people. In Kyiv, a car bomb explosion killed four people, including senior military leaders. Ukrainian President Volodymyr Zelenskyy condemned the bus attack as savage.",
+          "whyItMatters": "Escalating strikes directly endanger civilians, military leaders, and public transport in Ukrainian cities.",
+          "explainer": "A series of deadly attacks hit Ukraine, killing dozens of people. Russian strikes targeted a public bus in the city of Zaporizhzhia, leaving at least 20 people dead. At the same time, an explosion in central Kyiv killed four people. Ukrainian officials said the dead included senior military officers and decorated commanders. The prosecutor general opened a criminal investigation, treating the car explosion as a suspected terrorist act. President Volodymyr Zelenskyy called the bus attack an insane and savage assault on civilians.",
+          "keyTerms": [
+            {
+              "term": "prosecutor general",
+              "definition": "The chief lawyer who leads official criminal investigations for a country."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+              "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+              "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
+              "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
+              "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-2",
+          "headline": "German Party Votes to Expel Member Over Far-Right Link",
+          "summary": "Germany's Christian Democratic party voted to expel former lawmaker Mike Mohring. Mohring accepted a state government job under Ulrich Siegmund, a far-right leader. The party leadership voted unanimously to kick Mohring out.",
+          "whyItMatters": "Political party decisions show how major mainstream parties handle cooperation with far-right leaders.",
+          "explainer": "The federal executive committee of Germany's Christian Democrats voted unanimously to exclude Mike Mohring from their party. Mohring, a former regional party leader, accepted a position as state secretary under Ulrich Siegmund. Siegmund recently became the state premier of Saxony-Anhalt, making him Germany's first far-right state leader since 1945. Chancellor Friedrich Merz's party seeks to maintain a clear boundary against working with the far-right Alternative for Germany party. Party leaders voted to expel Mohring to show they will not tolerate official cooperation with the far-right administration.",
+          "keyTerms": [
+            {
+              "term": "state premier",
+              "definition": "The head of a state government in Germany."
+            }
+          ],
+          "disagreement": null,
+          "update": "Germany's Christian Democrats voted to expel a party member who joined the new state government led by far-right leader Ulrich Siegmund.",
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/3ca761ff0bd949cd25a8d1e407e2f24f232e83fc/647_82_4078_3262/master/4078.jpg?width=140&quality=85&auto=format&fit=max&s=b984946c07b600a91f8b2f000e28e427",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
+              "url": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-3",
+          "headline": "EU Chief Von der Leyen Rules Out Third Term",
+          "summary": "European Commission President Ursula von der Leyen said she will not seek a third term in office. Her current term ends in 2029. She stated she wants to spend more time with her family after her term finishes.",
+          "whyItMatters": "Leadership changes at the top of the European Union affect future policy decisions across the continent.",
+          "explainer": "Ursula von der Leyen has announced that she will not run for a third term as president of the European Commission. The European Commission is the executive branch of the European Union, responsible for proposing laws and managing daily affairs. Von der Leyen's second term runs until 2029. While she did not reveal her future career plans, she mentioned a desire to spend more time with her family once her leadership role comes to an end. Her decision opens up future leadership questions for the 27-nation European bloc.",
+          "keyTerms": [
+            {
+              "term": "European Commission",
+              "definition": "The executive body of the European Union that proposes legislation and enforces rules."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "DW",
+              "title": "Ursula von der Leyen rules out third term as EU chief",
+              "url": "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-world-4025-rdf"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-4",
+          "headline": "Delayed EU Budget Puts Future Ukraine Support in Limbo",
+          "summary": "European Union leaders pushed back talks on the bloc's next long-term budget. The delay creates uncertainty about EU spending priorities. It also raises questions about future financial support for Ukraine.",
+          "whyItMatters": "Delays in EU budget decisions can slow down economic funding for European programs and international aid.",
+          "explainer": "European Union leaders failed to reach an agreement on the bloc's next long-term budget before the end of the year. Negotiations have been postponed again, delaying decisions on how money will be spent across member nations. The standoff leaves key spending priorities unresolved. EU leaders had hoped to settle the agreement early, but deep disagreements remain over spending levels. Analysts say the delay places future European financial and military support for Ukraine into uncertainty while member states continue their debate.",
+          "keyTerms": [
+            {
+              "term": "budget",
+              "definition": "A financial plan that shows how money will be collected and spent over a set period."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "DW",
+              "title": "EU's delayed budget showdown puts Ukraine support in 'limbo'",
+              "url": "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-world-4025-rdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-latam",
+      "title": "World · Latin America",
+      "bricks": [
+        {
+          "id": "region-latam-0",
+          "headline": "US ships over $500M in cash to Venezuela",
+          "summary": "The US government shipped over $500 million in cash to Venezuela's central bank. The money came from oil sales managed by the US after President Nicolás Maduro was captured. The cash was flown in on planes.",
+          "whyItMatters": "The money transfers aim to supply cash to Venezuela's economy after the US took control of its oil revenues.",
+          "explainer": "Following the capture of Venezuelan President Nicolás Maduro, the US government took control of managing Venezuela's oil revenues. Between July and September 2026, the US shipped over half a billion dollars in cash directly to Venezuela's central bank. A person familiar with the operation reported that the cash was transported on pallets loaded inside airplanes. The US administration initiated the money transfers using cash generated from Venezuelan oil sales after taking over financial management of the country's oil sector. The large physical cash shipments were delivered directly to the country's central bank.",
+          "keyTerms": [
+            {
+              "term": "Central bank",
+              "definition": "A government institution that manages a country's money supply and banking system."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/86f0539ab34d85f08fbc08f9bac74f82262820d3/542_0_5417_4335/master/5417.jpg?width=140&quality=85&auto=format&fit=max&s=2cfb7099c3e20c1cb006c576361214df",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+              "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-1",
+          "headline": "Colombian airstrike kills 20 dissidents after drone attack",
+          "summary": "A Colombian airstrike killed 20 Farc dissidents in northwestern Colombia. President Abelardo de la Espriella ordered the strike. It happened one day after a drone attack targeted the president's helicopter.",
+          "whyItMatters": "Increased military operations can endanger civilians and disrupt daily life in areas where armed groups operate.",
+          "explainer": "Colombian President Abelardo de la Espriella announced that a government airstrike killed 20 Farc dissidents who were working with the country's largest drug cartel. The military operation, dubbed Dunkirk by the president, targeted a Gulf Clan camp located in northwestern Colombia. The strike took place just one day after De la Espriella reported surviving an attempted drone attack on his helicopter. The president described the operation as part of his ongoing offensive against criminal groups operating in the country.",
+          "keyTerms": [
+            {
+              "term": "Dissidents",
+              "definition": "People who disagree with and separate from an established group or government."
+            },
+            {
+              "term": "Cartel",
+              "definition": "An organization formed to control the supply and price of illegal goods."
+            }
+          ],
+          "disagreement": null,
+          "update": "Colombian forces launched an airstrike that killed 20 dissidents one day after President Abelardo de la Espriella survived a drone attack on his helicopter.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/c43c9b87a7d86a6c05530ef92c7d8d63fea20331/439_0_3743_2994/master/3743.jpg?width=140&quality=85&auto=format&fit=max&s=0b4c8ac79742965fd3748296f8cacdc0",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+              "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-2",
+          "headline": "Cuba energy crisis deepens under US pressure",
+          "summary": "Cuba is facing a severe energy crisis caused by strict US economic policies. The fuel shortages have caused widespread power outages across the island. The constant blackouts are causing high emotional stress for residents.",
+          "whyItMatters": "Frequent power outages disrupt daily life, work, and basic services for people living in Cuba.",
+          "explainer": "The United States policy of maximum pressure on Cuba has severely worsened the island nation's ongoing energy crisis. Strict economic sanctions and blockades have limited Cuba's ability to import fuel and maintain its power grid. As a result, residents across Cuba face constant electricity blackouts and deep economic strain. Reports indicate that the severe energy shortages and daily hardships are pushing many Cubans' mental health to a breaking point as ordinary people struggle to manage daily life without reliable power.",
+          "keyTerms": [
+            {
+              "term": "Blockade",
+              "definition": "An action to prevent goods, supplies, or people from entering or leaving a country."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f026/live/280ecc60-f3d8-11f1-a177-cdd300155b36.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Cubans' mental health at breaking point as US blockade bites",
+              "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-mideast",
+      "title": "World · Middle East",
+      "bricks": [
+        {
+          "id": "region-mideast-0",
+          "headline": "Israeli Strikes Kill 10 in Gaza Under New Prime Minister",
+          "summary": "Israeli strikes killed 10 Palestinians in Gaza on Gadi Eisenkot's first day as prime minister. Parliament voted 58 to 50 to approve his new government. U.S. President Donald Trump invited Eisenkot to the White House.",
+          "whyItMatters": "The ongoing violence directly affects the safety and daily lives of civilians living in Gaza.",
+          "explainer": "Gadi Eisenkot became Israel's new prime minister after parliament voted to approve his government, ending years of rule by Benjamin Netanyahu. Eisenkot promised to unite the country and improve its relations with other nations. However, military strikes in Gaza continued on his first full day in office, resulting in 10 deaths. Palestinian leaders and observers note that the change in leadership may offer brief relief from political tensions, but it is unlikely to end military actions or the long-standing occupation. Meanwhile, U.S. President Donald Trump extended an invitation for Eisenkot to visit Washington to discuss future relations between the two countries.",
+          "keyTerms": [
+            {
+              "term": "Knesset",
+              "definition": "The national parliament of Israel that makes laws and approves the government."
+            },
+            {
+              "term": "Prime Minister",
+              "definition": "The head of a country's government who leads executive decisions."
+            }
+          ],
+          "disagreement": null,
+          "update": "Israeli strikes killed 10 people in Gaza on Gadi Eisenkot's first day as prime minister, while U.S. President Donald Trump invited him to the White House.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/82822400dee1acdfe46798131caf40a30cb6d22e/324_0_1666_1333/master/1666.jpg?width=140&quality=85&auto=format&fit=max&s=249171306801ef89f13d6ad765dc0c46",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Netanyahu’s fall may bring short-term relief to the Palestinians but the occupation has no end in sight",
+              "url": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+              "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm"
+            },
+            {
+              "name": "BBC News",
+              "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+              "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+              "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-1",
+          "headline": "Israel Keeps Six UNRWA Schools Closed in East Jerusalem",
+          "summary": "Israel continues to keep six UNRWA schools closed in occupied East Jerusalem. This action comes despite a United Nations resolution demanding that Israel remove restrictions on the agency.",
+          "whyItMatters": "School closures directly prevent Palestinian children in East Jerusalem from attending class and getting an education.",
+          "explainer": "The United Nations Relief and Works Agency, known as UNRWA, provides education, healthcare, and aid to Palestinian refugees. A recent United Nations resolution asked Israel to lift all restrictions on the agency's operations. Despite this global demand, six UNRWA schools in occupied East Jerusalem remain shut down by Israeli authorities. Supporters of the agency say the closures leave young students without a place to learn and harm the local community. Israel has long faced international pressure over its policies in East Jerusalem, but government officials have maintained the restrictions on UNRWA facilities.",
+          "keyTerms": [
+            {
+              "term": "UNRWA",
+              "definition": "A United Nations agency that provides aid and education to Palestinian refugees."
+            },
+            {
+              "term": "United Nations resolution",
+              "definition": "A formal statement or decision agreed upon by member countries of the UN."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Why Israel’s closure of UNRWA schools continues despite UN demands",
+              "url": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "top-us",
+      "title": "Top Stories · United States",
+      "bricks": [
+        {
+          "id": "top-us-0",
+          "headline": "Senate Passes Bill to Avert Government Shutdown",
+          "summary": "The U.S. Senate voted to pass a spending bill that keeps the government open. The measure had already passed the House of Representatives. It now goes to President Trump to be signed into law.",
+          "whyItMatters": "This prevents a federal shutdown, keeping government services running and federal workers paid.",
+          "explainer": "Every year, Congress must pass funding bills to pay for federal government operations, including national parks, law enforcement, and military programs. If Congress fails to pass these bills before deadline, non-essential government services pause, and thousands of federal workers are sent home without pay until funding is approved. The House of Representatives previously approved this funding package after negotiations between party leaders. With the Senate's vote to pass the bill, it moves to President Trump's desk for his final signature. Approval of the bill ensures that federal agencies will continue to operate normally without a disruption in public services or government operations.",
+          "keyTerms": [
+            {
+              "term": "spending bill",
+              "definition": "A proposed law that sets aside money for government programs and offices."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Senate passes funding bill to avert US government shutdown",
+              "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "News Wrap: Senate moves forward on bill to avoid government shutdown",
+              "url": "https://www.pbs.org/newshour/show/news-wrap-senate-moves-forward-on-bill-to-avoid-government-shutdown"
+            }
+          ]
+        },
+        {
+          "id": "top-us-1",
+          "headline": "Two Dead in Targeted Attack on Milwaukee Mosque",
+          "summary": "A 19-year-old gunman attacked a mosque in Milwaukee, Wisconsin on Friday. Police say one person was killed and another was injured before a bystander shot and killed the suspect. The gunman wore armor displaying a swastika.",
+          "whyItMatters": "The attack raises safety fears for Muslim communities and highlights ongoing concerns about hate crimes.",
+          "explainer": "Authorities in Milwaukee are investigating a fatal shooting at the Islamic Da'wa Center as a targeted attack on the Muslim community. Police reported that a 19-year-old suspect armed with multiple rifles and magazines tried to enter the building while wearing body armor marked with a swastika. One victim was killed and a second person was injured during the incident. An armed bystander shot the gunman at the scene, ending the attack. Local law enforcement and federal investigators are examining the suspect's motives and background to determine how the assault was planned. Community leaders are offering support to the victims and increasing security around local religious centers.",
+          "keyTerms": [
+            {
+              "term": "swastika",
+              "definition": "A symbol used by Nazi Germany and modern white supremacist groups."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+              "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Gunman opens fire at Milwaukee mosque in 'targeted attack'",
+              "url": "https://www.pbs.org/newshour/show/gunman-opens-fire-at-milwaukee-mosque-in-targeted-attack"
+            },
+            {
+              "name": "NPR",
+              "title": "What we know about the Milwaukee Islamic center shooting",
+              "url": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "'Targeted attack' on Milwaukee Islamic center leaves 2 dead, including suspect, police say",
+              "url": "https://www.pbs.org/newshour/nation/police-respond-to-shooting-at-milwaukee-islamic-center-with-possibly-multiple-victims"
+            },
+            {
+              "name": "NPR",
+              "title": "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
+              "url": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center"
+            }
+          ]
+        },
+        {
+          "id": "top-us-2",
+          "headline": "Supreme Court to Rule on Temporary Federal Prosecutors",
+          "summary": "The Supreme Court agreed to hear a case about President Trump's power over top federal prosecutors. The court will decide if his appointments can stay in power without Senate approval. Lower courts had limited the administration's actions.",
+          "whyItMatters": "The ruling will decide how much power the president has to bypass Congress when appointing top law enforcement officials.",
+          "explainer": "The United States Constitution requires the Senate to confirm high-level federal officials, including U.S. attorneys who lead federal criminal prosecutions in different regions. The Supreme Court announced it will take up a case challenging the Trump administration's efforts to keep temporary prosecutors in office indefinitely without Senate confirmation. The issue arose after lower courts ruled that the administration had stretched federal laws to bypass the traditional Senate approval process. Legal experts say the Supreme Court's decision will establish clear boundaries for executive branch authority over key law enforcement positions. A ruling in favor of the administration could allow future presidents to place unconfirmed officials in major government positions permanently.",
+          "keyTerms": [
+            {
+              "term": "U.S. attorney",
+              "definition": "A lawyer appointed by the government to prosecute federal crimes in a specific district."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-03T141444Z_1479919101_RC2D0PAMP2VG_RTRMADP_3_USA-COURT-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Supreme Court to weigh Trump's bid to keep U.S. attorneys in power without Senate approval",
+              "url": "https://www.pbs.org/newshour/politics/supreme-court-to-weigh-trumps-bid-to-keep-u-s-attorneys-in-power-without-senate-approval"
+            }
+          ]
+        },
+        {
+          "id": "top-us-3",
+          "headline": "Millions of Americans Locked Out of Retirement Accounts",
+          "summary": "Millions of people have been unable to access their retirement accounts for nine days. Principal Financial Group has not explained what caused the system outage. Customers and experts are criticizing the company for keeping quiet.",
+          "whyItMatters": "The outage leaves workers unable to track their savings, move funds, or make planned financial decisions.",
+          "explainer": "Principal Financial Group, a major financial services provider, is facing growing public scrutiny after an unexpected system outage left millions of account holders unable to log into their retirement accounts for nine days. The technical failure has prevented workers and retirees from checking balances, making investment changes, or withdrawing funds. Despite mounting frustration from customers, the company has refused to provide specific details about what triggered the multi-day disruption or when full service will resume. Cybersecurity experts and financial advisers have voiced concern over the lack of communication, noting that extended outages without clear explanation raise questions about data safety and system resilience across the financial sector.",
+          "keyTerms": [
+            {
+              "term": "retirement account",
+              "definition": "A special bank or investment account created to save money for when a person stops working."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x2240+0+0/resize/3360x2240!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F67%2Fd8%2F6f6d44974cc7ad6fbfa116a4977f%2Fap22203539067633.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+              "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage"
+            }
+          ]
+        },
+        {
+          "id": "top-us-4",
+          "headline": "Maryland Declares State Emergency After AI-Assisted Cyberattacks",
+          "summary": "Maryland declared a state of emergency after cyberattacks hit state government systems. Officials had to take down the state's unemployment portal. Experts believe hackers used artificial intelligence tools to launch the attacks.",
+          "whyItMatters": "This affects residents trying to file for unemployment benefits and highlights growing threats to public services.",
+          "explainer": "Maryland has become the first state to issue an emergency declaration in response to targeted cyberattacks against state agencies. State officials were forced to take down Maryland's unemployment insurance website after hackers disrupted government operations. Investigators suspect the attackers utilized advanced artificial intelligence software to execute the breach and bypass standard security measures. The emergency order allows the state to deploy extra resources, pull in security experts, and coordinate directly with federal law enforcement agencies to protect public infrastructure. The incident reflects mounting concerns among security officials that artificial intelligence tools are making cyber threats against critical government services faster, more frequent, and harder to block.",
+          "keyTerms": [
+            {
+              "term": "state of emergency",
+              "definition": "A temporary situation where a government gets extra powers to handle a crisis."
+            }
+          ],
+          "disagreement": null,
+          "update": "Maryland became the first state to declare an emergency after cyberattacks shut down its unemployment system.",
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-09-23T023709Z_709766586_RC2PONAZENAZ_RTRMADP_3_USA-POLITICS-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Maryland is 1st state to declare emergency over cyberattacks targeting government agencies",
+              "url": "https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-us",
+      "title": "Politics · United States",
+      "bricks": [
+        {
+          "id": "politics-us-0",
+          "headline": "Congress Passes Stopgap Bill to Avert Government Shutdown",
+          "summary": "The Senate passed a temporary funding bill hours before a midnight deadline. The measure keeps the government funded at current levels for three months. This vote averts a government shutdown.",
+          "whyItMatters": "This keeps federal agencies open and prevents disruptions to public services, federal paychecks, and government operations.",
+          "explainer": "Lawmakers in Washington faced a strict deadline to fund federal agencies or face a shutdown. A shutdown happens when Congress does not pass spending bills in time, forcing non-essential government offices to close and federal workers to work without pay or stay home. Just hours before the midnight cutoff on Friday, the Senate voted to approve a House-passed measure known as a continuing resolution. This short-term law keeps most government operations funded at their current spending levels for another three months. The temporary extension gives lawmakers more time to negotiate longer-term spending packages while keeping federal agencies operating normally.",
+          "keyTerms": [
+            {
+              "term": "continuing resolution",
+              "definition": "A temporary law that keeps federal agencies funded at current levels when annual budgets are delayed."
+            },
+            {
+              "term": "government shutdown",
+              "definition": "When federal offices stop non-essential work because Congress has not approved new funding."
+            }
+          ],
+          "disagreement": null,
+          "update": "The Senate passed a three-month funding bill just hours before the midnight deadline, averting a shutdown.",
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-09T184736Z_1686833216_RC2I4PAQFMXA_RTRMADP_3_USA-CONGRESS-1024x689.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH LIVE: Senate expected to vote on continuing resolution to avoid shutdown",
+              "url": "https://www.pbs.org/newshour/politics/watch-live-senate-expected-to-vote-on-continuing-resolution-to-avoid-shutdown"
+            },
+            {
+              "name": "NPR",
+              "title": "Senate passes stopgap bill to extend government funding, averting a shutdown",
+              "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Congress races to avert government shutdown as Friday deadline looms",
+              "url": "https://www.pbs.org/newshour/show/congress-races-to-avert-government-shutdown-as-friday-deadline-looms"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-1",
+          "headline": "Supreme Court to Review Trump's Unconfirmed U.S. Attorneys",
+          "summary": "The Supreme Court agreed to decide if the Trump administration can keep federal prosecutors in office without Senate approval. The practice has led to legal showdowns with lower courts.",
+          "whyItMatters": "The case will test the balance of power between the president and Congress over who controls key federal law enforcement offices.",
+          "explainer": "The Supreme Court announced it will hear a case challenging how the Trump administration appoints top federal prosecutors. Under the Constitution, the Senate typically must confirm U.S. attorneys, who lead federal criminal and civil cases across the nation. The Trump administration has sought to keep its chosen acting prosecutors in power without Senate confirmation, bypassing lawmakers. Lower courts have pushed back against these actions, creating legal disputes between the executive branch and the judicial system. The Supreme Court's eventual ruling will set nationwide rules defining how long the White House can bypass the Senate when filling critical government posts.",
+          "keyTerms": [
+            {
+              "term": "U.S. attorney",
+              "definition": "A top lawyer who prosecutes federal crimes on behalf of the government."
+            },
+            {
+              "term": "confirmation",
+              "definition": "A formal vote by the Senate to approve a person picked by the president for a federal post."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-03T141444Z_1479919101_RC2D0PAMP2VG_RTRMADP_3_USA-COURT-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Supreme Court to weigh Trump's bid to keep U.S. attorneys in power without Senate approval",
+              "url": "https://www.pbs.org/newshour/politics/supreme-court-to-weigh-trumps-bid-to-keep-u-s-attorneys-in-power-without-senate-approval"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-2",
+          "headline": "House Passes Bipartisan Farm Bill Delaying SNAP Mandate",
+          "summary": "The House passed a major farm bill by an overwhelming vote of 376 to 43. The bipartisan legislation delays a rule that would make states share the costs of food aid. The bill now moves forward in Congress.",
+          "whyItMatters": "This affects federal funding for agriculture and delays changes that could have shifted food assistance costs onto state budgets.",
+          "explainer": "The House of Representatives voted 376 to 43 to approve a new farm bill. Farm bills are comprehensive packages that set national policies for agriculture, conservation, and nutrition assistance programs. The newly passed measure includes a key provision delaying a requirement that states share the costs of the Supplemental Nutrition Assistance Program, commonly known as SNAP or food stamps. Passing the bill showed rare bipartisan cooperation across party lines, as Republicans and Democrats joined together to advance the legislation. The bill now heads to the next stage of the legislative process to secure final approval.",
+          "keyTerms": [
+            {
+              "term": "SNAP",
+              "definition": "A federal government program that helps low-income individuals and families pay for food."
+            },
+            {
+              "term": "farm bill",
+              "definition": "A major law passed every few years that sets rules and funding for farming and food aid."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-20T175604Z_816724291_RC2QROAVB2KB_RTRMADP_3_CHRISTMAS-SEASON-TREE-CAPITOLHILL-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH: House passes farm bill, delaying SNAP cost-sharing mandate for states",
+              "url": "https://www.pbs.org/newshour/politics/watch-live-house-passes-farm-bill-delaying-snap-cost-sharing-mandate-for-states"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-3",
+          "headline": "Federal Ban on Hemp-Derived THC Takes Effect",
+          "summary": "A new federal ban on products with hemp-derived THC is now in effect. The rule closes a loophole that allowed the nationwide sale of cannabis drinks and snacks.",
+          "whyItMatters": "Consumers will no longer find these hemp THC drinks and edibles in regular stores, impacting small retailers and drink makers across the country.",
+          "explainer": "A new federal ban targeting products containing hemp-derived THC has officially taken effect. In recent years, companies used an unintended gap in previous federal farming laws to produce and market drinks, candies, and edibles containing THC extracted from hemp plants. These items became widely popular and created a fast-growing market sold outside traditional state-regulated marijuana dispensaries. The new federal rule closes that loophole completely, making those commercial hemp-derived THC products illegal. The ban affects countless retail stores, manufacturers, and customers who had embraced the widespread availability of low-dose cannabis beverages and snacks.",
+          "keyTerms": [
+            {
+              "term": "THC",
+              "definition": "The active substance in cannabis plants that causes a high."
+            },
+            {
+              "term": "loophole",
+              "definition": "A gap or ambiguity in a law that allows people to avoid a rule."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/5712x4284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdd%2F29%2F9081a29749d7aeb75b51bfc8a1bf%2Fimg-1549.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "A federal THC ban is a buzzkill for customers and businesses",
+              "url": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-4",
+          "headline": "Senate Democrats Investigate Trump's Use of TikTok Funds",
+          "summary": "Senate Democrats launched an inquiry into President Trump using $300 million from a TikTok settlement for Washington construction. Lawmakers sent letters to Cabinet officials and the tech company.",
+          "whyItMatters": "The dispute touches on whether the White House can redirect legal settlement funds away from national parks toward personal urban projects.",
+          "explainer": "Four Senate Democrats—Patty Murray, Jack Reed, Jeff Merkley, and Chris Van Hollen—sent formal inquiry letters to Cabinet officials and TikTok. The investigation examines President Donald Trump's decision to take $300 million from a legal settlement between the Justice Department and TikTok to fund construction projects in Washington, D.C. Critics argue that secretly shifting the money into a National Park Service account violates federal law. Park advocates have also complained that the funds are being diverted to favored city projects while the National Park Service faces a massive maintenance backlog across the country.",
+          "keyTerms": [
+            {
+              "term": "settlement",
+              "definition": "An official agreement that resolves a legal dispute outside of a trial."
+            },
+            {
+              "term": "Cabinet secretary",
+              "definition": "A top official appointed by the president to lead a major executive department."
+            }
+          ],
+          "disagreement": null,
+          "update": "Senate Democrats opened an investigation into the fund transfer and sent letters to Cabinet secretaries and TikTok.",
+          "importance": 5,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-19T202049Z_2112712696_RC28ROAWS944_RTRMADP_3_USA-CONGRESS-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Senate Democrats are investigating the use of TikTok settlement money to fund Trump's D.C. projects",
+              "url": "https://www.pbs.org/newshour/politics/senate-democrats-are-investigating-the-use-of-tiktok-settlement-money-to-fund-trumps-dc-projects"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump's plan to fund DC projects with TikTok settlement leaves national parks behind, advocates say",
+              "url": "https://www.pbs.org/newshour/politics/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-leaves-national-parks-behind-advocates-say"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-us",
+      "title": "Economy · United States",
+      "bricks": [
+        {
+          "id": "economy-us-0",
+          "headline": "Millions Locked Out of 401(k) Accounts After Tech Outage",
+          "summary": "Millions of Americans cannot access their retirement savings. Principal Financial Group took its systems offline after spotting suspicious activity. The outage has lasted for more than a week.",
+          "whyItMatters": "Affected workers cannot check balances, move money, or manage their retirement funds during the disruption.",
+          "explainer": "Principal Financial Group took its computer networks offline on December 2 after detecting suspicious activity. The company manages retirement plans, known as 401(k) accounts, for millions of workers across the country. Major employers, including American Express and McCormick, notified their staff about the ongoing problems. The outage has stretched past nine days without detailed explanations from Principal, drawing criticism from clients and account holders. People cannot log in to check balances, transfer funds, or make changes to their investments while the systems remain shut down.",
+          "keyTerms": [
+            {
+              "term": "401(k)",
+              "definition": "A retirement savings plan sponsored by an employer where workers can invest part of their paycheck."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3360x2240+0+0/resize/3360x2240!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F67%2Fd8%2F6f6d44974cc7ad6fbfa116a4977f%2Fap22203539067633.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+              "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage"
+            },
+            {
+              "name": "NPR",
+              "title": "Millions of Americans locked out of their retirement accounts",
+              "url": "https://www.npr.org/2026/12/11/nx-s1-6071905/millions-of-americans-locked-out-of-their-retirement-accounts"
+            },
+            {
+              "name": "CNBC",
+              "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
+              "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html"
+            },
+            {
+              "name": "CNBC",
+              "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+              "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-1",
+          "headline": "Fed Officials Warn Inflation Is Worsening and Urge Hikes",
+          "summary": "Federal Reserve leaders say high prices are still a major problem. Officials warned that inflation is getting worse in services and computer technology. Some leaders want more interest rate hikes.",
+          "whyItMatters": "Higher interest rates make borrowing money more expensive for car loans, credit cards, and home mortgages.",
+          "explainer": "Even after raising its benchmark interest rate, Federal Reserve leaders warned that the fight against price increases is not finished. Austan Goolsbee, a top Federal Reserve official, said inflation appears to be worsening. He pointed out growing costs in service businesses and parts of the economy connected to artificial intelligence systems. Another official, Christopher Waller, argued that the central bank should raise borrowing costs even higher. When the Federal Reserve increases interest rates, it tries to cool down spending so prices will stop climbing quickly.",
+          "keyTerms": [
+            {
+              "term": "Federal Reserve",
+              "definition": "The central bank of the United States that manages money and sets interest rates."
+            },
+            {
+              "term": "interest rate",
+              "definition": "The extra fee charged by a lender for borrowing money."
+            }
+          ],
+          "disagreement": null,
+          "update": "Federal Reserve officials warned that more interest rate hikes may be necessary after new data showed stubbornly high inflation.",
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+              "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-2",
+          "headline": "Federal Restrictions on Hemp THC Products Take Effect",
+          "summary": "New federal rules ban most intoxicating hemp THC items across the country. The measure closes an older loophole that allowed drinks and snacks to be sold outside state cannabis markets.",
+          "whyItMatters": "Shoppers can no longer buy these hemp products at regular stores, and many small businesses that sell them face closure.",
+          "explainer": "New nationwide restrictions on hemp products with intoxicating levels of THC took effect this week. A loophole in the 2018 Farm Bill previously allowed companies to sell hemp-derived THC drinks and edibles in stores nationwide without following state cannabis rules. Congress voted to close that loophole, ending an industry that expanded rapidly in recent years. Customers rushed to stores to buy remaining stock before the rules began. Industry leaders warned the ban would hurt businesses and eliminate jobs, while lawmakers pushed the changes to protect consumers from unregulated intoxicating substances.",
+          "keyTerms": [
+            {
+              "term": "THC",
+              "definition": "The chemical compound in cannabis plants that makes people feel high."
+            },
+            {
+              "term": "loophole",
+              "definition": "A gap or ambiguity in a law that allows people to avoid a rule."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-09T110111Z_514462393_RC2S3PA2RSX9_RTRMADP_3_USA-HEMP-1024x610.jpg",
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
+              "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Hemp industry calls ban that's taking effect devastating as hope dims for a last-minute deal",
+              "url": "https://www.pbs.org/newshour/economy/hemp-industry-calls-ban-thats-taking-effect-devastating-as-hope-dims-for-a-last-minute-deal"
+            },
+            {
+              "name": "NPR",
+              "title": "A federal THC ban is a buzzkill for customers and businesses",
+              "url": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-3",
+          "headline": "Stocks Slide as Investors Move Money Away From AI",
+          "summary": "U.S. stock markets dropped sharply following a new report on consumer prices. The Dow and Nasdaq indexes both fell more than 3 percent. Investors shifted money away from artificial intelligence tech companies.",
+          "whyItMatters": "Stock market drops can lower the value of retirement savings and investment accounts held by everyday workers.",
+          "explainer": "Major U.S. stock indexes suffered steep drops on Thursday. The Dow Jones Industrial Average and the tech-heavy Nasdaq composite each sank by more than 3 percent. The sell-off followed the government's latest Consumer Price Index report on inflation. Analysts noted that investors pulled money out of artificial intelligence companies that drove market gains in recent years. Instead, traders shifted funds into cybersecurity businesses that provide defensive software tools. Market experts warned that lingering economic uncertainty and persistent inflation continue to make investors cautious about buying risky growth shares.",
+          "keyTerms": [
+            {
+              "term": "Nasdaq",
+              "definition": "A major American stock exchange known for listing many technology companies."
+            },
+            {
+              "term": "stock index",
+              "definition": "A measurement of the value of a specific group of company stocks."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6072191",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Senior economist discusses latest stock market downturn",
+              "url": "https://www.npr.org/2026/12/11/nx-s1-6072191/senior-economist-discusses-latest-stock-market-downturn"
+            },
+            {
+              "name": "NPR",
+              "title": "Stocks tumble as investors shift away from AI",
+              "url": "https://www.npr.org/2026/12/11/nx-s1-6072184/stocks-tumble-as-investors-shift-away-from-ai"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-4",
+          "headline": "Nissan to Invest $1.4 Billion in U.S. Factories",
+          "summary": "Nissan announced plans to spend $1.4 billion on its manufacturing plants in the United States. The money will help build new hybrid trucks and sport utility vehicles.",
+          "whyItMatters": "The investment supports auto manufacturing jobs and will bring new hybrid vehicle options to American drivers.",
+          "explainer": "Automaker Nissan plans to invest $1.4 billion into its factories in the United States. The company will split the funds evenly between two states. It will allocate $700 million to two assembly plants in Tennessee, and another $700 million to its plant in Canton, Mississippi. The money will help upgrade these facilities so they can produce new hybrid trucks and sport utility vehicles. Hybrid vehicles run on both gasoline engines and electric batteries, helping drivers save on fuel while reducing emissions compared to traditional gas-only cars.",
+          "keyTerms": [
+            {
+              "term": "hybrid vehicle",
+              "definition": "A vehicle powered by both a gasoline engine and an electric motor."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": null,
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+              "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-top",
+      "title": "Sports · Top Headlines",
+      "bricks": [
+        {
+          "id": "sports-top-0",
+          "headline": "Joshua Beats Fury to Win Heavyweight Title",
+          "summary": "Anthony Joshua defeated Tyson Fury on points in Cardiff to become a three-time heavyweight world champion. The long-awaited fight ended with jeers from the crowd after a subdued contest.",
+          "whyItMatters": "The win settles a defining British boxing rivalry and crowns Joshua as a world champion once again.",
+          "explainer": "British boxing rivals Anthony Joshua and Tyson Fury finally faced off in Cardiff in a major heavyweight world championship bout. Joshua won the match by judges' points after controlling the contest against a subdued Fury. The victory marks Joshua's third time becoming a world heavyweight champion. However, the long-awaited showdown concluded in an anticlimactic atmosphere. Spectators in the stadium voiced their frustration with jeers and boos as the bout lacked the dramatic exchanges fans had expected from the two British stars.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Anthony Joshua defeated Tyson Fury on points in Cardiff to become a three-time heavyweight world champion.",
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4840/live/6dbc4020-f5dc-11f1-ad62-0be69b23788b.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Joshua outpoints Fury as anticlimactic showdown ends in jeers",
+              "url": "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Joshua beats Fury as Cardiff superfight ends in boos",
+              "url": "https://www.bbc.co.uk/sport/boxing/videos/crd619jj0dl0o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-1",
+          "headline": "Court Throws Out 500 Rugby Head Injury Claims",
+          "summary": "A court threw out more than 500 claims against rugby authorities for head injuries. Former players had asked for compensation in the landmark legal case.",
+          "whyItMatters": "The decision deals a major setback to former athletes seeking financial compensation and accountability for sports-related brain trauma.",
+          "explainer": "More than 500 legal claims against rugby authorities for compensation over head injuries have been dismissed in a landmark court case. Former players had brought the claims seeking financial damages for brain damage and head trauma experienced during their playing careers. Collision sports around the world have faced growing legal and medical scrutiny over the lasting effects of concussions and repetitive head impacts. The court's dismissal of the claims marks a major legal development for rugby's governing bodies, while creating challenges for athletes arguing for compensation over long-term neurological harms.",
+          "keyTerms": [
+            {
+              "term": "compensation",
+              "definition": "Money paid to someone to make up for injury, loss, or suffering."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db17/live/dfeafec0-f573-11f1-9d6e-911d62292df9.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Hundreds of head-injury claims thrown out of landmark rugby court case",
+              "url": "https://www.bbc.co.uk/sport/articles/c699e2zm99ryo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-2",
+          "headline": "Financial Regulator Investigates Manchester City Auditor",
+          "summary": "A financial regulator is investigating the accounting firm that audited Manchester City's books. The probe covers the period when the club broke Premier League financial rules.",
+          "whyItMatters": "The investigation could reveal whether outside experts properly checked a top club's accounts amid strict spending rules.",
+          "explainer": "The accounting firm that audited Manchester City's financial records is facing an investigation by a financial regulator. The inquiry covers the years when the club was found guilty of violating Premier League financial regulations. Premier League rules limit how much money clubs can lose over multi-year periods to maintain fair competition. When clubs submit their financial statements, independent auditors must verify that the numbers are accurate. The regulator is now reviewing the auditor's work during the time the club committed those financial breaches.",
+          "keyTerms": [
+            {
+              "term": "auditor",
+              "definition": "An independent expert who inspects an organization's financial records to make sure they are accurate."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f7e/live/449d2720-f598-11f1-8f17-fd95af60f585.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Man City auditor investigated by finance regulator",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cm93r5p34ld0o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-3",
+          "headline": "England Drawn with Denmark and Colombia for World Cup",
+          "summary": "England will play Denmark, Colombia, and Morocco in the group stage of the 2027 Women's World Cup. The tournament draw set each nation's path to the final.",
+          "whyItMatters": "The draw sets up the opening round of games for the biggest event in international women's soccer.",
+          "explainer": "The draw for the 2027 Women's World Cup has officially revealed the group stage opponents for participating nations. England's women's national team, known as the Lionesses, was drawn into a group alongside Denmark, Colombia, and Morocco. During the opening group stage of the tournament, each team plays round-robin matches against the other teams in its group to earn points. The highest-ranking teams will then advance to the single-elimination knockout rounds. The draw provides fans and coaching staffs with their schedule as they begin planning their path toward the World Cup final.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c997/live/da87ec70-f5b6-11f1-8195-9b194497d3ab.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-4",
+          "headline": "World Cup Winner Hugo Lloris Retires from Soccer",
+          "summary": "Former France and Tottenham goalkeeper Hugo Lloris announced his retirement at age 39. He leaves professional soccer after a decorated international and club career.",
+          "whyItMatters": "Lloris's retirement marks the departure of one of European soccer's top goalkeepers of the past two decades.",
+          "explainer": "French goalkeeper Hugo Lloris has announced his retirement from professional soccer at the age of 39. Lloris had a long career at the highest level of European football, most notably spending more than a decade playing in the English Premier League for Tottenham Hotspur. On the international stage, Lloris served as the captain of France's men's national team, leading them to a World Cup victory in 2018. His decision brings to a close an accomplished career as one of modern football's most recognizable goalkeepers.",
+          "keyTerms": [
+            {
+              "term": "goalkeeper",
+              "definition": "The soccer player whose main task is to prevent the opposing team from kicking the ball into the goal."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e499/live/eefdda70-f5ac-11f1-a91f-914b36730f79.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Former France and Spurs keeper Lloris retires at 39",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cq9vw4n2g01po?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nfl",
+      "title": "Sports · NFL",
+      "bricks": [
+        {
+          "id": "sports-nfl-0",
+          "headline": "Lions Sign Sam LaPorta to $76 Million Extension",
+          "summary": "The Detroit Lions signed tight end Sam LaPorta to a four-year contract extension worth $76 million. The deal keeps him with the team after early-season talks failed to produce an agreement.",
+          "whyItMatters": "It secures a key offensive starter for the Lions while giving fans clarity on the team's long-term lineup.",
+          "explainer": "The Detroit Lions agreed to a four-year contract extension with tight end Sam LaPorta worth $76 million. The two sides had been unable to reach an agreement through the first part of the 2026 season before completing the deal on Friday. LaPorta is an important target in the Lions' passing offense. Signing this long-term deal keeps a key offensive playmaker in Detroit for years to come. It also gives the team stability at the position as coaches and team managers plan their future roster under the league's salary limits.",
+          "keyTerms": [
+            {
+              "term": "contract extension",
+              "definition": "A new agreement that adds more years to an existing player contract."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1007/r1727531_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Lions keeping TE Sam LaPorta with 4-year, $76M extension",
+              "url": "https://www.espn.com/nfl/story/_/id/50754728/lions-te-sam-laporta-reach-4-year-76m-extension"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-1",
+          "headline": "Giants Quarterback Jaxson Dart Unlikely to Return This Season",
+          "summary": "New York Giants quarterback Jaxson Dart will likely miss the rest of the season. Multiple sources told ESPN that his return this year is highly doubtful.",
+          "whyItMatters": "The Giants must finish their season without their quarterback, which hurts their chances of winning upcoming games.",
+          "explainer": "New York Giants quarterback Jaxson Dart is not expected to return to the field this season, according to sources who spoke with ESPN. Dart had been sidelined, and his extended absence leaves the Giants without their quarterback as they finish their schedule. In football, the quarterback touches the ball on almost every offensive play and leads the team during games. Losing a starting player at that position forces the team to rely on backups, which often changes the offense and can affect whether the team wins its remaining games.",
+          "keyTerms": [
+            {
+              "term": "quarterback",
+              "definition": "The offensive player who receives the ball and leads the team's plays."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/0922/r1720452_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Jaxson Dart's return highly unlikely this season",
+              "url": "https://www.espn.com/nfl/story/_/id/50753108/jaxson-dart-return-highly-unlikely-season"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-2",
+          "headline": "Chiefs Receiver Rashee Rice Says Lawsuit Debts Unpayable",
+          "summary": "Kansas City Chiefs receiver Rashee Rice spoke at a bankruptcy hearing. He said he cannot afford to pay more than $3.45 million owed from lawsuits.",
+          "whyItMatters": "The legal and financial problems could impact Rice's future in the league and create ongoing off-field distractions.",
+          "explainer": "Kansas City Chiefs wide receiver Rashee Rice spoke during a legal hearing about his bankruptcy filing. Rice told the court that he will not be able to afford the payments stemming from lawsuits against him. In November, Rice claimed that he owed more than $3.45 million in total debts. Bankruptcy is a legal process that helps people deal with money they cannot pay back. His ongoing financial and legal issues remain a major concern off the field while he deals with the consequences of these court claims.",
+          "keyTerms": [
+            {
+              "term": "bankruptcy",
+              "definition": "A legal court process for people who cannot pay their debts."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1004/r1726051_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Rashee Rice: 'Won't be able to afford' to pay debts from lawsuits",
+              "url": "https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-3",
+          "headline": "Lions Add Veteran Linebacker Bobby Wagner to Active Roster",
+          "summary": "Veteran linebacker Bobby Wagner joined the Detroit Lions' active roster. He will play in Sunday's game against the Tennessee Titans.",
+          "whyItMatters": "Wagner brings veteran experience to Detroit's defense as the team pushes for wins late in the season.",
+          "explainer": "The Detroit Lions added veteran linebacker Bobby Wagner to their active roster on Friday. Wagner is scheduled to play for the team in Sunday's matchup against the Tennessee Titans. Moving to the active roster means a player is eligible to dress and compete in regular games. Wagner brings years of experience to Detroit's defense. Linebackers play in the middle of the field and help stop both running plays and short passes. His presence gives the Lions another experienced defender as they prepare for the weekend game.",
+          "keyTerms": [
+            {
+              "term": "active roster",
+              "definition": "The official list of players allowed to play in a game."
+            },
+            {
+              "term": "linebacker",
+              "definition": "A defensive player who lines up behind the front line to tackle runners or cover receivers."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1211/r1758658_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "LB Bobby Wagner joins Lions' active roster, to play vs. Titans",
+              "url": "https://www.espn.com/nfl/story/_/id/50752239/source-lions-sign-lb-bobby-wagner-active-roster"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nba",
+      "title": "Sports · NBA",
+      "bricks": [
+        {
+          "id": "sports-nba-0",
+          "headline": "Celtics Beat Spurs 94-84 to Win NBA Cup",
+          "summary": "The Boston Celtics defeated the San Antonio Spurs 94-84 to win the NBA Cup. Boston relied on tough defense to secure the victory. Spurs guard De'Aaron Fox left early with a hamstring injury.",
+          "whyItMatters": "The victory gives Boston an early-season championship trophy, while the injury to Fox creates immediate roster trouble for San Antonio.",
+          "explainer": "The Boston Celtics earned the 2026 NBA Cup title on Friday night in Indianapolis by topping Victor Wembanyama and the San Antonio Spurs. Boston held the Spurs to just 84 points with strong defense throughout the contest. San Antonio suffered a major setback when star guard De'Aaron Fox injured his right hamstring during the third quarter and was ruled out for the rest of the game. Despite winning the tournament, Celtics star Jayson Tatum stated that the team should not raise an NBA Cup banner in their home arena, saying the rafters are reserved only for full NBA championships and retired jersey numbers.",
+          "keyTerms": [
+            {
+              "term": "NBA Cup",
+              "definition": "An annual tournament played between NBA teams during the regular season."
+            },
+            {
+              "term": "Rafters",
+              "definition": "The high ceiling beams in an arena where commemorative banners hang."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1212/r1758930_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Celtics' Jayson Tatum says no to raising NBA Cup banner to TD Garden rafters",
+              "url": "https://www.espn.com/nba/story/_/id/50758195/celtics-jayson-tatum-says-no-nba-cup-banner-td-garden"
+            },
+            {
+              "name": "ESPN",
+              "title": "De'Aaron Fox exits Spurs' NBA Cup loss to Celtics with hamstring injury",
+              "url": "https://www.espn.com/nba/story/_/id/50757102/spurs-deaaron-fox-ruled-nba-cup-final-hamstring-injury"
+            },
+            {
+              "name": "ESPN",
+              "title": "Celtics deny Victor Wembanyama in another trophy bid, top Spurs 94-84 for NBA Cup title",
+              "url": "http://www.espn.com/nba/recap?gameId=401909456"
+            },
+            {
+              "name": "ESPN",
+              "title": "NBA Cup final: Live updates, top moments, highlights from Celtics' NBA Cup win",
+              "url": "https://www.espn.com/nba/story/_/id/50744972/nba-cup-final-live-updates-highlights"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-1",
+          "headline": "NBA Nears Vote on Expansion to Seattle and Vegas",
+          "summary": "NBA commissioner Adam Silver said league leaders will meet next week to discuss adding new teams. Silver expects a vote on expansion to Las Vegas and Seattle in the near future.",
+          "whyItMatters": "Adding new teams would bring professional basketball to new fan bases and create hundreds of local jobs.",
+          "explainer": "The NBA is moving closer to adding new franchises to its 30-team league. Commissioner Adam Silver announced that the league's board of governors will meet next week to review the latest plans for expanding into Las Vegas, Nevada, and Seattle, Washington. Silver stated that an official team owner vote to approve new franchises is expected in the relatively near term. Seattle has been without an NBA team since the SuperSonics relocated in 2008. Meanwhile, Vegas Golden Knights hockey owner Bill Foley announced he has stopped his pursuit of a basketball team in Las Vegas, leaving room for other ownership groups.",
+          "keyTerms": [
+            {
+              "term": "Expansion",
+              "definition": "When a professional sports league creates brand-new teams."
+            },
+            {
+              "term": "Board of governors",
+              "definition": "The group of team owners that votes on major league rules and decisions."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1212/r1758892_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Adam Silver anticipates vote on NBA expansion to come in 'relatively near term'",
+              "url": "https://www.espn.com/nba/story/_/id/50756601/adam-silver-anticipates-vote-nba-expansion-come-relatively-term"
+            },
+            {
+              "name": "ESPN",
+              "title": "Golden Knights owner abandons pursuit of NBA expansion team in Las Vegas",
+              "url": "https://www.espn.com/nba/story/_/id/50754158/golden-knights-owner-abandons-pursuit-nba-expansion-team"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-wnba",
+      "title": "Sports · WNBA",
+      "bricks": [
+        {
+          "id": "sports-wnba-0",
+          "headline": "WNBA Plans to Name New Commissioner in Early 2027",
+          "summary": "A new WNBA commissioner will likely be named in early 2027. Current commissioner Cathy Engelbert will be leaving her position. NBA deputy commissioner Mark Tatum will lead the league on an interim basis until then.",
+          "whyItMatters": "The commissioner oversees league business, team expansions, and rules that shape how fans experience the sport.",
+          "explainer": "The WNBA is preparing for a transition in its top leadership position. Current commissioner Cathy Engelbert will be stepping down from her role leading the women's basketball league. NBA commissioner Adam Silver announced that a permanent replacement will likely be named in early 2027. During the transition period, NBA deputy commissioner Mark Tatum will step in to lead the WNBA on an interim basis. The next commissioner will be responsible for managing league operations, working with team owners and players, and directing the league's business strategy during a period of increasing attention.",
+          "keyTerms": [
+            {
+              "term": "commissioner",
+              "definition": "The top official responsible for running a professional sports league."
+            },
+            {
+              "term": "interim",
+              "definition": "A temporary role held until a permanent replacement is selected."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/0901/r1710037_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Adam Silver eyes early 2027 to name Engelbert's successor as WNBA commissioner",
+              "url": "https://www.espn.com/wnba/story/_/id/50756736/adam-silver-eyes-early-2027-name-new-wnba-commissioner"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mlb",
+      "title": "Sports · MLB",
+      "bricks": [
+        {
+          "id": "sports-mlb-0",
+          "headline": "Bally's Sues Athletics Over Las Vegas Stadium Funding",
+          "summary": "Bally's Corporation filed a lawsuit against the Athletics in Delaware. The dispute started after funding fell through for a 250 million dollar plaza entrance. The entrance is planned for the team's Las Vegas stadium.",
+          "whyItMatters": "The legal dispute over funding could create new obstacles for the Athletics' planned stadium in Las Vegas.",
+          "explainer": "Bally's Corp. has filed a lawsuit in Delaware against the Athletics. The legal action came after funding fell through on a 250 million dollar plaza entrance planned for the team's stadium in Las Vegas. The Athletics have been working to build a new ballpark as part of their move to Nevada. Large stadium projects often require agreements between teams, cities, and private business partners. When planned funding fails to come through, lawsuits can create uncertainty, delays, or extra costs for the venue.",
+          "keyTerms": [
+            {
+              "term": "lawsuit",
+              "definition": "A legal case brought to a court to solve a disagreement."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2024/1021/r1403854_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bally's Corp. sues Athletics over Las Vegas stadium funding issues",
+              "url": "https://www.espn.com/mlb/story/_/id/50737578/bally-corp-sues-athletics-las-vegas-stadium-issues"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-1",
+          "headline": "Lawmakers Question Manfred Over MLB Lockout",
+          "summary": "Twelve Democratic members of the U.S. House of Representatives sent a letter to Rob Manfred. Manfred is the commissioner of Major League Baseball. The lawmakers asked him questions about the league's lockout.",
+          "whyItMatters": "Lawmakers often step in to push sports leagues to resolve labor disputes before work stoppages hurt fans and local economies.",
+          "explainer": "Twelve Democratic members of the U.S. House of Representatives sent a letter to Major League Baseball commissioner Rob Manfred on Thursday. The lawmakers asked questions about the ongoing lockout that has stopped league business. Team owners locked out the players after the two sides could not reach a new labor deal. Disputes like this can threaten the start of spring games and the regular season. When federal lawmakers get involved, they often raise public pressure on sports leagues and team owners to work toward a deal that avoids disruptions.",
+          "keyTerms": [
+            {
+              "term": "lockout",
+              "definition": "When team owners close down work during an argument over pay or rules."
+            },
+            {
+              "term": "commissioner",
+              "definition": "The top official who runs a professional sports league."
+            }
+          ],
+          "disagreement": null,
+          "update": "Twelve members of the U.S. House of Representatives sent a letter to baseball's commissioner to question the lockout.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2020/0501/r694543_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "U.S. representatives query Manfred about MLB's lockout",
+              "url": "https://www.espn.com/mlb/story/_/id/50746182/us-representatives-query-manfred-mlb-lockout"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-2",
+          "headline": "Late Cubs Announcer Jack Quinlan Wins Hall Honor",
+          "summary": "Former Chicago Cubs broadcaster Jack Quinlan will receive a Hall of Fame honor. Quinlan called games for the team from 1955 until he died in a 1965 car crash. He won the Ford C. Frick Award.",
+          "whyItMatters": "The award honors the memory of a historic broadcaster who connected Chicago Cubs fans to the game for a decade.",
+          "explainer": "Jack Quinlan has been chosen to receive the National Baseball Hall of Fame's Ford C. Frick Award for excellence in broadcasting. Quinlan served as a play-by-play commentator for the Chicago Cubs from 1955 to 1965. His career ended when he died in a car crash during spring training in 1965. The Frick Award is given out to honor major contributions to baseball on radio and television. Winning the award recognizes Quinlan's memorable voice and his work calling games for Cubs fans during an important decade of team history.",
+          "keyTerms": [
+            {
+              "term": "play-by-play",
+              "definition": "Describing the action of a sports game as it happens."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2021/1205/r947144_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Jack Quinlan, Cubs broadcaster from 1955 to 1965, to receive Hall of Fame honor",
+              "url": "https://www.espn.com/mlb/story/_/id/50733119/former-cubs-broadcaster-jack-quinlan-honored-hall-fame"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nhl",
+      "title": "Sports · NHL",
+      "bricks": [
+        {
+          "id": "sports-nhl-0",
+          "headline": "McDavid Joins Rare 20-Goal, 50-Assist NHL Club",
+          "summary": "Connor McDavid scored two goals to reach 20 goals and 50 assists in 35 games. He is the first NHL player to do this since 1995. Only Wayne Gretzky and Mario Lemieux have done it before.",
+          "whyItMatters": "It highlights a historic season for McDavid and keeps the Edmonton Oilers offense running at a historic pace.",
+          "explainer": "Edmonton Oilers superstar Connor McDavid reached a rare scoring mark. By scoring twice, McDavid reached at least 20 goals and 50 assists within his team's first 35 games of the season. No NHL player had accomplished that feat since the 1995-96 season. The only other players in league history to hit those numbers that quickly are Hall of Famers Wayne Gretzky and Mario Lemieux. McDavid continues to lead the league in scoring as the Oilers push through the regular season.",
+          "keyTerms": [
+            {
+              "term": "assist",
+              "definition": "A pass that directly helps a teammate score a goal."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1211/r1758616_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Connor McDavid scores twice, joins rare club with 20-50 in first 35 games",
+              "url": "https://www.espn.com/nhl/story/_/id/50751445/connor-mcdavid-joins-lemieux-gretzky-rare-scoring-record"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-1",
+          "headline": "Capitals Owner Says Ovechkin Won't Retire Midseason",
+          "summary": "Washington Capitals owner Ted Leonsis said star forward Alex Ovechkin will not retire early. There have been no talks about him leaving before this season ends.",
+          "whyItMatters": "Capitals fans can expect their long-time captain to stay on the ice for the rest of the season.",
+          "explainer": "Washington Capitals owner Ted Leonsis addressed questions about star player Alex Ovechkin. Leonsis stated that there has been no discussion or worry about Ovechkin retiring before the current season concludes. Ovechkin is one of the most prolific goal scorers in NHL history and remains the face of the Capitals franchise. The owner's remarks reassure the team and its supporters that Ovechkin plans to complete the ongoing campaign with Washington as they pursue their season goals.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1211/r1758759_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Capitals owner Ted Leonsis says Alex Ovechkin won't retire before end of season",
+              "url": "https://www.espn.com/nhl/story/_/id/50754051/capitals-owner-says-ovechkin-retire-end-season"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-2",
+          "headline": "Sharks Defeat Kings 5-2 to Split Series",
+          "summary": "The San Jose Sharks beat the Los Angeles Kings 5-2 on Friday. Michael Misa scored late in the second period to break a tie.",
+          "whyItMatters": "The victory helps the Sharks split their two-game set against a division rival.",
+          "explainer": "The San Jose Sharks defeated the Los Angeles Kings 5-2 on Friday night. The game was tied late in the second period until Michael Misa scored with 51 seconds remaining to give San Jose the lead. The Sharks held on to earn the victory and split a two-game, home-and-home series against the Kings. Regular-season wins against divisional opponents are important as teams battle for position in the standings during the long regular season schedule.",
+          "keyTerms": [
+            {
+              "term": "home-and-home",
+              "definition": "A pair of back-to-back games played on each team's home ice."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892908.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sharks beat the Kings 5-2 to split a home-and-home set",
+              "url": "http://www.espn.com/nhl/recap?gameId=401892908"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cfb",
+      "title": "Sports · College Football",
+      "bricks": [
+        {
+          "id": "sports-cfb-0",
+          "headline": "Dickert Will Not Coach Wake Forest in Playoff",
+          "summary": "Wake Forest announced that coach Jake Dickert will not lead the team in the College Football Playoff. He recently accepted the head coaching job at Michigan. Athletic director John Currie made the decision to bar him from coaching.",
+          "whyItMatters": "Wake Forest must now compete in the national championship tournament without the head coach who guided them to the conference title.",
+          "explainer": "Jake Dickert recently accepted an offer to become the next head football coach at Michigan after leading Wake Forest to an Atlantic Coast Conference title and the fourth seed in the College Football Playoff. Although Dickert was initially expected to finish the season with Wake Forest, the school announced he will not coach them in the playoff. Athletic director John Currie made the call to replace him before the tournament begins. Demon Deacons quarterback Gio Lopez said he respected the decision. Wake Forest now faces the challenge of preparing for the postseason while searching for a permanent replacement.",
+          "keyTerms": [
+            {
+              "term": "College Football Playoff",
+              "definition": "An annual post-season tournament that decides the national champion in college football."
+            },
+            {
+              "term": "Athletic director",
+              "definition": "A university official who manages all sports programs and hires head coaches."
+            }
+          ],
+          "disagreement": null,
+          "update": "Wake Forest announced that Jake Dickert will not coach the team in the College Football Playoff after taking the Michigan job.",
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1211/r1758856_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Wake Forest QB Gio Lopez holds 'nothing against' Jake Dickert for Michigan move",
+              "url": "https://www.espn.com/college-football/story/_/id/50755629/wake-forest-gio-lopez-holds-jake-dickert-respects-athletic-director-cfp-decision"
+            },
+            {
+              "name": "ESPN",
+              "title": "Jake Dickert won't coach Wake Forest in CFP",
+              "url": "https://www.espn.com/college-football/story/_/id/50752767/jake-dickert-coach-wake-forest-cfp"
+            },
+            {
+              "name": "ESPN",
+              "title": "CFP decision on Jake Dickert coaching Wake Forest coming Fri.",
+              "url": "https://www.espn.com/college-football/story/_/id/50751898/jake-dickert-wake-forest-cfp-call-coming-fri-sources-say"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-1",
+          "headline": "Ohio State's Jeremiah Smith Wins Top College Awards",
+          "summary": "Ohio State wide receiver Jeremiah Smith won the Maxwell Award and the Biletnikoff Award. The Maxwell Award honors the best overall college football player. The Biletnikoff Award honors the nation's top receiver.",
+          "whyItMatters": "Winning these national awards cements Smith as one of college football's elite players ahead of the Heisman Trophy presentation.",
+          "explainer": "Ohio State wide receiver Jeremiah Smith took home two of college football's biggest honors at the sport's annual awards ceremony. Smith won the Maxwell Award, which is presented each year to the overall most outstanding player in college football. He also captured the Biletnikoff Award, given to the top receiver regardless of position. The awards cap an impressive season for Smith on the eve of the Heisman Trophy ceremony, where college football's most famous individual prize is handed out.",
+          "keyTerms": [
+            {
+              "term": "Wide receiver",
+              "definition": "A football player whose main job is catching passes thrown by the quarterback."
+            },
+            {
+              "term": "Heisman Trophy",
+              "definition": "An annual award given to the most outstanding player in American college football."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1011/r1729040_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Ohio State's Jeremiah Smith wins Maxwell, Biletnikoff on eve of Heisman ceremony",
+              "url": "https://www.espn.com/college-football/story/_/id/50757237/ohio-state-jeremiah-smith-wins-maxwell-biletnikoff-awards"
+            },
+            {
+              "name": "ESPN",
+              "title": "The Home Depot College Football Awards 2026: Full list of this year's winners",
+              "url": "https://www.espn.com/college-football/story/_/page/CFBAwards2026/2026-college-football-awards-full-list"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-2",
+          "headline": "Alabama Hires Charlie Weis Jr. as Offensive Coordinator",
+          "summary": "Alabama has hired Charlie Weis Jr. as its new offensive coordinator. Weis previously held the same role at LSU. He has worked as an offensive coordinator for head coach Lane Kiffin at three different schools.",
+          "whyItMatters": "Changes in coordinator positions directly shape a team's play-calling, game plans, and player development for the upcoming season.",
+          "explainer": "The Alabama Crimson Tide filled their open offensive coordinator position by hiring Charlie Weis Jr. away from Southeastern Conference rival LSU. Weis brings extensive experience coordinating college offenses, having previously served in the role under head coach Lane Kiffin at three different college programs before his stint with LSU. He now takes over play-calling duties for an Alabama program that recently retained starting quarterback Keelon Russell and top wide receiver Lotzeir Brooks for the 2027 season.",
+          "keyTerms": [
+            {
+              "term": "Offensive coordinator",
+              "definition": "A coach responsible for designing plays and running a football team's offense."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/0425/r1649112_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Alabama hires LSU's Charlie Weis Jr. for offensive coordinator vacancy",
+              "url": "https://www.espn.com/college-football/story/_/id/50755445/sources-alabama-targets-lsu-charlie-weis-jr-oc-job"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-3",
+          "headline": "Matt Patricia Out as Ohio State Defensive Coordinator",
+          "summary": "Matt Patricia will not return as defensive coordinator for Ohio State. The Buckeyes finished with an 8-4 record this season. His defense gave up more than 30 points in three late-season losses.",
+          "whyItMatters": "Ohio State is overhauling its defensive leadership after falling short of championship expectations.",
+          "explainer": "Ohio State announced that defensive coordinator Matt Patricia will not return to the coaching staff next season. Patricia's departure follows an 8-4 campaign that fell short of expectations for the Buckeyes. The team struggled on defense down the stretch, surrendering more than 30 points in three late-season defeats that knocked Ohio State out of contention for the Big Ten championship and the national playoff. The program will now begin looking for a new leader to rebuild its defense.",
+          "keyTerms": [
+            {
+              "term": "Defensive coordinator",
+              "definition": "The coach who directs a team's defense and calls plays to stop the opponent's offense."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1211/r1758664_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Matt Patricia won't return as Ohio State defensive coordinator",
+              "url": "https://www.espn.com/college-football/story/_/id/50752210/matt-patricia-return-ohio-state-defensive-coordinator"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-4",
+          "headline": "Montana State Reaches FCS Semifinals With Record Win",
+          "summary": "Montana State beat Mercer 45-3 to reach the FCS playoff semifinals for the third straight year. Running back Adam Jones broke the school career touchdown record. Jared White added three rushing touchdowns.",
+          "whyItMatters": "Montana State moves one win away from the FCS championship game while Mercer's playoff run ends.",
+          "explainer": "Top-seeded Montana State routed the eighth-seeded Mercer Bears 45-3 in snowy conditions to advance to the semifinals of the Football Championship Subdivision playoffs for the third consecutive season. Montana State running back Adam Jones set the school's all-time career touchdown record during the blowout victory, while teammate Jared White ran for three scores. The Bobcats' dominant rushing attack and defense kept Mercer from scoring a touchdown, putting Montana State two wins away from a national title.",
+          "keyTerms": [
+            {
+              "term": "FCS",
+              "definition": "The Football Championship Subdivision, a division of college football featuring its own playoff tournament."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401934111.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Jones sets program TD record and Montana State beats Mercer 45-3 to reach 3rd straight semifinal",
+              "url": "http://www.espn.com/ncf/recap?gameId=401934111"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cbb",
+      "title": "Sports · College Basketball",
+      "bricks": [
+        {
+          "id": "sports-cbb-0",
+          "headline": "UMass and Coach Frank Martin Part Ways",
+          "summary": "UMass and men's basketball coach Frank Martin agreed to part ways on Friday. The decision follows a leaked audio recording from a week earlier. In the recording, Martin used profanity while speaking to his players.",
+          "whyItMatters": "The coaching change disrupts the team's current season and leaves the program searching for new leadership.",
+          "explainer": "The University of Massachusetts announced on Friday that men's basketball head coach Frank Martin has left the program. Martin and the school stated that they mutually and amicably agreed to end their relationship. The announcement came one week after an audio recording became public showing Martin making profanity-laced comments to his players. In college basketball, head coaches manage team culture, direct practices, and lead game strategy. A sudden departure creates disruption for student-athletes and staff, as the university must now look for new leadership to guide the roster through the remainder of the season.",
+          "keyTerms": [
+            {
+              "term": "part ways",
+              "definition": "To end a working relationship and separate."
+            },
+            {
+              "term": "mutually agreed",
+              "definition": "A decision made when both sides agree together."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1204/r1755529_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "UMass, Frank Martin agree to part ways after leak of profanity-laced recording",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50756434/umass-parts-ways-frank-martin-leaked-recording"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mls",
+      "title": "Sports · MLS",
+      "bricks": [
+        {
+          "id": "sports-mls-0",
+          "headline": "World Cup Winner Hugo Lloris Retires From Soccer",
+          "summary": "Goalkeeper Hugo Lloris has announced his retirement from soccer at age 39. He leaves the sport after a 21-year career. His final three seasons were played with Major League Soccer's LAFC.",
+          "whyItMatters": "LAFC will need to replace their starting goalkeeper ahead of next season.",
+          "explainer": "Hugo Lloris has officially announced his retirement after 21 years of playing professional soccer. The 39-year-old goalkeeper spent the last three seasons of his career in Major League Soccer playing for LAFC. Before moving to North America, Lloris enjoyed a long career in Europe and captained the French national team to a World Cup title in 2018. His decision to step away leaves LAFC with an open starting spot in goal. The club will now look to replace one of its most experienced veteran leaders ahead of the next MLS season.",
+          "keyTerms": [
+            {
+              "term": "goalkeeper",
+              "definition": "The player on a soccer team who guards the goal and can use their hands inside the penalty box."
+            },
+            {
+              "term": "Major League Soccer",
+              "definition": "The top professional men's soccer league in the United States and Canada."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2025/1204/r1584904_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "World Cup winner Hugo Lloris retires from soccer after 3 seasons with LAFC",
+              "url": "https://www.espn.com/soccer/story/_/id/50753414/world-cup-winner-hugo-lloris-retires-3-seasons-lafc"
+            }
+          ]
+        },
+        {
+          "id": "sports-mls-1",
+          "headline": "Philadelphia Union Names Ryan Richter Permanent Head Coach",
+          "summary": "The Philadelphia Union has named Ryan Richter as its permanent head coach. Richter took over late in the season and led the team on a historic surge. The club made his job official on Wednesday.",
+          "whyItMatters": "Union fans will see if Richter can build on the team's late-season success over a full year.",
+          "explainer": "The Philadelphia Union announced on Wednesday that Ryan Richter will serve as the team's permanent head coach. Richter took over as manager late in the season and guided the club through a historic surge in the standings. Following that impressive finish, team leaders decided to remove his temporary status and sign him to a full-time contract. Richter will now focus on preparing the roster, coaching staff, and game plans for his first full season leading the Philadelphia Union in Major League Soccer.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1209/r1757788_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Philadelphia makes Ryan Richter permanent coach after historic late-season surge",
+              "url": "https://www.espn.com/soccer/story/_/id/50733550/philadelphia-union-head-coach-ryan-richter"
+            }
+          ]
+        },
+        {
+          "id": "sports-mls-2",
+          "headline": "Wilfried Nancy Speaks as New LAFC Head Coach",
+          "summary": "New LAFC head coach Wilfried Nancy said he learned a life lesson from his previous job at Celtic. He spoke on Wednesday about taking on his new role in MLS after a tough period in Scotland.",
+          "whyItMatters": "LAFC fans get their first look at how their new coach plans to guide the team.",
+          "explainer": "Wilfried Nancy spoke publicly on Wednesday about taking over as the new head coach of LAFC in Major League Soccer. Nancy previously managed Celtic, where he experienced a difficult stint that ended with poor results on the field. He told reporters that his short time with the Scottish club taught him a valuable life lesson that will help him in his new position. LAFC hired Nancy to lead the team into its next chapter, hoping his past coaching experiences will help bring continued success.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2025/1212/r1588335_2_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Nancy ready for new challenge at LAFC after 'life lesson' at Celtic",
+              "url": "https://www.espn.com/soccer/story/_/id/50733724/wilfried-nancy-new-challenge-lafc-celtic"
+            }
+          ]
+        },
+        {
+          "id": "sports-mls-3",
+          "headline": "Robbie Keane Top Candidate for NYCFC Head Coach",
+          "summary": "Former LA Galaxy star Robbie Keane is the top candidate to become the new head coach of NYCFC. Sources confirmed the news on Wednesday. Keane previously played in Ireland and MLS.",
+          "whyItMatters": "NYCFC may soon have a famous former MLS player taking over as manager.",
+          "explainer": "Former Republic of Ireland star Robbie Keane has emerged as the top candidate to become the new head coach of New York City FC, according to sources. Keane is well known to Major League Soccer fans after spending several successful years as a forward for the LA Galaxy. Since retiring as a player, he has moved into professional coaching roles. NYCFC is currently searching for a manager to lead the squad, and hiring Keane would bring a prominent former MLS star back to the league.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757415_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Ex-Galaxy, Ireland star Robbie Keane top candidate for NYCFC coach job",
+              "url": "https://www.espn.com/soccer/story/_/id/50723774/nycfc-robbie-keane-coach-head-coach-mls"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-epl",
+      "title": "Sports · Premier League",
+      "bricks": [
+        {
+          "id": "sports-epl-0",
+          "headline": "UK Watchdog Investigates Auditors of Manchester City",
+          "summary": "A UK watchdog opened an investigation into the auditors of Manchester City's financial accounts. This follows findings of serious financial misconduct by the club. Official records detailing political dealings with the club were also released.",
+          "whyItMatters": "Financial investigations could lead to penalties or changes in how Premier League clubs are run and governed.",
+          "explainer": "A UK oversight body is investigating the auditors who checked Manchester City's financial records. The investigation focuses on the timeframe when the club committed serious financial misconduct. At the same time, public records were released showing past dealings between government leaders and the club's owners. Premier League rules limit how much money teams can spend to keep competition fair. If auditors failed to report rule-breaking, it raises bigger questions about oversight in top-flight football.",
+          "keyTerms": [
+            {
+              "term": "Auditor",
+              "definition": "An independent expert who inspects financial records to make sure they are accurate."
+            }
+          ],
+          "disagreement": null,
+          "update": "A British watchdog opened an investigation into the accountants who audited Manchester City's finances.",
+          "importance": 7,
+          "image": "https://a.espncdn.com/photo/2026/1008/r1727809_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Man City accounts under fresh scrutiny as UK watchdog investigates auditors",
+              "url": "https://www.espn.com/soccer/story/_/id/50752304/man-city-auditors-investigation"
+            },
+            {
+              "name": "ESPN",
+              "title": "Andy Burnham publishes Man City records detailing 54 events during time as mayor",
+              "url": "https://www.espn.com/soccer/story/_/id/50753950/andy-burnham-man-city-54-events"
+            },
+            {
+              "name": "ESPN",
+              "title": "British PM Burnham under pressure to disclose dealings with Man City owners",
+              "url": "https://www.espn.com/soccer/story/_/id/50743423/uk-prime-minister-andy-burnham-man-city-owners-premier-league"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-1",
+          "headline": "Enzo Fernández and Maresca Prepare to Face Former Club Chelsea",
+          "summary": "Manchester City player Enzo Fernández said he will not celebrate if he scores against his former team Chelsea. He recently joined Manchester City in a record-breaking transfer to play for manager Enzo Maresca again. Maresca also left Chelsea before joining City.",
+          "whyItMatters": "This match brings key players and coaches against their former club, which could impact top-four standings.",
+          "explainer": "Manchester City midfielder Enzo Fernández is preparing to face Chelsea for the first time since his record-breaking transfer between the two Premier League clubs. Fernández stated that working again with manager Enzo Maresca was the main reason he left Chelsea for City. Maresca himself coached Chelsea before making the move to Manchester City. Fernández added that out of respect, he will not celebrate if he scores a goal against his former club on Saturday.",
+          "keyTerms": [
+            {
+              "term": "Transfer",
+              "definition": "The process of a sports player moving from one team to another."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1211/r1758852_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Enzo Fernández: 'Didn't hesitate for a second' to leave Chelsea for Man City",
+              "url": "https://www.espn.com/soccer/story/_/id/50755622/enzo-fernandez-enzo-maresca-man-city"
+            },
+            {
+              "name": "ESPN",
+              "title": "Enzo Maresca has 'no regrets' over Chelsea exit, still can't speak about how it ended",
+              "url": "https://www.espn.com/soccer/story/_/id/50750850/enzo-maresca-chelsea-man-city-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man City's Enzo Fernández: If I score against Chelsea, I won't celebrate",
+              "url": "https://www.espn.com/soccer/story/_/id/50726044/enzo-fernandez-man-city-chelsea-celebrate"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-2",
+          "headline": "Mikel Arteta Confident Arsenal Will Retain Premier League Title",
+          "summary": "Arsenal manager Mikel Arteta believes his team will retain the Premier League title this season. Arsenal has not won a match in a month. Arteta called the high expectations around the club a challenge they created themselves.",
+          "whyItMatters": "Arsenal's winless streak puts pressure on their title defense and affects the Premier League race.",
+          "explainer": "Arsenal manager Mikel Arteta expressed full confidence that his side will defend their Premier League championship. His comments come during a tough spell for the club, as Arsenal has gone a full month without winning a match. Arteta described the heavy pressure and high expectations on his team as a monster they created themselves. Despite the recent poor results, he remains sure that Arsenal has the quality needed to stay at the top of the league by the end of the season.",
+          "keyTerms": [
+            {
+              "term": "Title defense",
+              "definition": "When the previous season's champion tries to win the championship again."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1009/r1728237_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Mikel Arteta confident Arsenal will retain Premier League title despite winless run",
+              "url": "https://www.espn.com/soccer/story/_/id/50752074/arsenal-arteta-premier-league-champions-league"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-3",
+          "headline": "Injury Concerns for Leeds and Liverpool Ahead of Match",
+          "summary": "Leeds forward Noah Okafor will miss three weeks with an injury before playing Liverpool. Meanwhile, Liverpool defender Virgil van Dijk is a doubt for the match. Van Dijk missed training on Thursday.",
+          "whyItMatters": "Missing key players can change team lineups and influence match outcomes in the league standings.",
+          "explainer": "Both Leeds and Liverpool are dealing with major player availability issues ahead of their Premier League meeting. Leeds forward Noah Okafor has been ruled out of action for three weeks after suffering an adductor injury. On the Liverpool side, star defender Virgil van Dijk is uncertain to play after he was unable to participate in Thursday's team training session. Both managers must adapt their tactical plans to handle these sudden roster absences.",
+          "keyTerms": [
+            {
+              "term": "Adductor injury",
+              "definition": "A strain or tear in the inner thigh muscle."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1211/r1758634_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Leeds' Noah Okafor ruled out for three weeks with adductor injury",
+              "url": "https://www.espn.com/soccer/story/_/id/50751815/leeds-noah-okafor-injury-team-news-liverpool-match"
+            },
+            {
+              "name": "ESPN",
+              "title": "Virgil van Dijk a doubt for Liverpool's clash with Leeds - Andoni Iraola",
+              "url": "https://www.espn.com/soccer/story/_/id/50751232/virgil-van-dijk-liverpool-leeds-team-news"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-laliga",
+      "title": "Sports · La Liga",
+      "bricks": [
+        {
+          "id": "sports-laliga-0",
+          "headline": "Supreme Court Upholds Acquittal of Soccer Star Dani Alves",
+          "summary": "Spain's Supreme Court has upheld the acquittal of former Brazil and Barcelona player Dani Alves. The judges made a unanimous decision. The ruling follows a previous conviction for sexual assault.",
+          "whyItMatters": "The decision concludes a major legal case involving one of soccer's most famous former players.",
+          "explainer": "Spain's Supreme Court unanimously decided to uphold the acquittal of former Brazil national team player Dani Alves. Alves was previously convicted of sexual assault in a high-profile case in Spain. He spent many years playing in La Liga, most notably as a star defender for Barcelona. The Supreme Court's decision confirms the ruling that cleared Alves, bringing an end to the legal process in Spain. The case has been widely followed around the sports world because of Alves' long and successful career in top-level international soccer.",
+          "keyTerms": [
+            {
+              "term": "acquittal",
+              "definition": "A formal court decision stating that a person is not guilty of a crime."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2024/0325/r1309852_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Dani Alves acquittal upheld by Supreme Court after sexual assault conviction",
+              "url": "https://www.espn.com/soccer/story/_/id/50731453/dani-alves-acquittal-upheld-barcelona"
+            }
+          ]
+        },
+        {
+          "id": "sports-laliga-1",
+          "headline": "Barcelona Leaning Against January Signings, Says Hansi Flick",
+          "summary": "Barcelona manager Hansi Flick said the team is unlikely to sign new players in January. Some observers wanted the club to buy new defenders. Flick indicated the team will stay with its current squad.",
+          "whyItMatters": "Barcelona fans learn that the team will rely on its current squad for the rest of the season.",
+          "explainer": "Barcelona manager Hansi Flick announced that the club is leaning against making any new player signings during the January transfer window. Despite calls from critics to strengthen the team's defense, Flick indicated confidence in the current roster. The January transfer window gives soccer clubs a chance to sign new players mid-season to fix weak spots or cover for injured players. Barcelona is currently competing for titles in Spain and Europe, and choosing not to sign new players means the team will rely on its current roster and youth players for the rest of the season.",
+          "keyTerms": [
+            {
+              "term": "transfer window",
+              "definition": "A set period of time during the year when soccer teams can trade, buy, or loan players."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/0803/r1697067_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Hansi Flick suggests Barcelona leaning towards no January signings",
+              "url": "https://www.espn.com/soccer/story/_/id/50751724/flick-barcelona-january-signings"
+            }
+          ]
+        },
+        {
+          "id": "sports-laliga-2",
+          "headline": "Former La Liga Player Santi Mina Starts Prison Sentence",
+          "summary": "Former La Liga player Santi Mina has begun a four-year prison sentence in Spain. A court found him guilty of sexual abuse in May 2022.",
+          "whyItMatters": "The decision means a former top Spanish soccer player has officially begun serving prison time.",
+          "explainer": "Former La Liga forward Santi Mina has entered prison in Spain to begin serving a four-year sentence. Mina was convicted of sexual abuse in May 2022 following a legal case in Spain. He previously played in Spain's top soccer league for clubs including Celta Vigo and Valencia. After legal procedures concluded, Mina reported to prison to fulfill the court's sentence. The case brought significant attention to conduct in professional sports in Spain over the past several years.",
+          "keyTerms": [
+            {
+              "term": "sexual abuse",
+              "definition": "Unwanted or illegal sexual action forced on another person."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1120/r1748469_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Former LaLiga player Santi Mina begins four-year prison term for sexual abuse",
+              "url": "https://www.espn.com/soccer/story/_/id/50750760/santi-mina-sexual-abuse-prison-sentence"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-bundesliga",
+      "title": "Sports · Bundesliga",
+      "bricks": []
+    },
+    {
+      "id": "sports-seriea",
+      "title": "Sports · Serie A",
+      "bricks": []
+    },
+    {
+      "id": "sports-ligue1",
+      "title": "Sports · Ligue 1",
+      "bricks": []
+    },
+    {
+      "id": "sports-ucl",
+      "title": "Sports · Champions League",
+      "bricks": [
+        {
+          "id": "sports-ucl-0",
+          "headline": "Real Madrid Beats Arsenal 4-2 Behind Mbappé Double",
+          "summary": "Real Madrid defeated Arsenal 4-2 in the Champions League on Wednesday. Kylian Mbappé scored two goals, including one in the opening two minutes. The victory gives Real Madrid six wins in six matches to top the table.",
+          "whyItMatters": "Real Madrid secures a spot in the knockout round, while Arsenal faces mounting pressure after another European loss.",
+          "explainer": "Real Madrid maintained their perfect record in the Champions League league phase by defeating Arsenal 4-2 at the Emirates Stadium. Star striker Kylian Mbappé set the tone early, scoring just 88 seconds into the match to extend his European scoring streak to eight consecutive games, surpassing a previous record set by Lionel Messi. Mbappé added a second goal later in the match to seal the win. The victory secured Real Madrid's place in the round of 16 with six wins from six matches. For Arsenal, the loss leaves them searching for answers as they struggle to stay in position for direct qualification.",
+          "keyTerms": [
+            {
+              "term": "round of 16",
+              "definition": "The first knockout phase of a tournament where sixteen remaining teams compete in head-to-head elimination matches."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1210/r1758052_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Kylian Mbappé: Harry Kane 'deserved' Ballon d'Or but 'I was sad'",
+              "url": "https://www.espn.com/soccer/story/_/id/50739884/kylian-mbappe-ballon-dor-real-madrid"
+            },
+            {
+              "name": "ESPN",
+              "title": "José Mourinho on 'crazy' Kylian Mbappé goal for Real Madrid: 'How can I comment?'",
+              "url": "https://www.espn.com/soccer/story/_/id/50740297/mbappe-goal-arsenal-real-madrid-champions-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Kylian Mbappé's goal vs. Arsenal showed why he's the best, even without a Ballon d'Or",
+              "url": "https://www.espn.com/soccer/story/_/id/50739658/champions-league-real-madrid-kylian-mbappe-arsenal-goal"
+            },
+            {
+              "name": "ESPN",
+              "title": "Haaland looks past Mbappé wonder-goal, praises Bellingham and Ødegaard",
+              "url": "https://www.espn.com/soccer/story/_/id/50739975/haaland-real-madrid-arsenal-champions-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Mikel Arteta rues Arsenal's 'impossible to imagine' start in loss to Real Madrid",
+              "url": "https://www.espn.com/soccer/story/_/id/50735971/arsenal-real-madrid-start-mikel-arteta-champions-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "José Mourinho: Real Madrid able to \"exploit the Arsenal DNA\"",
+              "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Jude Bellingham: José Mourinho the reason for 'really complete' Real Madrid form",
+              "url": "https://www.espn.com/soccer/story/_/id/50739936/jude-bellingham-jose-mourinho-real-madrid"
+            },
+            {
+              "name": "ESPN",
+              "title": "Kylian Mbappé, Real Madrid on another level Arsenal's winless run continues",
+              "url": "https://www.espn.com/soccer/story/_/id/50734994/champions-league-madrid-kylian-mbappe-rips-arsenal-apart"
+            },
+            {
+              "name": "ESPN",
+              "title": "Jude Bellingham defends 'underrated' Ezri Konsa after Kylian Mbappé masterclass",
+              "url": "https://www.espn.com/soccer/story/_/id/50735843/jude-bellingham-ezri-konsa-kylian-mbappe-real-madrid-arsenal"
+            },
+            {
+              "name": "ESPN",
+              "title": "Mbappé double topples Arsenal as records from Ronaldo, Messi fall",
+              "url": "https://www.espn.com/soccer/story/_/id/50734545/kylian-mbappe-lionel-messi-real-madrid-arsenal"
+            },
+            {
+              "name": "ESPN",
+              "title": "Champions League recap: Mbappé brace in beating Arsenal, Porto stun Liverpool",
+              "url": "https://www.espn.com/soccer/story/_/id/50715787/champions-league-live-updates-arsenal-real-madrid"
+            }
+          ]
+        },
+        {
+          "id": "sports-ucl-1",
+          "headline": "Barcelona Defeats Manchester City 2-1 in Heavyweight Clash",
+          "summary": "Barcelona beat Manchester City 2-1 in a key Champions League matchup. Former City midfielder Rodri led the way for Barcelona against his old club. Manchester City substituted midfielder Elliot Anderson early in the second half to avoid a red card.",
+          "whyItMatters": "The result boosts Barcelona's position in the tournament standings while handing Manchester City a setback in their quest for a top seed.",
+          "explainer": "Barcelona earned a major 2-1 win over Manchester City in the Champions League league phase. The match featured former Manchester City star Rodri playing against his former team and delivering a key performance in midfield for Barcelona. City manager Enzo Maresca had to adjust his lineup early in the second half, taking off midfielder Elliot Anderson after 49 minutes to prevent him from receiving a second yellow card and being sent off. Barcelona held on to secure three points in one of the round's top matchups.",
+          "keyTerms": [
+            {
+              "term": "red card",
+              "definition": "A penalty given by a referee that removes a player from the game without substitution."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757489_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Rodri reminds Man City what they lost in Barcelona's Champions League win",
+              "url": "https://www.espn.com/soccer/story/_/id/50724810/rodri-man-city-barcelona-champions-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Rodri calls Barça win over former team Man City 'special' and 'emotional'",
+              "url": "https://www.espn.com/soccer/story/_/id/50726043/rodri-barcelona-manchester-city-champions-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Enzo Maresca: Elliot Anderson's early sub vs. Barcelona due to red card fears",
+              "url": "https://www.espn.com/soccer/story/_/id/50726039/enzo-maresca-elliot-anderson-man-city-barcelona"
+            },
+            {
+              "name": "ESPN",
+              "title": "Champions League recap: Barça defeat Man City, Bayern fall at home to Slavia",
+              "url": "https://www.espn.com/soccer/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city"
+            }
+          ]
+        },
+        {
+          "id": "sports-ucl-2",
+          "headline": "Ricardo Pepi Scores Late to Rescue PSV Draw",
+          "summary": "American striker Ricardo Pepi scored with five minutes left to earn PSV Eindhoven a draw against Atlético Madrid. His late goal rescued a point for the Dutch team at home.",
+          "whyItMatters": "The point helps PSV keep their hopes alive in the Champions League standings.",
+          "explainer": "United States national team striker Ricardo Pepi delivered a late equalizer for PSV Eindhoven in their Champions League match against Atlético Madrid. Playing at home, PSV fell behind before Pepi struck in the 85th minute to tie the game at 1-1. The milestone goal secured a vital point in the standings for PSV as teams push for positions in the closing matches of the league phase. PSV will look to build on this momentum as they fight to qualify for the next round.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1210/r1757949_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "USMNT's Pepi scores milestone goal to rescue point for PSV against Atlético",
+              "url": "https://www.espn.com/soccer/story/_/id/50735630/usa-ricardo-pepi-psv-eindhoven-atletico-madrid-champions-league"
+            }
+          ]
+        },
+        {
+          "id": "sports-ucl-3",
+          "headline": "Aston Villa Holds Paris Saint-Germain to Draw",
+          "summary": "Aston Villa drew with defending champions Paris Saint-Germain in their Champions League match. Aston Villa manager Unai Emery expressed confusion over his team's inconsistent form across competitions.",
+          "whyItMatters": "Taking a point against the defending champions helps Aston Villa's chances of progressing in European competition.",
+          "explainer": "Aston Villa earned an impressive draw against Paris Saint-Germain in the Champions League league phase. Despite matching the reigning tournament champions on the field, Aston Villa manager Unai Emery noted after the game that he felt confused by his team's wild swings in form between European matches and domestic play. The result gives Villa an important point as the league phase nears its conclusion, while Paris Saint-Germain continues their push toward securing a spot in the knockout phase.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757507_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Unai Emery 'confused' by Aston Villa's form after matching European champs PSG",
+              "url": "https://www.espn.com/soccer/story/_/id/50726139/unai-emery-aston-villa-psg-uefa-champions-league"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-ligamx",
+      "title": "Sports · Liga MX",
+      "bricks": []
+    },
+    {
+      "id": "sports-f1",
+      "title": "Sports · Formula 1",
+      "bricks": []
+    },
+    {
+      "id": "sports-tennis",
+      "title": "Sports · Tennis",
+      "bricks": [
+        {
+          "id": "sports-tennis-0",
+          "headline": "Zverev and Rybakina Named World Tennis Champions of Year",
+          "summary": "Alexander Zverev and Elena Rybakina were named World Tennis champions of the year on Friday. Both players currently hold the top rank in world tennis.",
+          "whyItMatters": "This award honors the top performers of the season for tennis fans tracking global rankings.",
+          "explainer": "Alexander Zverev and Elena Rybakina were named World Tennis champions of the year on Friday. Both athletes currently hold the number one ranking in professional tennis. The honor recognizes their strong play and top results throughout the past season on the global tour. Earning the championship award marks a major career milestone for each player. For tennis fans around the world, this title highlights who dominated the sport over the past year. It also builds excitement as both top-ranked players prepare for upcoming major tournaments in the new season.",
+          "keyTerms": [
+            {
+              "term": "World ranking",
+              "definition": "A list that orders sports players based on their tournament results."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1029/r1738292_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Top-ranked players Zverev, Rybakina named World Tennis champions of the year",
+              "url": "https://www.espn.com/tennis/story/_/id/50750844/zverev-rybakina-named-world-tennis-champions-year"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-golf",
+      "title": "Sports · Golf",
+      "bricks": [
+        {
+          "id": "sports-golf-0",
+          "headline": "Koivun and Romero Share Grant Thornton Invitational Lead",
+          "summary": "Jackson Koivun and Kiara Romero are tied for the lead at the Grant Thornton Invitational. The two golfers grew up as friends. The event pairs male and female professional players into two-person teams.",
+          "whyItMatters": "The tournament gives golf fans a rare chance to see men and women from professional tours compete together on the same teams.",
+          "explainer": "The Grant Thornton Invitational is a golf tournament that brings together players from both the PGA Tour and the LPGA Tour. In this competition, male and female professionals join forces in two-person teams. Childhood friends Jackson Koivun and Kiara Romero took an early share of the tournament lead after strong play together. This mixed format is unusual because men and women usually play in completely separate professional events throughout the year. The tournament gives players a chance to showcase teamwork across the two tours while fans get to watch a different style of competitive golf.",
+          "keyTerms": [
+            {
+              "term": "PGA Tour",
+              "definition": "The top professional golf tour for men in North America."
+            },
+            {
+              "term": "LPGA Tour",
+              "definition": "The top professional golf organization for women."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1211/r1758820_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Jackson Koivun-Kiara Romero team share Grant Thornton lead",
+              "url": "https://www.espn.com/golf/story/_/id/50754917/jackson-koivun-kiara-romero-team-share-grant-thornton-lead"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-11T06:12:55.295Z",
-  "weekEnding": "2026-12-11",
+  "generatedAt": "2026-12-12T06:32:07.096Z",
+  "weekEnding": "2026-12-12",
   "questions": [
     {
-      "storyId": "top-world-0",
-      "question": "Who was sworn in as Israel's new prime minister after winning a 58-50 confidence vote in parliament?",
+      "storyId": "top-us-0",
+      "question": "Why did Nvidia CEO Jensen Huang speak to U.S. lawmakers in a closed hearing?",
       "options": [
-        "Benjamin Netanyahu",
-        "Gadi Eisenkot",
-        "Volodymyr Zelenskyy",
-        "Ulrich Siegmund"
+        "To announce a new video game console",
+        "To answer questions about AI chips smuggled into China",
+        "To ask for a tax break for his company",
+        "To explain why computer parts are getting cheaper"
       ],
       "answer": 1,
-      "explanation": "Former military chief Gadi Eisenkot took office as Israel's new prime minister, ending Benjamin Netanyahu's long rule."
+      "explanation": "Lawmakers questioned Jensen Huang after Nvidia admitted its advanced AI chips were smuggled into China."
     },
     {
-      "storyId": "region-europe-0",
-      "question": "Which far-right political party recently took power in the German state of Saxony-Anhalt?",
+      "storyId": "economy-us-1",
+      "question": "By how much did the Federal Reserve raise its benchmark interest rate to fight high prices?",
       "options": [
-        "Alternative for Germany (AfD)",
-        "United Torah Judaism",
-        "Storm Shadow",
-        "Houthi Movement"
-      ],
-      "answer": 0,
-      "explanation": "Ulrich Siegmund of the Alternative for Germany (AfD) party was elected premier of Saxony-Anhalt."
-    },
-    {
-      "storyId": "top-us-0",
-      "question": "Which tech company's CEO faced questions from U.S. lawmakers after advanced chips were smuggled into China?",
-      "options": [
-        "Apple",
-        "Microsoft",
-        "Nvidia",
-        "Google"
+        "One full percentage point",
+        "A half of a point",
+        "A quarter of a point",
+        "Two full percentage points"
       ],
       "answer": 2,
-      "explanation": "Nvidia CEO Jensen Huang answered questions from members of Congress behind closed doors after chips were smuggled into China."
+      "explanation": "The Federal Reserve raised its key interest rate by a quarter of a point to slow down inflation."
     },
     {
       "storyId": "region-mideast-1",
-      "question": "Why did Iran shut down several schools and universities recently?",
+      "question": "Why did Iran shut down several schools and universities?",
       "options": [
-        "To save energy due to severe fuel shortages",
-        "To celebrate a new holiday",
-        "To protect students from severe weather storms",
-        "To upgrade computers in classrooms"
-      ],
-      "answer": 0,
-      "explanation": "Iran closed some schools and universities to conserve power during severe fuel shortages."
-    },
-    {
-      "storyId": "economy-us-0",
-      "question": "At what percentage did the U.S. yearly inflation rate stay in November?",
-      "options": [
-        "2.1 percent",
-        "3.7 percent",
-        "4.0 percent",
-        "5.5 percent"
+        "To rebuild classrooms damaged by severe storms",
+        "To conserve power during winter fuel shortages",
+        "To host a big international sports event",
+        "To celebrate a nationwide holiday"
       ],
       "answer": 1,
-      "explanation": "The Labor Department's report showed that the yearly inflation rate stayed at 3.7 percent in November."
+      "explanation": "Iran closed schools and universities to save energy during winter fuel shortages."
+    },
+    {
+      "storyId": "top-world-0",
+      "question": "What temporary agreement did Russia and Ukraine support after talks with Donald Trump?",
+      "options": [
+        "A permanent peace treaty to end the conflict",
+        "A holiday ceasefire over New Year and Christmas",
+        "A trade deal for buying oil and gas",
+        "A joint space research mission"
+      ],
+      "answer": 1,
+      "explanation": "Both countries agreed to support temporary ceasefires during the New Year and Orthodox Christmas holidays."
+    },
+    {
+      "storyId": "region-europe-0",
+      "question": "Ulrich Siegmund became the premier of which German state after winning a vote?",
+      "options": [
+        "Bavaria",
+        "Saxony-Anhalt",
+        "Berlin",
+        "Hamburg"
+      ],
+      "answer": 1,
+      "explanation": "Ulrich Siegmund was elected premier of the German state of Saxony-Anhalt."
     }
   ]
 }
