@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-12T06:32:07.096Z",
-  "weekEnding": "2026-12-12",
+  "generatedAt": "2026-12-14T01:14:43.570Z",
+  "weekEnding": "2026-12-13",
   "questions": [
     {
-      "storyId": "top-us-0",
-      "question": "Why did Nvidia CEO Jensen Huang speak to U.S. lawmakers in a closed hearing?",
+      "storyId": "politics-world-0",
+      "question": "Who was sworn in as Israel's new prime minister after winning a vote in parliament?",
       "options": [
-        "To announce a new video game console",
-        "To answer questions about AI chips smuggled into China",
-        "To ask for a tax break for his company",
-        "To explain why computer parts are getting cheaper"
+        "Benjamin Netanyahu",
+        "Gadi Eisenkot",
+        "Friedrich Merz",
+        "Jensen Huang"
       ],
       "answer": 1,
-      "explanation": "Lawmakers questioned Jensen Huang after Nvidia admitted its advanced AI chips were smuggled into China."
+      "explanation": "Former military chief Gadi Eisenkot was sworn in as prime minister after winning a 58-50 vote in parliament."
+    },
+    {
+      "storyId": "top-us-0",
+      "question": "Why did U.S. lawmakers question Nvidia CEO Jensen Huang in a closed meeting?",
+      "options": [
+        "Advanced computer chips were smuggled into China",
+        "Nvidia decided to stop creating artificial intelligence",
+        "The company forgot to pay its business taxes",
+        "Nvidia closed down its manufacturing plants"
+      ],
+      "answer": 0,
+      "explanation": "Lawmakers held a hearing with Huang because advanced AI chips made by Nvidia were smuggled into China."
     },
     {
       "storyId": "economy-us-1",
-      "question": "By how much did the Federal Reserve raise its benchmark interest rate to fight high prices?",
+      "question": "By how much did the Federal Reserve raise its benchmark interest rate to fight inflation?",
       "options": [
         "One full percentage point",
-        "A half of a point",
+        "Two percentage points",
         "A quarter of a point",
-        "Two full percentage points"
+        "Three-quarters of a point"
       ],
       "answer": 2,
-      "explanation": "The Federal Reserve raised its key interest rate by a quarter of a point to slow down inflation."
+      "explanation": "The Federal Reserve voted to raise its benchmark interest rate by a quarter of a point."
+    },
+    {
+      "storyId": "region-europe-1",
+      "question": "Ulrich Siegmund made history as the first far-right leader since 1945 to head which German state?",
+      "options": [
+        "Bavaria",
+        "Berlin",
+        "Saxony-Anhalt",
+        "Hamburg"
+      ],
+      "answer": 2,
+      "explanation": "Ulrich Siegmund was elected as the new state premier of Saxony-Anhalt."
     },
     {
       "storyId": "region-mideast-1",
-      "question": "Why did Iran shut down several schools and universities?",
+      "question": "Why did officials in Iran order several schools and universities to close?",
       "options": [
-        "To rebuild classrooms damaged by severe storms",
-        "To conserve power during winter fuel shortages",
-        "To host a big international sports event",
-        "To celebrate a nationwide holiday"
+        "To conserve electricity during severe fuel shortages",
+        "To prepare for heavy summer heatwaves",
+        "To fix buildings damaged by severe storms",
+        "To celebrate an extended national holiday"
       ],
-      "answer": 1,
-      "explanation": "Iran closed schools and universities to save energy during winter fuel shortages."
-    },
-    {
-      "storyId": "top-world-0",
-      "question": "What temporary agreement did Russia and Ukraine support after talks with Donald Trump?",
-      "options": [
-        "A permanent peace treaty to end the conflict",
-        "A holiday ceasefire over New Year and Christmas",
-        "A trade deal for buying oil and gas",
-        "A joint space research mission"
-      ],
-      "answer": 1,
-      "explanation": "Both countries agreed to support temporary ceasefires during the New Year and Orthodox Christmas holidays."
-    },
-    {
-      "storyId": "region-europe-0",
-      "question": "Ulrich Siegmund became the premier of which German state after winning a vote?",
-      "options": [
-        "Bavaria",
-        "Saxony-Anhalt",
-        "Berlin",
-        "Hamburg"
-      ],
-      "answer": 1,
-      "explanation": "Ulrich Siegmund was elected premier of the German state of Saxony-Anhalt."
+      "answer": 0,
+      "explanation": "Iran shut down schools and universities to save power as cold weather worsened fuel shortages."
     }
   ]
 }

@@ -1,0 +1,2681 @@
+{
+  "version": 1,
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-14T01:14:04.659Z",
+  "model": "gemini-3.8-flash, gemini-3.7-flash, gemini-3.5-flash",
+  "categories": [
+    {
+      "id": "top-world",
+      "title": "Top Stories · World",
+      "bricks": [
+        {
+          "id": "top-world-0",
+          "headline": "Deadly Explosives Factory Blast in Serbia Kills 14",
+          "summary": "A massive explosion at a weapons factory near Belgrade killed 14 people and injured nearly 1,800 others. The blast destroyed nearby buildings and shook the ground. Serbia declared three days of national mourning as rescue efforts continued.",
+          "whyItMatters": "The explosion destroyed homes, shut down a major weapons plant, and left thousands of local residents injured or displaced.",
+          "explainer": "A powerful explosion destroyed the Prva Iskra explosives plant in the town of Baric, near the capital city of Belgrade. The blast was so strong that it registered as a 2.8-magnitude earthquake, tearing roofs off nearby houses and blowing out windows across the area. Local officials warned the public not to guess what caused the blast while rescue teams search the ruins. The government declared three days of national mourning to honor the victims. Community centers, including a local sports hall, have turned into relief hubs to care for the injured and displaced families while investigators work to figure out why the factory exploded.",
+          "keyTerms": [
+            {
+              "term": "National mourning",
+              "definition": "A period when a country honors people who died in a tragedy."
+            }
+          ],
+          "disagreement": "Initial news reports stated that 13 people died, but officials later raised the death toll to 14.",
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Satellite images show devastation of Serbia blast",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/satellite-images-show-devastation-of-serbia-blast?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
+              "url": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Aid pours in for survivors of Serbia’s deadly factory blasts",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
+              "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened",
+              "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates"
+            },
+            {
+              "name": "BBC News",
+              "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+              "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-1",
+          "headline": "Thousands in Israel Protest Against New Government",
+          "summary": "Thousands of people protested in Tel Aviv against Israel's new government led by Prime Minister Gadi Eisenkot. Former leader Benjamin Netanyahu voiced support for the demonstration. Some protesters blocked a main highway and clashed with police.",
+          "whyItMatters": "Political unrest and protests can destabilize the country's government and deepen divisions during a time of ongoing regional conflict.",
+          "explainer": "Demonstrators took to the streets of Tel Aviv to show anger toward Israel's newly formed government, just days after Gadi Eisenkot took office as prime minister. Ousted prime minister Benjamin Netanyahu supported the protest and praised the crowd. During the demonstration, some people blocked traffic on a major highway, attacked journalists, and damaged cars, leading police to make arrests and leaving officers injured. At the same time, other groups gathered to express relief over Netanyahu leaving power. The unrest highlights deep political divisions across Israel as the new leadership tries to establish control during ongoing wars in the region.",
+          "keyTerms": [
+            {
+              "term": "Prime minister",
+              "definition": "The official leader of a country's government in a parliamentary system."
+            }
+          ],
+          "disagreement": null,
+          "update": "Protests broke out against new Prime Minister Gadi Eisenkot, with former leader Benjamin Netanyahu praising the demonstrators.",
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/f2bc2bffc8ab3d5bce8aa9b62dd9b5b440b437bf/520_0_5200_4160/master/5200.jpg?width=140&quality=85&auto=format&fit=max&s=ce47666ffd38a9f61fb32e1a1e83c35a",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Jerusalem Daily: Israelis protest new government",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest",
+              "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest"
+            },
+            {
+              "name": "NPR",
+              "title": "Protest against Israel's new government leads to arrests",
+              "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government"
+            }
+          ]
+        },
+        {
+          "id": "top-world-2",
+          "headline": "India and Canada Sign Landmark Trade Deal",
+          "summary": "India and Canada finalized a major new trade agreement after years of tense relations. The deal aims to double the trade between the two nations by 2030. Officials hope the agreement will boost business for both countries.",
+          "whyItMatters": "Closer trade links can lower costs for businesses and create new economic opportunities for workers in both nations.",
+          "explainer": "India and Canada have completed a landmark trade deal designed to expand economic ties between the two nations. Relations between Ottawa and New Delhi had been strained in recent years due to diplomatic disagreements. Under the new agreement, both countries plan to double their bilateral trade volume by the year 2030. The pact allows businesses in Canada and India to sell more goods and services to each other with fewer restrictions. Leaders from both sides hope this economic partnership will help repair their broader diplomatic relationship and encourage more foreign investment in key industries.",
+          "keyTerms": [
+            {
+              "term": "Bilateral trade",
+              "definition": "The exchange of goods and services between two countries."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "India and Canada strike landmark trade deal after years of tensions",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-3",
+          "headline": "Republicans Win Final Two Seats in US Congress",
+          "summary": "Republicans won the final two seats in the United States House of Representatives in Louisiana. The runoff elections took place after no candidates won a majority in November. These victories determine the final balance of power in Congress.",
+          "whyItMatters": "The final seat count determines which political party controls lawmaking and government spending in the United States.",
+          "explainer": "Republican candidates captured the last two remaining seats in the United States House of Representatives following runoff elections in Louisiana. The special Saturday vote was necessary because state election rules require a candidate to win more than fifty percent of the vote to take office, which did not happen during the November midterm elections. With these final races officially resolved, the complete lineup of the next Congress is now set. Securing these seats cements the Republican party's standing in the House, giving lawmakers the votes needed to set the legislative agenda and shape national policy.",
+          "keyTerms": [
+            {
+              "term": "Runoff election",
+              "definition": "A second vote held when no candidate wins enough votes in the first election."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Republicans win final two seats in US Congress",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/republicans-win-final-two-seats-in-us-congress?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+              "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-4",
+          "headline": "Somalia Relaunches National Airline After 35 Years",
+          "summary": "Somalia officially restarted its national airline after being shut down for 35 years. Three aircraft landed in the capital city of Mogadishu to celebrate the return. The government hopes the airline will help the economy grow.",
+          "whyItMatters": "Reopening flights can make travel easier for citizens, connect families living abroad, and help rebuild the country's economy.",
+          "explainer": "Somalia has restored its national airline after a 35-year absence from commercial aviation. The airline ceased operations decades ago during a period of civil conflict that devastated the country's public institutions. To mark the relaunch, three Somali aircraft touched down at the international airport in Mogadishu. Somali officials hope the carrier will support national economic development and make it easier for people living in the Somali diaspora to visit home. The state-owned airline will now compete against international carriers that already operate regular routes into the Horn of Africa.",
+          "keyTerms": [
+            {
+              "term": "Diaspora",
+              "definition": "A group of people who have spread out from their original homeland to other countries."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Somalia relaunches its national airline after a 35-year hiatus",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/somalia-relaunches-its-national-airline-after-a-35-year-hiatus?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Somalia relaunches national airline after 35-year absence from the skies",
+              "url": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-world",
+      "title": "Politics · World",
+      "bricks": [
+        {
+          "id": "politics-world-0",
+          "headline": "Trump and Xi to Meet Amid Strained US-China Ties",
+          "summary": "US President Donald Trump and Chinese leader Xi Jinping plan to hold a dinner meeting on Tuesday. The talks follow the Group of 20 summit. Major disputes between the two superpowers remain unresolved.",
+          "whyItMatters": "Relations between the world's two biggest economies affect global trade, technology prices, and international peace.",
+          "explainer": "United States President Donald Trump and Chinese President Xi Jinping are set to hold an intimate dinner meeting on Tuesday following the Group of 20 Leaders' Summit. The high-stakes talks come as relations between Washington and Beijing face renewed pressure, notably over technology trade and fallout surrounding microchip maker Nvidia. Despite diplomatic efforts leading up to the summit, critical differences over commerce, national security, and global influence remain unsettled. Both superpowers are navigating rising economic tensions while trying to prevent disputes from spiraling into direct confrontation.",
+          "keyTerms": [
+            {
+              "term": "Group of 20",
+              "definition": "An international group of 19 countries and the European Union that meets to discuss global economic issues."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-18T114405Z_2005066786_RC2BQOAEXIZV_RTRMADP_3_APEC-SUMMIT-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for U.S.-China relations",
+              "url": "https://www.pbs.org/newshour/world/latest-trump-xi-meeting-comes-as-nvidia-fallout-leaves-a-rockier-path-for-u-s-china-relations"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-1",
+          "headline": "India and Canada Sign Landmark Bilateral Trade Deal",
+          "summary": "India and Canada agreed on a landmark trade deal. The plan aims to double trade between both nations by 2030. The agreement follows years of diplomatic tensions between the two countries.",
+          "whyItMatters": "Closer trade ties can lower tariffs and create jobs, affecting prices and business opportunities in both countries.",
+          "explainer": "India and Canada finalized a major trade pact intended to double their trade volume by the year 2030. Relations between the two countries had been strained in recent years by diplomatic disputes, but Indian Prime Minister Narendra Modi's visit paved the way for an economic agreement. The pact focuses on boosting commerce, investment, and supply chains between the world's most populous nation and one of the world's largest economies. Officials hope the agreement will expand market access for agricultural products, energy, and technology while improving formal diplomatic ties.",
+          "keyTerms": [
+            {
+              "term": "Bilateral trade",
+              "definition": "The exchange of goods and services between two countries."
+            }
+          ],
+          "disagreement": null,
+          "update": "India and Canada finalized a deal aiming to double bilateral trade by 2030 following Prime Minister Narendra Modi's visit.",
+          "importance": 7,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "India and Canada strike landmark trade deal after years of tensions",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-2",
+          "headline": "Trump to Host Israeli Prime Minister Eisenkot in Florida",
+          "summary": "US President Donald Trump will host new Israeli Prime Minister Gadi Eisenkot at his Florida resort next week. The two leaders plan to discuss Gaza and the war in Iran. The meeting comes amid scrutiny of their alliance.",
+          "whyItMatters": "High-level talks between US and Israeli leaders can shape military operations and civilian safety across the Middle East.",
+          "explainer": "United States President Donald Trump is scheduled to meet Israel's new prime minister, Gadi Eisenkot, at his Mar-a-Lago resort in Florida during the week of December 21. Eisenkot recently took office as the head of a newly formed Israeli government. The two leaders are expected to focus their talks on the ongoing war in Gaza and wider regional conflict involving Iran. The high-level meeting occurs as the strategic alliance between the United States and Israel faces intense international scrutiny over military operations and civilian casualties across the Middle East.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-10T154855Z_1298120035_RC235PAR3NRU_RTRMADP_3_ISRAEL-POLITICS-1024x683.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
+              "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "AP sources: Trump will host new Israeli PM Eisenkot for upcoming talks in Florida",
+              "url": "https://www.pbs.org/newshour/world/ap-sources-trump-will-host-new-israeli-pm-eisenkot-for-upcoming-talks-in-florida"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-3",
+          "headline": "Catalan Separatist Puigdemont Returns to Spain After Exile",
+          "summary": "Former Catalan leader Carles Puigdemont has returned to Spain after nine years of self-imposed exile. He fled to Belgium in 2017 after a failed independence attempt. He had lived as a fugitive from Spanish justice.",
+          "whyItMatters": "His return could reshape Spanish national politics and revive intense debates over regional independence.",
+          "explainer": "Carles Puigdemont, the 63-year-old former president of the Spanish region of Catalonia, has returned to Spain after living in Belgium for nine years. In 2017, Puigdemont led an unapproved referendum and declared independence for Catalonia, which the Spanish government declared illegal. To avoid arrest and prosecution, he fled the country and described himself as a political exile in Waterloo, Belgium. His return marks a major moment in Spain's long-running regional conflict, coming after he was considered a fugitive from Spanish justice until recently.",
+          "keyTerms": [
+            {
+              "term": "Self-imposed exile",
+              "definition": "An absence from one's home country chosen by a person to avoid arrest or harm."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-12T091459Z_1437366262_RC2U84AJFVPY_RTRMADP_3_SPAIN-POLITICS-CATALONIA-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+              "url": "https://www.pbs.org/newshour/world/catalan-separatist-puigdemont-returns-to-spain-after-9-years-in-self-imposed-exile"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-4",
+          "headline": "Japan Passes Law Barring Princess From Imperial Succession",
+          "summary": "Japan's Prime Minister Sanae Takaichi enacted new rules keeping the monarchy male-only. The law prevents Princess Aiko from becoming empress. The decision prompted protests despite strong public support for a female monarch.",
+          "whyItMatters": "The decision determines who leads the world's oldest continuous monarchy and highlights deep debates over gender equality in Japan.",
+          "explainer": "Japanese Prime Minister Sanae Takaichi, the first woman to lead modern Japan, pushed through legislation reinforcing the country's male-only royal succession system. The new law eliminates Princess Aiko, the daughter of Emperor Naruhito, from imperial succession. While opinion polls showed widespread public support in Japan for allowing a woman to reign as monarch, the conservative government decided to maintain traditional rules that restrict the throne strictly to male heirs. The passage of the measure prompted street protests from citizens advocating for imperial law reform.",
+          "keyTerms": [
+            {
+              "term": "Succession",
+              "definition": "The official order in which individuals inherit a royal title or office."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-20T025506Z_1457338431_RC2DROAZYWRZ_RTRMADP_3_SINGAPORE-JAPAN-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "New law bans Japanese princess from becoming empress. Her fans are protesting",
+              "url": "https://www.pbs.org/newshour/world/new-law-bans-japanese-princess-from-becoming-empress-her-fans-are-protesting"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-world",
+      "title": "Economy · World",
+      "bricks": []
+    },
+    {
+      "id": "region-africa",
+      "title": "World · Africa",
+      "bricks": [
+        {
+          "id": "region-africa-0",
+          "headline": "Somalia Relaunches National Airline After 35 Years",
+          "summary": "Somalia has relaunched its national airline after 35 years. Three planes landed at the airport in Mogadishu to celebrate. The government hopes the airline will boost the economy and connect with citizens living abroad.",
+          "whyItMatters": "Restoring air travel can support local businesses, create jobs, and make it easier for families living in other countries to visit Somalia.",
+          "explainer": "Somalia has brought back its state airline after 35 years without flights. Three airplanes touched down at Mogadishu’s international airport to mark the return to the skies. Somali officials hope the revived carrier will boost the national economy by competing with other regional airlines. The government also wants to make it easier to stay connected with the Somali diaspora, which is made up of citizens living and working in other nations around the world.",
+          "keyTerms": [
+            {
+              "term": "diaspora",
+              "definition": "A group of people who have left their home country to live elsewhere."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Somalia relaunches its national airline after a 35-year hiatus",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/somalia-relaunches-its-national-airline-after-a-35-year-hiatus?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Somalia relaunches national airline after 35-year absence from the skies",
+              "url": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-1",
+          "headline": "Iranian Foreign Minister Visits Libya and Niger",
+          "summary": "Iran's foreign minister Abbas Araghchi visited Libya and Niger. Tehran is seeking closer ties and new trading partners in Africa. The visit comes as Iran faces a United States naval blockade.",
+          "whyItMatters": "New trade and diplomatic agreements can bring foreign investment into African countries while shifting regional political relationships.",
+          "explainer": "Iran’s foreign minister Abbas Araghchi traveled to Libya and Niger in an effort to build stronger diplomatic ties in Africa. The trip to Libya was described as historic. Tehran is actively searching for new commercial markets abroad because it is currently dealing with a United States naval blockade. That blockade restricts Iran's maritime trade and shipping. By reaching out to nations in northern and western Africa, Iranian officials hope to find new economic partners and lessen the effects of American pressure.",
+          "keyTerms": [
+            {
+              "term": "naval blockade",
+              "definition": "The use of warships to prevent ships from entering or leaving a country."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Iran’s FM makes historic Libya visit in push for African ties",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/irans-fm-makes-historic-libya-visit-in-push-for-african-ties?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-2",
+          "headline": "Data Breach Hits Nigeria's Immigration System",
+          "summary": "A security breach has hit Nigeria's immigration computer system. The incident has raised identity theft worries among Nigerian citizens. Former visitors to the country might also be affected.",
+          "whyItMatters": "When government computer systems are breached, private information can be leaked, putting people at risk of identity theft and online fraud.",
+          "explainer": "A security breach inside the Nigerian immigration system has triggered major privacy worries. Nigerian citizens are concerned that their private records and personal identity details may have been accessed without permission. The incident has also raised alarms for people who previously traveled to Nigeria and gave their personal information to border authorities. Security breaches of official databases can expose personal information, leaving affected people vulnerable to fraud and scams.",
+          "keyTerms": [
+            {
+              "term": "data breach",
+              "definition": "An incident where private computer information is seen or stolen without permission."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/962f/live/cb3e2440-f567-11f1-9834-4106e3e29939.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Nigeria immigration system breach - could your identity be at risk?",
+              "url": "https://www.bbc.co.uk/news/articles/c6wy4erev2rxo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-3",
+          "headline": "Violence and Bird Swarms Threaten Nigerian Crops",
+          "summary": "Flocks of birds are destroying crops in northern Nigeria after violence forced farmers to leave other fields. The birds moved north in search of food. The problem is pushing parts of the country toward severe hunger.",
+          "whyItMatters": "Damaged crops reduce food supplies in local markets, making it harder and more expensive for families to get enough to eat.",
+          "explainer": "A security crisis caused by armed bandits has forced many farmers in Nigeria to leave their land behind. With southern fields abandoned, massive flocks of birds have flown north to search for food. These birds are now stripping rice crops and other fields in communities like Kano state. The loss of crops, combined with ongoing violence, is pushing parts of Nigeria into severe food shortages. Local farmers are left struggling to harvest enough grain to feed their communities.",
+          "keyTerms": [
+            {
+              "term": "food insecurity",
+              "definition": "A condition where people do not have reliable access to enough food."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://i.guim.co.uk/img/media/c157afcaf41a104b24358861d6c93361fc409d50/719_0_5564_4452/master/5564.jpg?width=140&quality=85&auto=format&fit=max&s=ffc257d1a0034a384382c2b2815a5ab0",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "How conflict is changing bird migration in Nigeria as ‘Africa’s feathered locusts’ strip crops",
+              "url": "https://www.theguardian.com/environment/2026/dec/13/conflict-bird-migration-nigeria-farmers-farms-crops-food-insecurity"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-4",
+          "headline": "Egypt Frees Two Journalists Before Upcoming Trial",
+          "summary": "Egypt has released two out of six detained Matsadaash journalists. A court delayed their trial until December 27. The journalists still face possible life sentences in prison.",
+          "whyItMatters": "Arresting and trying reporters can make it harder for the public to find out what is happening in their country.",
+          "explainer": "Egyptian authorities have freed two journalists who were detained while working for the news outlet Matsadaash. Four of their colleagues remain behind bars. The court trial for all six reporters has been postponed until December 27. The journalists face serious charges that carry maximum penalties of life in prison. Legal cases against reporters are closely watched by human rights groups because harsh punishments can stop others from doing journalism.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Egypt releases two of six detained Matsadaash journalists",
+              "url": "https://www.aljazeera.com/news/2026/12/13/egypt-releases-two-of-six-detained-matsadaash-journalists?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-asia",
+      "title": "World · Asia & Pacific",
+      "bricks": [
+        {
+          "id": "region-asia-0",
+          "headline": "India and Canada Sign Major Trade Agreement",
+          "summary": "India and Canada have signed a landmark trade deal after years of tense relations. The agreement aims to double trade between the two nations by 2030. Leaders want to boost commerce and help businesses in both countries.",
+          "whyItMatters": "This deal can make it easier and cheaper for businesses in both countries to trade goods, which may support jobs and economic growth.",
+          "explainer": "India and Canada have agreed on a major trade pact after years of strained diplomatic relations. The landmark agreement is designed to boost commerce between the two countries, with an official goal of doubling bilateral trade by 2030. Trade agreements lower taxes, called tariffs, and reduce paperwork on goods shipped between partner nations. This makes it cheaper and easier for companies to sell products like food, technology, and manufactured goods across borders. The pact follows Indian Prime Minister Narendra Modi's official visit to Canada, his first in more than a decade. While diplomatic disagreements had previously slowed cooperation, both governments are now focusing on shared economic growth.",
+          "keyTerms": [
+            {
+              "term": "bilateral trade",
+              "definition": "The buying and selling of goods and services between two countries."
+            },
+            {
+              "term": "tariff",
+              "definition": "A tax paid on goods brought into a country from abroad."
+            }
+          ],
+          "disagreement": null,
+          "update": "India and Canada have finalized a landmark trade deal that aims to double trade between the two nations by 2030.",
+          "importance": 7,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "India and Canada strike landmark trade deal after years of tensions",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-1",
+          "headline": "Indonesia Military Helicopter Crash Kills Six Soldiers",
+          "summary": "An Indonesian military helicopter crashed during a training exercise, killing six soldiers. One other soldier survived the accident with injuries. Officials are looking into what caused the crash.",
+          "whyItMatters": "The fatal accident affects military families and draws attention to safety rules for service members during routine training exercises.",
+          "explainer": "A military helicopter in Indonesia has crashed during a training exercise, leaving six soldiers dead and another person injured. Armed forces routinely use helicopters to move troops, transport equipment, and practice drills in realistic field conditions. These exercises are meant to prepare armed forces for national defence tasks and emergency disaster responses. However, military flights can be risky, especially during complex flight maneuvers. Following fatal aviation accidents, military authorities typically conduct safety reviews to find out if the crash was caused by technical problems, bad weather, or pilot error. These findings help armed forces improve equipment checks and safety rules to prevent future accidents.",
+          "keyTerms": [
+            {
+              "term": "training exercise",
+              "definition": "A practice drill where soldiers rehearse real-world missions and operations."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Indonesia military helicopter crash kills six soldiers, injures another",
+              "url": "https://www.aljazeera.com/news/2026/12/13/indonesia-military-helicopter-crash-kills-six-soldiers-injures-another?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-europe",
+      "title": "World · Europe",
+      "bricks": [
+        {
+          "id": "region-europe-0",
+          "headline": "Deadly Factory Blast in Serbia Kills 14 People",
+          "summary": "A massive explosion at a weapons plant near Belgrade killed 14 people and injured nearly 1,800 others. The blast destroyed buildings and forced thousands of people from their homes. Serbia has begun three days of national mourning.",
+          "whyItMatters": "The explosion destroyed homes, injured hundreds of local residents, and shook Serbia's major weapons manufacturing industry.",
+          "explainer": "A huge blast occurred at the Prva Iskra defence plant in Baric, a town near Serbia's capital of Belgrade. The factory produced military explosives such as TNT. The explosion was so powerful that it registered as a magnitude 2.8 earthquake, blowing out windows, tearing off roofs, and flattening nearby buildings. Hundreds of people were hospitalized, and thousands were displaced. The cause of the blast remains unknown, though officials have not ruled out sabotage. Serbian leaders warned the public against spreading rumors while emergency workers continued rescue and recovery operations. Serbia declared three days of national mourning following the disaster.",
+          "keyTerms": [
+            {
+              "term": "sabotage",
+              "definition": "Deliberately damaging or destroying property to hurt an enemy or company."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "What we know about the deadly Serbia factory blast",
+              "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
+              "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened",
+              "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates"
+            },
+            {
+              "name": "BBC News",
+              "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+              "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+              "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "DW",
+              "title": "Serbia: Is the Balkans' arms powerhouse in trouble?",
+              "url": "https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-world-4025-rdf"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Scenes of devastation after huge blast at Serbian explosives factory – in pictures",
+              "url": "https://www.theguardian.com/world/gallery/2026/dec/12/scenes-of-devastation-after-huge-blast-at-serbian-explosives-factory-in-pictures"
+            },
+            {
+              "name": "The Guardian",
+              "title": "'We lost everything': Survivors recount Serbia explosives plant blast – video",
+              "url": "https://www.theguardian.com/world/video/2026/dec/12/we-lost-everything-survivors-recount-serbia-explosives-plant-blast-video"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-1",
+          "headline": "Leaders Clash Over Putin Video Appearance at G20",
+          "summary": "Donald Trump said Vladimir Putin will join the upcoming G20 summit by video call. Ukrainian President Volodymyr Zelenskyy warned allies not to welcome Russia back while attacks continue. British Prime Minister Andy Burnham pledged to confront Putin directly.",
+          "whyItMatters": "High-level talks and decisions on Ukraine could shape how and when the war ends, affecting peace and security across Europe.",
+          "explainer": "U.S. President Donald Trump announced that Russian President Vladimir Putin will attend the G20 summit in Florida through a Zoom video link. Ukraine was not invited to the meeting. Trump also urged Ukrainian President Volodymyr Zelenskyy to make a peace deal with Moscow. In response, Zelenskyy warned world partners against inviting Russia back to international summits while Russian strikes hit Ukraine's electrical grid. Meanwhile, British Prime Minister Andy Burnham stated he intends to remain in the room during Putin's speech to challenge him over the war's death toll and call for a ceasefire.",
+          "keyTerms": [
+            {
+              "term": "G20",
+              "definition": "A group of twenty of the world's largest economies that meets to discuss global issues."
+            },
+            {
+              "term": "ceasefire",
+              "definition": "An official agreement between opposing sides to stop fighting."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/00ad59a4e3848fd613749a6bbb38bc564700b0ee/382_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=97a687fbe6c3c2128ab3a8cf61ad5f7e",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Ukraine war briefing: Zelenskyy warns G20 leaders against welcoming Putin back into the fold",
+              "url": "https://www.theguardian.com/world/2026/dec/14/ukraine-war-briefing-zelenskyy-warns-g20-leaders-against-welcoming-putin-back-into-the-fold"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
+              "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence",
+              "url": "https://www.theguardian.com/world/2026/dec/13/ukraine-war-briefing-putin-to-join-g20-via-video-call-trump-says-as-zelenskyy-slams-kyivs-absence"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-2",
+          "headline": "Belgian Prime Minister Resigns Over Failed Budget Talks",
+          "summary": "Belgium's Prime Minister Bart De Wever has resigned from office. His decision followed months of failed talks between political parties over the country's national budget.",
+          "whyItMatters": "A government collapse can freeze new laws, delay public spending, and create political uncertainty for citizens and businesses.",
+          "explainer": "Belgian Prime Minister Bart De Wever stepped down after political leaders could not reach an agreement on the national budget. Forming a working consensus among political coalitions in Belgium has historically been difficult due to deep regional and party divisions. Months of negotiations over government finances ended without a deal, prompting the prime minister to quit his post. His resignation leaves the country facing political uncertainty until a new coalition can be agreed upon or new elections are organized.",
+          "keyTerms": [
+            {
+              "term": "budget",
+              "definition": "A government's official plan for how much money it will collect and spend."
+            },
+            {
+              "term": "resignation",
+              "definition": "The formal act of giving up a job or political office."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Belgium's prime minister resigns after failed budget negotiations",
+              "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-3",
+          "headline": "Former Catalan Leader Returns From Exile in Spain",
+          "summary": "Former Catalan leader Carles Puigdemont has returned to Spain after living in exile. Upon his return, he renewed his calls for Catalonia to become independent from Spain.",
+          "whyItMatters": "The return of the independence leader could reignite political conflict and legal debates across Spain and its Catalonia region.",
+          "explainer": "Carles Puigdemont, the former president of the northeastern Spanish region of Catalonia, has returned to Spain after years in self-imposed exile in Belgium. Puigdemont originally fled Spain to avoid arrest after his regional administration held an unauthorized independence referendum in 2017. Following his return, he once again called for the region to separate from Spain. His comeback reopens longstanding political tensions between Catalan separatists and the national government in Madrid.",
+          "keyTerms": [
+            {
+              "term": "exile",
+              "definition": "Being forced to live away from one's home country, often for political or legal reasons."
+            },
+            {
+              "term": "referendum",
+              "definition": "A vote in which all citizens are asked to accept or reject a specific proposal."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+              "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-latam",
+      "title": "World · Latin America",
+      "bricks": [
+        {
+          "id": "region-latam-0",
+          "headline": "Brazil's Lula Plans G20 Talks With Mexico and China",
+          "summary": "Brazilian President Lula will hold talks with China at the G20 summit. He will also join a three-way meeting with Canada and Mexico. He does not have a private meeting planned with US President Donald Trump.",
+          "whyItMatters": "Talks between major trading partners can influence economic cooperation and jobs across Latin America.",
+          "explainer": "Brazilian President Luiz Inacio Lula da Silva confirmed he will hold several meetings during the G20 summit. Lula will hold talks with Chinese leaders. He will also participate in a trilateral discussion with representatives from Canada and Mexico, including Mexican President Claudia Sheinbaum. The summit is hosted by United States President Donald Trump. However, Lula has not scheduled a one-on-one meeting with Trump. The G20 brings together leaders from major global economies to talk about international trade and financial stability. Side meetings during these summits allow partner countries to coordinate policies on commerce and diplomacy.",
+          "keyTerms": [
+            {
+              "term": "G20",
+              "definition": "A group of twenty major world economies that meet to discuss global issues."
+            },
+            {
+              "term": "Trilateral",
+              "definition": "Involving three different countries or groups working together."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20?",
+              "url": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-mideast",
+      "title": "World · Middle East",
+      "bricks": [
+        {
+          "id": "region-mideast-0",
+          "headline": "Gaza Doctors Save Baby After Strike Kills Parents",
+          "summary": "Doctors in Gaza saved an unborn baby after an Israeli airstrike killed both parents. The baby was delivered by emergency surgery in Khan Younis. Doctors said the newborn was critically wounded by shrapnel.",
+          "whyItMatters": "Ongoing airstrikes in Gaza continue to threaten the lives of civilians, including families and newborn children.",
+          "explainer": "An Israeli airstrike hit a home in the southern Gaza city of Khan Younis, killing thirty-seven-year-old Rawya Abu Musa and her husband Tawfiq. Medical workers detected vital signs from the woman's unborn child and performed an emergency caesarean section at Nasser hospital. Neonatologist Nabil Abu Gharara reported that the baby was successfully delivered alive. However, the infant remained in critical condition after a piece of shrapnel pierced the mother's body and injured the baby's back. The newborn was placed into intensive care as medical teams worked to save the baby's life.",
+          "keyTerms": [
+            {
+              "term": "Caesarean section",
+              "definition": "A surgical operation to deliver a baby through an opening in the mother's abdomen."
+            },
+            {
+              "term": "Shrapnel",
+              "definition": "Small pieces of metal scattered by an exploding bomb or shell."
+            }
+          ],
+          "disagreement": null,
+          "update": "Israeli airstrikes continued in Gaza, where an overnight attack in Khan Younis killed two parents whose baby was delivered by emergency surgery.",
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/ca4058a37b157a0945fa48c833c30f77ccbcdbd2/567_0_3320_2656/master/3320.jpg?width=140&quality=85&auto=format&fit=max&s=0aca01f3caffb3e00b5617b9a0640504",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Baby delivered by C-section in Gaza after mother killed in Israeli strike – video",
+              "url": "https://www.theguardian.com/world/video/2026/dec/12/baby-delivered-by-c-section-in-gaza-after-mother-killed-in-israeli-strike-video"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+              "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-1",
+          "headline": "Thousands Protest Israel’s New Government in Tel Aviv",
+          "summary": "Thousands of Israelis protested against the country's new government in Tel Aviv. Some demonstrators turned violent, injuring police officers and attacking reporters. Former prime minister Benjamin Netanyahu praised the protesters and said their movement has only just begun.",
+          "whyItMatters": "Deep political division can weaken Israel's government and affect civil safety and daily life across the country.",
+          "explainer": "Israel recently formed a new government led by Prime Minister Gadi Eisenkot, replacing Benjamin Netanyahu. On Saturday night, thousands of people gathered in Tel Aviv to protest against the new leadership. Ousted politician Itamar Ben-Gvir was among the protesters. The demonstration grew violent, as some crowds chanted racist slogans, attacked journalists, injured police officers, and vandalized cars driven by Palestinian citizens of Israel. Benjamin Netanyahu endorsed the rally, saying on social media that he was proud of the protesters. The unrest shows how deeply divided Israeli politics remains after the change of power.",
+          "keyTerms": [
+            {
+              "term": "Knesset",
+              "definition": "The national parliament and lawmaking body of Israel."
+            }
+          ],
+          "disagreement": null,
+          "update": "Thousands of Israelis held street protests against the newly approved government in Tel Aviv.",
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/f2bc2bffc8ab3d5bce8aa9b62dd9b5b440b437bf/520_0_5200_4160/master/5200.jpg?width=140&quality=85&auto=format&fit=max&s=ce47666ffd38a9f61fb32e1a1e83c35a",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Jerusalem Daily: Israelis protest new government",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest",
+              "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-2",
+          "headline": "Trump to Host Israeli Leader Eisenkot at Mar-a-Lago",
+          "summary": "U.S. President Donald Trump will meet Israeli Prime Minister Gadi Eisenkot next week in Florida. The two leaders plan to discuss the war in Iran and the conflict in Gaza.",
+          "whyItMatters": "Decisions made by U.S. and Israeli leaders can reshape military action, diplomacy, and security across the Middle East.",
+          "explainer": "U.S. President Donald Trump will host Israel's new Prime Minister, Gadi Eisenkot, next week at his Mar-a-Lago resort in Florida. The meeting comes as the relationship between the United States and Israel faces growing international attention. The two leaders are expected to hold detailed talks about the ongoing fighting in the Gaza Strip and the wider war involving Iran. The visit marks one of Eisenkot's first major foreign trips since taking office, setting the tone for how both countries will handle regional conflicts together.",
+          "keyTerms": [
+            {
+              "term": "Alliance",
+              "definition": "An agreement between countries to work together and support one another."
+            }
+          ],
+          "disagreement": null,
+          "update": "The meeting between Trump and Eisenkot was scheduled for next week at Mar-a-Lago in Florida.",
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
+              "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-3",
+          "headline": "Iran Rebuffs US Pressure and Seeks African Ties",
+          "summary": "Iran's foreign minister said his country will never surrender to U.S. pressure. He visited Libya and Niger to build new trade ties while facing an American naval blockade.",
+          "whyItMatters": "Iran's response to naval blockades and economic pressure affects global trade routes and regional security.",
+          "explainer": "Iranian Foreign Minister Abbas Araghchi declared that Tehran will not surrender to American pressure, stating that there is no military solution to the region's disputes. His comments came as fighting continued in Yemen and Iran remained under a United States naval blockade. To counter economic isolation, Araghchi made a historic trip to Libya and Niger to build diplomatic and trade relationships in Africa. Iran is actively seeking new export markets and international partners as economic and military pressure from the United States and its allies intensifies.",
+          "keyTerms": [
+            {
+              "term": "Naval blockade",
+              "definition": "The use of warships to prevent ships from entering or leaving a country's ports."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Iran war live: Araghchi says Tehran will never surrender to US pressure",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Iran’s FM makes historic Libya visit in push for African ties",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/irans-fm-makes-historic-libya-visit-in-push-for-african-ties?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-4",
+          "headline": "Israeli Foreign Minister Calls Violent Settlers Terrorists",
+          "summary": "Israeli Foreign Minister Yair Lapid called violent Israeli settlers in the West Bank terrorists. He also rejected accusations of apartheid and genocide against Israel.",
+          "whyItMatters": "How the Israeli government handles settler violence in the occupied West Bank directly affects the safety and rights of Palestinians living there.",
+          "explainer": "Israeli Foreign Minister Yair Lapid stated that violent Israeli settlers in the occupied West Bank should be treated as terrorists. At the same time, Lapid rejected accusations that Israel practices apartheid or is committing genocide in its military actions. He also stated his opposition to the creation of an independent Palestinian state. Lapid's comments highlight the political stance of Israel's newly formed coalition government, which brings together different political factions as the country faces ongoing regional conflict and heavy international scrutiny.",
+          "keyTerms": [
+            {
+              "term": "West Bank",
+              "definition": "An area of land between Israel and Jordan that is occupied by the Israeli military."
+            },
+            {
+              "term": "Settler",
+              "definition": "A person who moves to live in an occupied territory."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
+              "url": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "top-us",
+      "title": "Top Stories · United States",
+      "bricks": [
+        {
+          "id": "top-us-0",
+          "headline": "Social Security Cuts State Digital Links Amid Cyberattacks",
+          "summary": "The Social Security Administration cut some computer connections to state systems. Officials took this step because of recent digital attacks. The shutdown could make it harder for people without work to sign up for benefits.",
+          "whyItMatters": "People applying for unemployment aid may face delays while federal and state computer systems remain disconnected.",
+          "explainer": "The federal Social Security Administration disconnected several computer links between its network and state government offices following recent cyberattacks. The agency took this step to protect sensitive government networks from outside harm. However, state agencies rely on federal data to verify people's identities and process unemployment claims. Officials warn that the cutoff could create delays for jobless workers who are filing new benefit applications. The exact impact will depend on how quickly individual state offices find alternative methods to verify applicant information and handle requests.",
+          "keyTerms": [
+            {
+              "term": "cyberattack",
+              "definition": "An attempt by hackers to damage or steal information from computer systems."
+            },
+            {
+              "term": "unemployment benefits",
+              "definition": "Money paid by the government to people who lose their jobs."
+            }
+          ],
+          "disagreement": null,
+          "update": "The Social Security Administration severed computer ties with states following cyberattacks, which may slow down unemployment aid.",
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2013-03-27T120000Z_1588199028_LR2E93R0NU0PA_RTRMADP_3_POLAND-1024x670.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
+              "url": "https://www.pbs.org/newshour/nation/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks"
+            }
+          ]
+        },
+        {
+          "id": "top-us-1",
+          "headline": "Twelve States Enforce Medicaid Work Rules in January",
+          "summary": "Twelve states led by Republicans plan to start new Medicaid work rules on January 1. Federal officials told states they could wait until July to start enforcing the rules. The twelve states chose not to wait.",
+          "whyItMatters": "Low-income adults in these states could lose their public healthcare coverage if they do not meet the new work rules.",
+          "explainer": "Under federal law, most states must enforce expanded work requirements for adults who get healthcare through Medicaid. The federal Centers for Medicare and Medicaid Services recently told states they could delay enforcement until July 1. However, leaders in 12 states governed by Republicans decided to move forward with the earlier January 1 deadline anyway. In those states, adults enrolled in Medicaid will have to report their work hours to keep their health insurance. The choice means millions of residents will face the new participation rules months earlier than residents in other states.",
+          "keyTerms": [
+            {
+              "term": "Medicaid",
+              "definition": "A government program that provides health insurance to low-income people."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/09/AP26266490775320-1024x768.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "12 Republican-led states press ahead with Medicaid work rules despite the option for delay",
+              "url": "https://www.pbs.org/newshour/health/12-republican-led-states-press-ahead-with-medicaid-work-rules-despite-the-option-for-delay"
+            }
+          ]
+        },
+        {
+          "id": "top-us-2",
+          "headline": "Republicans Win Final Two House Seats in Louisiana",
+          "summary": "Republicans won two runoff elections in Louisiana on Saturday. These were the final races of the midterm elections. The victories give Republicans a net gain of one seat in the House of Representatives.",
+          "whyItMatters": "The runoff results finalize the balance of power in Congress and give Republicans an extra seat to help pass legislation.",
+          "explainer": "Voters in Louisiana cast ballots in two runoff elections on Saturday to settle the final undecided seats in the U.S. House of Representatives. Neither contest produced a candidate with a majority vote during the general midterm elections in November, triggering the runoffs under Louisiana state law. Republican candidates won both races. The results give the Republican party a net gain of one seat in Louisiana's congressional delegation. This outcome followed a major U.S. Supreme Court decision that weakened parts of the Voting Rights Act designed to protect minority voting representation.",
+          "keyTerms": [
+            {
+              "term": "runoff election",
+              "definition": "A second election held when no candidate wins enough votes in the first round."
+            },
+            {
+              "term": "Voting Rights Act",
+              "definition": "A federal law that protects citizens against racial discrimination in voting."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://www.pbs.org/newshour/app/uploads/2026/12/AP26344848712856-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Republicans win 2 Louisiana runoffs, the last U.S. House contests of the midterms",
+              "url": "https://www.pbs.org/newshour/politics/republicans-win-2-louisiana-runoffs-the-last-u-s-house-contests-of-the-midterms"
+            },
+            {
+              "name": "BBC News",
+              "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+              "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-us-3",
+          "headline": "Banks Fight Federal Push to Cap Credit Card Rates",
+          "summary": "Big banks are fighting against proposed government rules to limit credit card interest rates. Industry leaders are hiring lobbyists and launching advertising campaigns. They want to stop Washington officials from limiting the fees banks charge.",
+          "whyItMatters": "A cap on credit card interest rates could lower borrowing costs for consumers, but banks are pushing to stop it.",
+          "explainer": "Banks across the country are mounting an organized campaign to stop the federal government from capping credit card interest rates. Interest charges on credit cards represent one of the banking industry's most profitable business areas. To fight the planned federal crackdown, major banks are hiring lobbyists, contacting political allies, and running public outreach campaigns. Washington officials are exploring limits to reduce high borrowing costs for consumers. However, financial institutions are pushing back aggressively to protect their lending models and prevent government limits on what they can charge.",
+          "keyTerms": [
+            {
+              "term": "interest rate",
+              "definition": "The extra percentage of money a borrower pays back on a loan."
+            },
+            {
+              "term": "lobbyist",
+              "definition": "A person hired to convince lawmakers to support a group's goals."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-02-04T185955Z_1589960242_RC26FJAFIOIS_RTRMADP_3_VISA-RESULTS-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown",
+              "url": "https://www.pbs.org/newshour/economy/banks-scramble-to-block-a-credit-card-rate-cap-as-washington-eyes-a-crackdown"
+            }
+          ]
+        },
+        {
+          "id": "top-us-4",
+          "headline": "Nationwide Rallies Honor Slain New York Subway Rider",
+          "summary": "People held more than 100 rallies across the country on Saturday. The demonstrations honored Liang Jie Cai, a chef killed in a New York City subway attack. Protesters called for accountability and safety.",
+          "whyItMatters": "The widespread demonstrations highlight public concerns about violent crime and safety on public transportation systems.",
+          "explainer": "Demonstrators gathered at more than 100 rallies in at least 84 cities across the United States on Saturday. The events honored Liang Jie Cai, also known as Jacky, a chef who was killed in a violent attack on the New York City subway. At the demonstrations, Cai's family members called for unity across communities while demanding accountability for his death. Participants carried signs and held memorials to draw national attention to violence on transit systems. Organizers hope the widespread events will push public officials to improve passenger safety on trains and buses.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
+              "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-us",
+      "title": "Politics · United States",
+      "bricks": [
+        {
+          "id": "politics-us-0",
+          "headline": "Trump Signs Stopgap Bill to Avert Government Shutdown",
+          "summary": "President Donald Trump signed a short-term spending bill to keep the federal government open. The action avoids a government shutdown. The measure sets up another spending debate before the next funding deadline.",
+          "whyItMatters": "A government shutdown is prevented, keeping federal agencies running and paychecks flowing to federal workers.",
+          "explainer": "PBS NewsHour reports that President Donald Trump signed a temporary spending bill into law, officially preventing a shutdown of the federal government. The Senate had approved the short-term legislation on Friday night just hours ahead of a midnight funding deadline. The extension keeps federal offices running and services operational, but only for a limited period. This sets the stage for another major budget fight in Washington before the next deadline arrives. At that point, Democrats will control both the House of Representatives and the Senate following their recent victories in the November midterm elections.",
+          "keyTerms": [
+            {
+              "term": "government shutdown",
+              "definition": "A shutdown happens when the government runs out of money and non-essential offices must close."
+            },
+            {
+              "term": "midterm election",
+              "definition": "An election held halfway through a president's four-year term to choose members of Congress."
+            }
+          ],
+          "disagreement": null,
+          "update": "President Donald Trump signed the funding bill into law after the Senate passed it.",
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-12T181920Z_1751142785_RC2H6PA6W5N2_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump signs bill that keeps the government open and averts shutdown",
+              "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-1",
+          "headline": "Trump Orders Review After Cyberattacks Hit State Benefit Systems",
+          "summary": "President Donald Trump ordered a federal review of cybersecurity systems. The order follows artificial intelligence attacks that hit computer networks in more than a dozen states. The cyberattacks disrupted state payroll systems and unemployment benefit payments.",
+          "whyItMatters": "Ordinary workers in more than a dozen states face possible delays in paychecks and disruptions to unemployment benefits.",
+          "explainer": "PBS NewsHour reports that President Donald Trump directed federal officials to conduct a review of cybersecurity protections. The directive followed cyberattacks powered by artificial intelligence that struck government computer systems in more than a dozen states. The attacks targeted public payroll networks and unemployment insurance benefit systems. As a result, some state workers face potential delays in getting their paychecks, while people seeking unemployment benefits must change how they file their claims. The federal review aims to examine the weaknesses exposed by these intrusions and find ways to strengthen digital security across state and national infrastructure against future high-tech attacks.",
+          "keyTerms": [
+            {
+              "term": "cyberattack",
+              "definition": "An attempt to damage, disrupt, or steal information from computer systems."
+            },
+            {
+              "term": "unemployment insurance",
+              "definition": "Government payments provided to people who lose their jobs while they search for new work."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-10T143308Z_231292868_RC225PA4V1RD_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump orders federal cybersecurity review as AI-fueled attacks hit states",
+              "url": "https://www.pbs.org/newshour/politics/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-2",
+          "headline": "Supreme Court Halts Protections for Venezuelan Migrants",
+          "summary": "The Supreme Court put a temporary hold on a court order about deportation protections. The lower court order could have restored protections for migrants from Venezuela. The Trump administration asked the court to step in.",
+          "whyItMatters": "The decision leaves the legal status of many Venezuelan migrants uncertain as they face the risk of deportation.",
+          "explainer": "PBS NewsHour reports that Supreme Court Justice Elena Kagan signed an order temporarily halting a lower court decision regarding Venezuelan migrants. The lower court ruling could have restored protections against deportation under Temporary Protected Status. The Trump administration asked the nation's highest court to freeze that ruling while an appeal moves through the legal system. Temporary Protected Status is an official federal program that allows people from certain countries facing severe turmoil to live and work in the United States legally. The pause keeps the protections from taking effect while the justices review the administration's appeal against the lower court's decision.",
+          "keyTerms": [
+            {
+              "term": "Temporary Protected Status",
+              "definition": "A legal status allowing people from unsafe countries to live and work in the United States."
+            },
+            {
+              "term": "appeal",
+              "definition": "A formal request asking a higher court to change a lower court's legal decision."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-11T205519Z_2086334908_RC221MAZYBZ0_RTRMADP_3_USA-COURT-TRUMP-PROSECUTORS-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Supreme Court temporarily halts order that could restore deportation protections for Venezuelans",
+              "url": "https://www.pbs.org/newshour/politics/supreme-court-temporarily-halts-order-that-could-restore-deportation-protections-for-venezuelans"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-3",
+          "headline": "Republicans Win Final Midterm House Races in Louisiana",
+          "summary": "Republicans won two runoff elections in Louisiana. The contests were the last U.S. House races of the midterm elections. The victories gave the Republican Party a net gain of one congressional seat in the state.",
+          "whyItMatters": "The final House election results settle the exact balance of power in Congress, which shapes what national laws can pass.",
+          "explainer": "PBS NewsHour reports that Republicans won two congressional runoff races in Louisiana, concluding the final U.S. House contests of the midterm election cycle. The results gave Republicans a net gain of one seat in the state delegation. The outcome was enabled by a major Supreme Court decision that weakened a key part of the Voting Rights Act intended to promote minority representation. With these Louisiana races decided, the final seats in Congress are filled for the upcoming legislative session. The overall balance of seats in the House determines which political party sets the agenda and controls the committees that draft national laws.",
+          "keyTerms": [
+            {
+              "term": "runoff election",
+              "definition": "A second election held between top candidates when no one won enough votes initially."
+            },
+            {
+              "term": "Voting Rights Act",
+              "definition": "A federal law created to protect the right of all citizens to vote fairly."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://www.pbs.org/newshour/app/uploads/2026/12/AP26344848712856-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Republicans win 2 Louisiana runoffs, the last U.S. House contests of the midterms",
+              "url": "https://www.pbs.org/newshour/politics/republicans-win-2-louisiana-runoffs-the-last-u-s-house-contests-of-the-midterms"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-4",
+          "headline": "Judge Halts Trump's Plan to Revamp D.C. Golf Course",
+          "summary": "A federal judge temporarily blocked the Trump administration's plan to redesign a Washington, D.C., golf course. The judge issued the order to freeze any work until a full trial can be held in court.",
+          "whyItMatters": "The ruling temporarily protects public access to a historic national park site while courts examine presidential powers over federal land.",
+          "explainer": "PBS NewsHour and NPR report that U.S. District Judge Ana Reyes issued a preliminary injunction to stop planned construction at Washington's historic East Potomac Park golf course. The Trump administration had planned a redevelopment of the public golf course as part of a broader effort to revamp the nation's capital. In her order, Judge Reyes explained that the injunction is intended to preserve the current situation until a trial on the legal merits can take place. The ruling represents the latest legal setback for the administration's renovation plans, following recent government actions that prompted opponents to challenge the project in federal court.",
+          "keyTerms": [
+            {
+              "term": "preliminary injunction",
+              "definition": "A temporary court order that stops an action until a judge makes a final decision."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-11T223520Z_1473849918_RC2H8NAU8YSU_RTRMADP_3_USA-TRUMP-WASHINGTONDC-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Judge blocks Trump's golf course redo in latest setback for the president's D.C. revamp",
+              "url": "https://www.pbs.org/newshour/politics/judge-blocks-trumps-golf-course-redo-in-latest-setback-for-the-presidents-d-c-revamp"
+            },
+            {
+              "name": "NPR",
+              "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+              "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-us",
+      "title": "Economy · United States",
+      "bricks": [
+        {
+          "id": "economy-us-0",
+          "headline": "New Rule Allows Crypto and Private Equity in 401(k)s",
+          "summary": "The U.S. Department of Labor made a new rule for retirement accounts. It lowers limits that kept private equity and cryptocurrency out of 401(k) plans. This allows workers to invest in riskier financial assets.",
+          "whyItMatters": "This change could affect how your retirement money is invested and how much risk your savings face.",
+          "explainer": "The U.S. Department of Labor has updated its regulations governing workplace retirement savings. Previously, strict rules prevented most 401(k) plans from offering riskier investments like private equity and cryptocurrencies. Under the new rule, these barriers are reduced, opening the door for plan providers to include non-traditional assets in their investment options. Supporters argue that this allows workers to diversify their portfolios and potentially earn higher returns over time. However, financial experts warn that private assets and digital currencies carry higher risks and less oversight than traditional stocks and bonds. Employers and retirement plan administrators will now decide whether to offer these new investment choices to their workers.",
+          "keyTerms": [
+            {
+              "term": "401(k)",
+              "definition": "A tax-advantaged account that employees use to save money for retirement."
+            },
+            {
+              "term": "private equity",
+              "definition": "Investments in companies that are not bought and sold on public stock markets."
+            },
+            {
+              "term": "cryptocurrency",
+              "definition": "Digital money that is protected by computer code rather than a government."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6069511",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Crypto and private equity could come to your 401(k) under new Labor Department rule",
+              "url": "https://www.npr.org/2026/12/13/nx-s1-6069511/crypto-and-private-equity-could-come-to-your-401k-under-new-labor-department-rule"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-1",
+          "headline": "Banks Fight Government Effort to Cap Credit Card Rates",
+          "summary": "Banks are working to stop new rules from Washington that would cap credit card interest rates. Financial institutions are hiring lobbyists and running campaigns to protect credit card profits.",
+          "whyItMatters": "A cap on interest rates could lower how much money you pay on credit card debt.",
+          "explainer": "U.S. banks are launching major efforts to prevent federal officials in Washington from capping credit card interest rates. Credit card fees and interest payments generate significant revenue for major financial institutions. In response to potential government limits on how much interest banks can charge, industry groups are hiring lobbyists, contacting political allies, and starting public outreach campaigns. Opponents of rate caps argue that strict limits could make it harder for banks to lend money to riskier borrowers. Meanwhile, federal officials and consumer advocates argue that high interest rates place an unfair financial burden on everyday consumers dealing with debt.",
+          "keyTerms": [
+            {
+              "term": "lobbyist",
+              "definition": "A person hired to convince government leaders to pass or block certain laws."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-02-04T185955Z_1589960242_RC26FJAFIOIS_RTRMADP_3_VISA-RESULTS-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown",
+              "url": "https://www.pbs.org/newshour/economy/banks-scramble-to-block-a-credit-card-rate-cap-as-washington-eyes-a-crackdown"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-2",
+          "headline": "Holiday Delivery Costs Rise as Busiest Mail Week Begins",
+          "summary": "Shipping packages during the holiday season is getting more expensive. Companies are adding fuel fees and raising order totals needed for free shipping. The Postal Service expects its busiest week starting Monday.",
+          "whyItMatters": "Higher shipping costs mean you may spend more to send packages or buy gifts online this holiday season.",
+          "explainer": "Holiday shoppers and people sending gifts face higher shipping expenses this year. Delivery providers are increasing costs by applying fuel surcharges and requiring customers to spend more money online before qualifying for free shipping. The price increases arrive as the main holiday shipping deadlines draw near. The U.S. Postal Service reported that its busiest week for customer visits to post offices begins on Monday. Retailers and delivery networks are adjusting to higher operational expenses, forcing consumers to pay higher fees or plan their purchases carefully to avoid added costs.",
+          "keyTerms": [
+            {
+              "term": "fuel surcharge",
+              "definition": "An extra fee added to a bill to cover the cost of gasoline or diesel."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2020-08-13T223259Z_265716184_RC2ADI9JAY55_RTRMADP_3_USA-ELECTION-POSTOFFICE-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Holiday delivery costs rise due to fuel surcharges and steeper free shipping thresholds",
+              "url": "https://www.pbs.org/newshour/economy/holiday-delivery-costs-rise-due-to-fuel-surcharges-and-steeper-free-shipping-thresholds"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-3",
+          "headline": "Vance Urges Top Executives to Fund 'Trump Accounts'",
+          "summary": "Vice President JD Vance spoke to business leaders at a summit in Florida. He asked corporate leaders to fund investment accounts for their workers' children. He also stated that globalism has ended.",
+          "whyItMatters": "The proposal asks major companies to provide financial benefits for the children of their workers.",
+          "explainer": "Vice President JD Vance addressed business leaders at the G20 Business Roundtable in Florida, pushing for major shifts in corporate policy. Vance called on Fortune 100 chief executive officers to establish and fund 'Trump Accounts' to support the children of their employees. During his speech, Vance declared that the era of globalism has ended and urged top executives to adopt economic populism. He warned that companies failing to adapt could face growing political pressure from disenfranchised workers. The proposal focuses on encouraging major corporations to take a more direct role in funding financial benefits for employee families.",
+          "keyTerms": [
+            {
+              "term": "globalism",
+              "definition": "The idea that countries should operate together through international trade and open borders."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-12T224419Z_395788750_RC2M6PA0ZRXP_RTRMADP_3_G20-SUMMIT-BUSINESS-ROUNDTABLE-1024x714.jpg",
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "Vance calls on all Fortune 100 CEOs to support Trump Accounts",
+              "url": "https://www.cnbc.com/2026/12/13/jd-vance-employer-trump-accounts.html"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH: 'The era of globalism is over,' Vance tells business leaders in Florida ahead of G20 summit",
+              "url": "https://www.pbs.org/newshour/politics/watch-the-era-of-globalism-is-over-vance-tells-business-leaders-in-florida-ahead-of-g20-summit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-top",
+      "title": "Sports · Top Headlines",
+      "bricks": [
+        {
+          "id": "sports-top-0",
+          "headline": "Harry Kane Wins BBC Sports Personality of the Year",
+          "summary": "England football captain Harry Kane was named BBC Sports Personality of the Year 2026. Kane also won the inaugural Men's Footballer of the Year award. Former boxer Katie Taylor received the Lifetime Achievement award.",
+          "whyItMatters": "The annual ceremony celebrates the top individual and team accomplishments in British and international sports.",
+          "explainer": "England soccer captain Harry Kane won the main trophy at the 2026 BBC Sports Personality of the Year awards show. Kane was also named Men's Footballer of the Year following his performances for England and Bayern Munich. Irish boxer Katie Taylor received the Lifetime Achievement Award for her career in women's boxing. Team Europe won Team of the Year after regaining golf's Solheim Cup against the United States. Kansas City Current forward Temwa Chawinga won BBC World Service Women's Footballer of the Year. Swimmer Archie Goodburn received the Helen Rollason Award for his campaigning work for brain cancer research after his diagnosis.",
+          "keyTerms": [
+            {
+              "term": "BBC Sports Personality of the Year",
+              "definition": "An annual British awards show that honours the year's top sporting achievements."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30f7/live/929412d0-f72e-11f1-a177-cdd300155b36.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Kane wins inaugural Men's Footballer of the Year award",
+              "url": "https://www.bbc.co.uk/sport/football/videos/crvg2yeplx2wo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Kane is crowned BBC's Sports Personality of the Year",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cwz0kz3gjlp5o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Europe's Solheim Cup winners take Team of the Year",
+              "url": "https://www.bbc.co.uk/sport/golf/videos/cvy0ezd8rwx4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "All of the winners from Sports Personality 2026",
+              "url": "https://www.bbc.co.uk/sport/articles/cwp9dl3j21rjo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Kane wins BBC Sports Personality of the Year 2026",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Scottish swimmer Goodburn wins Helen Rollason award",
+              "url": "https://www.bbc.co.uk/sport/videos/cr15e8q9w05qo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Taylor wins Lifetime Achievement Award",
+              "url": "https://www.bbc.co.uk/sport/boxing/videos/c6742kepeypqo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Taylor honoured with Lifetime Achievement award",
+              "url": "https://www.bbc.co.uk/sport/boxing/articles/cjvg205dn5e2o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Chawinga voted BBC Women's Footballer of the Year",
+              "url": "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-1",
+          "headline": "Manchester United Remain in Premier League Relegation Zone",
+          "summary": "Manchester United lost 2-1 to bottom club Crystal Palace in the Premier League. The defeat leaves United in the relegation zone. Former striker Wayne Rooney warned the club faces a fight to avoid relegation.",
+          "whyItMatters": "Manchester United is one of the world's most famous sports teams, so falling near the bottom of the league threatens their top-flight status.",
+          "explainer": "Manchester United lost 2-1 against Crystal Palace after two goals from Jean-Philippe Mateta. Palace began the match at the bottom of the table, but the victory moved them ahead while leaving Manchester United inside the Premier League relegation zone. Head coach Mauricio Pochettino said he was not surprised by the club's difficulties and stated the team will keep working to improve. Former club striker Wayne Rooney warned that United has problems at both ends of the pitch and is currently in a battle to avoid relegation. If results do not improve, Manchester United could be at the bottom of the English top flight by Christmas Day.",
+          "keyTerms": [
+            {
+              "term": "Relegation zone",
+              "definition": "The lowest places in a sports league table that cause teams to be moved to a lower division."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcbc/live/0721cea0-f74b-11f1-8195-9b194497d3ab.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "'They're in a relegation fight' - Rooney's warning to Man Utd",
+              "url": "https://www.bbc.co.uk/sport/football/videos/c6742kq01832o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Pochettino 'not surprised' by Man Utd issues after defeat at Palace",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cj62p4xgkwnvo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Man Utd stay in relegation zone after defeat by bottom side Palace",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cr5y199ld370o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Who 'blended into the bleakness'? Palace v Man Utd player ratings",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c64gnvw975nyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "How fans versus owners battle gives Pochettino opportunity at Man Utd",
+              "url": "https://www.bbc.co.uk/sport/football/articles/crgqxpdp77pgo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-2",
+          "headline": "Diego Lopes Knocks Out Oliveira to Win BMF Title",
+          "summary": "Diego Lopes defeated Charles Oliveira in just 58 seconds at UFC 335 in Las Vegas. Lopes knocked out the former champion to claim the BMF title. It was the fastest win of his career.",
+          "whyItMatters": "The fast victory places Lopes among the top high-profile fighters in ultimate fighting championship mixed martial arts.",
+          "explainer": "Fighter Diego Lopes secured a quick victory over Charles Oliveira at the UFC 335 event held in Las Vegas. Lopes knocked out Oliveira in 58 seconds during their bout to capture the BMF title. Oliveira had previously held titles in the ultimate fighting organization, but Lopes ended the contest in less than one minute with a series of strikes. The quick stoppage was described as a career-best performance for Lopes as he picked up the belt in front of a live crowd in Nevada.",
+          "keyTerms": [
+            {
+              "term": "BMF title",
+              "definition": "A symbolic championship belt awarded by the Ultimate Fighting Championship."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/80a4/live/4d475860-f6b9-11f1-9b04-774d81fbcce5.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Lopes knocks out Oliveira in 58 seconds to win BMF title",
+              "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5lyk8wg2w1jo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-3",
+          "headline": "Arsenal Defeat Bournemouth to Lead Premier League by Six Points",
+          "summary": "Arsenal defeated Bournemouth 4-1 to extend their lead at the top of the Premier League. Captain Martin Odegaard scored two goals in the victory. Arsenal now holds a six-point advantage over second place.",
+          "whyItMatters": "The victory helps Arsenal stay in control of the English soccer title race as they defend their championship.",
+          "explainer": "Arsenal earned a 4-1 win over Bournemouth at Emirates Stadium to remain at the top of the Premier League standings. Team captain Martin Odegaard scored two goals to lead the attack during the match. The result puts Arsenal six points ahead of their closest rivals in the league table. Former player and pundit Danny Murphy praised Arsenal's attacking play following the match, noting that the team looked confident. Arsenal are defending their Premier League title this season and remain in prime position to retain the championship trophy.",
+          "keyTerms": [
+            {
+              "term": "Premier League",
+              "definition": "The top division of English professional soccer."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8170/live/3d181680-f74c-11f1-8195-9b194497d3ab.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "'Positive and brave' - have Arsenal got their confidence back?",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cmwy8z61dwwzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Arsenal thrash Bournemouth to extend lead at top of table",
+              "url": "https://www.bbc.co.uk/sport/football/videos/c8e39dd2w1x4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Title feels like a formality for Arsenal side yet to hit top gear",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-4",
+          "headline": "Lindsey Vonn Undergoes Surgery to Remove Cancerous Cells",
+          "summary": "American skiing star Lindsey Vonn had surgery on her eyelid. Doctors found cancerous cells inside a mole on her eye. The former Olympic champion announced the medical procedure after it was completed.",
+          "whyItMatters": "Health issues for global sports figures draw widespread attention to early detection and medical care.",
+          "explainer": "Retired American alpine skier Lindsey Vonn underwent a surgical procedure on her eyelid. The operation was performed after medical doctors discovered cancerous cells within a mole located near her eye. Vonn is widely recognized as one of the most successful downhill skiers in history, having won an Olympic gold medal and multiple world championships during her professional career. She shared news of the procedure to inform the public about the medical finding and her subsequent treatment.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2bc/live/83704560-f730-11f1-ac9a-e18c64ac7917.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Vonn has eyelid surgery to remove cancerous cells",
+              "url": "https://www.bbc.co.uk/sport/articles/cm0qjx1978wyo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nfl",
+      "title": "Sports · NFL",
+      "bricks": [
+        {
+          "id": "sports-nfl-0",
+          "headline": "Jaxon Smith-Njigba Sets Pace for NFL Receiving Record",
+          "summary": "Jaxon Smith-Njigba caught three touchdown passes in the Seattle Seahawks' 38-10 win over the New York Giants. He has 1,548 receiving yards through 13 games. He is on track to challenge the NFL single-season receiving record.",
+          "whyItMatters": "Football fans are watching to see if Smith-Njigba can set the NFL record for receiving yards in a single season.",
+          "explainer": "Jaxon Smith-Njigba had a big game as the Seattle Seahawks beat the New York Giants 38-10. He caught three of quarterback Sam Darnold's five touchdown passes. Through 13 games this season, Smith-Njigba has recorded 1,548 receiving yards. That total puts him on track to potentially break the NFL single-season receiving record of 1,964 yards, which was set by Calvin Johnson in 2012. The victory helps Seattle keep momentum in the regular season while fans track Smith-Njigba's historic pace.",
+          "keyTerms": [
+            {
+              "term": "Receiving yards",
+              "definition": "The total distance in yards gained by a player after catching passes."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873121.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Jaxon Smith-Njigba catches 3 of Sam Darnold's 5 TD passes as Seahawks rout Giants 38-10",
+              "url": "http://www.espn.com/nfl/recap?gameId=401873121"
+            },
+            {
+              "name": "ESPN",
+              "title": "Jaxon Smith-Njigba's pace to break NFL receiving record: First WR to 2,000 yards?",
+              "url": "https://www.espn.com/nfl/story/_/id/50646627/receiving-record-jaxon-smith-njigba-calvin-johnson"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-1",
+          "headline": "Baker Mayfield Throws Walk-Off Touchdown in Buccaneers Victory",
+          "summary": "Baker Mayfield threw the first walk-off touchdown pass in Tampa Bay Buccaneers history to beat the Baltimore Ravens. The victory keeps Tampa Bay in the push for an NFL playoff spot.",
+          "whyItMatters": "The dramatic win keeps Tampa Bay in contention for a spot in the NFL playoffs.",
+          "explainer": "Tampa Bay Buccaneers quarterback Baker Mayfield threw a game-winning touchdown pass as time expired to secure a victory against the Baltimore Ravens. It was the first walk-off touchdown pass in Buccaneers history. The win keeps Tampa Bay active in the battle for a playoff spot, while extending Baltimore's recent struggles in close games late in the season.",
+          "keyTerms": [
+            {
+              "term": "Walk-off touchdown",
+              "definition": "A touchdown scored on the final play of a game that wins it immediately."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1214/r1759689_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Baker Mayfield stuns Ravens, throws 1st walk-off TD pass in Buccaneers' history",
+              "url": "https://www.espn.com/nfl/story/_/id/50775346/mayfield-throws-1st-walk-td-pass-buccaneers-history"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-2",
+          "headline": "Colts Shut Out Eagles 27-0 in Philadelphia",
+          "summary": "The Indianapolis Colts beat the Philadelphia Eagles 27-0 on Sunday. Quarterback Anthony Richardson Sr. led the victory. After the loss, Eagles players supported head coach Nick Sirianni.",
+          "whyItMatters": "The unexpected home shutout loss hurts Philadelphia's momentum late in the regular season.",
+          "explainer": "The Indianapolis Colts put on a dominant performance on Sunday, shutting out the Philadelphia Eagles 27-0. Quarterback Anthony Richardson Sr. led the team to the victory. The loss marked a rare scoreless game for Philadelphia at home. Following the defeat, Eagles players publicly backed head coach Nick Sirianni as the team prepares for its remaining regular season schedule.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1213/r1759655_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Anthony Richardson Sr. reflects on journey after emotional win leading Colts",
+              "url": "https://www.espn.com/nfl/story/_/id/50775182/anthony-richardson-sr-reflects-journey-colts-win"
+            },
+            {
+              "name": "ESPN",
+              "title": "Eagles players throw support behind 'glue' Nick Sirianni after 27-0 loss",
+              "url": "https://www.espn.com/nfl/story/_/id/50774410/eagles-players-throw-support-glue-nick-sirianni"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nba",
+      "title": "Sports · NBA",
+      "bricks": [
+        {
+          "id": "sports-nba-0",
+          "headline": "Spurs Guard De'Aaron Fox Out Several Weeks With Strain",
+          "summary": "San Antonio Spurs guard De'Aaron Fox is expected to miss several weeks. He suffered a right hamstring strain. Fox joins a growing list of injured players on the team.",
+          "whyItMatters": "San Antonio will have to play without one of its top ball-handlers for multiple weeks while he recovers.",
+          "explainer": "San Antonio Spurs guard De'Aaron Fox will miss several weeks of action because of a right hamstring strain. Fox suffered the injury during a recent game and now joins a growing list of injured players for San Antonio. The team will have to rely on other guards to handle ball-handling and scoring duties while Fox recovers. Hamstring strains can take weeks to heal properly, so the team will take a cautious approach before allowing him back on the court.",
+          "keyTerms": [
+            {
+              "term": "Hamstring strain",
+              "definition": "A stretch or tear in the muscles at the back of the thigh."
+            }
+          ],
+          "disagreement": null,
+          "update": "De'Aaron Fox is expected to miss several weeks after hurting his hamstring during the NBA Cup game.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1213/r1759623_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Spurs' De'Aaron Fox to miss several weeks with hamstring strain",
+              "url": "https://www.espn.com/nba/story/_/id/50773886/sourcesspurs-fox-hamstring-strain-miss-several-weeks"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-1",
+          "headline": "Mavericks Star Kyrie Irving Avoids Surgery for Fractured Thumb",
+          "summary": "Dallas Mavericks star Kyrie Irving fractured his left thumb. Coach Dusty May said Irving will not need surgery. He is currently listed as day-to-day.",
+          "whyItMatters": "Dallas avoids losing one of its main scorers for a long period because he does not need surgery.",
+          "explainer": "Dallas Mavericks star Kyrie Irving has a fracture in his left thumb, but he will not require surgery to fix it. Mavericks coach Dusty May announced that Irving is considered day-to-day. This means Irving could return to play depending on how much pain he can manage and how well the injury heals in the short term. Avoiding surgery prevents a long recovery period for Dallas, which relies heavily on Irving's scoring and playmaker abilities during the regular season.",
+          "keyTerms": [
+            {
+              "term": "Day-to-day",
+              "definition": "A status meaning an injured player might play in the next game based on daily recovery."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1022/r1734397_2_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Mavs' Kyrie Irving has thumb fracture but won't need surgery",
+              "url": "https://www.espn.com/nba/story/_/id/50761975/mavs-kyrie-irving-thumb-fracture-need-surgery"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-2",
+          "headline": "Magic Forward Franz Wagner Out With Ankle Sprain",
+          "summary": "Orlando Magic forward Franz Wagner sprained his left ankle during a game against the 76ers. He left the game in the third quarter. Wagner will be reevaluated in seven to ten days.",
+          "whyItMatters": "Orlando will be without one of its primary starting players for at least a week while his ankle heals.",
+          "explainer": "Orlando Magic forward Franz Wagner suffered a left ankle sprain during the third quarter of a game against the Philadelphia 76ers. Wagner had to leave the game and was quickly ruled out from returning. Team medical staff plans to reevaluate Wagner's recovery in seven to ten days. Ankle sprains are common basketball injuries that require rest and physical therapy to reduce swelling and restore full strength. Until he returns, Orlando must adjust its starting lineup and scoring strategies.",
+          "keyTerms": [
+            {
+              "term": "Ankle sprain",
+              "definition": "An injury caused by stretching or tearing the ligaments around the ankle joint."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1213/r1759254_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Magic's Franz Wagner out at least 7-10 days with ankle sprain",
+              "url": "https://www.espn.com/nba/story/_/id/50773253/sourcesmagic-wagner-7-10-days-due-ankle-sprain"
+            },
+            {
+              "name": "ESPN",
+              "title": "Magic forward Franz Wagner exits vs. 76ers with ankle injury",
+              "url": "https://www.espn.com/nba/story/_/id/50766283/magic-forward-franz-wagner-exits-vs-76ers-ankle-injury"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-wnba",
+      "title": "Sports · WNBA",
+      "bricks": [
+        {
+          "id": "sports-wnba-0",
+          "headline": "New York Liberty Hire James Wade as Head Coach",
+          "summary": "The New York Liberty hired James Wade as their new head coach. Wade previously served as the head coach of the Chicago Sky.",
+          "whyItMatters": "For New York Liberty fans, this coaching change could bring new tactics and leadership to the team.",
+          "explainer": "The New York Liberty announced Thursday that James Wade will take over as the team's new head coach. Wade brings previous WNBA leadership experience to the role, having formerly served as the head coach of the Chicago Sky. Coaching changes often lead to new playing styles, tactical strategies, and roster decisions as teams prepare for the upcoming season. For the Liberty and their supporters, bringing in a coach with past success is an effort to stay competitive and push for deep playoff runs. Wade will now work alongside team management to prepare players for games.",
+          "keyTerms": [
+            {
+              "term": "Head coach",
+              "definition": "The chief trainer who makes strategy decisions and leads a sports team."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2022/0507/r1009467_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Why James Wade is a good fit as the New York Liberty's next coach",
+              "url": "https://www.espn.com/wnba/story/_/id/50745054/new-york-liberty-hire-james-wade-coach"
+            },
+            {
+              "name": "ESPN",
+              "title": "New York Liberty hire former Chicago Sky coach James Wade as new head coach",
+              "url": "https://www.espn.com/wnba/story/_/id/50744396/sources-liberty-hiring-ex-sky-coach-james-wade-new-coach"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mlb",
+      "title": "Sports · MLB",
+      "bricks": [
+        {
+          "id": "sports-mlb-0",
+          "headline": "MLB and Players Union Meet Without Progress on Salary Cap",
+          "summary": "Major League Baseball and the players union met for the first time since the lockout began. The two sides made no progress on the salary cap issue. They also did not make progress on reducing regular-season games.",
+          "whyItMatters": "An extended lockout risks delaying the upcoming baseball season, which affects stadium workers, local businesses, and fans.",
+          "explainer": "Major League Baseball and the players union held their first meeting since the league lockout began. During a sports lockout, team owners stop league operations until a new contract agreement is reached with players. At Thursday's meeting, negotiators made no progress on major disagreements, including a proposed salary cap and reducing regular-season games. Until a labor deal is finalized, all team operations, player signings, and official communications remain completely frozen. This leaves the schedule for the upcoming season uncertain for players, teams, and fans.",
+          "keyTerms": [
+            {
+              "term": "salary cap",
+              "definition": "A rule that limits how much total money a team can spend on player salaries."
+            },
+            {
+              "term": "lockout",
+              "definition": "A work stoppage where management stops operations until a labor agreement is reached."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2022/0309/r984171_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "MLB, MLBPA meet for 1st time since lockout, make no progress on salary cap issue",
+              "url": "https://www.espn.com/mlb/story/_/id/50743637/mlb-players-union-meet-make-no-headway-salary-cap"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-1",
+          "headline": "Arizona Officials Warn MLB Lockout Threatens Tourism",
+          "summary": "The Cactus League and Arizona Governor Katie Hobbs sent a letter to MLB Commissioner Rob Manfred. They warned that disrupting spring training would severely hurt Arizona's tourism economy.",
+          "whyItMatters": "Delayed or canceled spring training games harm local businesses, hotel workers, and tourism revenue in Arizona.",
+          "explainer": "The Cactus League hosts spring training games in Arizona for Major League Baseball teams every spring. League officials and Arizona Governor Katie Hobbs sent a letter to MLB Commissioner Rob Manfred. They warned that the ongoing labor lockout threatens the spring training schedule. Spring training brings thousands of visiting fans to Arizona each year, generating money for local hotels, restaurants, and shops. State officials said disrupting spring training would inflict severe financial damage on Arizona's tourism economy and local businesses.",
+          "keyTerms": [
+            {
+              "term": "Cactus League",
+              "definition": "The organization of Major League Baseball teams that play spring training games in Arizona."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754342_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Cactus League letter to Rob Manfred warns of MLB lockout's impact on Arizona",
+              "url": "https://www.espn.com/mlb/story/_/id/50746100/cactus-league-letter-warns-mlb-lockout-impact-arizona"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-2",
+          "headline": "Reliever Carlos Hernandez Signs With Japanese Team",
+          "summary": "Veteran major league relief pitcher Carlos Hernandez has signed with a team in Japan. He will play for the Yokohama BayStars in Nippon Professional Baseball.",
+          "whyItMatters": "This move changes Carlos Hernandez's career path as he leaves North American baseball to play professionally in Japan.",
+          "explainer": "Major League Baseball veteran relief pitcher Carlos Hernandez has signed a contract to play overseas. According to reports, Hernandez joined the Yokohama BayStars. The BayStars play in Nippon Professional Baseball, which is the top level of professional baseball in Japan. Hernandez has played for several years as a relief pitcher in Major League Baseball. Professional baseball players sometimes sign with leagues in Japan or other countries to continue their careers and secure playing opportunities during the North American baseball offseason.",
+          "keyTerms": [
+            {
+              "term": "Nippon Professional Baseball",
+              "definition": "The highest level of professional baseball in Japan."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1212/r1759178_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Report: Reliever Carlos Hernandez signs with Yokohama of NPB",
+              "url": "https://www.espn.com/mlb/story/_/id/50763849/report-reliever-carlos-hernandez-signs-yokohama-npb"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nhl",
+      "title": "Sports · NHL",
+      "bricks": [
+        {
+          "id": "sports-nhl-0",
+          "headline": "Hedman Plays Right Wing Amid Lightning Injury Crisis",
+          "summary": "Tampa Bay Lightning defenseman Victor Hedman played right wing against the Pittsburgh Penguins. The team was missing six forwards due to injuries. Tampa Bay lost the game 2-1 in a shootout.",
+          "whyItMatters": "Injuries can force NHL teams to move players into unfamiliar positions during regular season games.",
+          "explainer": "The Tampa Bay Lightning are dealing with multiple injuries, leaving the team without six of its regular forwards. To fill the gap, star defenseman Victor Hedman shifted to play right wing in a game against the Pittsburgh Penguins. Playing out of his usual position, Hedman went head-to-head against Penguins star Sidney Crosby. Tampa Bay stayed competitive throughout the match despite the altered roster. The Penguins eventually won 2-1 in a shootout tiebreaker. Hockey teams must sometimes adapt quickly when multiple injuries happen at once, forcing key players to take on different roles to keep games competitive during a long regular season.",
+          "keyTerms": [
+            {
+              "term": "defenseman",
+              "definition": "A player whose primary job is to protect their team's end of the ice and stop opponents from scoring."
+            },
+            {
+              "term": "shootout",
+              "definition": "A tiebreaker where individual players take turns trying to score on the opposing goalkeeper."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1213/r1759279_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Victor Hedman embraces move to right wing with six Lightning forwards injured",
+              "url": "https://www.espn.com/nhl/story/_/id/50765950/victor-hedman-embraces-shift-forward-depleted-lightning"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-1",
+          "headline": "Hurricanes Beat Bruins 4-1 as Stankoven Scores",
+          "summary": "Logan Stankoven ended a 12-game goal drought on Sunday. His late goal helped the Carolina Hurricanes beat the Boston Bruins 4-1.",
+          "whyItMatters": "Every regular season win helps hockey teams earn points to qualify for the playoffs.",
+          "explainer": "Logan Stankoven ended a 12-game goal drought on Sunday by scoring during the Carolina Hurricanes' 4-1 victory over the Boston Bruins. Stankoven had gone twelve straight games without a goal before finding the net to secure the win for Carolina. Goal droughts can be challenging for offensive players, making a streak-breaking goal an important moment for confidence. Regular season wins grant teams two points in the league standings, which are vital for securing a spot in the postseason playoffs. With this victory, Carolina continues to build its record in the ongoing NHL season.",
+          "keyTerms": [
+            {
+              "term": "goal drought",
+              "definition": "A period of consecutive games in which a player fails to score a goal."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892922.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Stankoven ends goals drought as Hurricanes beat Bruins 4-1",
+              "url": "http://www.espn.com/nhl/recap?gameId=401892922"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cfb",
+      "title": "Sports · College Football",
+      "bricks": [
+        {
+          "id": "sports-cfb-0",
+          "headline": "Jeremiah Smith Wins the Heisman Trophy",
+          "summary": "Ohio State wide receiver Jeremiah Smith won the Heisman Trophy. The award is given to the best player in college football. He is the first wide receiver to win in several years.",
+          "whyItMatters": "Winning college football's top individual award cements Smith's place in sports history and boosts his program's national profile.",
+          "explainer": "The Heisman Trophy is awarded every December to the most outstanding player in college football. Ohio State wide receiver Jeremiah Smith won the award after a historic season leading his team's offense. He had previously won the Maxwell Award for best overall player and the Biletnikoff Award for best receiver. The Heisman is chosen by sports journalists and past winners from across the United States. Smith became one of the few wide receivers to ever win the honor, which usually goes to quarterbacks or running backs.",
+          "keyTerms": [
+            {
+              "term": "Heisman Trophy",
+              "definition": "An annual award given to the top college football player in the United States."
+            }
+          ],
+          "disagreement": null,
+          "update": "Jeremiah Smith won the Heisman Trophy after winning the Maxwell and Biletnikoff awards yesterday.",
+          "importance": 8,
+          "image": "https://a.espncdn.com/photo/2026/1213/r1759245_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Ohio State WR Jeremiah Smith adds Heisman Trophy to résumé",
+              "url": "https://www.espn.com/college-football/story/_/id/50765428/ohio-state-wr-jeremiah-smith-adds-heisman-trophy-resume"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-1",
+          "headline": "Army Defeats Navy 27-24 in Rivalry Game",
+          "summary": "Army beat Navy 27-24 in their annual rivalry game on Saturday. Quarterback Cale Hellums threw two touchdown passes for Army. The two teams combined for five passing touchdowns.",
+          "whyItMatters": "The Army-Navy game is one of the oldest traditions in college sports and brings national pride to military academy fans.",
+          "explainer": "The Army-Navy game is an annual college football rivalry between the U.S. Military Academy and the U.S. Naval Academy. Played at the end of the regular season, the game is a major national tradition that attracts viewers across the country. In this year's matchup, Army won 27-24 behind quarterback Cale Hellums, who threw two touchdown passes. Games between the two academies usually rely heavily on running plays, but this contest featured five total passing touchdowns, which had not happened in the rivalry since at least 1994.",
+          "keyTerms": [
+            {
+              "term": "rivalry game",
+              "definition": "A regular game played between two teams with a long history of competing against each other."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1212/r1759228_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Army beats Navy as teams combine for 5 TDs in offensive showcase",
+              "url": "https://www.espn.com/college-football/story/_/id/50764776/army-beats-navy-teams-combine-5-tds-showcase"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-2",
+          "headline": "Western Michigan Hires Brian Kelly as Football Coach",
+          "summary": "Western Michigan has hired former Notre Dame and LSU coach Brian Kelly. Kelly returns to coach in a region where he spent most of his career.",
+          "whyItMatters": "Hiring a high-profile former major-college coach can change a smaller program's national status and player recruiting.",
+          "explainer": "Western Michigan University hired Brian Kelly as its new head football coach. Kelly is a well-known coach who previously led major programs at Notre Dame and Louisiana State University. The move brings him back to the Midwest region where he spent most of his coaching career. Coaching hires often shape a college program's performance, player recruiting, and overall national visibility for years to come. Fans and analysts will watch to see how quickly he can rebuild the program.",
+          "keyTerms": [
+            {
+              "term": "head coach",
+              "definition": "The main coach responsible for leading a sports team and its staff."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1125/b3faa211-26a0-4eb0-821c-4aa696c300f2/b3faa211-26a0-4eb0-821c-4aa696c300f2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Western Michigan hires ex-Notre Dame, LSU coach Brian Kelly",
+              "url": "https://www.espn.com/college-football/story/_/id/50762876/brian-kelly-agrees-deal-coach-western-michigan"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-3",
+          "headline": "Prairie View A&M Wins Celebration Bowl Championship",
+          "summary": "Prairie View A&M beat South Carolina State 51-34 to win the Celebration Bowl. Quarterback Tevin Carter threw two touchdown passes and ran for two scores. The win gives Prairie View A&M the HBCU national title.",
+          "whyItMatters": "Winning the Celebration Bowl crowns the national champion among historically Black colleges and universities.",
+          "explainer": "Prairie View A&M won the 11th Celebration Bowl by defeating South Carolina State 51-34. The annual game serves as the national championship for football programs at historically Black colleges and universities, known as HBCUs. Prairie View A&M quarterback Tevin Carter led the team by passing for two touchdowns and running for two more scores in the high-scoring victory. The win marks a historic season for Prairie View A&M as they claim the top title in HBCU football.",
+          "keyTerms": [
+            {
+              "term": "HBCU",
+              "definition": "A historically Black college or university in the United States."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1212/r1759174_2_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Prairie View A&M dominates South Carolina State in Celebration Bowl",
+              "url": "https://www.espn.com/college-football/story/_/id/50763626/prairie-view-crushes-south-carolina-st-celebration-bowl"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-4",
+          "headline": "Colorado State Hires Brent Vigen as Head Coach",
+          "summary": "Colorado State has hired Brent Vigen as its new head football coach. Vigen leaves Montana State to take the position with the Rams.",
+          "whyItMatters": "Changing head coaches alters team strategy, staff leadership, and player roster decisions for the upcoming season.",
+          "explainer": "Colorado State University hired Brent Vigen away from Montana State to lead its football program. Vigen leaves Montana State after leading his former team to strong postseason runs in the FCS division. Head coaching hires are critical moments for college sports programs as new leaders rebuild staff, retain current players, and recruit new talent. Colorado State hopes Vigen can build a winning culture and improve the team's standing in its conference in the coming seasons.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1213/r1759596_2_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Colorado State hires Montana State's Vigen as football coach",
+              "url": "https://www.espn.com/college-football/story/_/id/50773376/colorado-state-hire-montana-state-brent-vigen-coach"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cbb",
+      "title": "Sports · College Basketball",
+      "bricks": [
+        {
+          "id": "sports-cbb-0",
+          "headline": "No. 14 LSU Defeats Top-Ranked Houston 76-63",
+          "summary": "No. 14 LSU beat top-ranked Houston 76-63 on Sunday. It is LSU's first win over a No. 1 team since 2006. Coach Wade said the Tigers have title aspirations.",
+          "whyItMatters": "The upset victory boosts LSU's national standing and strengthens their postseason championship hopes.",
+          "explainer": "In college basketball, beating the top-ranked team in the country is a major event. The 14th-ranked LSU Tigers defeated the top-ranked Houston Cougars 76 to 63. This was LSU's first victory over a number-one team since the 2006 men's NCAA tournament. Head coach Wade praised the team after the game and stated that LSU has national title aspirations this season. The result boosts LSU's standing in national rankings while dealing Houston a rare loss as both teams continue their college basketball seasons.",
+          "keyTerms": [
+            {
+              "term": "NCAA tournament",
+              "definition": "An annual tournament where top college basketball teams compete for the national championship."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1213/r1759675_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "LSU topples No. 1 Houston as Wade touts Tigers' title aspirations",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50774852/lsu-topples-no-1-houston-wade-touts-title-aspirations"
+            }
+          ]
+        },
+        {
+          "id": "sports-cbb-1",
+          "headline": "Iowa Beats Western Illinois 76-49",
+          "summary": "Iowa beat Western Illinois 76-49 on Sunday night. Trevin Jirak scored 21 points for Iowa. Cooper Koch added 19 points in the win.",
+          "whyItMatters": "The regular-season win gives Iowa momentum and gives fans a look at strong individual player performances.",
+          "explainer": "The Iowa men's basketball team defeated Western Illinois with a score of 76 to 49 on Sunday night. Trevin Jirak scored 21 points for Iowa while making eight of his twelve shots. Teammate Cooper Koch contributed 19 points by making seven of his ten shots from the field. Regular-season games like this help college teams build their record and give players opportunities to refine their play. The win offers Iowa fans an encouraging display of scoring efficiency early in the season.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920729.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Trevin Jirak has 21 points, Cooper Koch adds 19 as Iowa beats Western Illinois 76-49",
+              "url": "http://www.espn.com/ncb/recap?gameId=401920729"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mls",
+      "title": "Sports · MLS",
+      "bricks": [
+        {
+          "id": "sports-mls-0",
+          "headline": "Vancouver and New England Advance to MLS Cup Final",
+          "summary": "The Vancouver Whitecaps and New England Revolution advanced to the MLS Cup final. Vancouver beat St. Louis City, and New England beat Charlotte FC 2-0. Neither team has ever won the championship trophy.",
+          "whyItMatters": "Fans of both teams will see one club win its first league title.",
+          "explainer": "The Vancouver Whitecaps and New England Revolution won their conference final matches on Saturday to reach the MLS Cup final. Vancouver defeated St. Louis City to advance, while New England beat Charlotte FC 2-0. This victory gives New England its sixth chance to win the championship game. Neither team has ever won the MLS Cup before in franchise history. Following the match, St. Louis goalkeeper Roman Bürki criticized Vancouver's artificial turf surface, claiming it was not suitable for a final. The two winning teams will now play each other to crown a new league champion.",
+          "keyTerms": [
+            {
+              "term": "MLS Cup",
+              "definition": "The final championship game of the Major League Soccer season."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1213/r1759530_1024x576_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bürki slams Whitecaps turf field after loss: 'Not worth playing a final on'",
+              "url": "https://www.espn.com/soccer/story/_/id/50771931/burki-whitecaps-turf-field-loss-st-louis"
+            },
+            {
+              "name": "ESPN",
+              "title": "Conference final talking points: Vancouver, New England on verge of first MLS Cup",
+              "url": "https://www.espn.com/soccer/story/_/id/50768970/mls-conference-finals-mls-cup-vancouver-new-england"
+            },
+            {
+              "name": "ESPN",
+              "title": "White fires Vancouver Whitecaps back to MLS Cup final, to take on New England",
+              "url": "https://www.espn.com/soccer/story/_/id/50766182/vancouver-whitecaps-st-louis-city-mls-western-conference-final"
+            },
+            {
+              "name": "ESPN",
+              "title": "New England Revolution beat Charlotte FC to reach 6th MLS Cup, seeks 1st title",
+              "url": "https://www.espn.com/soccer/story/_/id/50765445/new-england-revolution-charlotte-fc-mls-eastern-conference-final"
+            }
+          ]
+        },
+        {
+          "id": "sports-mls-1",
+          "headline": "Inter Miami in Contract Talks With Luis Suárez for 2027",
+          "summary": "Inter Miami is negotiating a new contract deal with Luis Suárez for 2027. His previous contract expired after the 2026 MLS playoffs ended.",
+          "whyItMatters": "Inter Miami fans may get to watch the star player stay with the team for another season.",
+          "explainer": "Inter Miami CF is currently in talks with star forward Luis Suárez about a contract extension for the 2027 season. Negotiations began after his previous deal expired at the conclusion of the 2026 MLS playoffs. The team is trying to bring back the veteran soccer player for another year of competition. If the two sides agree on terms, Suárez will remain on Inter Miami's roster next year. Discussions are still ongoing between the team and the player, and no final contract has been signed yet.",
+          "keyTerms": [
+            {
+              "term": "Contract extension",
+              "definition": "An agreement that adds more time to an athlete's existing contract."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2025/0624/r1510550_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Inter Miami still in negotiations with Luis Suárez over new deal for 2027",
+              "url": "https://www.espn.com/soccer/story/_/id/50746442/inter-miami-negotiations-luis-suarez-new-contract"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-epl",
+      "title": "Sports · Premier League",
+      "bricks": [
+        {
+          "id": "sports-epl-0",
+          "headline": "Arsenal Beat Bournemouth 4-1 to Extend League Lead",
+          "summary": "Arsenal ended a four-game winless run with a 4-1 victory over Bournemouth. Captain Martin Ødegaard scored twice to help his team win. The result puts Arsenal six points clear at the top of the Premier League.",
+          "whyItMatters": "The victory helps Arsenal stay in first place as they chase the Premier League championship.",
+          "explainer": "Arsenal had drawn four straight Premier League matches before facing Bournemouth at Emirates Stadium. Bournemouth midfielder Tyler Adams conceded two penalties during the game, helping Arsenal build a strong second-half performance. Arsenal captain Martin Ødegaard led the team by scoring two goals. Head coach Mikel Arteta said the players took responsibility for their recent poor results to earn the victory. The win increases Arsenal's lead over the rest of the Premier League to six points, giving the club momentum as the season continues.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Arsenal ended a month-long winless run by beating Bournemouth 4-1 to move six points clear.",
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1213/r1759472_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Mikel Arteta: Arsenal players 'took ownership' for bad run as Bournemouth win stops the rot",
+              "url": "https://www.espn.com/soccer/story/_/id/50770648/mikel-arteta-arsenal-bournemouth-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "VAR review: Was USMNT's Tyler Adams unlucky to concede two penalties for Bournemouth?",
+              "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology"
+            },
+            {
+              "name": "ESPN",
+              "title": "Arsenal end winless run with Bournemouth thumping, go six points clear",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401878746"
+            },
+            {
+              "name": "ESPN",
+              "title": "Arsenal ratings: Martin Ødegaard stars with 9/10 and brace vs. Bournemouth",
+              "url": "https://www.espn.com/soccer/story/_/id/50768432/arsenal-bournemouth-premier-league-player-ratings"
+            },
+            {
+              "name": "ESPN",
+              "title": "Premier League recap: Arsenal beat Bournemouth as Adams concedes two penalties",
+              "url": "https://www.espn.com/soccer/story/_/id/50744502/premier-league-live-updates-arsenal-bournemouth"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-1",
+          "headline": "Manchester City and Chelsea Draw 3-3 in Thriller",
+          "summary": "Manchester City and Chelsea played to a 3-3 draw at the Etihad Stadium. The match featured five second-half goals and multiple lead changes. A late own goal by Chelsea's Levi Colwill tied the game for City.",
+          "whyItMatters": "The draw gives both teams one point in the league standings after a closely fought match between top rivals.",
+          "explainer": "Manchester City hosted Chelsea in a high-scoring match that saw lead changes and video review decisions. After a close first half, the teams scored five goals combined in the second half. Chelsea player Levi Colwill accidentally turned the ball into his own net late in the game, allowing Manchester City to equalize. Man City forward Erling Haaland missed two late scoring chances, but manager Enzo Maresca supported his striker after the match. Both teams accepted the result without complaining about referee decisions.",
+          "keyTerms": [
+            {
+              "term": "own goal",
+              "definition": "An own goal occurs when a player accidentally scores into their own team's net."
+            }
+          ],
+          "disagreement": null,
+          "update": "Manchester City and Chelsea played out a 3-3 draw following five second-half goals.",
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1212/r1759118_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Man City, Chelsea play out six-goal draw featuring VAR drama and bizarre own goal",
+              "url": "https://www.espn.com/soccer/story/_/id/50762482/man-city-chelsea-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Enzo Maresca backs Erling Haaland despite costly misses in Chelsea draw",
+              "url": "https://www.espn.com/soccer/story/_/id/50763322/enzo-maresca-erling-haaland-chelsea"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man City and Chelsea refuse to 'cry' about VAR after dramatic draw",
+              "url": "https://www.espn.com/soccer/story/_/id/50763442/man-city-chelsea-var-premier-league-maresca-alonso-anderson"
+            },
+            {
+              "name": "ESPN",
+              "title": "Late drama, VAR controversy and goals aplenty: Man City-Chelsea had it all",
+              "url": "https://www.espn.com/soccer/story/_/id/50762439/manchester-city-chelsea-var-premier-league-reaction"
+            },
+            {
+              "name": "ESPN",
+              "title": "Morgan Rogers explains handcuffs celebration with Cole Palmer after hotel incident",
+              "url": "https://www.espn.com/soccer/story/_/id/50762950/cole-palmer-morgan-rogers-chelsea"
+            },
+            {
+              "name": "ESPN",
+              "title": "Premier League recap: Manchester City draw with Chelsea after frantic end",
+              "url": "https://www.espn.com/soccer/story/_/id/50743504/premier-league-live-updates-liverpool-man-city-chelsea"
+            },
+            {
+              "name": "ESPN",
+              "title": "Levi Colwill own goal sees Man City snatch point from Chelsea in thriller",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401878742"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-2",
+          "headline": "Manchester United Suffer 2-1 Defeat to Crystal Palace",
+          "summary": "Manchester United lost 2-1 to bottom-place Crystal Palace at Selhurst Park. Bryan Mbeumo scored a second-half goal for United, but the team could not equalize. The defeat increased concerns about United's risk of relegation.",
+          "whyItMatters": "The loss leaves Manchester United further down the league standings and deepens their struggle to avoid relegation.",
+          "explainer": "Manchester United suffered a 2-1 defeat against Crystal Palace, a team fighting to move out of last place in the Premier League. Palace built a lead at Selhurst Park before Manchester United's Bryan Mbeumo scored late in the second half. United were unable to score another goal to tie the game. Manager Mauricio Pochettino acknowledged the team's ongoing difficulties after the match. The result marks another setback for United's defense and deepens concerns about where the team will finish in the standings this season.",
+          "keyTerms": [
+            {
+              "term": "relegation",
+              "definition": "Relegation is the movement of a sports team down to a lower division due to poor performance."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1213/r1759565_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "If Man United keep defending this way, relegation from Premier League is certain",
+              "url": "https://www.espn.com/soccer/story/_/id/50771893/man-united-defense-relegation-premier-league-stats-analysis"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man United relegation fears grow after disastrous loss to bottom club Crystal Palace",
+              "url": "https://www.espn.com/soccer/story/_/id/50772220/man-united-crystal-palace-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man United crisis deepens further after loss to bottom club Crystal Palace",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401879207"
+            },
+            {
+              "name": "ESPN",
+              "title": "Mauricio Pochettino 'open' to helping Man United appoint new director of football",
+              "url": "https://www.espn.com/soccer/story/_/id/50759917/mauricio-pochettino-man-united-director-football"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-3",
+          "headline": "Liverpool Draw 0-0 With Leeds as Van Dijk Misses Match",
+          "summary": "Liverpool played to a 0-0 draw against Leeds United at home. Captain Virgil van Dijk missed the game, ending his run of 53 consecutive Premier League starts. Liverpool struggled to score despite creating chances.",
+          "whyItMatters": "The scoreless draw keeps Liverpool from earning three points to move higher up in the league standings.",
+          "explainer": "Liverpool failed to score in a 0-0 draw against Leeds United at home. The match marked the end of Liverpool captain Virgil van Dijk's streak of 53 straight Premier League starts after he was ruled out of the game. Without their captain on the field, Liverpool controlled play but could not convert their chances into goals. Head coach Andoni Iraola said he was not worried about the team's goal drought despite hearing boos from home fans after the final whistle. Leeds earned a point by holding Liverpool scoreless.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Liverpool drew 0-0 with Leeds after defender Virgil van Dijk missed his first match in 54 starts.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1212/r1759102_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Andoni Iraola unconcerned by Liverpool goal drought, boos after Leeds draw",
+              "url": "https://www.espn.com/soccer/story/_/id/50762260/andoni-iraola-liverpool-leeds-boos"
+            },
+            {
+              "name": "ESPN",
+              "title": "Liverpool miss chance to put pressure on rivals as Leeds battle for 0-0 draw",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401878743"
+            },
+            {
+              "name": "ESPN",
+              "title": "Virgil van Dijk streak over! Liverpool captain misses Leeds tie, ends 53-game run",
+              "url": "https://www.espn.com/soccer/story/_/id/50760364/virgil-van-dijk-streak-liverpool-leeds-injured"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-4",
+          "headline": "Manchester City Financial Misconduct Appeal to Start Monday",
+          "summary": "Manchester City will begin its appeal on Monday against a verdict of serious financial misconduct. Meanwhile, former mayor Andy Burnham published records detailing 54 events involving the club during his time in office.",
+          "whyItMatters": "The appeal outcome could have serious legal and financial consequences for one of the Premier League's biggest clubs.",
+          "explainer": "Manchester City is set to begin its appeal on Monday against a ruling that found the club guilty of serious financial misconduct. Sources confirmed the timing of the legal proceedings. In a separate development, former Greater Manchester Mayor Andy Burnham released public records showing 54 official events and interactions related to Manchester City during his term in office. The documents provide a detailed record of political and administrative contacts with the club leading up to the appeal.",
+          "keyTerms": [
+            {
+              "term": "appeal",
+              "definition": "An appeal is a formal request to a higher authority to review and change a legal decision."
+            }
+          ],
+          "disagreement": null,
+          "update": "Manchester City's appeal against a financial misconduct ruling is set to begin on Monday.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1121/r1748896_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Man City appeal against financial misconduct verdict to begin Monday - sources",
+              "url": "https://www.espn.com/soccer/story/_/id/50769808/man-city-appeal-guilty-verdict"
+            },
+            {
+              "name": "ESPN",
+              "title": "Andy Burnham publishes Man City records detailing 54 events during time as mayor",
+              "url": "https://www.espn.com/soccer/story/_/id/50753950/andy-burnham-man-city-54-events"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-laliga",
+      "title": "Sports · La Liga",
+      "bricks": [
+        {
+          "id": "sports-laliga-0",
+          "headline": "Barcelona Beats Málaga 6-0 for 10th Straight Victory",
+          "summary": "Barcelona won 6-0 against Málaga on Saturday. Gabriel Jesus and Fermín López each scored two goals. This was Barcelona's 10th straight win in La Liga.",
+          "whyItMatters": "The victory keeps Barcelona strong at the top of the league standings for its fans.",
+          "explainer": "Barcelona defeated Málaga 6-0 on Saturday to earn their 10th consecutive win in La Liga. Players Gabriel Jesus and Fermín López both scored twice during the match, while Raphinha also scored his 27th goal of the season. The victory keeps Barcelona performing strongly in the Spanish league title race. Málaga remains at the bottom of the league standings following the loss. After the match, Barcelona manager Hansi Flick praised Raphinha's performance and impact on the team. This winning streak gives Barcelona strong momentum as the Spanish league season continues.",
+          "keyTerms": [
+            {
+              "term": "La Liga",
+              "definition": "The top professional soccer league in Spain."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1212/r1759167_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Barcelona's Hansi Flick: It was love at first sight with Raphinha",
+              "url": "https://www.espn.com/soccer/story/_/id/50763495/hansi-flick-raphinha-barcelona"
+            },
+            {
+              "name": "ESPN",
+              "title": "Gabriel Jesus scores brace as Barcelona rout Málaga for 10th straight win",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401882770"
+            }
+          ]
+        },
+        {
+          "id": "sports-laliga-1",
+          "headline": "Real Madrid Beats Osasuna 5-0 at Bernabeu",
+          "summary": "Real Madrid beat Osasuna 5-0 on Sunday. Five different players scored goals, including Vinicius Junior. Four of the goals came in the second half.",
+          "whyItMatters": "The big win helps Real Madrid stay near the top of the La Liga title race.",
+          "explainer": "Real Madrid earned a 5-0 win against Osasuna at the Bernabeu stadium on Sunday. The team scored four of its five goals during the second half of the game. Five different players scored for Real Madrid during the match, including Vinicius Junior, who scored a notable goal. Former manager José Mourinho spoke after the game, telling fans to leave Vinicius Junior in peace following his recent struggles. The victory gives Real Madrid three points in the La Liga standings as they continue to compete for the Spanish league title.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1213/r1759658_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Mourinho asks fans to leave Vini 'in peace' after stunning Madrid goal",
+              "url": "https://www.espn.com/soccer/story/_/id/50774596/mourinho-vincius-junior-real-madrid"
+            },
+            {
+              "name": "ESPN",
+              "title": "Real Madrid cruise to rout of Osasuna with five different scorers",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401882769"
+            }
+          ]
+        },
+        {
+          "id": "sports-laliga-2",
+          "headline": "Atlético Madrid Draws 2-2 With Valencia in La Liga",
+          "summary": "Atlético Madrid drew 2-2 against Valencia. Atlético lost the lead twice during the match. The result hurts the team's position in the league title race.",
+          "whyItMatters": "The draw costs Atlético Madrid valuable points as they try to keep pace with league leaders.",
+          "explainer": "Atlético Madrid played to a 2-2 draw against Valencia in La Liga action. Atlético took the lead twice during the game, but Valencia managed to equalize both times to earn a point. The draw means Atlético Madrid loses more ground in the Spanish league title race, falling further behind the top teams in the league standings. Dropping points against Valencia creates a setback for Atlético's chances of keeping up with title contenders like Barcelona and Real Madrid as the soccer season continues.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1213/r1759440_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Atlético Madrid stumble again, lose more ground in title race with Valencia draw",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401882776"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-bundesliga",
+      "title": "Sports · Bundesliga",
+      "bricks": [
+        {
+          "id": "sports-bundesliga-0",
+          "headline": "Bayern Munich Drops to Third Place After Hoffenheim Loss",
+          "summary": "Bayern Munich lost 3-1 to Hoffenheim on Sunday. The defeat caused Bayern to drop to third place in the Bundesliga title race. The team continues to struggle in recent league games.",
+          "whyItMatters": "This loss hurts Bayern Munich's chances of winning the German league championship this season.",
+          "explainer": "Bayern Munich suffered a 3-1 defeat against Hoffenheim on Sunday, causing them to fall to third place in the Bundesliga standings. The loss hurts Bayern Munich's chances in the German soccer title race as they drop further behind the top teams. Bayern Munich is one of the most successful clubs in German soccer history, so falling to third place is a major setback for the team and its supporters. With fewer games left to make up ground, every defeat makes it harder for them to win the championship this season.",
+          "keyTerms": [
+            {
+              "term": "Bundesliga",
+              "definition": "The top professional soccer league in Germany."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1213/r1759487_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bayern Munich lose again to sink to third in Bundesliga",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401884707"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-seriea",
+      "title": "Sports · Serie A",
+      "bricks": [
+        {
+          "id": "sports-seriea-0",
+          "headline": "Lazio Beats Roma 2-1 in Rome Derby",
+          "summary": "Lazio won 2-1 against Roma in the Rome derby on Sunday. A penalty goal by Mattia Zaccagni secured the victory. Unbeaten Lazio now holds a six-point lead at the top of Serie A.",
+          "whyItMatters": "This derby win widens Lazio's lead at the top of the Serie A standings over rival Roma.",
+          "explainer": "Lazio defeated cross-town rival Roma 2-1 on Sunday to remain undefeated in Serie A. The match was heated and saw Roma's coach get sent off by the referee. Mattia Zaccagni scored the winning goal for Lazio from a penalty kick. With this victory, Lazio extended its lead at the top of the league table to six points over Roma. The win gives Lazio a strong cushion as the team continues its impressive unbeaten run this season, while Roma missed a key opportunity to close the gap at the top of the Italian league.",
+          "keyTerms": [
+            {
+              "term": "Derby",
+              "definition": "A sports match played between two rival teams from the same city or region."
+            },
+            {
+              "term": "Penalty",
+              "definition": "A free kick taken from a spot near the goal after a foul."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1213/r1759397_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Unbeaten Lazio extend Serie A lead with derby win as Roma coach sent off",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401875007"
+            }
+          ]
+        },
+        {
+          "id": "sports-seriea-1",
+          "headline": "AC Milan Draws 1-1 With Napoli",
+          "summary": "AC Milan tied 1-1 with Napoli on Sunday. Christian Pulisic and Scott McTominay scored the goals. The result ended Milan's five-game winning streak and kept them from moving into second place.",
+          "whyItMatters": "The draw prevents AC Milan from moving up to second place in the Serie A standings.",
+          "explainer": "AC Milan played to a 1-1 draw against Napoli on Sunday, bringing an end to Milan's five-game winning streak in Serie A. Christian Pulisic and Scott McTominay each scored a goal during the match. Because of the draw, AC Milan missed the opportunity to climb into second place in the league table. The result keeps both teams tightly contested in the upper portion of the standings as they compete for top spots in Italian soccer.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1213/r1759601_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Pulisic, McTominay trade goals in AC Milan draw with Napoli",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401875028"
+            }
+          ]
+        },
+        {
+          "id": "sports-seriea-2",
+          "headline": "Inter Milan Drops Yann Bisseck After Reported Car Crash",
+          "summary": "Inter Milan left defender Yann Bisseck out of their squad for Sunday's game against Torino. Italian media reported that Bisseck was involved in a car crash before the match.",
+          "whyItMatters": "Inter Milan had to play without defender Yann Bisseck after his sudden removal from the match squad.",
+          "explainer": "Inter Milan removed defender Yann Bisseck from their match squad ahead of Sunday's Serie A fixture against Torino. The decision came after Italian media reported that Bisseck was involved in a car crash. Inter Milan did not immediately release further official details regarding the reported incident or the player's condition. The defender's sudden absence forced Inter Milan to adjust its team lineup for the game against Torino as Italian media outlets covered the news.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1212/r1758980_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Inter Milan drop Yann Bisseck from squad after reported car crash",
+              "url": "https://www.espn.com/soccer/story/_/id/50760275/inter-milan-yann-bisseck-car-crash"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-ligue1",
+      "title": "Sports · Ligue 1",
+      "bricks": [
+        {
+          "id": "sports-ligue1-0",
+          "headline": "PSG Beat Paris FC 2-0 to Lead Ligue 1",
+          "summary": "Paris Saint-Germain beat Paris FC 2-0 in a local derby match. Vitinha and Quentin Ndjantou scored the goals for PSG. The win moves PSG 11 points clear at the top of Ligue 1.",
+          "whyItMatters": "This win strengthens PSG's lead at the top of the French soccer standings for fans following the league title race.",
+          "explainer": "Paris Saint-Germain won 2-0 against Paris FC in a derby match between two teams from the French capital. Midfielder Vitinha scored the first goal, and Quentin Ndjantou added a second goal to seal the victory. Paris FC tried to come back, but PSG kept control of the game. With this win, PSG expands its lead at the top of Ligue 1 to 11 points over the second-place team. The result keeps PSG in a strong position to win another league title this season, while giving their local fans bragging rights in Paris.",
+          "keyTerms": [
+            {
+              "term": "Ligue 1",
+              "definition": "The top professional soccer league in France."
+            },
+            {
+              "term": "Derby",
+              "definition": "A sports match between two teams from the same city or local area."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1212/r1759081_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "PSG go 11 points clear in Ligue 1 with straightforward derby win over Paris FC",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401876370"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-ucl",
+      "title": "Sports · Champions League",
+      "bricks": [
+        {
+          "id": "sports-ucl-0",
+          "headline": "Slavia Prague Stuns Bayern Munich 5-3 in Champions League",
+          "summary": "Slavia Prague defeated Bayern Munich 5-3 in a Champions League match. The unexpected loss ended Bayern Munich's long unbeaten home record in the tournament.",
+          "whyItMatters": "The surprising result hurts Bayern Munich in the standings and boosts Slavia Prague's chances of advancing.",
+          "explainer": "Slavia Prague earned a surprising 5-3 victory over Bayern Munich at the Allianz Arena in Germany. The defeat ended Bayern Munich's long unbeaten streak in home Champions League matches. Bayern Munich has historically been one of European soccer's most dominant teams, making the high-scoring loss a rare setback on their home field. Meanwhile, Slavia Prague secured three crucial points in the Champions League group phase standings. Analysts noted that Bayern Munich now faces a tougher path in the tournament than expected, while Slavia Prague gained significant momentum heading into the final matches of the league phase.",
+          "keyTerms": [
+            {
+              "term": "Allianz Arena",
+              "definition": "The home stadium of German soccer club Bayern Munich."
+            },
+            {
+              "term": "League phase",
+              "definition": "The stage of the tournament where teams play a set group of opponents."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1210/r1758193_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Soccer's main characters: Arsenal, Bayern Munich have issues that need fixing",
+              "url": "https://www.espn.com/soccer/story/_/id/50741954/champions-league-arsenal-bayern-munich-main-characters"
+            },
+            {
+              "name": "ESPN",
+              "title": "Champions League talking points: Bayern Munich stunned by Slavia, Mbappé runs riot",
+              "url": "https://www.espn.com/soccer/story/_/id/50732988/champions-league-talking-points-bayern-munich-kylian-mbappe"
+            },
+            {
+              "name": "ESPN",
+              "title": "Bayern humiliated 5-3 by Slavia Prague as historic UCL marks crumble",
+              "url": "https://www.espn.com/soccer/story/_/id/50726016/bayern-munich-humiliated-home-champions-league-historic"
+            }
+          ]
+        },
+        {
+          "id": "sports-ucl-1",
+          "headline": "Mbappé Breaks Record as Real Madrid Advances in Champions League",
+          "summary": "Real Madrid defeated Arsenal 4-2 in the Champions League to win their sixth straight match. Kylian Mbappé scored twice, setting a tournament record by scoring in eight consecutive games.",
+          "whyItMatters": "Real Madrid secured a spot in the next round, while Arsenal faces mounting pressure after another loss.",
+          "explainer": "Real Madrid defeated Arsenal 4-2 to maintain a perfect record of six wins in six Champions League matches this season. The victory officially secured Real Madrid a spot in the round of 16 knockout stage. Striker Kylian Mbappé scored just 88 seconds into the match and added a second goal later in the game. His performance extended his Champions League scoring streak to eight straight matches, surpassing a historic mark previously held by Lionel Messi. Real Madrid manager José Mourinho praised his team's clinical attack, while Arsenal manager Mikel Arteta criticized his team's poor defensive start as Arsenal's winless streak continued.",
+          "keyTerms": [
+            {
+              "term": "Round of 16",
+              "definition": "The first round of knockout games in a tournament where losing teams are eliminated."
+            }
+          ],
+          "disagreement": null,
+          "update": "Real Madrid secured a spot in the round of 16, and Kylian Mbappé set a new record by scoring in eight straight tournament games.",
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1210/r1758052_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Kylian Mbappé: Harry Kane 'deserved' Ballon d'Or but 'I was sad'",
+              "url": "https://www.espn.com/soccer/story/_/id/50739884/kylian-mbappe-ballon-dor-real-madrid"
+            },
+            {
+              "name": "ESPN",
+              "title": "José Mourinho on 'crazy' Kylian Mbappé goal for Real Madrid: 'How can I comment?'",
+              "url": "https://www.espn.com/soccer/story/_/id/50740297/mbappe-goal-arsenal-real-madrid-champions-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Haaland looks past Mbappé wonder-goal, praises Bellingham and Ødegaard",
+              "url": "https://www.espn.com/soccer/story/_/id/50739975/haaland-real-madrid-arsenal-champions-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Mikel Arteta rues Arsenal's 'impossible to imagine' start in loss to Real Madrid",
+              "url": "https://www.espn.com/soccer/story/_/id/50735971/arsenal-real-madrid-start-mikel-arteta-champions-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "José Mourinho: Real Madrid able to \"exploit the Arsenal DNA\"",
+              "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Jude Bellingham: José Mourinho the reason for 'really complete' Real Madrid form",
+              "url": "https://www.espn.com/soccer/story/_/id/50739936/jude-bellingham-jose-mourinho-real-madrid"
+            },
+            {
+              "name": "ESPN",
+              "title": "Kylian Mbappé, Real Madrid on another level Arsenal's winless run continues",
+              "url": "https://www.espn.com/soccer/story/_/id/50734994/champions-league-madrid-kylian-mbappe-rips-arsenal-apart"
+            },
+            {
+              "name": "ESPN",
+              "title": "Jude Bellingham defends 'underrated' Ezri Konsa after Kylian Mbappé masterclass",
+              "url": "https://www.espn.com/soccer/story/_/id/50735843/jude-bellingham-ezri-konsa-kylian-mbappe-real-madrid-arsenal"
+            },
+            {
+              "name": "ESPN",
+              "title": "Mbappé double topples Arsenal as records from Ronaldo, Messi fall",
+              "url": "https://www.espn.com/soccer/story/_/id/50734545/kylian-mbappe-lionel-messi-real-madrid-arsenal"
+            }
+          ]
+        },
+        {
+          "id": "sports-ucl-2",
+          "headline": "Porto Defeats Liverpool 2-1 as Van Dijk Misses Match",
+          "summary": "Porto defeated Liverpool 2-1 in their Champions League matchup. Liverpool defender Virgil van Dijk was left out of the game to avoid risking an injury.",
+          "whyItMatters": "The loss drops points for Liverpool in the Champions League standings while they wait to see if their star defender can return.",
+          "explainer": "Liverpool suffered a 2-1 defeat against Porto in a Champions League match. Star defender Virgil van Dijk was not risked for the game after Andoni Iraola chose not to play him. Van Dijk will be assessed prior to Liverpool's next match to check his physical condition. Without Van Dijk on the field, Liverpool fell short against Porto in the international tournament. Teams compete in the Champions League to earn points and advance to the knockout phase, making every match outcome important. Liverpool will now monitor Van Dijk's fitness closely as they prepare for their upcoming matches in the competition.",
+          "keyTerms": [
+            {
+              "term": "Defender",
+              "definition": "A player whose main job is to stop the opposing team from scoring."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/0916/r1717362_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Virgil van Dijk injury update: Andoni Iraola didn't 'risk' Liverpool defender",
+              "url": "https://www.espn.com/soccer/story/_/id/50739618/virgil-van-dijk-injury-andoni-iraola-liverpool"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-f1",
+      "title": "Sports · Formula 1",
+      "bricks": [
+        {
+          "id": "sports-f1-0",
+          "headline": "McLaren Loses Appeal Over Lando Norris Penalty",
+          "summary": "McLaren lost its appeal against a five-second penalty for Lando Norris at the Abu Dhabi Grand Prix. Because the appeal failed, Red Bull keeps third place in the 2026 team standings.",
+          "whyItMatters": "This decision locks in the final 2026 team standings, which determines official prize money for racing teams.",
+          "explainer": "McLaren asked race officials to review a five-second penalty given to driver Lando Norris during the Abu Dhabi Grand Prix. The penalty had changed the final points tally for the season. Officials rejected the appeal. As a result, the race standings remain unchanged. Red Bull stays in third place in the 2026 Constructors' Championship, ahead of McLaren. Championship standings are vital for teams because higher positions bring millions of dollars in official prize money and prestige for future seasons. Formula 1 teams rely heavily on these end-of-year standings for official revenue.",
+          "keyTerms": [
+            {
+              "term": "Constructors' Championship",
+              "definition": "The season-long competition where Formula 1 teams earn points based on their drivers' race results."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756345_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "McLaren fail Lando Norris appeal, Red Bull remain third in constructors'",
+              "url": "https://www.espn.com/f1/story/_/id/50759351/mclaren-lando-norris-red-bull"
+            }
+          ]
+        },
+        {
+          "id": "sports-f1-1",
+          "headline": "Kimi Antonelli Receives First Formula 1 Trophy",
+          "summary": "Kimi Antonelli received his first Formula 1 world championship trophy at a ceremony in Shanghai, China. Four-time champion Max Verstappen did not attend the event.",
+          "whyItMatters": "For racing fans, the annual ceremony officially celebrates the new world champion at the end of the season.",
+          "explainer": "Kimi Antonelli officially accepted his first Formula 1 world championship trophy during the International Automobile Federation gala in Shanghai, China. The annual gala is where trophies are handed out to season champions across motorsport categories. Four-time champion Max Verstappen did not attend the ceremony. Receiving the driver trophy marks the formal conclusion of Antonelli's winning championship campaign. For fans and teams, the event celebrates the top drivers of the year before teams begin preparing for the next season. The ceremony officially concludes the racing year for drivers and teams.",
+          "keyTerms": [
+            {
+              "term": "FIA",
+              "definition": "The governing body that sets rules and runs major international motorsport competitions."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1212/r1758993_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Kimi Antonelli finally collects F1 title trophy as Max Verstappen misses FIA gala",
+              "url": "https://www.espn.com/f1/story/_/id/50752394/kimi-antonelli-formula-1-championship-fia-max-verstappen"
+            },
+            {
+              "name": "ESPN",
+              "title": "FIA awards 2026: How to watch, full schedule and who will be there",
+              "url": "https://www.espn.com/f1/story/_/id/50754332/fia-awards-2026-kimi-antonelli-schedule-where"
+            }
+          ]
+        },
+        {
+          "id": "sports-f1-2",
+          "headline": "Aston Martin Ends Deal With Defence Tech Firm Ondas",
+          "summary": "Aston Martin's Formula 1 team ended its sponsorship deal with American technology company Ondas. The team cut ties less than one month after announcing the deal.",
+          "whyItMatters": "Major sponsorship changes affect how racing teams get funding for building and testing their cars.",
+          "explainer": "Aston Martin's Formula 1 team has ended its corporate sponsorship contract with Ondas, a technology company based in the United States that works with defense systems. The decision comes less than a month after the partnership was first announced. Formula 1 teams rely on commercial sponsor deals to help fund their expensive operations, car development, and engineering budgets throughout the racing season. Dropping a major corporate partner so quickly after signing is unusual in high-level motorsport, where teams carefully manage commercial relationships and brand image.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1213/r1759507_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Aston Martin terminate sponsorship deal with Israel-linked defence firm Ondas",
+              "url": "https://www.espn.com/f1/story/_/id/50771320/aston-martin-ondas-israel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-tennis",
+      "title": "Sports · Tennis",
+      "bricks": []
+    },
+    {
+      "id": "sports-golf",
+      "title": "Sports · Golf",
+      "bricks": [
+        {
+          "id": "sports-golf-0",
+          "headline": "Five Golfers Earn PGA Tour Cards at Q-School",
+          "summary": "Five golfers earned full spots on the PGA Tour on Sunday. Greyson Sigg, Rico Hoey, Adrien Dumont de Chassart, Matthew Watkins, and Thomas Ponder secured the five available spots at qualifying school.",
+          "whyItMatters": "Earning a PGA Tour card allows these players to compete at the highest level of men's professional golf next season.",
+          "explainer": "Professional golf features different levels of competition, and the PGA Tour is the top men's circuit in North America. Qualifying school, often called Q-school, is an intense tournament where players compete for a very limited number of official membership cards. On Sunday, five golfers finished at the top of the event to claim their spots: Greyson Sigg, Rico Hoey, Adrien Dumont de Chassart, Matthew Watkins, and Thomas Ponder. Holding a PGA Tour card gives players regular entry into major tournaments, where they can compete against the world's best golfers and play for significant prize money throughout the upcoming season.",
+          "keyTerms": [
+            {
+              "term": "PGA Tour",
+              "definition": "The top professional golf tour for men in North America."
+            },
+            {
+              "term": "Q-school",
+              "definition": "A qualifying tournament where golfers compete to earn membership on a tour."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1213/r1759610_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sigg, Hoey, Dumont de Chassart, Watkins, Ponder get PGA Tour cards at Q-school",
+              "url": "https://www.espn.com/golf/story/_/id/50773417/greyson-sigg-5-secure-pga-tour-cards-q-school"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
