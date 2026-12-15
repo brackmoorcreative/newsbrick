@@ -1,0 +1,2681 @@
+{
+  "version": 1,
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T06:54:20.422Z",
+  "model": "gemini-3.7-flash, gemini-3.5-flash-lite, gemini-3.5-flash",
+  "categories": [
+    {
+      "id": "top-world",
+      "title": "Top Stories · World",
+      "bricks": [
+        {
+          "id": "top-world-0",
+          "headline": "G20 Leaders Meet as US Signs Deals With India and Vietnam",
+          "summary": "World leaders met in Florida for the annual G20 summit. Leaders discussed trade, artificial intelligence, and the war in Ukraine. During the meeting, the United States signed major trade deals with India and Vietnam to lower taxes on exported goods.",
+          "whyItMatters": "Trade agreements between major nations can change the prices of everyday goods, open new job markets, and reshape international ties.",
+          "explainer": "The Group of 20, or G20, brings together leaders from major global economies to discuss worldwide challenges. At this year's summit in Florida, world leaders debated several tough issues, including international trade rules, artificial intelligence safeguards, and how to end the war in Ukraine. During the meetings, United States President Donald Trump signed significant new bilateral trade deals with India and Vietnam. Officials said these agreements are designed to lower tariffs on goods leaving the United States, helping American agriculture, defense, and aerospace businesses. British Prime Minister Andy Burnham also spoke with leaders about establishing shared global safety standards for artificial intelligence before the United Kingdom hosts the summit next year.",
+          "keyTerms": [
+            {
+              "term": "G20",
+              "definition": "An international group of large economies that meets regularly to discuss global financial and political issues."
+            },
+            {
+              "term": "tariff",
+              "definition": "A government tax placed on goods imported from or exported to other countries."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/49ed7d3950c8faacca552b63f44071a70077aa78/178_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=49282d791a3089ad307c29281aab0d38",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "World leaders gather at Trump’s Mar-a-lago resort – as it happened",
+              "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "G20 summit opens with leaders divided on Ukraine war, international trade",
+              "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "India and US sign $500bn trade deal",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+              "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "US signs trade deals with Vietnam and India at G20",
+              "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
+              "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety"
+            },
+            {
+              "name": "BBC News",
+              "title": "Diplomacy and Trump branding collide at G20 summit",
+              "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-1",
+          "headline": "Brazilian Indigenous Leader Raoni Metuktire Dies at 94",
+          "summary": "Revered Brazilian Indigenous leader Raoni Metuktire has died in Brazil. He was known worldwide for spending decades fighting to protect the Amazon rainforest and defend Indigenous rights. He often worked with global celebrities and leaders to bring attention to environmental destruction.",
+          "whyItMatters": "His lifelong campaign helped protect the Amazon rainforest, which plays a major role in regulating the global climate.",
+          "explainer": "Raoni Metuktire was a leader of the Mebengokre, or Kayapo, people in Brazil. He became one of the most recognizable voices in the world defending the Amazon rainforest. Known for his traditional lip plate and feather headdress, Metuktire spent several decades campaigning against illegal deforestation and the loss of Indigenous territory. In the late 1980s, he gained international attention after touring globally with British musician Sting to call for the protection of native lands and the environment. Over his long life, Metuktire met with presidents, popes, and environmental activists worldwide. Leaders and conservationists remembered him as a courageous guardian who dedicated his entire life to safeguarding the planet's largest tropical forest.",
+          "keyTerms": [
+            {
+              "term": "Indigenous",
+              "definition": "Describes the original people who lived in a region before others arrived."
+            },
+            {
+              "term": "deforestation",
+              "definition": "The clearing or thinning of forests by humans."
+            }
+          ],
+          "disagreement": "Sources differ on Raoni Metuktire's exact age, with some stating he was 94 and others estimating his age was between 89 and 94.",
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88a7/live/63a7a260-f83d-11f1-a177-cdd300155b36.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+              "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "DW",
+              "title": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
+              "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+              "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil"
+            }
+          ]
+        },
+        {
+          "id": "top-world-2",
+          "headline": "Colombia Cuts Diplomatic Relations With Cuba and Nicaragua",
+          "summary": "Colombian President Abelardo de la Espriella has ended his country's official ties with Cuba and Nicaragua. He ordered their diplomats to leave the country. The decision fulfilled a major promise the president made during his election campaign.",
+          "whyItMatters": "Ending official relations can make regional diplomacy harder and affect citizens traveling or doing business between these nations.",
+          "explainer": "President Abelardo de la Espriella announced that Colombia is formally severing diplomatic relations with Cuba and Nicaragua. As part of this decision, Colombia ordered diplomats representing both nations to exit the country. Cutting ties between countries means closing official embassies and ending formal government communications. De la Espriella had promised to make this move during his presidential campaign, signaling a sharp change in Colombia's foreign policy in Latin America. In addition to expelling the diplomats, Colombian officials announced plans to extradite four suspects to the United States over an alleged plot against the president, saying the individuals belong to a rebel group that American authorities consider a terrorist organization.",
+          "keyTerms": [
+            {
+              "term": "diplomatic relations",
+              "definition": "Official communication and formal cooperation between the governments of two nations."
+            },
+            {
+              "term": "extradite",
+              "definition": "To officially hand over a person accused of a crime to another government for trial."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Colombia severs diplomatic ties with Cuba and Nicaragua",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Colombia plans to extradite four suspects to US over plot against president",
+              "url": "https://www.aljazeera.com/news/2026/12/15/colombia-plans-to-extradite-four-suspects-to-us-over-plot-against-president?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
+              "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-3",
+          "headline": "Morocco Appoints Its First Ambassador to Israel",
+          "summary": "Morocco has named its first ambassador to Israel, choosing Zineb Bentahila for the role. The move deepens ties between the two nations. It came shortly after Israel formed a new government led by Prime Minister Gadi Eisenkot.",
+          "whyItMatters": "Stronger diplomatic ties between Arab nations and Israel can shift political alliances and stability across the Middle East and North Africa.",
+          "explainer": "Morocco's King Mohammed VI appointed Zineb Bentahila as the country's first official ambassador to Israel. The appointment is a major step in formalizing and deepening relations between the North African nation and Israel. Ties between the two countries have been developing since they agreed to normalize relations, but appointing an ambassador represents a stronger commitment. The decision came shortly after Israel swore in a new government under Prime Minister Gadi Eisenkot, who has Moroccan Jewish family roots. Moroccan officials expressed hope that the move would help improve broader relations across the region, while the Israeli prime minister welcomed the appointment as an exciting milestone for Israeli citizens with Moroccan heritage.",
+          "keyTerms": [
+            {
+              "term": "ambassador",
+              "definition": "An official representative sent by a government to live in and work with another country."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/c278db3fac13f8e6ff9f0460a8bee23c1564c5e0/531_0_4764_3814/master/4764.jpg?width=140&quality=85&auto=format&fit=max&s=d1a916872776cdd7c7671b44f25580e4",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Morocco appoints first ambassador to Israel to deepen ties",
+              "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador"
+            },
+            {
+              "name": "BBC News",
+              "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
+              "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-4",
+          "headline": "Warren Buffett Will Leaves Wealth to Charity and Staff",
+          "summary": "Famous American investor Warren Buffett has revealed his will. He plans to leave nearly all of his fortune to charity. His wife and three children will inherit $160 million, and longtime office workers will receive millions in gifts.",
+          "whyItMatters": "How mega-billionaires distribute their fortunes can direct billions of dollars into charities and public projects around the world.",
+          "explainer": "Warren Buffett, one of the world's most successful and wealthy investors, has shared the details of his will. Buffett decided to donate the vast majority of his fortune to charitable causes rather than passing it down to build a family dynasty. Under the terms of his will, his wife will inherit $100 million and his three children will receive $20 million each, which makes up less than one percent of his total wealth. In addition, Buffett set aside millions of dollars to reward longtime employees at Berkshire Hathaway headquarters. His longtime assistant and chief financial officer will receive multi-million dollar payouts, and other long-serving staff members will each receive $100,000.",
+          "keyTerms": [
+            {
+              "term": "will",
+              "definition": "A legal document that states what should happen to a person's property and money after they die."
+            },
+            {
+              "term": "charity",
+              "definition": "An organization that gives money, food, or help to people in need."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/d74524224e6cbb5f4aedae46565b2c2d2ecbdd5a/0_0_2839_2272/master/2839.jpg?width=140&quality=85&auto=format&fit=max&s=ed2c0c09dd71dfa38e2a070acff60da7",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Legendary investor Warren Buffett’s will revealed",
+              "url": "https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Warren Buffett’s will sets aside millions for his longtime employees",
+              "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details"
+            },
+            {
+              "name": "BBC News",
+              "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+              "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-world",
+      "title": "Politics · World",
+      "bricks": [
+        {
+          "id": "politics-world-0",
+          "headline": "G20 Summit Opens in Florida",
+          "summary": "World leaders are meeting in Florida for the annual G20 summit. Talks focus on international trade, energy costs, and wars abroad. Leaders are also discussing rules for artificial intelligence.",
+          "whyItMatters": "Decisions made at this meeting can change global trade, affect energy prices, and alter international relations.",
+          "explainer": "The G20, or Group of Twenty, is an international forum where leaders from major developed and developing economies meet to discuss global economic issues. This year's summit is taking place at a resort in Florida, bringing together heads of state from around the world. Key agenda items include hammering out trade agreements, managing rising energy costs, and addressing ongoing global conflicts such as the war in Ukraine. Leaders are also trying to find common ground on safety standards for artificial intelligence.",
+          "keyTerms": [
+            {
+              "term": "G20",
+              "definition": "A group of major countries that meet to discuss the world economy and global problems."
+            }
+          ],
+          "disagreement": null,
+          "update": "The summit entered its final day of talks in Florida before the G20 presidency is handed over to the UK for next year.",
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/49ed7d3950c8faacca552b63f44071a70077aa78/178_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=49282d791a3089ad307c29281aab0d38",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "World leaders gather at Trump’s Mar-a-lago resort – as it happened",
+              "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "G20 summit opens with leaders divided on Ukraine war, international trade",
+              "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+              "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "G20 summit opens at Trump's golf resort with AI, energy and trade on agenda",
+              "url": "https://www.pbs.org/newshour/show/g20-summit-opens-at-trumps-golf-resort-with-ai-energy-and-trade-on-agenda"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
+              "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-1",
+          "headline": "US and India Sign Trade Deal at G20",
+          "summary": "The United States and India signed a major trade deal during the G20 summit. Officials say the agreement will lower tariffs on US exports. It aims to boost American agriculture, defense, and aerospace sectors.",
+          "whyItMatters": "Trade agreements can change the prices of imported goods and affect jobs in farming and manufacturing.",
+          "explainer": "US and Indian officials officially signed a bilateral trade agreement on the sidelines of the G20 summit in Florida after weeks of negotiations. According to US leaders, the deal is designed to lower tariffs on American exports, which should make it easier and cheaper for US companies to sell goods abroad. The pact specifically aims to support and grow the American agriculture, defense, and aerospace industries.",
+          "keyTerms": [
+            {
+              "term": "Tariff",
+              "definition": "A tax placed on goods imported from other countries."
+            }
+          ],
+          "disagreement": null,
+          "update": "Leaders finalized and signed the agreement at the G20 summit following previous announcements that a deal was close.",
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/917f/live/339ca9a0-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "India and US sign $500bn trade deal",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "US signs trade deals with Vietnam and India at G20",
+              "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH: U.S. and India sign trade deal at G20 summit, but details are scarce",
+              "url": "https://www.pbs.org/newshour/politics/watch-u-s-and-india-sign-trade-deal-at-g20-summit-but-details-are-scarce"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-2",
+          "headline": "New Israeli Government Launches Inquiry Into Oct. 7",
+          "summary": "Israel's new government has created a state commission of inquiry into the 2023 October 7 attacks. The investigation will examine decisions made by former leaders. It is expected to take years to complete.",
+          "whyItMatters": "This official investigation looks into accountability and government decisions surrounding a major national security crisis.",
+          "explainer": "Israel's new government, led by Prime Minister Gadi Eisenkot, has established an official state commission of inquiry to investigate the security failures and government decisions surrounding the October 7, 2023, attacks. The probe is expected to take years and will scrutinize actions taken by former Prime Minister Benjamin Netanyahu and other top officials over more than a decade. The inquiry marks a major political shift for the country's leadership.",
+          "keyTerms": [
+            {
+              "term": "Commission of inquiry",
+              "definition": "An official, independent group set up by a government to investigate a major event or failure."
+            }
+          ],
+          "disagreement": null,
+          "update": "The newly established government formally launched the inquiry as part of a promised series of policy and leadership changes.",
+          "importance": 8,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/israel-power-shift-1024x684.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
+              "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Israel launches Oct. 7 inquiry after years of Netanyahu resistance",
+              "url": "https://www.pbs.org/newshour/show/israel-launches-oct-7-inquiry-after-years-of-netanyahu-resistance"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "What to know about Israel's newly launched commission of inquiry into the Oct. 7 attack",
+              "url": "https://www.pbs.org/newshour/world/what-to-know-about-israels-newly-launched-commission-of-inquiry-into-the-oct-7-attack"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-3",
+          "headline": "Judge Dismisses Classified Leak Case Against Ex-FBI Boss",
+          "summary": "A judge has thrown out the criminal case against former FBI head James Comey. The Department of Justice had accused him of leaking classified information. President Donald Trump pledged to refile the charges.",
+          "whyItMatters": "Legal battles involving high-ranking government officials highlight tensions within the nation's justice system.",
+          "explainer": "A federal judge has dismissed a criminal case brought by the Department of Justice against former FBI Director James Comey. The case involved allegations of handling classified information and was the third legal action brought against Comey, who is a prominent critic of President Donald Trump. Comey has strongly denounced the prosecution as an abuse of power, while President Trump stated that the government plans to refile the charges.",
+          "keyTerms": [
+            {
+              "term": "Classified information",
+              "definition": "Sensitive government data that is kept secret to protect national security."
+            }
+          ],
+          "disagreement": null,
+          "update": "A judge officially tossed out the third criminal case brought against Comey by the Justice Department.",
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a06e/live/e00668a0-f829-11f1-bbd8-0b4d8c18bdd2.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Judge throws out classified leak case against former FBI boss James Comey",
+              "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Judge tosses Trump’s classified leak case against ex-FBI head James Comey",
+              "url": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-4",
+          "headline": "Colombia Severs Diplomatic Ties With Cuba and Nicaragua",
+          "summary": "Colombia's President Abelardo de la Espriella has formally cut diplomatic relations with Cuba and Nicaragua. He also ordered their diplomats to leave the country. The move fulfills a campaign promise.",
+          "whyItMatters": "Changes in foreign relations can affect regional diplomacy and agreements between neighboring Latin American countries.",
+          "explainer": "Colombian President Abelardo de la Espriella has officially severed diplomatic ties with the governments of Cuba and Nicaragua. As part of the break, Colombian authorities have ordered all diplomats from both countries to leave the nation immediately. The move fulfills a specific campaign promise made by the president during his election run.",
+          "keyTerms": [
+            {
+              "term": "Diplomatic ties",
+              "definition": "Official political relations and communication maintained between different countries."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Colombia severs diplomatic ties with Cuba and Nicaragua",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
+              "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-world",
+      "title": "Economy · World",
+      "bricks": [
+        {
+          "id": "economy-world-0",
+          "headline": "US Signs New Trade Deals at G20 Summit",
+          "summary": "The United States signed trade deals with Vietnam and India at the G20. Officials say the agreements will lower taxes on American exports and help local farms and businesses. Leaders also discussed global trade and security issues at the meeting.",
+          "whyItMatters": "Trade deals can change the price of everyday goods and affect job markets around the world.",
+          "explainer": "Governments meet at large international gatherings, such as the G20, to discuss global money issues and make trade rules. Trade agreements often lower taxes, known as tariffs, on goods sent between countries. When these taxes go down, companies can buy and sell products more easily across borders, which can change prices for shoppers and alter how much money businesses make.",
+          "keyTerms": [
+            {
+              "term": "Tariffs",
+              "definition": "Taxes placed on goods that are brought in from other countries."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/917f/live/339ca9a0-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "US signs trade deals with Vietnam and India at G20",
+              "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Trade wars, real wars and the economics of the G20",
+              "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-1",
+          "headline": "White House Holds Hearing in Fight to Oust Federal Reserve Governor",
+          "summary": "The White House held a closed-door hearing to move forward with firing Federal Reserve governor Lisa Cook. The battle continues despite a supreme court ruling that a previous attempt to fire her was illegal.",
+          "whyItMatters": "The Federal Reserve helps set interest rates, which directly affects the cost of loans, mortgages, and savings for everyday people.",
+          "explainer": "The Federal Reserve is the central bank of the United States, and it helps manage the country's money supply and interest rates. Leaders of this bank are meant to have independent terms so they can make financial decisions without political pressure. When the White House tries to remove a board member, it raises questions about government control over the nation's banking system and financial rules.",
+          "keyTerms": [
+            {
+              "term": "Federal Reserve",
+              "definition": "The central bank of the United States that handles the country's money and banking system."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/5d13158b9f63ef0edb2e6a14ae7ba733b68fb7d4/1080_0_6078_4864/master/6078.jpg?width=140&quality=85&auto=format&fit=max&s=fd20a7f79eeac7fae73cf949ad2f1831",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+              "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-2",
+          "headline": "BP Agrees to Sell North Sea Assets in Multi-Billion Deal",
+          "summary": "Energy company BP has agreed to a $3.6 billion deal to exit the North Sea after sixty years. The move is expected to spark new debates about the future of oil and gas production in Britain.",
+          "whyItMatters": "Changes in major energy company operations can impact local jobs and the future price and supply of fuel.",
+          "explainer": "Energy companies often buy and sell rights to drill for oil and gas in regions like the North Sea. When a major player leaves an area after decades of work, it changes how local energy is produced and who controls it. This can lead to new conversations about how countries plan to get their power in the future.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c4a2/live/0b953ba0-f7ca-11f1-a177-cdd300155b36.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "What's happening with BP's sell-off in the North Sea?",
+              "url": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+              "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-africa",
+      "title": "World · Africa",
+      "bricks": [
+        {
+          "id": "region-africa-0",
+          "headline": "Deadly Conflict and Attacks Surge in Nigeria",
+          "summary": "Attackers stormed communities in Nigeria and killed 72 people. The country's annual conflict death toll has reached 15,400.",
+          "whyItMatters": "The high level of violence threatens the safety and daily lives of many people living in the region.",
+          "explainer": "Nigeria faces high levels of violence from armed gangs and attackers in areas that lack police protection. Between 3 and 5 December, attackers described by survivors as ethnic Fulanis stormed several communities in the town of Barkin Ladi in Plateau state. They killed 72 people, including five security officers, and burned hundreds of houses. A new report shows that Nigeria's annual death toll from conflict has hit 15,400, making it one of the world's deadliest conflict nations.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/6d6f4822ec5af20d0c4b67c5feced10c6b9f8ed1/644_0_6440_5152/master/6440.jpg?width=140&quality=85&auto=format&fit=max&s=7f9211f98d4ae0dd47ccdf3e730d6aab",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Nigeria’s annual death toll from conflict has hit 15,400. How can it turn the tide?",
+              "url": "https://www.theguardian.com/world/2026/dec/15/nigeria-conflict-related-deaths"
+            },
+            {
+              "name": "BBC News",
+              "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+              "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-1",
+          "headline": "Morocco Appoints Its First Ambassador to Israel",
+          "summary": "King Mohammed VI named Morocco's first ambassador to Israel. The move aims to build closer ties between the two nations.",
+          "whyItMatters": "Diplomatic ties between nations can change trade, travel, and international relations for ordinary citizens.",
+          "explainer": "Morocco has appointed Zineb Bentahila as its first ambassador to Israel. The royal palace announced the new role following the swearing-in of a new Israeli government led by Prime Minister, who has Moroccan Jewish roots. King Mohammed VI expressed hope that the appointment would help mend ties between Israel and the Arab world.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/c278db3fac13f8e6ff9f0460a8bee23c1564c5e0/531_0_4764_3814/master/4764.jpg?width=140&quality=85&auto=format&fit=max&s=d1a916872776cdd7c7671b44f25580e4",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Morocco appoints first ambassador to Israel to deepen ties",
+              "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador"
+            },
+            {
+              "name": "BBC News",
+              "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
+              "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-2",
+          "headline": "Senegal President Enacts Budget to Secure Loan",
+          "summary": "Senegal's president used a decree to pass the 2027 budget. The move bypasses parliament to help unlock an IMF loan.",
+          "whyItMatters": "Government budget decisions can affect the national economy, public services, and the cost of living for citizens.",
+          "explainer": "Senegal's President Faye bypassed parliament to enact the country's 2027 budget. This action was taken to secure a $2.2 billion loan from the International Monetary Fund. Bypassing lawmakers allows the government to meet financial requirements quickly without waiting for a traditional legislative vote.",
+          "keyTerms": [
+            {
+              "term": "Budget",
+              "definition": "A plan for how a government will collect and spend its money."
+            },
+            {
+              "term": "Parliament",
+              "definition": "A group of elected lawmakers who make and pass a country's laws."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
+              "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-3",
+          "headline": "Conflict and Drought Deepen South Sudan Hunger",
+          "summary": "Families in South Sudan are struggling to find enough food. Conflict and drought have forced people to survive on wild fruits.",
+          "whyItMatters": "Severe hunger crises directly threaten the health, safety, and survival of ordinary families and children.",
+          "explainer": "People in South Sudan are going days without food as a severe hunger crisis grips the area. Families are relying on wild fruits and water lilies to stay alive. Ongoing conflict and a lack of rain have destroyed farms and left millions facing extreme food shortages.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Going days without food: Inside South Sudan’s hunger crisis",
+              "url": "https://www.aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-4",
+          "headline": "Kenyan Gangs Use TikTok to Offer Political Services",
+          "summary": "Organized groups known as goons are using TikTok in Kenya. They advertise services to intimidate political rivals.",
+          "whyItMatters": "Political intimidation and election violence can put public safety at risk during civic events.",
+          "explainer": "Organized groups in Kenya, often called goons, are using TikTok to advertise their services to politicians. These groups have previously caused chaos at political rallies and protests by disrupting events and intimidating rivals. A new study by a Nairobi research organization highlights how these gangs are moving their recruitment online ahead of expected political unrest.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://i.guim.co.uk/img/media/941097716aec0d13622772ab9fe5f7488c8d9c6e/417_0_4167_3333/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=97ba4bfa44d80c54972f4466d4be51bd",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+              "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-asia",
+      "title": "World · Asia & Pacific",
+      "bricks": [
+        {
+          "id": "region-asia-0",
+          "headline": "China Earthquake Kills Dozens in Freezing Weather",
+          "summary": "A strong earthquake struck a rural area in north-west China. At least 61 people died as homes collapsed. Rescuers are searching for trapped survivors in freezing temperatures.",
+          "whyItMatters": "People living in the affected region face the loss of their homes and loved ones, while freezing weather makes rescue work dangerous and urgent.",
+          "explainer": "A strong earthquake with a magnitude of 5.4 hit a rural and mountainous part of Gansu province in north-west China early on Monday. The shaking caused many homes and buildings to collapse, leaving dozens of people trapped under the rubble. Rescue workers and local authorities are currently searching through snow and freezing temperatures to find survivors and help those affected by the disaster.",
+          "keyTerms": [
+            {
+              "term": "magnitude",
+              "definition": "A number that shows how much energy an earthquake releases."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/e93a7ac9e4732f1e6d548d7c5f8f82e72fd84560/127_0_3841_3072/master/3841.jpg?width=140&quality=85&auto=format&fit=max&s=014691ddf35ff5ea6952bfaf0bedfd4c",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Rescuers race to find survivors after 5.4 magnitude earthquake in China - video",
+              "url": "https://www.theguardian.com/world/video/2026/dec/14/rescuers-race-to-find-survivors-after-54-magnitude-earthquake-in-china-video"
+            },
+            {
+              "name": "BBC News",
+              "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+              "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+              "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-1",
+          "headline": "US and India Sign Major Trade Deal",
+          "summary": "The US and India have signed a major trade deal. Leaders say the agreement will lower taxes on goods and help boost agriculture and business.",
+          "whyItMatters": "Trade agreements can change the prices of everyday goods and affect job markets in both countries.",
+          "explainer": "Leaders from the United States and India have overseen the signing of a large trade agreement. The pact is designed to lower tariffs, which are taxes on imported goods, making it easier for businesses to sell products across borders. Officials state the agreement will support American agriculture, defense, and aerospace, while also strengthening economic ties between the two nations.",
+          "keyTerms": [
+            {
+              "term": "tariff",
+              "definition": "A tax placed on goods brought in from another country."
+            }
+          ],
+          "disagreement": null,
+          "update": "Unlike yesterday's agreement between India and Canada, today features a major trade deal signed between the US and India.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/917f/live/339ca9a0-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "India and US sign $500bn trade deal",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "US signs trade deals with Vietnam and India at G20",
+              "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-2",
+          "headline": "Japanese Crime Boss Sentenced to Death",
+          "summary": "A Japanese court has sentenced a crime boss to death. He directed violent robberies from a prison in the Philippines, including one that killed an elderly woman.",
+          "whyItMatters": "This case highlights how modern criminal gangs can use technology and social media across borders to organize violent crimes.",
+          "explainer": "A Japanese court sentenced Yuki Watanabe to death for his role as the remote ringleader of a violent criminal network. Prosecutors showed that Watanabe directed crimes from behind bars in the Philippines, using social media to hire people for robberies in Japan. One of these robberies resulted in the death of a 90-year-old woman. Reports indicate this is the first time a Japanese court has given a death sentence for a robbery resulting in a single death.",
+          "keyTerms": [
+            {
+              "term": "ringleader",
+              "definition": "The leader of a group of people who are committing crimes."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/536b/live/1121d510-f82e-11f1-bbd8-0b4d8c18bdd2.png",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Japan crime boss sentenced to death for directing \"Luffy\" robberies while detained",
+              "url": "https://www.bbc.co.uk/news/articles/cqx2xzx1lx9ro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Japan sentences remote ringleader of tokuryū crime gang to death",
+              "url": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-3",
+          "headline": "North Korea Sets New Nuclear Goals",
+          "summary": "North Korea has announced plans to update its nuclear program. State media reported the decision following visits by leadership amid regional talks.",
+          "whyItMatters": "Actions regarding nuclear programs can increase political tensions and affect safety in the region and around the world.",
+          "explainer": "North Korean state media announced that the country plans to make changes and build up its nuclear program. The move comes as leaders continue to reject calls to give up their nuclear weapons. Observers note this announcement follows recent visits by top officials and comes during ongoing political discussions involving the United States and South Korea.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "North Korea sets nuclear programme goals, defying calls to denuclearise",
+              "url": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-europe",
+      "title": "World · Europe",
+      "bricks": [
+        {
+          "id": "region-europe-0",
+          "headline": "European Central Bank Reveals New Euro Banknote Designs",
+          "summary": "The European Central Bank has chosen a new look for euro banknotes featuring wildlife and rivers. The redesigned money could be in use by the early 2030s.",
+          "whyItMatters": "Everyone who uses the euro currency will eventually handle these new bills when they replace older designs.",
+          "explainer": "The European Central Bank runs monetary policy for the countries that use the euro. It has chosen a new design for euro paper money, featuring birds and rivers on one side and European institutions on the other. This is the first major redesign of the currency since it was created. The new bills are expected to enter circulation by the early 2030s, meaning everyday shoppers and businesses will eventually swap their current cash for the new versions.",
+          "keyTerms": [
+            {
+              "term": "European Central Bank",
+              "definition": "The central bank responsible for the euro and monetary policy of the eurozone."
+            },
+            {
+              "term": "Circulation",
+              "definition": "Money that is currently in use within a country or region."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f52/live/5c6293a0-f812-11f1-8073-15395a926516.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "First major redesign of euro banknotes revealed",
+              "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Storks and kingfishers to feature on redesigned euro banknotes",
+              "url": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-1",
+          "headline": "UK Prepares New Defense Plans After Russian Cyber-Attack",
+          "summary": "The UK military has created new defense plans against Russian threats. British officials stated that Russian hackers targeted the country's electricity network last summer.",
+          "whyItMatters": "Cyber-attacks on national infrastructure can disrupt electricity, heat, and daily services for millions of ordinary people.",
+          "explainer": "Britain's armed forces have developed fresh war-fighting plans to protect the UK and NATO from potential Russian attacks. The head of the military warned that the UK's defense capabilities face temporary gaps as old equipment is retired before replacements are ready. Meanwhile, the prime minister blamed Russian intelligence hackers for a cyber-attack on the UK energy grid last summer, promising a strong response.",
+          "keyTerms": [
+            {
+              "term": "NATO",
+              "definition": "An alliance of North American and European countries pledged to defend each other."
+            },
+            {
+              "term": "Infrastructure",
+              "definition": "The basic systems a society needs to function, like power grids and transport."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/55714c0633f4e0d33b60e0718d4d36568c7463e5/177_0_4578_3662/master/4578.jpg?width=140&quality=85&auto=format&fit=max&s=462b0945abfbde2e5dc1a3c99079d1b8",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "UK has new plans to defend itself and Nato from Russian attack, defence chief says",
+              "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says"
+            },
+            {
+              "name": "BBC News",
+              "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
+              "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "How Russian hackers are targeting UK infrastructure – The Latest",
+              "url": "https://www.theguardian.com/news/video/2026/dec/14/how-russia-is-using-cyber-attacks-to-target-uk-infrastructure-the-latest"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-2",
+          "headline": "Serbians Return Home After Deadly Factory Explosions",
+          "summary": "Residents in Serbia are returning to damaged homes after massive explosions at a weapons plant killed 14 people. Prosecutors are investigating the cause, and sabotage has not been ruled out.",
+          "whyItMatters": "The disaster displaced thousands of people and caused widespread damage to homes and property in the local community.",
+          "explainer": "Police escorted residents wearing protective gear back to their damaged homes to collect belongings following a series of massive pre-dawn explosions at a state-owned explosives factory in a Belgrade suburb. The blasts killed at least 14 people, injured over 1,700, and forced thousands from their homes. Criminal prosecutors and defense officials are investigating the cause, noting that human error, mechanical failure, or sabotage are all being considered.",
+          "keyTerms": [
+            {
+              "term": "Sabotage",
+              "definition": "The deliberate damage of equipment or property to hinder an activity or operation."
+            }
+          ],
+          "disagreement": null,
+          "update": "Families are returning to collect belongings while prosecutors investigate whether sabotage caused the blasts.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/088934be1a58f2ab250e0d0c6e98c6cf1d2c4d95/580_0_2898_2319/master/2898.jpg?width=140&quality=85&auto=format&fit=max&s=eb4e5e49408cf4eb0fe82ac92e7904fc",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Serbians return to devastated homes to collect belongings after deadly factory blasts",
+              "url": "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return"
+            },
+            {
+              "name": "BBC News",
+              "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
+              "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "What we know about the deadly Serbia factory blast",
+              "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "DW",
+              "title": "Serbian prosecutors probe deadly blast at explosives factory",
+              "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-world-4025-rdf"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-3",
+          "headline": "Far-Right Parties Make Political Moves in Germany and Spain",
+          "summary": "A far-right party in Germany is moving to exit a regional public broadcaster. Meanwhile, reports highlight growing support for far-right politics among young voters in Spain.",
+          "whyItMatters": "Shifts in political leadership and media rules can change the laws, public services, and information available to citizens.",
+          "explainer": "The far-right Alternative for Germany party, which recently took power in the eastern state of Saxony-Anhalt, scheduled a vote to withdraw the state from a regional public broadcaster. The party criticized the broadcaster as biased. At the same time, new data from Spain showed that a significant portion of young adults view the national far-right party favorably, highlighting a broader trend of political shifts among youth in Europe.",
+          "keyTerms": [
+            {
+              "term": "Public Broadcaster",
+              "definition": "Media organizations funded largely by public fees to serve the public interest."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/63be805408191f47018e4042fdab9297efb6260e/500_192_4340_3472/master/4340.jpg?width=140&quality=85&auto=format&fit=max&s=78b249e6a13757aab868d52abe11f623",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Saxony-Anhalt’s far-right government moves to exit German public broadcaster",
+              "url": "https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster"
+            },
+            {
+              "name": "The Guardian",
+              "title": "The Guardian view on Europe’s youthful far-right voters: mainstream political leaders must wake up | Editorial",
+              "url": "https://www.theguardian.com/commentisfree/2026/dec/14/the-guardian-view-on-europes-youthful-far-right-voters-mainstream-political-leaders-must-wake-up"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-latam",
+      "title": "World · Latin America",
+      "bricks": [
+        {
+          "id": "region-latam-0",
+          "headline": "Colombia Severs Diplomatic Ties With Cuba and Nicaragua",
+          "summary": "Colombian President Abelardo de la Espriella has formally cut diplomatic ties with Cuba and Nicaragua. He also ordered their diplomats to leave the country, fulfilling a promise made during his election campaign.",
+          "whyItMatters": "This sudden diplomatic break changes foreign relations and travel between Colombia and its neighbors.",
+          "explainer": "Colombian President Abelardo de la Espriella has made good on a campaign promise by officially cutting all diplomatic ties with Cuba and Nicaragua. As part of this major foreign policy shift, his government ordered diplomats from both countries to leave Colombia immediately. Such drastic steps are rare and mark a sharp turn in how Colombia interacts with other nations in the region.",
+          "keyTerms": [
+            {
+              "term": "Diplomatic ties",
+              "definition": "Official political and communication links between different countries."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Colombia severs diplomatic ties with Cuba and Nicaragua",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
+              "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-1",
+          "headline": "Revered Brazilian Indigenous Leader Raoni Metuktire Dies",
+          "summary": "Brazil's most revered Indigenous leader, Raoni Metuktire, has died at the age of 94. He spent decades fighting to protect the Amazon rainforest and Indigenous lands, gaining global fame in the 1980s.",
+          "whyItMatters": "The loss of this prominent voice weakens the defense of the Amazon rainforest and the rights of Indigenous communities.",
+          "explainer": "Raoni Metuktire, a respected elder of the Mebêngôkre Indigenous people also known as the Kayapó, has passed away. Known for his iconic lip plate and bright yellow feather headdress, he dedicated his life to stopping environmental destruction in the Amazon. He first brought global attention to his cause during an international tour in the 1980s with musician Sting, becoming a powerful symbol for conservation.",
+          "keyTerms": [
+            {
+              "term": "Indigenous",
+              "definition": "People who are native to a land and lived there before settlers arrived."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88a7/live/63a7a260-f83d-11f1-a177-cdd300155b36.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+              "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+              "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-2",
+          "headline": "Armed Attacks Kill At Least 13 People in Colombia",
+          "summary": "At least 13 people were killed in an armed attack in a guerrilla-controlled region of Colombia. The violence comes as armed groups clash with the right-wing government's recent security crackdowns.",
+          "whyItMatters": "Spikes in violence threaten the safety of ordinary residents living in areas controlled by armed groups.",
+          "explainer": "At least 13 people died in a violent armed attack in Padilla, Colombia, marking part of a deadly wave of violence across the country. President Abelardo de la Espriella has launched military raids against guerrillas, cartels, and paramilitary groups since taking office in August. Security forces say these attacks are a violent retaliation against the government's efforts to clamp down on rebel-controlled areas.",
+          "keyTerms": [
+            {
+              "term": "Guerrilla",
+              "definition": "A member of an independent armed group that fights against a government."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1a0/live/f7707480-f7cb-11f1-a177-cdd300155b36.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "At least 13 killed in armed attack in Colombia, president says",
+              "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
+              "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-3",
+          "headline": "Venezuela Announces Large Presidential Pardon for Prisoners",
+          "summary": "Venezuela's interim government, led by Delcy Rodriguez, has announced the country's largest presidential pardon. The move follows heavy pressure from the US and local opposition groups to release political prisoners.",
+          "whyItMatters": "This decision could lead to the release of imprisoned family members and friends, easing tensions for many citizens.",
+          "explainer": "Venezuela's interim government, headed by Delcy Rodriguez, has declared a major presidential pardon. This action comes after mounting international pressure, particularly from the United States and political opponents, demanding the release of those detained for political reasons. While details are still emerging, pardons can offer freedom to individuals held by the state, altering the political landscape.",
+          "keyTerms": [
+            {
+              "term": "Pardon",
+              "definition": "An official forgiveness of a crime that lets a prisoner go free."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon",
+              "url": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-4",
+          "headline": "Mexican Influencer Shot Dead During Live Stream",
+          "summary": "Mexican influencer and business owner Carlos Aguilar was shot and killed while livestreaming a promotion. Police are investigating the violent incident.",
+          "whyItMatters": "Crime rates and public violence continue to threaten the daily safety of business owners and creators in Mexico.",
+          "explainer": "Carlos Aguilar, a known Mexican influencer and business owner who went by the name 'El Soras', was shot dead while broadcasting live on the internet. He was in the middle of a promotional livestream when the attack happened. Such public acts of violence highlight ongoing security concerns affecting internet personalities and local merchants in parts of Mexico.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Mexican influencer shot dead during livestream",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/mexican-influencer-shot-dead-during-livestream-3?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-mideast",
+      "title": "World · Middle East",
+      "bricks": [
+        {
+          "id": "region-mideast-0",
+          "headline": "Israel Approves Inquiry Into October 7 Attacks",
+          "summary": "Israel’s new government approved a state inquiry into the October 7, 2023, attacks. The decision fulfills a campaign promise by Prime Minister Gadi Eisenkot and will put the leadership of former Prime Minister Benjamin Netanyahu under close review.",
+          "whyItMatters": "This inquiry addresses the security failures of the deadliest day in Israel's history, directly examining government and military actions that affected the safety of millions.",
+          "explainer": "The Israeli government has officially approved a state commission of inquiry to investigate the security failures that allowed the Hamas-led attacks on October 7, 2023, to happen. This was a key promise made by Prime Minister Gadi Eisenkot, who recently took office after ousting long-serving leader Benjamin Netanyahu. The investigation means Netanyahu's past leadership will face intense scrutiny regarding how the state and military handled the historic crisis.",
+          "keyTerms": [
+            {
+              "term": "Commission of Inquiry",
+              "definition": "An official, independent group set up by a government to investigate a major event or failure."
+            }
+          ],
+          "disagreement": null,
+          "update": "The new government has officially approved the state inquiry into the 2023 attacks, a move previously resisted by former leader Benjamin Netanyahu.",
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f7/live/de9fe650-f7d2-11f1-8195-9b194497d3ab.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+              "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Israel’s new government approves inquiry into 7 October 2023 attacks",
+              "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-1",
+          "headline": "Conflict Escalates as Israel Strikes Lebanon and Yemen Hit",
+          "summary": "The Israeli military launched strikes in eastern Lebanon aimed at weapons production. Meanwhile, Houthi-run media reported that a Saudi-led airstrike on a prison facility in Yemen killed dozens of people.",
+          "whyItMatters": "Escalating military strikes across the region threaten the safety and daily lives of civilians caught in the crossfire of ongoing Middle East conflicts.",
+          "explainer": "Violence has flared across several fronts in the Middle East. The Israeli military carried out air strikes in eastern Lebanon, stating the target was weapons production under the new government of Prime Minister Gadi Eisenkot. Further south, a detention center in Saada, Yemen, was hit in a Saudi-led coalition airstrike, which Houthi officials claim killed dozens of people. Analysts identified weapon remnants from a British-made munition at the Yemen strike site.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Fighting continues to spread with new Israeli airstrikes in Lebanon and a deadly coalition strike on a prison in Yemen.",
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/7bbf06fae2f2664f6df18c2aaabc4b168c50ba5f/402_0_1349_1080/master/1349.jpg?width=140&quality=85&auto=format&fit=max&s=4d9e96ccc20c2ef6c44a7c5bbeefe685",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
+              "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Iran war live: Rezaei threatens to hit ‘any location’ used for US attacks",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
+              "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-2",
+          "headline": "Morocco Appoints First Ambassador to Israel",
+          "summary": "Morocco named Zineb Bentahila as its first ambassador to Israel. The appointment aims to deepen diplomatic ties between the two countries following a change in Israel's government.",
+          "whyItMatters": "Stronger diplomatic ties between nations can shift political alliances and trade opportunities across the Middle East and North Africa.",
+          "explainer": "King Mohammed VI of Morocco has appointed Zineb Bentahila as the country's first ambassador to Israel. This diplomatic step comes just days after Israel swore in its new government led by Prime Minister Gadi Eisenkot. Israeli leaders welcomed the move, noting its special importance for citizens with Moroccan roots.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Morocco has formally appointed its first ambassador to Israel to strengthen diplomatic ties following recent changes in the Israeli government.",
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/c278db3fac13f8e6ff9f0460a8bee23c1564c5e0/531_0_4764_3814/master/4764.jpg?width=140&quality=85&auto=format&fit=max&s=d1a916872776cdd7c7671b44f25580e4",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Morocco appoints first ambassador to Israel to deepen ties",
+              "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-3",
+          "headline": "Iran Arrests Militant Hijab Advocate in Crackdown",
+          "summary": "Iranian authorities detained Mehri Talebi Darestani, a militant advocate for strict hijab laws. The arrest signals a shift as leaders attempt to manage domestic pressure and criticism during wartime.",
+          "whyItMatters": "Shifts in government enforcement of social rules affect personal freedoms and daily life for citizens living under strict laws.",
+          "explainer": "Iranian authorities arrested Mehri Talebi Darestani for disturbing the peace amid growing criticism of the government. Darestani previously worked as an official promoting virtue and preventing vice, pushing for strict compulsory hijab laws. Observers note the arrest shows authorities are cracking down on perceived extremists as leaders try to build a united front during wartime.",
+          "keyTerms": [
+            {
+              "term": "Hijab",
+              "definition": "A headcovering worn by many Muslim women, which Iran legally requires all women to wear."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/9cbe88b0f8a92dc7527f0d5dea3a47e73173f873/93_0_440_352/master/440.jpg?width=140&quality=85&auto=format&fit=max&s=b71063e0739a0b16aaefbc4bd233e509",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Iran arrests militant hijab advocate in crackdown on perceived extremists",
+              "url": "https://www.theguardian.com/world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "top-us",
+      "title": "Top Stories · United States",
+      "bricks": [
+        {
+          "id": "top-us-0",
+          "headline": "G20 Summit Opens at Florida Golf Resort",
+          "summary": "President Trump is hosting world leaders for the annual G20 summit at his Florida golf resort. The talks focus on artificial intelligence, trade disputes, energy costs, and foreign wars. The U.S. also signed new trade deals with India and Vietnam during the gathering.",
+          "whyItMatters": "Global trade deals and economic policies agreed upon at the summit can affect jobs, prices, and international commerce for everyday people.",
+          "explainer": "The G20, or Group of Twenty, is an international forum where leaders from the world's major economies meet to discuss global economic issues. This year's summit is taking place at a private golf resort in Florida owned by U.S. President Donald Trump. Leaders are tackling major topics such as the rise of artificial intelligence, global energy supplies, and ongoing trade talks. During the meetings, the United States signed trade agreements with both India and Vietnam aimed at lowering tariffs and boosting American exports.",
+          "keyTerms": [
+            {
+              "term": "G20",
+              "definition": "A group of leaders from twenty of the world's largest economies who meet to discuss global money and trade issues."
+            },
+            {
+              "term": "Tariff",
+              "definition": "A tax placed by a government on goods imported from other countries."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/917f/live/339ca9a0-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "US signs trade deals with Vietnam and India at G20",
+              "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "G20 summit opens at Trump's golf resort with AI, energy and trade on agenda",
+              "url": "https://www.pbs.org/newshour/show/g20-summit-opens-at-trumps-golf-resort-with-ai-energy-and-trade-on-agenda"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH: U.S. and India sign trade deal at G20 summit, but details are scarce",
+              "url": "https://www.pbs.org/newshour/politics/watch-u-s-and-india-sign-trade-deal-at-g20-summit-but-details-are-scarce"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH: U.S. and Vietnam sign trade deal that ends nearly all tariffs on American goods",
+              "url": "https://www.pbs.org/newshour/politics/watch-u-s-and-vietnam-sign-trade-deal-that-ends-nearly-all-tariffs-on-american-goods"
+            },
+            {
+              "name": "BBC News",
+              "title": "Diplomacy and Trump branding collide at G20 summit",
+              "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+              "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing"
+            },
+            {
+              "name": "NPR",
+              "title": "Trump's Florida G20 summit begins Monday with some notable absences",
+              "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit"
+            }
+          ]
+        },
+        {
+          "id": "top-us-1",
+          "headline": "Supreme Court Allows Ten Commandments in Classrooms",
+          "summary": "The Supreme Court has decided to leave in place state laws requiring public schools in Texas and Louisiana to display the Ten Commandments in classrooms. The court turned away legal challenges arguing the rules violated the U.S. Constitution. In Texas, the law specifies that the displayed text must be the King James version.",
+          "whyItMatters": "This decision impacts the rules and religious displays inside public school classrooms for students and families in those states.",
+          "explainer": "State laws in Texas and Louisiana require public school classrooms to display the Ten Commandments. Opponents challenged these laws in court, arguing they violated the constitutional separation of church and state. However, the U.S. Supreme Court declined to block the rules, allowing the state requirements to remain in place for now. In Texas, the law specifically mandates that the posted version of the Ten Commandments must be the King James Bible text.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://www.pbs.org/newshour/app/uploads/2026/12/scotusdec14-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "News Wrap: Supreme Court allows states to require Ten Commandments in classrooms",
+              "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-allows-states-to-require-ten-commandments-in-classrooms"
+            },
+            {
+              "name": "BBC News",
+              "title": "US Supreme Court allows laws requiring schools to display the Ten Commandments",
+              "url": "https://www.bbc.co.uk/news/articles/cq702ddk8w4xo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+              "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments"
+            }
+          ]
+        },
+        {
+          "id": "top-us-2",
+          "headline": "Judge Dismisses Classified Leak Case Against James Comey",
+          "summary": "A federal judge dismissed a criminal case against former FBI Director James Comey. The Justice Department had accused Comey of authorizing a leak of classified information to a journalist. The judge ruled that prosecutors missed the 10-year legal time limit to bring charges, though the president stated the case will be refiled.",
+          "whyItMatters": "High-profile legal battles involving top federal law enforcement officials draw public attention to how the nation's justice system handles sensitive government information.",
+          "explainer": "Federal prosecutors previously filed a criminal case against former FBI Director James Comey, alleging he leaked classified information to a member of the media. A federal judge threw out the case, explaining that the government waited too long and missed the 10-year legal deadline, known as a statute of limitations, required for an indictment. President Trump indicated that the Department of Justice plans to refile the case.",
+          "keyTerms": [
+            {
+              "term": "Classified information",
+              "definition": "Secret government material that is protected to safeguard national security."
+            },
+            {
+              "term": "Indictment",
+              "definition": "A formal charge or accusation of a serious crime made by a grand jury."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a06e/live/e00668a0-f829-11f1-bbd8-0b4d8c18bdd2.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Judge throws out classified leak case against former FBI boss James Comey",
+              "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "News Wrap: Supreme Court allows states to require Ten Commandments in classrooms",
+              "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-allows-states-to-require-ten-commandments-in-classrooms"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Judge dismisses classified leak case against former FBI director James Comey",
+              "url": "https://www.pbs.org/newshour/politics/judge-dismisses-classified-leak-case-against-former-fbi-director-james-comey"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-us",
+      "title": "Politics · United States",
+      "bricks": [
+        {
+          "id": "politics-us-0",
+          "headline": "White House Holds Unusual Hearing for Fed Governor Lisa Cook",
+          "summary": "The White House held a hearing to weigh mortgage fraud claims against Federal Reserve Governor Lisa Cook. Cook did not take part, and letters show no active criminal investigation.",
+          "whyItMatters": "This dispute directly affects the leadership of the central bank, which sets interest rates that impact everyday borrowing costs for mortgages, cars, and credit cards.",
+          "explainer": "President Trump attempted to fire Federal Reserve Governor Lisa Cook over mortgage fraud accusations, leading the White House to hold an extraordinary hearing. Critics have dismissed the proceeding as a kangaroo court because Cook chose not to participate. Meanwhile, documents released by her lawyers reveal that top White House officials acknowledge there is no active Department of Justice criminal investigation into her.",
+          "keyTerms": [
+            {
+              "term": "Federal Reserve",
+              "definition": "The central bank of the United States that manages the country's money supply and interest rates."
+            }
+          ],
+          "disagreement": null,
+          "update": "The White House held an unusual hearing on allegations against Lisa Cook after previous attempts to fire her.",
+          "importance": 7,
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6078137",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
+              "url": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "White House says there is no active criminal investigation of Federal Reserve governor Lisa Cook",
+              "url": "https://www.pbs.org/newshour/politics/white-house-says-there-is-no-active-criminal-investigation-of-federal-reserve-governor-lisa-cook"
+            },
+            {
+              "name": "NPR",
+              "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+              "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-1",
+          "headline": "Supreme Court Lets Stand Laws Requiring Ten Commandments in Schools",
+          "summary": "The Supreme Court kept laws in Texas and Louisiana in place. The rules require public school classrooms to display the Ten Commandments. Families and teachers argued the rules violate the Constitution.",
+          "whyItMatters": "This decision impacts the separation of church and state in public education, affecting what millions of public school students see in their classrooms.",
+          "explainer": "The Supreme Court surprised many observers by leaving laws alone in Texas and Louisiana that require public school classrooms to post the Ten Commandments. A group of Texas families and a Louisiana teacher had challenged the measures, arguing they violate First Amendment protections against government-established religion. In Texas, the mandated text must specifically be the King James version.",
+          "keyTerms": [
+            {
+              "term": "First Amendment",
+              "definition": "A part of the U.S. Constitution that protects freedom of speech, religion, and the press."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff9%2F50%2F1db79b904a8cbf987c760a9ae2fb%2Fgettyimages-2308858961.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+              "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Supreme Court allows laws in 2 states requiring Ten Commandments in public schools",
+              "url": "https://www.pbs.org/newshour/nation/supreme-court-allows-laws-in-2-states-requiring-ten-commandments-in-public-schools"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-2",
+          "headline": "Judge Dismisses Classified Leak Case Against James Comey",
+          "summary": "A federal judge threw out a criminal case against former FBI Director James Comey. The judge ruled that the Justice Department missed a ten-year legal time limit.",
+          "whyItMatters": "The ruling ends a high-profile federal prosecution involving a former top law enforcement official and the handling of sensitive government information.",
+          "explainer": "A federal judge dismissed a criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a journalist. The judge stated that the Justice Department had failed to bring the indictment within the required ten-year legal time limit, effectively ending the prosecution.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/08/2017-06-08T173131Z_384987204_HP1ED681COJSM_RTRMADP_3_USA-TRUMP-RUSSIA-1024x661.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Judge dismisses classified leak case against former FBI director James Comey",
+              "url": "https://www.pbs.org/newshour/politics/judge-dismisses-classified-leak-case-against-former-fbi-director-james-comey"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-3",
+          "headline": "Education Department Drops Recognition of Law School Accreditor",
+          "summary": "The U.S. Department of Education is dropping federal recognition of the American Bar Association's accrediting arm. Law schools predict students will see few immediate changes.",
+          "whyItMatters": "Changes to school accreditation can create confusion for students regarding financial aid, licensing, and the long-term value of their degrees.",
+          "explainer": "The U.S. Department of Education announced it is dropping federal recognition of the American Bar Association's accrediting arm. The move angered Democratic lawmakers, but law schools quickly reassured students that they are likely to see few immediate changes to their education or licensing paths.",
+          "keyTerms": [
+            {
+              "term": "Accreditation",
+              "definition": "An official review process that shows a school meets required educational standards."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26346004894682-1024x550.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Despite Trump's move, law schools predict American Bar Association will keep accrediting",
+              "url": "https://www.pbs.org/newshour/politics/despite-trumps-move-law-schools-predict-american-bar-association-will-keep-accrediting"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-us",
+      "title": "Economy · United States",
+      "bricks": [
+        {
+          "id": "economy-us-0",
+          "headline": "Trump Media Agrees to Merge With Nuclear Fusion Firm",
+          "summary": "Shareholders of President Trump's media company approved a merger with TAE Technologies. The partner is a nuclear fusion company that has not yet built a working reactor. Wall Street experts note the deal is unusual and hard to understand.",
+          "whyItMatters": "This corporate merger affects the stock value and savings of everyday investors who own shares in the companies.",
+          "explainer": "President Trump's media company, known for Truth Social, is joining forces with a startup called TAE Technologies. TAE is trying to build nuclear fusion, a technology meant to create clean and nearly limitless energy. However, the startup has not yet built a reactor that can actually sell power to the public. Financial experts are scratching their heads because a social media business merging with an experimental energy startup is a very unusual match in the corporate world.",
+          "keyTerms": [
+            {
+              "term": "Nuclear Fusion",
+              "definition": "A type of advanced power generation that tries to mimic how the sun makes energy."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6071901",
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+              "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
+            },
+            {
+              "name": "NPR",
+              "title": "Trump's Truth Social venture is merging with a nuclear fusion company",
+              "url": "https://www.npr.org/2026/12/14/nx-s1-6071901/trumps-truth-social-venture-is-merging-with-a-nuclear-fusion-company"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-top",
+      "title": "Sports · Top Headlines",
+      "bricks": [
+        {
+          "id": "sports-top-0",
+          "headline": "Fred Vasseur Resigns as Ferrari Formula 1 Team Principal",
+          "summary": "Fred Vasseur has unexpectedly resigned as team principal of Ferrari. His sudden exit comes amid reports of tension between drivers Lewis Hamilton and Charles Leclerc.",
+          "whyItMatters": "This sudden leadership change could impact Ferrari's performance and strategy in upcoming Formula 1 seasons.",
+          "explainer": "Fred Vasseur has stepped down from his role as Ferrari's team principal in a surprise resignation. Vasseur took over the leadership of Formula 1's most iconic racing team to help them compete for world championships. His departure leaves Ferrari searching for new leadership at a critical time as the team manages high-profile drivers Lewis Hamilton and Charles Leclerc. Formula 1 team principals oversee everything from race strategies and engineering decisions to driver relations. With Vasseur gone, questions remain about who will take over and whether Ferrari can maintain its focus for the upcoming racing season.",
+          "keyTerms": [
+            {
+              "term": "team principal",
+              "definition": "The head executive who manages a Formula 1 team's overall operations and staff."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Why Vasseur quit Ferrari amid Hamilton, Leclerc tension -- and is Horner the answer?",
+              "url": "https://www.espn.com/f1/story/_/id/50779310/ferrari-fred-vasseur-christian-horner-why"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-1",
+          "headline": "Hull Beats Tottenham 2-0 to Extend Unbeaten Run",
+          "summary": "Hull City defeated Tottenham Hotspur 2-0 to move up to sixth place in the Premier League. Tottenham goalkeeper Antonin Kinsky scored an early own goal, and Oli McBurnie added a penalty.",
+          "whyItMatters": "Newly promoted Hull continues an impressive unbeaten run, while Tottenham suffers another league defeat after early mistakes.",
+          "explainer": "Hull City extended their unbeaten run to five games after beating Tottenham Hotspur 2-0 in the English Premier League. Early mistakes by Tottenham cost them the match at the MKM Stadium. Tottenham goalkeeper Antonin Kinsky scored an own goal in the 10th minute, and Oli McBurnie doubled Hull's lead with a penalty after a handball by Mohammed Kudus. The victory lifted newly promoted Hull into sixth place in the Premier League table. Tottenham manager Roberto De Zerbi noted that two major errors proved costly for his squad.",
+          "keyTerms": [
+            {
+              "term": "own goal",
+              "definition": "A goal scored when a player accidentally puts the ball into their own net."
+            },
+            {
+              "term": "penalty",
+              "definition": "A free shot at goal awarded after a rule violation inside the penalty area."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0866/live/0f0f00d0-f811-11f1-a177-cdd300155b36.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Two big mistakes cost Spurs in defeat by Hull - De Zerbi",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cmkg5xp2r0wxo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Hull punish Spurs' early errors to extend unbeaten run",
+              "url": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "'Brain team & the professor' - how Hull City are defying the odds",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-2",
+          "headline": "EU Sanctions to Ban Russian Athletes Under Country Flag",
+          "summary": "The European Union agreed to new sanctions against Russia. The rules include banning Russian athletes from competing under their national flag in EU member countries.",
+          "whyItMatters": "Russian athletes will not be allowed to represent their country's flag at sporting events held in EU nations.",
+          "explainer": "The European Union has approved a new set of sanctions that place restrictions on Russian sports participation. Under these sanctions, Russian athletes are banned from competing under their country's flag in any EU member state. The measure is part of broader political and economic sanctions targeting Russia. While individual athletes may still be permitted to compete in certain neutral capacities, they cannot display Russian national symbols, anthems, or flags during competitions held within the European Union.",
+          "keyTerms": [
+            {
+              "term": "sanctions",
+              "definition": "Penalties imposed by nations or international bodies to pressure another country."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1033/live/8c52e6d0-f7c4-11f1-9602-df1e2a6c7f07.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "EU sanctions include Russian athlete bans",
+              "url": "https://www.bbc.co.uk/sport/articles/cmkgvw0qzjq4o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-3",
+          "headline": "Oregon State Wins First Men's College Cup National Title",
+          "summary": "Oregon State beat Marshall 1-0 to win its first Men's College Cup title. Aidan Marquez scored the winning goal late in the second half.",
+          "whyItMatters": "The victory brings Oregon State its first national championship in men's soccer history.",
+          "explainer": "The Oregon State Beavers men's soccer team earned their first national championship by defeating Marshall 1-0 in the College Cup final. Played at First Horizon Stadium in rainy conditions, the match was decided late in the second half when Aidan Marquez scored the game's only goal. The victory marks a historic milestone for Oregon State's sports program, which had never previously won the men's soccer national title. The College Cup is the final tournament that determines the top division champion in United States college soccer.",
+          "keyTerms": [
+            {
+              "term": "College Cup",
+              "definition": "The final tournament played to decide the United States national championship in college soccer."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Oregon State men beat Marshall on Marquez's late stunner for 1st College Cup",
+              "url": "https://www.espn.com/college-sports/story/_/id/50785650/oregon-state-men-beat-marshall-win-first-college-cup"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-4",
+          "headline": "Spectrum SportsNet to Shut Down After Current Lakers Season",
+          "summary": "Spectrum SportsNet announced it will shutter operations after this season. The move ends its TV broadcasting contract with the Los Angeles Lakers earlier than planned.",
+          "whyItMatters": "Lakers fans will need a new network or platform to watch their team's local games after this season.",
+          "explainer": "Spectrum SportsNet, the regional sports network that broadcasts Los Angeles Lakers basketball games, informed the franchise that it will close down after the current season ends. The network had a long-term contract signed to carry Lakers games through the 2031-32 season. Regional sports networks across the United States have faced growing financial pressure as viewers shift away from traditional cable television to streaming services. The shutdown forces the Lakers to find a new broadcast partner or distribution method for their local game telecasts starting next season.",
+          "keyTerms": [
+            {
+              "term": "regional sports network",
+              "definition": "A television channel dedicated to broadcasting sports teams in a local area."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Spectrum SportsNet plans to shut down, cut ties with Lakers as RSN provider",
+              "url": "https://www.espn.com/nba/story/_/id/50784841/spectrum-sportsnet-plans-sever-contract-lakers-rsn-provider-season"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nfl",
+      "title": "Sports · NFL",
+      "bricks": [
+        {
+          "id": "sports-nfl-0",
+          "headline": "Jaguars Beat Steelers 27-9, Trevor Lawrence Suffers Concussion",
+          "summary": "The Jacksonville Jaguars beat the Pittsburgh Steelers 27-9 on Monday night. Jacksonville can win the AFC South division title next week. However, quarterback Trevor Lawrence suffered a concussion and entered the protocol.",
+          "whyItMatters": "The victory puts Jacksonville close to securing a playoff spot, but losing their starting quarterback could affect their upcoming games.",
+          "explainer": "The Jacksonville Jaguars defeated the Pittsburgh Steelers 27-9 in heavy rain on Monday night. Jacksonville used a strong defense and ground attack to control the game, putting them on the brink of winning the AFC South title. A victory next week would secure the division crown. However, starting quarterback Trevor Lawrence left the game after suffering a concussion. He was placed in the NFL's concussion protocol, which requires players to pass several medical checks before being cleared to return to play. His status for next week remains uncertain.",
+          "keyTerms": [
+            {
+              "term": "concussion protocol",
+              "definition": "A required set of medical steps an NFL player must pass before returning after a head injury."
+            },
+            {
+              "term": "AFC South",
+              "definition": "A four-team division in the American Football Conference of the NFL."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1215/r1760083_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Jaguars place Trevor Lawrence in concussion protocol after win",
+              "url": "https://www.espn.com/nfl/story/_/id/50786598/jaguars-place-qb-lawrence-concussion-protocol-win"
+            },
+            {
+              "name": "ESPN",
+              "title": "Jags dominate Steelers, move to brink of AFC South title",
+              "url": "https://www.espn.com/nfl/story/_/id/50771972/2026-nfl-week-14-pittsburgh-steelers-jacksonville-jaguars"
+            },
+            {
+              "name": "ESPN",
+              "title": "Jaguars lean on ground game and defense to beat Steelers 27-9 in a steady rain",
+              "url": "http://www.espn.com/nfl/recap?gameId=401873123"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-1",
+          "headline": "Eagles Chief Medical Officer Takes Leave Amid Investigation",
+          "summary": "The Philadelphia Eagles' chief medical officer has taken a personal leave from the team. Dr. Arsh Dhanota's departure comes amid an investigation involving quarterback Jalen Hurts.",
+          "whyItMatters": "Changes to a team's top medical staff can affect how player health and injuries are managed.",
+          "explainer": "Dr. Arsh Dhanota, the chief medical officer and head team physician for the Philadelphia Eagles, has taken a personal leave from the organization. A source confirmed the move comes during an ongoing investigation regarding quarterback Jalen Hurts. Dr. Dhanota leads the medical staff that handles player injuries, health evaluations, and game-day medical care for Philadelphia. The team has not released additional details about the nature of the investigation or given a timeline for how long his leave will last. The situation leaves the Eagles navigating medical management for their roster while the inquiry continues.",
+          "keyTerms": [
+            {
+              "term": "chief medical officer",
+              "definition": "The top doctor responsible for managing a sports team's health staff and player care."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1020/r1733690_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Source: Eagles' chief medical officer takes leave amid Hurts investigation",
+              "url": "https://www.espn.com/nfl/story/_/id/50783029/source-eagles-chief-medical-officer-takes-personal-leave"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-2",
+          "headline": "Colts Cornerback Sauce Gardner Out for Season With Neck Injury",
+          "summary": "Indianapolis Colts cornerback Sauce Gardner will miss the rest of the season. He suffered a neck injury during Sunday's game.",
+          "whyItMatters": "Indianapolis loses a key starting defensive player for the remainder of the regular season and potential playoffs.",
+          "explainer": "Indianapolis Colts cornerback Sauce Gardner will miss the remainder of the NFL season after sustaining a neck injury during Sunday's game. Medical evaluations confirmed that the injury is serious enough to keep him off the field for the rest of the year. Gardner plays a major role in the Colts' defensive secondary by covering top opposing wide receivers. His absence creates a major opening in the Indianapolis defense as the team attempts to push for a spot in the playoffs during the final weeks of the regular season.",
+          "keyTerms": [
+            {
+              "term": "cornerback",
+              "definition": "A defensive football player who primarily defends against pass plays and wide receivers."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1214/r1760068_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Colts CB Sauce Gardner's neck injury to end his season",
+              "url": "https://www.espn.com/nfl/story/_/id/50783443/sources-colts-cb-gardner-neck-injury-end-season"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-3",
+          "headline": "Packers Tight End Tucker Kraft Likely Out for Season",
+          "summary": "Green Bay Packers tight end Tucker Kraft suffered a torn knee ligament. He will likely miss the rest of the season and may need surgery.",
+          "whyItMatters": "Green Bay loses an important receiver and blocker as the team competes for a playoff spot.",
+          "explainer": "Green Bay Packers tight end Tucker Kraft suffered a torn medial collateral ligament in his left knee during recent play. Sources report that the injury will likely require surgery, ending his season early. Kraft has served as a key player in Green Bay's offense, helping as both a pass receiver and a run blocker. The Packers will now need to rely on backup tight ends to fill his role for the remaining games of the season as they continue their push toward the playoffs.",
+          "keyTerms": [
+            {
+              "term": "MCL",
+              "definition": "A ligament on the inner side of the knee that helps stabilize the joint."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1214/r1759749_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Source: Packers TE Tucker Kraft has torn MCL, likely out rest of season",
+              "url": "https://www.espn.com/nfl/story/_/id/50781948/packers-te-tucker-kraft-significant-mcl-tear"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nba",
+      "title": "Sports · NBA",
+      "bricks": [
+        {
+          "id": "sports-nba-0",
+          "headline": "Spectrum SportsNet to Shut Down, Ending Lakers Broadcast Deal",
+          "summary": "Spectrum SportsNet announced it will close after this season. The network had a contract to broadcast Los Angeles Lakers games through 2031-32. A network spokesperson confirmed the move on Monday.",
+          "whyItMatters": "Lakers fans will likely need to find a new channel or streaming platform to watch their team's games next season.",
+          "explainer": "Spectrum SportsNet is a regional sports television network in Southern California that carries Lakers games. The network informed the Lakers franchise on Monday that it plans to shut down its entire operation at the end of the current season. This decision cuts short a long-term broadcasting agreement that was originally set to run through the 2031-32 NBA season. Regional sports networks across the United States have faced financial challenges in recent years as more viewers switch from traditional cable television packages to online streaming services.",
+          "keyTerms": [
+            {
+              "term": "Regional sports network",
+              "definition": "A television channel that broadcasts local sports teams to a specific geographic area."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1215/r1760136_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Spectrum SportsNet plans to shut down, sever contract with Lakers after season",
+              "url": "https://www.espn.com/nba/story/_/id/50784841/spectrum-sportsnet-plans-sever-contract-lakers-rsn-provider-season"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-1",
+          "headline": "Coward Scores 44 as Grizzlies Defeat Warriors",
+          "summary": "Memphis Grizzlies guard Cedric Coward scored 44 points in a 135-129 win over the Golden State Warriors. Coward outscored Warriors star Stephen Curry, who scored 40 points in the game.",
+          "whyItMatters": "The victory gives the Grizzlies a boost in the standings while showing the impact of their second-year player.",
+          "explainer": "Second-year guard Cedric Coward set a career high with 44 points to lead the Memphis Grizzlies to a 135-129 victory against the Golden State Warriors on Monday night. Coward's breakout performance led all scorers in a high-scoring game that featured strong offensive plays from both teams. Golden State star Stephen Curry scored 40 points during the contest, marking the 79th time in his career that he has reached 40 points in a game. However, Coward's scoring output kept Memphis ahead in the final minutes to secure the home victory over their Western Conference rival.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1215/r1760211_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Cedric Coward's 44-point breakout game fuels Grizzlies, impresses Warriors",
+              "url": "https://www.espn.com/nba/story/_/id/50786859/grizzlies-cedric-coward-scores-career-high-44-points-win-warriors"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-2",
+          "headline": "Hawks Forward Jalen Johnson Out at Least Two Weeks",
+          "summary": "Atlanta Hawks forward Jalen Johnson will miss at least 10 to 14 days due to an ankle sprain. The team announced the injury update on Monday. Johnson sprained his left ankle.",
+          "whyItMatters": "The Hawks will be missing a key starting player for several upcoming games.",
+          "explainer": "The Atlanta Hawks announced on Monday that forward Jalen Johnson suffered a left ankle sprain and will be sidelined for at least 10 to 14 days. Johnson will be reevaluated by team medical staff after two weeks to determine when he can return to basketball activities. Ankle sprains are common injuries in basketball that occur when the ligaments surrounding the ankle joint stretch or tear. Johnson's absence forces the Hawks to adjust their lineup and rotation during a stretch of regular-season games while he recovers.",
+          "keyTerms": [
+            {
+              "term": "Ankle sprain",
+              "definition": "An injury that happens when the ligaments supporting the ankle stretch or tear."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1213/r1759310_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Hawks' Jalen Johnson out at least 2 weeks with left ankle sprain",
+              "url": "https://www.espn.com/nba/story/_/id/50784061/hawks-f-johnson-lest-2-weeks-left-ankle-sprain"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-3",
+          "headline": "LaMelo Ball Scores 29 Points in Return From Injury",
+          "summary": "LaMelo Ball returned to the court after missing seven games with an ankle sprain. He scored 29 points and had seven assists for the Minnesota Timberwolves.",
+          "whyItMatters": "Ball's return provides a major boost to his team's offense after his seven-game absence.",
+          "explainer": "Guard LaMelo Ball returned to action for the Minnesota Timberwolves after missing seven games due to an ankle sprain. In his first game back on the floor, Ball led his team by scoring 29 points and distributing seven assists. Ball had been sidelined for several weeks while receiving treatment for the joint injury. The return of their starting guard provides key playmaking and scoring leadership for Minnesota as the team continues its push through the regular season schedule.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1215/r1760200_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "LaMelo Ball sparks Wolves with 29 in return from ankle sprain",
+              "url": "https://www.espn.com/nba/story/_/id/50786341/lamelo-ball-paces-wolves-29-return-ankle-sprain"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-4",
+          "headline": "Reaves Scores 31 as Lakers Beat Pelicans 111-103",
+          "summary": "Austin Reaves scored 31 points and added 10 assists to lead the Los Angeles Lakers. The Lakers beat the New Orleans Pelicans 111-103 on Monday night.",
+          "whyItMatters": "The Lakers secured a road win even while playing without star player Luka Doncic.",
+          "explainer": "Austin Reaves recorded 31 points and 10 assists to lead the Los Angeles Lakers to a 111-103 victory over the New Orleans Pelicans on Monday night. Quentin Grimes added 19 points for Los Angeles in the win. The Lakers managed to earn the victory despite playing without star Luka Doncic, who sat out due to his latest injury. Reaves stepped up into a primary scoring role to help the Lakers maintain control throughout the game and earn another win on their regular-season schedule.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910114.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Austin Reaves scores 31, Lakers hold off Pelicans 111-103 without Luka Doncic",
+              "url": "http://www.espn.com/nba/recap?gameId=401910114"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-wnba",
+      "title": "Sports · WNBA",
+      "bricks": [
+        {
+          "id": "sports-wnba-0",
+          "headline": "WNBA to Name New Commissioner in Early 2027",
+          "summary": "The WNBA expects to select a new commissioner in early 2027. Current leader Cathy Engelbert is stepping down. NBA deputy commissioner Mark Tatum will act as interim head during the search.",
+          "whyItMatters": "The commissioner makes key decisions about league rules, expansion, and broadcasting contracts.",
+          "explainer": "The WNBA is preparing for a major leadership transition following the announcement that commissioner Cathy Engelbert will leave her role. NBA commissioner Adam Silver stated that the league plans to name a permanent successor in early 2027. To ensure smooth operations during the transition, NBA deputy commissioner Mark Tatum will step in as the interim commissioner. The WNBA commissioner oversees official league policies, business partnerships, and growth strategies. Finding a new commissioner comes at a time when women's basketball is experiencing record audience interest and financial growth worldwide.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/0901/r1710037_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Adam Silver eyes early 2027 to name Engelbert's successor as WNBA commissioner",
+              "url": "https://www.espn.com/wnba/story/_/id/50756736/adam-silver-eyes-early-2027-name-new-wnba-commissioner"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-1",
+          "headline": "WNBA 2027 Schedule to Feature 50 Games Per Team",
+          "summary": "The WNBA announced its 2027 regular season will start on May 7. Teams will play a record 50 games each. The opening game features the Houston Comets hosting the New York Liberty.",
+          "whyItMatters": "Fans will have more opportunities to watch games during the expanded season.",
+          "explainer": "The WNBA has unveiled key details for its 2027 regular season, which is set to begin on May 7. For the first time in league history, each team will play a record-high 50 regular-season games. The season will kick off with a matchup between the New York Liberty and the Houston Comets, a franchise that recently relocated from Connecticut. Expanding the schedule to 50 games reflects the growing interest in women's professional basketball. This expanded calendar will require teams to manage player fatigue and travel schedules across a busier summer of games.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1214/r1760020_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "WNBA's 2027 season to kick off May 7, feature record-high 50 games per team",
+              "url": "https://www.espn.com/wnba/story/_/id/50782577/wnba-releases-2027-regular-season-schedule-tipping-7"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-2",
+          "headline": "Indiana Fever Fire Head Coach Stephanie White",
+          "summary": "The Indiana Fever fired head coach Stephanie White on Monday. The team made the playoffs in each of the last three seasons. Indiana now seeks a new coach to help them win a league championship.",
+          "whyItMatters": "A coaching change can alter team strategies and affect player performance next season.",
+          "explainer": "The Indiana Fever decided to part ways with head coach Stephanie White following three straight playoff appearances. Indiana finished as a sixth seed in each of those postseason runs, but team leadership wants a coach who can turn the roster into a true title contender. White guided the franchise through several seasons, but the organization believes a new leadership voice is required for their next steps. The search for a replacement begins immediately, and the decision will shape how the team builds its roster for the upcoming WNBA season.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/0626/r1680064_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "With Stephanie White out in Indiana, who might be the Fever's next head coach?",
+              "url": "https://www.espn.com/wnba/story/_/id/50782574/indiana-fever-fire-stephanie-white-new-coach-candidates"
+            },
+            {
+              "name": "ESPN",
+              "title": "Fever fire coach Stephanie White in pivot for franchise",
+              "url": "https://www.espn.com/wnba/story/_/id/50782194/fever-fire-coach-stephanie-white-pivot-franchise"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-3",
+          "headline": "A'ja Wilson Finishes Second for AP Female Athlete Award",
+          "summary": "WNBA star A'ja Wilson finished second in voting for the Associated Press Female Athlete of the Year award. Olympic figure skater Alysa Liu won the honor by a single vote.",
+          "whyItMatters": "The vote highlights the national recognition of top WNBA players alongside global Olympic athletes.",
+          "explainer": "WNBA star A'ja Wilson narrowly missed winning the Associated Press Female Athlete of the Year award, finishing just one vote behind Olympic figure skater Alysa Liu. The annual award honors top women in sports across the world based on votes from sports journalists and editors. Wilson was recognized for her strong performance during the recent basketball season, which kept her among the premier athletes in professional sports. The close vote demonstrates how high-profile WNBA players are gaining significant national and global recognition alongside individual Olympic champions.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/0215/r1615686_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Olympic champ Liu edges WNBA's Wilson for AP Female Athlete of the Year",
+              "url": "https://www.espn.com/olympics/story/_/id/50780284/olympic-figure-skating-champ-liu-voted-ap-female-athlete-year"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mlb",
+      "title": "Sports · MLB",
+      "bricks": []
+    },
+    {
+      "id": "sports-nhl",
+      "title": "Sports · NHL",
+      "bricks": [
+        {
+          "id": "sports-nhl-0",
+          "headline": "Sharks Beat Canucks 5-2 Behind Smith's Two Goals",
+          "summary": "Will Smith scored two goals as the San Jose Sharks beat the Vancouver Canucks 5-2 on Monday. Macklin Celebrini and Ivar Stenberg both extended their point streaks to 10 games.",
+          "whyItMatters": "The victory gives San Jose two points in the standings while Vancouver drops ground in its division.",
+          "explainer": "Will Smith scored twice on Monday night to help the San Jose Sharks beat the Vancouver Canucks 5-2. Teammates Macklin Celebrini and Ivar Stenberg both extended their point streaks to 10 games during the game. In hockey, a point streak means a player earns a goal or an assist in consecutive games. Winning a regular-season game earns a team two points in the league standings. Teams try to accumulate points throughout the season to qualify for the postseason tournament. The win provides a boost for San Jose while Vancouver drops ground in its division.",
+          "keyTerms": [
+            {
+              "term": "Point streak",
+              "definition": "A series of consecutive games in which a player scores at least one goal or assist."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892930.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Will Smith scores twice for Sharks in 5-2 win over Canucks",
+              "url": "http://www.espn.com/nhl/recap?gameId=401892930"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-1",
+          "headline": "Blackhawks Defenseman Bowen Byram Nearing Return From Injury",
+          "summary": "Chicago Blackhawks defenseman Bowen Byram says he is feeling much better. He is getting closer to returning after recovering from a scary head injury.",
+          "whyItMatters": "Byram's return will strengthen Chicago's defensive unit for upcoming regular-season games.",
+          "explainer": "Chicago Blackhawks defenseman Bowen Byram is feeling much better and getting closer to returning to action. Byram spent time sidelined following a scary head injury, which he described as a miserable experience to recover from. In professional hockey, head injuries are taken very seriously because of the high risk of concussions. Teams often keep injured players off the ice until medical staff confirm they are fully healthy. Getting a key player like Byram back helps strengthen Chicago's defense for upcoming regular-season games.",
+          "keyTerms": [
+            {
+              "term": "Defenseman",
+              "definition": "A hockey player whose primary role is to block shots and stop opponents from scoring."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1214/r1760088_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Blackhawks D Bowen Byram feeling better, nearing return from 'scary' head injury",
+              "url": "https://www.espn.com/nhl/story/_/id/50783521/chicago-blackhawks-d-bowen-byram-head-injury"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cfb",
+      "title": "Sports · College Football",
+      "bricks": [
+        {
+          "id": "sports-cfb-0",
+          "headline": "US House to Vote on Protect College Sports Act",
+          "summary": "The U.S. House of Representatives plans to vote Tuesday on the Protect College Sports Act. The vote comes after the House Rules Committee approved moving forward with an updated version of the bill.",
+          "whyItMatters": "Federal rules for college athletics could change how schools, student-athletes, and sports leagues operate.",
+          "explainer": "The U.S. House of Representatives is preparing to vote on an updated version of a bill named the Protect College Sports Act. The House Rules Committee voted to advance the legislation, setting up the full vote on Tuesday. Lawmakers in Washington have been considering multiple proposals to create national rules for college sports, including how athletes are compensated and how athletic departments are run. If passed by the House, the bill would still need approval from the Senate and the president to become law.",
+          "keyTerms": [
+            {
+              "term": "House of Representatives",
+              "definition": "One of the two lawmaking chambers of the U.S. Congress."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/0107/1a272195edf740d8a6ea8071b59e6575864/1a272195edf740d8a6ea8071b59e6575864.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "House to vote on amended Protect College Sports Act on Tuesday",
+              "url": "https://www.espn.com/college-sports/story/_/id/50783341/house-vote-amended-protect-college-sports-act-tuesday"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-1",
+          "headline": "Miami Chosen to Host 2030 College Football Playoff Final",
+          "summary": "Miami will host the College Football Playoff national championship game in 2030. It will be the third time the city hosts the title game. Miami is the first city chosen to host the championship game three times.",
+          "whyItMatters": "Major championship games bring tens of thousands of fans, tourists, and business revenue to host cities.",
+          "explainer": "College Football Playoff officials selected Miami to host the national championship game in 2030. This decision makes Miami the first city selected to host the college football title game three separate times. The championship game is the final matchup of the college football season to determine the national champion. Cities compete to host the game because of the large economic boost brought by thousands of visiting fans, teams, news reporters, and major national events surrounding the championship weekend.",
+          "keyTerms": [
+            {
+              "term": "College Football Playoff",
+              "definition": "The post-season tournament that determines the top team in college football."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/0603/r1667843_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Miami to host third College Football Playoff national championship game in '30",
+              "url": "https://www.espn.com/college-football/story/_/id/50781163/miami-host-third-cfp-national-championship-game-2030"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-2",
+          "headline": "ACC Sets Record on AP All-America First Team",
+          "summary": "The Associated Press released its All-America first team on Monday. The Atlantic Coast Conference set a record by placing seven players on the team. Heisman Trophy winner Jeremiah Smith was chosen unanimously.",
+          "whyItMatters": "All-America selections highlight the top individual college football players of the season for fans and teams.",
+          "explainer": "The Associated Press announced its college football All-America team on Monday, selecting the top performers from across the country. The Atlantic Coast Conference led the way with seven players on the first team, setting a record for the conference. Ohio State wide receiver Jeremiah Smith, who recently won the Heisman Trophy, was selected unanimously by all voters. The annual All-America team is one of the most recognized individual honors in college football, recognizing outstanding players across every position.",
+          "keyTerms": [
+            {
+              "term": "All-America team",
+              "definition": "A list of the best college players at each position selected by national sports writers."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1104/r1741112_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "ACC puts record 7 players on AP All-America first team",
+              "url": "https://www.espn.com/college-football/story/_/id/50781611/acc-puts-record-7-players-ap-all-america-first-team"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-3",
+          "headline": "South Dakota Defeats Tarleton State in FCS Playoff Quarterfinals",
+          "summary": "Seventh-seeded South Dakota beat second-seeded Tarleton State 38-31 in overtime on Saturday night. Carson Fletcher scored the winning touchdown in overtime. South Dakota advances in the Football Championship Subdivision playoffs.",
+          "whyItMatters": "South Dakota advances to the semifinals of the FCS national playoff tournament.",
+          "explainer": "Seventh-seeded South Dakota upset second-seeded Tarleton State 38-31 in an overtime thriller during the Football Championship Subdivision quarterfinal round. South Dakota running back Carson Fletcher scored a 21-yard rushing touchdown in overtime to secure the victory. Quarterback Austyn Modrzewski also threw three touchdown passes during the game. The win moves South Dakota into the next round of the national playoff tournament, ending Tarleton State's season and keeping South Dakota's championship hopes alive.",
+          "keyTerms": [
+            {
+              "term": "Overtime",
+              "definition": "Extra play added at the end of a tied game to determine a winner."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401934113.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Fletcher's 21-yard rushing TD in OT helps South Dakota beat Tarleton State 38-31 in FCS playoffs",
+              "url": "http://www.espn.com/ncf/recap?gameId=401934113"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-4",
+          "headline": "QB Dante Moore Returning to Oregon for 2027",
+          "summary": "Quarterback Dante Moore will return to Oregon for the 2027 season instead of entering the NFL draft. He will reunite with offensive coordinator Chip Kelly, his former coach at UCLA.",
+          "whyItMatters": "Oregon secures its starting quarterback position ahead of the 2027 college football season.",
+          "explainer": "Oregon quarterback Dante Moore announced he will stay in college for the 2027 season rather than entering the NFL draft. It is the second straight year Moore has chosen to return to college football instead of turning professional. The decision reunites Moore with offensive coordinator Chip Kelly, who previously coached Moore at UCLA. Having a veteran starting quarterback return gives Oregon stability at the most important position on the team as they prepare for the upcoming season.",
+          "keyTerms": [
+            {
+              "term": "NFL draft",
+              "definition": "An annual event where professional football teams select eligible college players."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1215/r1760115_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "QB Dante Moore returning to Oregon for 2027, reunites with OC Chip Kelly",
+              "url": "https://www.espn.com/college-football/story/_/id/50784427/qb-dante-moore-returning-oregon-ducks-2027-season"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cbb",
+      "title": "Sports · College Basketball",
+      "bricks": [
+        {
+          "id": "sports-cbb-0",
+          "headline": "Illinois Takes No. 1 Spot in AP Basketball Poll",
+          "summary": "Illinois is the new No. 1 team in the AP Top 25 men's basketball poll. It is the team's first time in the top spot since 2004. The move follows LSU's win over former No. 1 Houston.",
+          "whyItMatters": "For fans, the ranking names Illinois as the top college basketball team in the nation.",
+          "explainer": "The Associated Press Top 25 poll is a weekly ranking of the best college basketball teams in the United States, chosen by sports journalists. Illinois moved to the top position after a week of upsets in college basketball, including LSU's victory over former No. 1 Houston. This marks the first time Illinois has earned the top ranking since the 2004-05 season, when they reached the national championship game. Rankings like the AP poll build national attention and influence how teams are viewed by fans, scouts, and tournament selection committees heading into conference play and the postseason.",
+          "keyTerms": [
+            {
+              "term": "AP Top 25",
+              "definition": "A weekly ranking of the 25 best college teams in the country."
+            }
+          ],
+          "disagreement": null,
+          "update": "Following LSU's win over top-ranked Houston, Illinois moved up to take the No. 1 spot in the AP poll.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1214/r1759981_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Breaking down the 2026-27 AP Top 25 men's basketball poll for Week 6",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50773580/ap-mens-top-25-poll-reaction-week-6"
+            },
+            {
+              "name": "ESPN",
+              "title": "Illinois men's hoops grabs No. 1 spot AP in poll for 1st time since 2004-05",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50781954/illinois-jumps-no-2-houston-ap-top-25-shakeup"
+            }
+          ]
+        },
+        {
+          "id": "sports-cbb-1",
+          "headline": "House to Vote on Protect College Sports Act",
+          "summary": "The U.S. House of Representatives plans to vote Tuesday on the Protect College Sports Act. The vote follows a committee decision to advance an updated version of the bill on Monday.",
+          "whyItMatters": "Federal college sports laws can change how student-athletes are treated and compensated across university programs.",
+          "explainer": "The U.S. House of Representatives is preparing to vote on an updated college sports bill known as the Protect College Sports Act. Lawmakers are working to create clear federal rules for college athletics across the nation. The bill was approved by the House Rules Committee on Monday, allowing it to move to a full vote on the House floor. Lawmakers are considering how to address ongoing issues in college sports, such as rules for student-athlete compensation and conference authority. If the House passes the bill, it must also pass the Senate and be signed by the president to become law.",
+          "keyTerms": [
+            {
+              "term": "House of Representatives",
+              "definition": "One of two groups in the U.S. Congress that writes and votes on national laws."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/0107/1a272195edf740d8a6ea8071b59e6575864/1a272195edf740d8a6ea8071b59e6575864.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "House to vote on amended Protect College Sports Act on Tuesday",
+              "url": "https://www.espn.com/college-sports/story/_/id/50783341/house-vote-amended-protect-college-sports-act-tuesday"
+            }
+          ]
+        },
+        {
+          "id": "sports-cbb-2",
+          "headline": "Jordan Bazant Chosen as Next Big 12 Commissioner",
+          "summary": "Jordan Bazant will become the next commissioner of the Big 12 Conference, according to sources. Bazant has worked as a Fox Sports executive and sports agent.",
+          "whyItMatters": "A conference commissioner guides media contracts, rules, and revenues for member college sports programs.",
+          "explainer": "The Big 12 Conference is set to hire Jordan Bazant as its new leader. Bazant brings experience from television broadcasting at Fox Sports and years of experience representing coaches as an agent. As commissioner, he will lead one of the country's major college sports conferences. A commissioner oversees league operations, negotiates television contracts, and helps shape policies for member universities. These decisions affect broadcast schedules, team travel, and how much money schools receive from national television deals for sports like college basketball.",
+          "keyTerms": [
+            {
+              "term": "commissioner",
+              "definition": "The head leader of a sports league or conference."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2024/0130/r1284432_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: TV executive Jordan Bazant to be next Big 12 commissioner",
+              "url": "https://www.espn.com/college-sports/story/_/id/50784506/sourcestv-executive-bazant-head-big-12-commissioner"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mls",
+      "title": "Sports · MLS",
+      "bricks": [
+        {
+          "id": "sports-mls-0",
+          "headline": "World Cup Winner Hugo Lloris Retires From Soccer",
+          "summary": "Goalkeeper Hugo Lloris has announced his retirement from soccer at age 39. He leaves the sport after a 21-year career, including three seasons with Los Angeles FC.",
+          "whyItMatters": "LAFC loses a veteran World Cup-winning goalkeeper, leaving the team to fill a key position before next season.",
+          "explainer": "Hugo Lloris has announced his retirement from professional soccer at age 39, ending a 21-year career in the sport. The former France national team captain won the World Cup in 2018 and spent his final three seasons playing in Major League Soccer with Los Angeles FC. Before moving to North America, Lloris spent over a decade playing top-level European club soccer. His departure leaves LAFC without an experienced starting goalkeeper as the club prepares for its next MLS season.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2025/1204/r1584904_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "World Cup winner Hugo Lloris retires from soccer after 3 seasons with LAFC",
+              "url": "https://www.espn.com/soccer/story/_/id/50753414/world-cup-winner-hugo-lloris-retires-3-seasons-lafc"
+            }
+          ]
+        },
+        {
+          "id": "sports-mls-1",
+          "headline": "U.S. Veteran Tim Ream Retires From Professional Soccer",
+          "summary": "Veteran American soccer player Tim Ream announced his retirement on Sunday. The defender shared on social media that his playing career has come to an end.",
+          "whyItMatters": "Ream's retirement ends the career of a long-time U.S. national team defender, opening up roster spots for younger players.",
+          "explainer": "Longtime defender Tim Ream has announced his retirement from professional soccer. Ream, a veteran of the United States men's national team, shared the news on social media on Sunday, writing that his playing dream had come to an end. Ream played central defense for both club and country over a multi-year career in the U.S. and Europe. His retirement marks the end of an era for American fans who watched him represent the national team in major international tournaments.",
+          "keyTerms": [
+            {
+              "term": "defender",
+              "definition": "A player who stops the opposing team from scoring goals."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2024/0903/r1381576_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "U.S. legend Ream retires from game as 'dream comes to an end'",
+              "url": "https://www.espn.com/soccer/story/_/id/50776080/united-states-legend-tim-ream-retires"
+            }
+          ]
+        },
+        {
+          "id": "sports-mls-2",
+          "headline": "MLS Boss Optimistic Whitecaps Will Remain in Vancouver",
+          "summary": "Major League Soccer commissioner Don Garber says he is cautiously optimistic the Vancouver Whitecaps will stay in their city. He added that Sacramento remains a viable alternative city.",
+          "whyItMatters": "Vancouver soccer fans could see their team stay locally, while Sacramento remains a potential future market for MLS.",
+          "explainer": "Major League Soccer commissioner Don Garber addressed the future of the Vancouver Whitecaps, expressing cautious optimism that the team will find a solution to remain in Vancouver. At the same time, Garber noted that Sacramento is still viewed as a viable market for an MLS team. Questions about stadium situations and team markets often surface during league discussions about expansion or relocation. Garber's comments offer reassurance to soccer fans in Vancouver while keeping options open for potential future league moves.",
+          "keyTerms": [
+            {
+              "term": "commissioner",
+              "definition": "The top official who leads a professional sports league."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1214/r1760044_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Garber optimistic Whitecaps stay in Vancouver; Sacramento still viable",
+              "url": "https://www.espn.com/soccer/story/_/id/50782845/mls-don-garber-vancouver-whitecaps"
+            }
+          ]
+        },
+        {
+          "id": "sports-mls-3",
+          "headline": "St. Louis Goalkeeper Bürki Criticizes Vancouver Turf Field",
+          "summary": "St. Louis City goalkeeper Roman Bürki criticized the artificial turf at BC Place after losing to Vancouver. Bürki said the field is not worth playing a final on.",
+          "whyItMatters": "Player criticism of artificial turf could push MLS to evaluate playing surfaces for major postseason games.",
+          "explainer": "Following St. Louis City's 2-0 loss to the Vancouver Whitecaps in the Western Conference final, goalkeeper Roman Bürki voiced frustration over the playing surface at BC Place. Bürki stated that the artificial turf field is not suitable for hosting a championship final match. Stadium surfaces have long been a topic of debate in Major League Soccer, as some players prefer natural grass over artificial turf for safety and performance reasons. Bürki's comments add to the ongoing discussion among players and league officials regarding surface standards during playoff matches.",
+          "keyTerms": [
+            {
+              "term": "artificial turf",
+              "definition": "A surface of synthetic fibers made to look like natural grass."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1213/r1759530_1024x576_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bürki slams Whitecaps turf field after loss: 'Not worth playing a final on'",
+              "url": "https://www.espn.com/soccer/story/_/id/50771931/burki-whitecaps-turf-field-loss-st-louis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-epl",
+      "title": "Sports · Premier League",
+      "bricks": [
+        {
+          "id": "sports-epl-0",
+          "headline": "Manchester City Appeal Financial Misconduct Verdict in Court",
+          "summary": "Manchester City began their appeal in a London court on Monday. The club is challenging a verdict of serious financial misconduct. Manager Enzo Maresca said focusing on the appeal is a waste of energy.",
+          "whyItMatters": "The court outcome could carry major financial and sporting consequences for Manchester City.",
+          "explainer": "Manchester City went to court in London on Monday to begin appealing a ruling that found the club guilty of serious financial misconduct. Defense lawyer Lord Pannick KC stated he was confident heading into the hearing. Meanwhile, team manager Enzo Maresca told reporters that spending time thinking about the court process is a waste of energy for his players. The legal appeal comes after an extended period of investigation into whether the Premier League club broke regulations regarding team finances.",
+          "keyTerms": [
+            {
+              "term": "Appeal",
+              "definition": "A formal request to a higher authority to change a legal decision."
+            }
+          ],
+          "disagreement": null,
+          "update": "Manchester City's legal team officially began their appeal in a London court on Monday.",
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1214/r1759837_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Enzo Maresca: Thinking about Man City appeal is a 'waste of energy'",
+              "url": "https://www.espn.com/soccer/story/_/id/50778722/man-city-appeal-guilty-verdict-premier-league-breaches"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man City lawyer 'confident' as appeal against guilty verdict begins in London",
+              "url": "https://www.espn.com/soccer/story/_/id/50778535/man-city-lawyer-confident-appeal-guilty-verdict"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man City appeal against financial misconduct verdict to begin Monday - sources",
+              "url": "https://www.espn.com/soccer/story/_/id/50769808/man-city-appeal-guilty-verdict"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-1",
+          "headline": "Hull City Defeat Tottenham 2-0 to Reach Sixth Place",
+          "summary": "Hull City beat Tottenham Hotspur 2-0 on Monday to stay unbeaten at home. The win moved Hull up to sixth place in the Premier League. Tottenham dropped to 12th after the loss.",
+          "whyItMatters": "The victory boosts Hull's strong start to the season while pushing Tottenham lower in the league standings.",
+          "explainer": "Hull City continued their strong home form on Monday with a 2-0 victory against Tottenham Hotspur. Matt Crooks and Oliver McBurnie scored the goals for Hull, with both players celebrating by wearing masks of former Spurs player Jamie O'Hara. Spurs manager Roberto De Zerbi described his team's performance as an early Christmas gift to the home side. The victory lifted Hull to sixth place in the Premier League standings, while Tottenham fell to 12th place following their first defeat in five matches.",
+          "keyTerms": [
+            {
+              "term": "Standings",
+              "definition": "The official table that ranks sports teams based on their wins, losses, and points."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1214/r1760094_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "De Zerbi regrets big Christmas gift to Hull as Spurs sink to 12th in table",
+              "url": "https://www.espn.com/soccer/story/_/id/50783751/de-zerbi-hull-city-tottenham-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Matt Crooks, Oli McBurnie celebrate Hull goals with Jamie O'Hara masks",
+              "url": "https://www.espn.com/soccer/story/_/id/50783667/jamie-ohara-matt-crooks-oli-mcburnie-hull-tottenham"
+            },
+            {
+              "name": "ESPN",
+              "title": "Hull stun Tottenham to go sixth in Premier League",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401879205"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-2",
+          "headline": "Manchester United Relegation Fears Grow After Palace Loss",
+          "summary": "Manchester United coach Mauricio Pochettino may add double training sessions after a 2-1 loss to Crystal Palace. Meanwhile, a supporters group called for a pause on new stadium plans.",
+          "whyItMatters": "Manchester United's ongoing struggles threaten the team with relegation and have created tension between fans and club management.",
+          "explainer": "Following a 2-1 loss to bottom-place Crystal Palace, Manchester United head coach Mauricio Pochettino is considering double training sessions to help the team escape relegation danger. Crystal Palace manager Thomas Frank warned that turning the team around will take time. At the same time, the Manchester United Supporters' Trust criticized the club leadership for a breakdown in trust and demanded a reset on plans for a new stadium. Manchester United remains in severe relegation trouble as pressure mounts on management.",
+          "keyTerms": [
+            {
+              "term": "Relegation",
+              "definition": "When a sports team is moved down to a lower league because of poor results."
+            }
+          ],
+          "disagreement": null,
+          "update": "Coach Mauricio Pochettino is considering double training sessions, while a fan group called for a halt to stadium plans.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1209/r1757607_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Man United fan group wants halt on new stadium plans amid 'breakdown in trust'",
+              "url": "https://www.espn.com/soccer/story/_/id/50780463/man-united-fan-group-halt-new-plans"
+            },
+            {
+              "name": "ESPN",
+              "title": "Mauricio Pochettino considering double training sessions for Man United",
+              "url": "https://www.espn.com/soccer/story/_/id/50779420/mauricio-pochettino-double-training-sessions-manchester-united"
+            },
+            {
+              "name": "ESPN",
+              "title": "Thomas Frank warns Man United's Mauricio Pochettino 'it can take time' for things to improve",
+              "url": "https://www.espn.com/soccer/story/_/id/50779132/thomas-frank-mauricio-pochettino-crystal-palace-manchester-united"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-3",
+          "headline": "Brighton Beat Everton 2-1 to Move Up to Third",
+          "summary": "Brighton defeated Everton 2-1 to get their first win in five games. The victory moved Brighton up to third place in the Premier League table.",
+          "whyItMatters": "The result moves Brighton into the top three spots of the Premier League standings.",
+          "explainer": "Brighton earned a 2-1 victory over Everton to end a four-game winless streak in the Premier League. The victory pushed Brighton up to third place in the league table as they returned to winning ways. Everton could not salvage a point away from home, leaving Brighton to secure all three points from the match. The result highlights Brighton's strong overall season near the top of English football, while Everton continues to fight for points to climb away from the bottom of the table.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1213/r1759443_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Brighton edge past Everton to get first win in five, up to third in PL table",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401878745"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-laliga",
+      "title": "Sports · La Liga",
+      "bricks": [
+        {
+          "id": "sports-laliga-0",
+          "headline": "Real Madrid Coach José Mourinho Sets La Liga Record",
+          "summary": "Real Madrid defeated Osasuna 5-0 on Sunday. Manager José Mourinho earned his 100th La Liga win with the club. This victory broke a league record previously held by Pep Guardiola.",
+          "whyItMatters": "For Real Madrid fans, the record highlights their manager's strong record as the team keeps up its title chase.",
+          "explainer": "Real Madrid won 5-0 against Osasuna on Sunday at the Bernabeu stadium, with five different players scoring goals. The victory was manager José Mourinho's 100th La Liga win with Real Madrid. He reached 100 league wins faster than any coach in La Liga history, breaking the previous record held by Pep Guardiola. Following the match, Mourinho also called on fans to support Vinicius Junior, who scored in the game, asking people to leave the forward in peace.",
+          "keyTerms": [
+            {
+              "term": "La Liga",
+              "definition": "The top professional soccer league in Spain."
+            }
+          ],
+          "disagreement": null,
+          "update": "Real Madrid manager José Mourinho set a La Liga record by winning his 100th game with the team faster than Pep Guardiola.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1213/r1759658_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Mourinho asks fans to leave Vini 'in peace' after stunning Madrid goal",
+              "url": "https://www.espn.com/soccer/story/_/id/50774596/mourinho-vincius-junior-real-madrid"
+            },
+            {
+              "name": "ESPN",
+              "title": "José Mourinho breaks LaLiga record previously held by Pep Guardiola after Real Madrid win",
+              "url": "https://www.espn.com/soccer/story/_/id/50778902/jose-mourinho-la-liga-pep-guardiola-record-previously-held"
+            },
+            {
+              "name": "ESPN",
+              "title": "Real Madrid cruise to rout of Osasuna with five different scorers",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401882769"
+            }
+          ]
+        },
+        {
+          "id": "sports-laliga-1",
+          "headline": "Former La Liga Player Santi Mina Begins Prison Sentence",
+          "summary": "Former La Liga player Santi Mina has started serving a four-year prison term in Spain. He was found guilty of sexual abuse in May 2022.",
+          "whyItMatters": "This case shows how Spanish courts enforce legal consequences for professional athletes convicted of serious crimes.",
+          "explainer": "Former La Liga player Santi Mina has officially begun serving a four-year prison sentence in Spain. The sentence follows his conviction for sexual abuse in May 2022. Mina spent years playing in Spain's top division before his legal proceedings concluded with his entry into prison. Spanish law enforcement confirmed that he reported to prison to start his mandatory sentence. The case brought significant public attention to how Spanish courts handle serious criminal offenses involving professional sports figures.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1120/r1748469_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Former LaLiga player Santi Mina begins four-year prison term for sexual abuse",
+              "url": "https://www.espn.com/soccer/story/_/id/50750760/santi-mina-sexual-abuse-prison-sentence"
+            }
+          ]
+        },
+        {
+          "id": "sports-laliga-2",
+          "headline": "Barcelona Coach Leaning Against New January Signings",
+          "summary": "Barcelona coach Hansi Flick says the team will likely not sign new players in January. Some people wanted the club to bring in new defenders.",
+          "whyItMatters": "Barcelona fans can expect the team to rely on its current roster for the rest of the season rather than buying new players.",
+          "explainer": "Barcelona manager Hansi Flick announced that the club is leaning toward not making any player signings during the upcoming January transfer window. Although some critics and fans urged Barcelona to add new defensive players to strengthen the team, Flick expressed confidence in the current squad. The winter transfer window gives European soccer clubs a chance to trade or buy players midway through the season. Barcelona currently leads or competes near the top of La Liga, and Flick believes the roster has enough depth to finish the season strong without spending on new talent.",
+          "keyTerms": [
+            {
+              "term": "transfer window",
+              "definition": "The period of the year when soccer clubs are permitted to buy, sell, or loan players."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/0803/r1697067_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Hansi Flick suggests Barcelona leaning towards no January signings",
+              "url": "https://www.espn.com/soccer/story/_/id/50751724/flick-barcelona-january-signings"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-bundesliga",
+      "title": "Sports · Bundesliga",
+      "bricks": [
+        {
+          "id": "sports-bundesliga-0",
+          "headline": "Bayern Munich Manager Responds to Team's Recent Slump",
+          "summary": "Bayern Munich fell to third place in the Bundesliga after a 3-1 loss to Hoffenheim. Manager Vincent Kompany said there is no excuse for the team's poor form. The team won two major German trophies last season.",
+          "whyItMatters": "For Bayern Munich fans, the team's drop in the standings threatens their chance to win the league title this season.",
+          "explainer": "Bayern Munich is one of the most successful soccer clubs in Germany. Last season, the team won both the Bundesliga league title and the German Cup, while also making the semifinals of the European Champions League. However, the team has struggled in recent league matches. A 3-1 loss to Hoffenheim on Sunday dropped Bayern Munich down to third place in the league standings. Following the defeat, head manager Vincent Kompany publicly stated that there is no excuse for the team's ongoing slump. Soccer fans around the world are watching closely to see if the powerful club can turn its season around.",
+          "keyTerms": [
+            {
+              "term": "Bundesliga",
+              "definition": "The top professional soccer league in Germany."
+            },
+            {
+              "term": "Standings",
+              "definition": "A list that ranks sports teams based on their wins and losses."
+            }
+          ],
+          "disagreement": null,
+          "update": "Manager Vincent Kompany said there is no excuse for the team's recent poor results.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1210/r1758413_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Vincent Kompany on Bayern Munich's shocking slump: 'No excuse'",
+              "url": "https://www.espn.com/soccer/story/_/id/50778976/vincent-kompany-bayern-munich-shocking-slump-no-excuse"
+            },
+            {
+              "name": "ESPN",
+              "title": "Bayern Munich lose again to sink to third in Bundesliga",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401884707"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-seriea",
+      "title": "Sports · Serie A",
+      "bricks": [
+        {
+          "id": "sports-seriea-0",
+          "headline": "Juventus Pursuing Loan Deal for Folarin Balogun",
+          "summary": "Juventus is trying to sign American forward Folarin Balogun on loan. Balogun had previously been linked to Manchester United.",
+          "whyItMatters": "A move to Juventus would give the American forward playing time in one of Europe's top soccer leagues.",
+          "explainer": "Juventus is working to bring in American forward Folarin Balogun on a loan deal. A loan deal allows a soccer team to borrow a player from another club for a set period instead of buying them permanently. Balogun, a player for the United States men's national team, had recently been linked with a transfer to Manchester United. Moving to Italian club Juventus would give Balogun a chance to play in Serie A, one of the top leagues in world soccer. The potential move would help Juventus strengthen its attacking options for the rest of the season.",
+          "keyTerms": [
+            {
+              "term": "loan deal",
+              "definition": "A temporary agreement where a player plays for a different team before returning to their original club."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1214/r1759821_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Transfer rumors, news: Juventus want USMNT's Folarin Balogun on loan",
+              "url": "https://www.espn.com/soccer/story/_/id/50778113/transfer-rumors-news-juventus-usmnt-folarin-balogun"
+            }
+          ]
+        },
+        {
+          "id": "sports-seriea-1",
+          "headline": "PSV Makes Improved Bid for Napoli Star Kevin De Bruyne",
+          "summary": "PSV Eindhoven has made an improved bid to sign midfielder Kevin De Bruyne from Napoli. Sources say the player is open to the transfer.",
+          "whyItMatters": "Player transfers change team lineups and affect how competitive clubs are in their domestic leagues.",
+          "explainer": "Dutch club PSV Eindhoven has submitted an improved transfer offer for Napoli midfielder Kevin De Bruyne. Sources reported that De Bruyne is open to leaving the Italian club for PSV. In professional soccer, teams buy and sell player contracts during official transfer windows. If Napoli accepts the deal and personal terms are agreed upon, De Bruyne would move from Serie A to the Dutch Eredivisie league. The move would strengthen PSV's midfield while changing Napoli's lineup for the remainder of their season.",
+          "keyTerms": [
+            {
+              "term": "transfer",
+              "definition": "An agreement where a player permanently changes from one club to another."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1123/r1750162_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "PSV make improved bid for Kevin De Bruyne, Napoli star open to move - sources",
+              "url": "https://www.espn.com/soccer/story/_/id/50760337/psv-kevin-de-bruyne-napoli-man-city-transfer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-ligue1",
+      "title": "Sports · Ligue 1",
+      "bricks": []
+    },
+    {
+      "id": "sports-ucl",
+      "title": "Sports · Champions League",
+      "bricks": []
+    },
+    {
+      "id": "sports-ligamx",
+      "title": "Sports · Liga MX",
+      "bricks": [
+        {
+          "id": "sports-ligamx-0",
+          "headline": "Cruz Azul Wins Back-to-Back Liga MX Titles",
+          "summary": "Cruz Azul won the Liga MX championship again on Sunday. They beat Chivas 5-4 in a penalty shootout. This is their second title in a row.",
+          "whyItMatters": "For Cruz Azul fans, the victory marks a major moment after years of disappointing close losses.",
+          "explainer": "Cruz Azul defeated Chivas on Sunday to win the 2026 Apertura title in Mexican soccer. The game ended in a 5-4 penalty shootout victory for Cruz Azul. Winning back-to-back championships is a major achievement in Liga MX history. For a long time, Cruz Azul was known for dramatic failures and bad luck in big games. Fans often talked about a club curse after missing out on trophies. Winning two titles in a row shows that the team has left those past struggles behind. Soccer fans across Mexico now see Cruz Azul as one of the strongest teams in the league.",
+          "keyTerms": [
+            {
+              "term": "Penalty shootout",
+              "definition": "A tie-breaking method where players take turns shooting at the goal from a fixed spot against only the goalkeeper."
+            },
+            {
+              "term": "Apertura",
+              "definition": "The first half of the two-part season played in top Mexican soccer."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1214/r1759831_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Cruz Azul win back-to-back Liga MX titles to banish club's infamous 'curse'",
+              "url": "https://www.espn.com/soccer/story/_/id/50778654/cruz-azul-liga-mx-2026-apertura"
+            },
+            {
+              "name": "ESPN",
+              "title": "Cruz Azul beat Chivas on penalties to win back-to-back Liga MX titles",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401938872"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-f1",
+      "title": "Sports · Formula 1",
+      "bricks": [
+        {
+          "id": "sports-f1-0",
+          "headline": "Fred Vasseur Resigns as Ferrari Formula 1 Boss",
+          "summary": "Fred Vasseur has resigned as the boss of the Ferrari Formula 1 team. Vasseur helped bring driver Lewis Hamilton to Ferrari. His departure follows a difficult season for drivers Hamilton and Charles Leclerc.",
+          "whyItMatters": "Ferrari is one of Formula 1's top teams, so a change in leadership can impact its performance in future races.",
+          "explainer": "Fred Vasseur has stepped down from his role as team principal at Ferrari. Ferrari confirmed his resignation on Monday following a tough Formula 1 season. Vasseur played a major role in bringing seven-time world champion Lewis Hamilton to the team to drive alongside Charles Leclerc. Former Formula 1 chief executive Bernie Ecclestone claimed that the drivers pushed Vasseur out after he lost control of their rivalry. Vasseur's departure leaves Ferrari searching for a new leader to guide the iconic racing team forward.",
+          "keyTerms": [
+            {
+              "term": "Team principal",
+              "definition": "The manager who runs a Formula 1 racing team."
+            }
+          ],
+          "disagreement": "Bernie Ecclestone claimed that drivers Lewis Hamilton and Charles Leclerc forced Fred Vasseur out, while Ferrari only confirmed Vasseur's resignation.",
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2025/0530/r1500349_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Why Fred Vasseur quit Ferrari -- and is Christian Horner the answer?",
+              "url": "https://www.espn.com/f1/story/_/id/50779310/ferrari-fred-vasseur-christian-horner-why"
+            },
+            {
+              "name": "ESPN",
+              "title": "Fred Vasseur quits as Ferrari F1 boss after season of struggles for Hamilton, Leclerc",
+              "url": "https://www.espn.com/f1/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton"
+            },
+            {
+              "name": "ESPN",
+              "title": "Lewis Hamilton and Charles Leclerc 'got rid of' Fred Vasseur - Bernie Ecclestone",
+              "url": "https://www.espn.com/f1/story/_/id/50779270/ferrari-lewis-hamilton-charles-leclerc-fred-vasseur-bernie-ecclestone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-tennis",
+      "title": "Sports · Tennis",
+      "bricks": [
+        {
+          "id": "sports-tennis-0",
+          "headline": "Zverev and Rybakina Named World Tennis Champions of the Year",
+          "summary": "Alexander Zverev and Elena Rybakina were named World Tennis champions of the year on Friday. Both players hold the top ranking in world tennis.",
+          "whyItMatters": "These annual awards recognize the most successful tennis players of the past season for fans following the sport.",
+          "explainer": "Top-ranked tennis players Alexander Zverev and Elena Rybakina have been named the World Tennis champions of the year. The annual award honors the top performing players in professional tennis based on their success throughout the season. Both Zverev and Rybakina finished the year at the top of the global tennis rankings. For sports fans, these end-of-year honors recognize who dominated the court over the past twelve months as players prepare for the upcoming Grand Slam tournaments in the new season.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1029/r1738292_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Top-ranked players Zverev, Rybakina named World Tennis champions of the year",
+              "url": "https://www.espn.com/tennis/story/_/id/50750844/zverev-rybakina-named-world-tennis-champions-year"
+            }
+          ]
+        },
+        {
+          "id": "sports-tennis-1",
+          "headline": "Cruz Hewitt Receives Wild Card Entry for Australian Open",
+          "summary": "Cruz Hewitt received a wild card entry into January's Australian Open. He is eighteen years old and the son of former tennis star Lleyton Hewitt.",
+          "whyItMatters": "Tennis fans will get to see a famous former champion's son compete in a major international tournament.",
+          "explainer": "Cruz Hewitt, an 18-year-old tennis player, has received a wild card spot to play in the upcoming Australian Open tournament in January. Hewitt is the son of former Australian tennis star and world number one Lleyton Hewitt. A wild card allows a player to enter a major tournament even if their global ranking is not high enough to automatically qualify. This entry gives the younger Hewitt a chance to play against the top players in the world on a big stage.",
+          "keyTerms": [
+            {
+              "term": "Wild card",
+              "definition": "Special permission given to a player to compete in a tournament without meeting the usual qualification requirements."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1214/r1760052_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Cruz Hewitt, son of Lleyton, gets Australian Open wild card",
+              "url": "https://www.espn.com/tennis/story/_/id/50783107/cruz-hewitt-son-lleyton-gets-australian-open-wild-card"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-golf",
+      "title": "Sports · Golf",
+      "bricks": [
+        {
+          "id": "sports-golf-0",
+          "headline": "Koivun and Romero Share Grant Thornton Lead",
+          "summary": "Golfer Jackson Koivun and golfer Kiara Romero share the lead at the Grant Thornton Invitational. The two childhood friends are playing as a team. This event pairs golfers from the PGA Tour and LPGA Tour together.",
+          "whyItMatters": "This tournament gives fans a rare chance to see male and female professional golfers team up.",
+          "explainer": "The Grant Thornton Invitational is a unique golf tournament that brings together players from two major professional leagues. It pairs players from the PGA Tour, which is for men, with players from the LPGA Tour, which is for women. Jackson Koivun and Kiara Romero grew up playing golf together as childhood friends. Now, they are competing as partners in this mixed-team event. After their strong play, the duo took a share of the lead heading into the rest of the tournament. Events like this highlight team golf and allow fans to watch mixed competition, which rarely happens during the regular golf season.",
+          "keyTerms": [
+            {
+              "term": "PGA Tour",
+              "definition": "The main organization that hosts professional golf tournaments for men in North America."
+            },
+            {
+              "term": "LPGA Tour",
+              "definition": "The main organization that hosts professional golf tournaments for women."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1211/r1758820_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Jackson Koivun-Kiara Romero team share Grant Thornton lead",
+              "url": "https://www.espn.com/golf/story/_/id/50754917/jackson-koivun-kiara-romero-team-share-grant-thornton-lead"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

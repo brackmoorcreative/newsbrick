@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-14T01:14:43.570Z",
-  "weekEnding": "2026-12-13",
+  "generatedAt": "2026-12-15T06:54:23.266Z",
+  "weekEnding": "2026-12-15",
   "questions": [
     {
       "storyId": "politics-world-0",
-      "question": "Who was sworn in as Israel's new prime minister after winning a vote in parliament?",
+      "question": "Where is the annual G20 summit taking place?",
       "options": [
-        "Benjamin Netanyahu",
-        "Gadi Eisenkot",
-        "Friedrich Merz",
-        "Jensen Huang"
+        "In Florida",
+        "In New York",
+        "In London",
+        "In Tokyo"
       ],
-      "answer": 1,
-      "explanation": "Former military chief Gadi Eisenkot was sworn in as prime minister after winning a 58-50 vote in parliament."
+      "answer": 0,
+      "explanation": "World leaders are meeting at a resort in Florida for the annual G20 summit."
+    },
+    {
+      "storyId": "region-europe-0",
+      "question": "Who was elected premier of Saxony-Anhalt, marking a major political first in Germany?",
+      "options": [
+        "Friedrich Merz",
+        "Volodymyr Zelenskyy",
+        "Ulrich Siegmund",
+        "Vladimir Putin"
+      ],
+      "answer": 2,
+      "explanation": "Ulrich Siegmund of the Alternative for Germany party won the vote to become premier of Saxony-Anhalt."
+    },
+    {
+      "storyId": "region-mideast-0",
+      "question": "Who became Israel's new prime minister, ending Benjamin Netanyahu's rule?",
+      "options": [
+        "Gadi Eisenkot",
+        "Jensen Huang",
+        "Donald Trump",
+        "Ulrich Siegmund"
+      ],
+      "answer": 0,
+      "explanation": "Former military chief Gadi Eisenkot took over as Israel's new prime minister."
+    },
+    {
+      "storyId": "region-asia-0",
+      "question": "An earthquake with a magnitude of 5.4 recently struck which country?",
+      "options": [
+        "China",
+        "Ukraine",
+        "Israel",
+        "Germany"
+      ],
+      "answer": 0,
+      "explanation": "A strong earthquake hit a rural and mountainous part of Gansu province in north-west China."
     },
     {
       "storyId": "top-us-0",
-      "question": "Why did U.S. lawmakers question Nvidia CEO Jensen Huang in a closed meeting?",
+      "question": "Which tech company's CEO faced questions from U.S. lawmakers after advanced chips were smuggled into China?",
       "options": [
-        "Advanced computer chips were smuggled into China",
-        "Nvidia decided to stop creating artificial intelligence",
-        "The company forgot to pay its business taxes",
-        "Nvidia closed down its manufacturing plants"
+        "Apple",
+        "Nvidia",
+        "Microsoft",
+        "Google"
       ],
-      "answer": 0,
-      "explanation": "Lawmakers held a hearing with Huang because advanced AI chips made by Nvidia were smuggled into China."
-    },
-    {
-      "storyId": "economy-us-1",
-      "question": "By how much did the Federal Reserve raise its benchmark interest rate to fight inflation?",
-      "options": [
-        "One full percentage point",
-        "Two percentage points",
-        "A quarter of a point",
-        "Three-quarters of a point"
-      ],
-      "answer": 2,
-      "explanation": "The Federal Reserve voted to raise its benchmark interest rate by a quarter of a point."
-    },
-    {
-      "storyId": "region-europe-1",
-      "question": "Ulrich Siegmund made history as the first far-right leader since 1945 to head which German state?",
-      "options": [
-        "Bavaria",
-        "Berlin",
-        "Saxony-Anhalt",
-        "Hamburg"
-      ],
-      "answer": 2,
-      "explanation": "Ulrich Siegmund was elected as the new state premier of Saxony-Anhalt."
-    },
-    {
-      "storyId": "region-mideast-1",
-      "question": "Why did officials in Iran order several schools and universities to close?",
-      "options": [
-        "To conserve electricity during severe fuel shortages",
-        "To prepare for heavy summer heatwaves",
-        "To fix buildings damaged by severe storms",
-        "To celebrate an extended national holiday"
-      ],
-      "answer": 0,
-      "explanation": "Iran shut down schools and universities to save power as cold weather worsened fuel shortages."
+      "answer": 1,
+      "explanation": "Nvidia CEO Jensen Huang answered questions from Congress after the company admitted its advanced AI chips were smuggled into China."
     }
   ]
 }
