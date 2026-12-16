@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-15T06:54:23.266Z",
-  "weekEnding": "2026-12-15",
+  "generatedAt": "2026-12-16T06:21:55.527Z",
+  "weekEnding": "2026-12-16",
   "questions": [
     {
-      "storyId": "politics-world-0",
-      "question": "Where is the annual G20 summit taking place?",
+      "storyId": "top-us-0",
+      "question": "Where was the G20 summit held this year?",
       "options": [
-        "In Florida",
-        "In New York",
-        "In London",
-        "In Tokyo"
+        "In a public park in New York",
+        "At a private resort in Florida",
+        "In a government building in Washington, D.C.",
+        "At a hotel in California"
       ],
-      "answer": 0,
-      "explanation": "World leaders are meeting at a resort in Florida for the annual G20 summit."
+      "answer": 1,
+      "explanation": "The summit took place at a private resort owned by the U.S. President in Florida."
     },
     {
-      "storyId": "region-europe-0",
-      "question": "Who was elected premier of Saxony-Anhalt, marking a major political first in Germany?",
+      "storyId": "top-world-0",
+      "question": "About how many prisoners were swapped between Russia and Ukraine?",
       "options": [
-        "Friedrich Merz",
-        "Volodymyr Zelenskyy",
-        "Ulrich Siegmund",
-        "Vladimir Putin"
+        "100",
+        "500",
+        "1,000",
+        "5,000"
       ],
       "answer": 2,
-      "explanation": "Ulrich Siegmund of the Alternative for Germany party won the vote to become premier of Saxony-Anhalt."
+      "explanation": "Reports state that approximately 1,000 prisoners were exchanged during the event."
     },
     {
       "storyId": "region-mideast-0",
-      "question": "Who became Israel's new prime minister, ending Benjamin Netanyahu's rule?",
+      "question": "Who is the new prime minister of Israel?",
       "options": [
+        "Benjamin Netanyahu",
         "Gadi Eisenkot",
-        "Jensen Huang",
-        "Donald Trump",
-        "Ulrich Siegmund"
+        "Ulrich Siegmund",
+        "Friedrich Merz"
       ],
-      "answer": 0,
-      "explanation": "Former military chief Gadi Eisenkot took over as Israel's new prime minister."
+      "answer": 1,
+      "explanation": "Gadi Eisenkot replaced Benjamin Netanyahu to become the new prime minister."
+    },
+    {
+      "storyId": "region-europe-0",
+      "question": "Which party does the new leader of the German state of Saxony-Anhalt belong to?",
+      "options": [
+        "The Democratic Party",
+        "The Alternative for Germany (AfD)",
+        "The Green Party",
+        "The Socialist Party"
+      ],
+      "answer": 1,
+      "explanation": "Ulrich Siegmund, who became the premier of Saxony-Anhalt, belongs to the far-right Alternative for Germany party."
     },
     {
       "storyId": "region-asia-0",
-      "question": "An earthquake with a magnitude of 5.4 recently struck which country?",
+      "question": "What natural disaster hit north-west China?",
       "options": [
-        "China",
-        "Ukraine",
-        "Israel",
-        "Germany"
+        "A hurricane",
+        "A flood",
+        "An earthquake",
+        "A wildfire"
       ],
-      "answer": 0,
-      "explanation": "A strong earthquake hit a rural and mountainous part of Gansu province in north-west China."
-    },
-    {
-      "storyId": "top-us-0",
-      "question": "Which tech company's CEO faced questions from U.S. lawmakers after advanced chips were smuggled into China?",
-      "options": [
-        "Apple",
-        "Nvidia",
-        "Microsoft",
-        "Google"
-      ],
-      "answer": 1,
-      "explanation": "Nvidia CEO Jensen Huang answered questions from Congress after the company admitted its advanced AI chips were smuggled into China."
+      "answer": 2,
+      "explanation": "A strong earthquake with a magnitude of 5.4 occurred in the Gansu province."
     }
   ]
 }
