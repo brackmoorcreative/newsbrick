@@ -1,0 +1,2853 @@
+{
+  "version": 1,
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T15:58:22.687Z",
+  "model": "gemini-3.1-flash-lite, gemini-3.5-flash-lite",
+  "categories": [
+    {
+      "id": "top-world",
+      "title": "Top Stories · World",
+      "bricks": [
+        {
+          "id": "top-world-0",
+          "headline": "Philippines Vice President Sara Duterte Removed From Office",
+          "summary": "The Philippine Senate found Vice President Sara Duterte guilty of keeping unexplained wealth. The decision removes her from office and stops her from running for president in 2028. Prosecutors claimed she had assets she could not explain.",
+          "whyItMatters": "This ruling changes the political future of the Philippines by removing a frontrunner for the next presidential election.",
+          "explainer": "In the Philippines, the Senate acts as an impeachment court during trials for high-ranking officials. Sara Duterte, the daughter of former President Rodrigo Duterte, faced a trial that lasted 23 weeks. The case centered on accusations that she held money and property that she could not account for with her official salary. A majority of the present senators voted to convict her, which leads to immediate removal from her role as vice president. Furthermore, this conviction includes a lifetime ban from holding any government office in the country. This prevents her from seeking the presidency in the 2028 elections, a path many had expected her to take.",
+          "keyTerms": [
+            {
+              "term": "Impeachment",
+              "definition": "A formal process where a government official is accused of wrongdoing and can be removed from office."
+            },
+            {
+              "term": "Unexplained wealth",
+              "definition": "Assets or money that an official has but cannot prove they earned legally through their salary."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/e3bb48988f9abd919ff2ba6e2c7926319236c979/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=464ce98e0bdd2128264ff315987480fc",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+              "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
+            },
+            {
+              "name": "BBC News",
+              "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+              "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Filipino senator casts decisive vote in Sara Duterte impeachment",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-1",
+          "headline": "US House Votes to Overrule Trump Veto on Epstein Files",
+          "summary": "The US House of Representatives is voting to overrule President Trump's veto of a bill. The bill aims to release more government files about the late Jeffrey Epstein. Trump has said he will continue to block the bill.",
+          "whyItMatters": "The bill's success would force the government to release more information about a convicted sex offender who had connections to many powerful people.",
+          "explainer": "The Epstein Files Transparency Act is a bill that would force the US government to release additional records related to the investigation of Jeffrey Epstein, a convicted sex offender who died in prison. President Trump vetoed the bill, calling it a move that does not truly help public transparency. The US Constitution allows Congress to override a president's veto if two-thirds of both the House and the Senate vote in favor of the bill again. The House is currently debating and voting on whether to take this step to make the bill law without the president's signature.",
+          "keyTerms": [
+            {
+              "term": "Veto",
+              "definition": "The power of a president to reject a law passed by Congress."
+            },
+            {
+              "term": "Override",
+              "definition": "When lawmakers vote to pass a bill into law despite a president's veto."
+            }
+          ],
+          "disagreement": null,
+          "update": "The House is holding a vote today to try to overturn President Trump's recent veto of the Epstein transparency bill.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/cdf37d950016407d737ca39198bf61da1c38cdf9/986_0_6604_5282/master/6604.jpg?width=140&quality=85&auto=format&fit=max&s=0921f8f760f48f57dbdddae3535f61d4",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "House voting under way in effort to override Trump’s veto of Epstein bill – live",
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates"
+            },
+            {
+              "name": "The Guardian",
+              "title": "House to vote on overriding Trump veto of Epstein Files Transparency Act",
+              "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "LIVE: US Congress debates overruling Trump veto against Epstein bill",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+              "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick"
+            },
+            {
+              "name": "BBC News",
+              "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+              "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-2",
+          "headline": "European Union Fines TikTok $2 Billion",
+          "summary": "The European Union has fined TikTok 1.9 billion euros, or about $2 billion. Officials say the app uses addictive features that harm its users. TikTok says it disagrees with the decision and will appeal.",
+          "whyItMatters": "This record fine marks a significant move by the EU to regulate how social media apps affect the mental health and habits of their users.",
+          "explainer": "The European Commission, the executive branch of the European Union, issued the fine after an investigation into TikTok's design. The EU claims the app uses features that are meant to be addictive, which can negatively impact the well-being of the people who use the platform. This is considered a record-breaking penalty for the EU in its efforts to enforce digital safety laws. TikTok has rejected the findings and stated its intention to fight the fine in court through an appeal process.",
+          "keyTerms": [
+            {
+              "term": "Appeal",
+              "definition": "A formal request for a higher authority or court to look at a decision again."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "EU fines TikTok $2 billion over ‘harmful impact’ on users",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+              "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "EU announces record $2bn fine against TikTok for ‘addictive design’",
+              "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-3",
+          "headline": "Russian Strikes Kill Eight in Ukraine",
+          "summary": "Russian forces attacked the Kharkiv and Zaporizhia regions in Ukraine. Officials report that eight people were killed, including a child. The European Union responded by announcing a new package of sanctions against Russia.",
+          "whyItMatters": "Ongoing attacks continue to threaten the lives of civilians in Ukraine and demonstrate that the war is still active despite recent prisoner swaps.",
+          "explainer": "Military conflict continues in Ukraine as Russian forces launched air strikes against several regions. These attacks caused the deaths of eight civilians and injured others. In response to the ongoing invasion, the European Union has moved to strengthen its pressure on Russia by formalizing its 22nd package of sanctions. These new measures include banning Russian athletes from competitions held in EU countries and adding more individuals and groups to a list of those facing economic penalties.",
+          "keyTerms": [
+            {
+              "term": "Sanctions",
+              "definition": "Penalties imposed by countries or groups to stop another country from doing something, usually involving trade or money."
+            }
+          ],
+          "disagreement": null,
+          "update": "New Russian air strikes have killed eight people in Ukraine, leading the EU to announce further sanctions today.",
+          "importance": 8,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+              "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-4",
+          "headline": "EU Prosecutors Raid Spanish Party Headquarters",
+          "summary": "European Union anti-corruption prosecutors raided the Madrid headquarters of the far-right Vox party. The party is being investigated for possible fraud and the misuse of public money. Officials are looking into contracts linked to the group.",
+          "whyItMatters": "The investigation of a major political party for financial wrongdoing can change public trust and the results of future elections.",
+          "explainer": "The European Public Prosecutor’s Office (EPPO) is an independent office responsible for investigating crimes against the EU budget. They are currently leading an investigation into the Spanish political party Vox. The inquiry focuses on allegations of fraud, forgery, and the illegal use of public funds. Investigators searched the party's main office in Madrid to gather evidence related to specific contracts. Vox is a prominent party in Spain that has been seeking to form a ruling government coalition.",
+          "keyTerms": [
+            {
+              "term": "Fraud",
+              "definition": "The crime of using dishonest methods to take money from someone or an organization."
+            },
+            {
+              "term": "Corruption",
+              "definition": "Dishonest behavior, often involving the misuse of power or money for personal or political gain."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/6abb9e1488219b8059dedcf00bd421b9f3e49934/458_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=616d1ed3cbda8554020ec8f9feaf7f30",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry",
+              "url": "https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Police search Spain’s Vox party offices as part of EU probe into fraud",
+              "url": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-world",
+      "title": "Politics · World",
+      "bricks": [
+        {
+          "id": "politics-world-0",
+          "headline": "Philippines Vice-President Convicted of Unexplained Wealth",
+          "summary": "Philippine senators convicted Vice-President Sara Duterte of hiding wealth. The ruling removes her from office and stops her from running for president in 2028.",
+          "whyItMatters": "This ends the political career of a top leader and changes the future of Philippine national elections.",
+          "explainer": "The Philippine senate held a 23-week trial regarding accusations that Vice-President Sara Duterte built up wealth that she could not explain. After the court found her guilty, she was removed from her position. As a result, she is now banned from holding future public office, which ends her expected run for the presidency in the next election. Large crowds gathered during the trial, leading to a heavy police presence in the area.",
+          "keyTerms": [
+            {
+              "term": "Impeachment",
+              "definition": "A formal process where an official is accused of wrongdoing and can be removed from office."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/e3bb48988f9abd919ff2ba6e2c7926319236c979/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=464ce98e0bdd2128264ff315987480fc",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+              "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
+            },
+            {
+              "name": "BBC News",
+              "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+              "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Filipino senator casts decisive vote in Sara Duterte impeachment",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-1",
+          "headline": "UK Prime Minister Plans to Replace House of Lords",
+          "summary": "UK Prime Minister Andy Burnham wants to replace the House of Lords with an elected senate by 2030. This change would end 700 years of tradition.",
+          "whyItMatters": "This plan could change how laws are made in Britain by shifting power from unelected peers to representatives chosen by voters.",
+          "explainer": "The UK Parliament currently has two parts: the House of Commons, whose members are elected, and the House of Lords, whose members are not elected by the public. Prime Minister Andy Burnham announced a 10-year plan to remove the House of Lords. He proposes replacing it with a new senate made up of people elected to represent different regions of the country. This reform aims to give more power to local communities but faces opposition from those who want to keep the current system.",
+          "keyTerms": [
+            {
+              "term": "House of Lords",
+              "definition": "The upper house of the UK Parliament where members are appointed rather than elected."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T104305Z_751065565_RC2L9PAOQAKC_RTRMADP_3_BRITAIN-POLITICS-BURNHAM-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
+              "url": "https://www.pbs.org/newshour/world/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords-before-2030"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Burnham’s plan to replace Lords with elected senate risks royal showdown",
+              "url": "https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "UK’s Burnham announces plan to replace House of Lords with elected senate",
+              "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-2",
+          "headline": "Congress Votes to Override Trump's Veto on Epstein Files",
+          "summary": "The US House of Representatives is voting on whether to ignore President Trump's veto of a bill. The bill aims to force the government to release more documents about Jeffrey Epstein.",
+          "whyItMatters": "The outcome will decide if the public gets access to more information about a convicted sex offender who had connections to powerful people.",
+          "explainer": "A bill was passed to make the US government release more files related to the late Jeffrey Epstein, who was convicted of sex offenses. President Donald Trump used his power to veto the bill, meaning he blocked it from becoming law. Lawmakers are now holding a special vote to try to override his veto. If they succeed, the bill will become law without the president's signature.",
+          "keyTerms": [
+            {
+              "term": "Veto",
+              "definition": "A president's power to stop a bill from becoming law."
+            },
+            {
+              "term": "Override",
+              "definition": "When lawmakers vote to pass a law even after a president has used their veto."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/cdf37d950016407d737ca39198bf61da1c38cdf9/986_0_6604_5282/master/6604.jpg?width=140&quality=85&auto=format&fit=max&s=0921f8f760f48f57dbdddae3535f61d4",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "House voting under way in effort to override Trump’s veto of Epstein bill – live",
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates"
+            },
+            {
+              "name": "The Guardian",
+              "title": "House to vote on overriding Trump veto of Epstein Files Transparency Act",
+              "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "LIVE: US Congress debates overruling Trump veto against Epstein bill",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+              "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-3",
+          "headline": "European Union Fines TikTok $2 Billion",
+          "summary": "The European Union fined TikTok $2 billion for using addictive features. The company says it will appeal the decision.",
+          "whyItMatters": "This is a record-breaking penalty that could force major tech companies to change how their apps are designed to protect users.",
+          "explainer": "The European Commission, which acts as a government for the European Union, issued a fine of 1.9 billion euros against the social media app TikTok. Officials say the app's features are designed to be addictive, which has a harmful impact on users. This is a significant fine intended to send a strong message to tech companies about how they design software. TikTok disagrees with the findings and plans to fight the fine in court.",
+          "keyTerms": [],
+          "disagreement": "TikTok states it disagrees with the European Commission's decision to fine them.",
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "EU fines TikTok $2 billion over ‘harmful impact’ on users",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+              "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "EU announces record $2bn fine against TikTok for ‘addictive design’",
+              "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-4",
+          "headline": "EU Prosecutors Raid Spanish Party Headquarters",
+          "summary": "European Union anti-corruption investigators searched the main office of Spain's Vox party. The party is being probed for possible fraud and misuse of public money.",
+          "whyItMatters": "This investigation into a political party impacts trust in government and how public funds are handled in Spain.",
+          "explainer": "Prosecutors from the European Public Prosecutor’s Office (EPPO) visited the Madrid headquarters of the Vox party. The party is a far-right group involved in Spanish politics. The investigators are looking into claims of forgery and the illegal use of public funds related to past contracts. This raid is part of an ongoing probe into the party's finances.",
+          "keyTerms": [
+            {
+              "term": "Corruption",
+              "definition": "Dishonest behavior by those in power, often involving the misuse of money."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://i.guim.co.uk/img/media/6abb9e1488219b8059dedcf00bd421b9f3e49934/458_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=616d1ed3cbda8554020ec8f9feaf7f30",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry",
+              "url": "https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Police search Spain’s Vox party offices as part of EU probe into fraud",
+              "url": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-world",
+      "title": "Economy · World",
+      "bricks": [
+        {
+          "id": "economy-world-0",
+          "headline": "EU Fines TikTok €1.9 Billion Over Addictive Features",
+          "summary": "The European Union fined TikTok €1.9 billion for its addictive app design. Officials ordered the company to make changes to protect users, especially children. TikTok said it plans to appeal the decision.",
+          "whyItMatters": "This decision forces a major platform used by millions to change how it operates to protect user well-being.",
+          "explainer": "The European Commission has issued a record fine against TikTok, claiming the social media company’s design is addictive and harmful to users. The EU specifically pointed to features that function like slot machines, which encourage compulsive and excessive use. This action is part of a broader effort by European regulators to hold large technology companies accountable for the mental health impacts of their apps, particularly on younger people. TikTok has stated that it disagrees with the ruling and intends to appeal the decision, meaning the legal battle over these digital safety standards may continue for some time.",
+          "keyTerms": [
+            {
+              "term": "Addictive design",
+              "definition": "Features in apps or games meant to make users stay online for longer periods than they originally intended."
+            },
+            {
+              "term": "Appeal",
+              "definition": "A formal request to a higher authority to change a legal or official decision."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+              "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+              "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-1",
+          "headline": "India and EU Sign Landmark Trade Deal",
+          "summary": "India and the European Union have signed a major trade agreement. The deal aims to open new markets and strengthen ties between the regions. This comes as global trade policies shift under new US tariff rules.",
+          "whyItMatters": "This deal could change the cost and availability of goods for many people and influence global economic stability.",
+          "explainer": "India and the European Union have finalized a significant trade agreement described as a landmark deal. The pact is designed to reduce trade barriers and increase commerce between these large economic powers. Trade deals typically aim to lower import costs and create new jobs by allowing companies to sell products more easily across borders. This agreement is particularly notable because it follows significant changes in American global trade policy, including the use of tariffs, which are taxes on imported goods. By strengthening their own trade relationship, India and the EU are adjusting to a shifting global economy.",
+          "keyTerms": [
+            {
+              "term": "Trade agreement",
+              "definition": "A formal pact between countries to reduce taxes and rules on goods moved between them."
+            },
+            {
+              "term": "Tariff",
+              "definition": "A tax placed by a government on goods coming into the country from abroad."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+              "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-2",
+          "headline": "Poundland Saved From Collapse",
+          "summary": "A last-minute deal has saved the discount retailer Poundland from going out of business. The agreement will protect over 10,000 jobs across its UK and Irish stores. The company had previously collapsed into administration.",
+          "whyItMatters": "This deal secures jobs for thousands of workers and keeps a popular shopping option open for many families.",
+          "explainer": "Poundland, a budget retailer with hundreds of stores, has been rescued following weeks of financial uncertainty. The company had entered administration, a legal process that happens when a business cannot pay its debts and needs to restructure or be sold. By finding a buyer in a last-minute deal, the retailer has secured its future, ensuring that its thousands of employees keep their jobs. For shoppers, this means the chain's locations will remain open, maintaining access to low-cost goods that many families rely on to manage their weekly budgets.",
+          "keyTerms": [
+            {
+              "term": "Administration",
+              "definition": "A state where a failing business is placed under the control of experts to try and save it."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aad6/live/b107da70-fa22-11f1-857b-116d6e26972c.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+              "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Staff and customers relieved budget retailer Poundland saved",
+              "url": "https://www.bbc.co.uk/news/videos/cq2d99j3e5lxo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-3",
+          "headline": "Over $200 Million in Stolen Nvidia Chips Recovered",
+          "summary": "Police in California recovered $200 million worth of stolen Nvidia computer chips. Officers found the stolen goods inside two tractor-trailers near Los Angeles. This discovery followed reports of cargo theft in the area.",
+          "whyItMatters": "Computing chips are vital for technology and business, so their theft can disrupt the supply chain for high-tech tools.",
+          "explainer": "Nvidia chips are high-value pieces of hardware used for advanced computing, including artificial intelligence. Because they are both expensive and in high demand, they have become a target for organized cargo theft. Authorities in California intercepted the stolen trailers after a multi-agency investigation. The recovery of such a large amount of property is significant for the tech industry, as these components are essential for the production and operation of modern computers and servers that drive the digital economy.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://i.guim.co.uk/img/media/4d2f46cb73e869174dbbe9bb140d67ea4497db23/646_0_6829_5464/master/6829.jpg?width=140&quality=85&auto=format&fit=max&s=bade19e95373b0caa6d8cb7d310d3f89",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
+              "url": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-africa",
+      "title": "World · Africa",
+      "bricks": [
+        {
+          "id": "region-africa-0",
+          "headline": "DR Congo Rejects Belgian Probe Into President's Family",
+          "summary": "DR Congo officials are fighting back against a Belgian investigation into the president's family. They also suspended a French news channel for reporting on the case. The investigation looks into claims that mining money was stolen.",
+          "whyItMatters": "This affects the country's government stability and the way it manages its natural resources, which are key to its economy.",
+          "explainer": "Belgian police searched homes linked to President Félix Tshisekedi of the Democratic Republic of the Congo. This happened because organizations filed a complaint about how mining money and resources were managed. The Congolese government says the investigation is wrong and has blocked a news group from France for talking about the story. This creates a tense situation between the two countries and raises questions about government leadership and corruption in the Congo.",
+          "keyTerms": [
+            {
+              "term": "Misappropriation",
+              "definition": "The act of taking something, usually money, for the wrong or illegal use."
+            }
+          ],
+          "disagreement": null,
+          "update": "The DR Congo government has now officially hit back at the investigation and punished a news organization for its coverage.",
+          "importance": 7,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Why have Belgian police raided property linked to DRC President Tshisekedi?",
+              "url": "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "DR Congo hits back over Belgian probe into President Tshisekedi’s family",
+              "url": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-1",
+          "headline": "UK Pushes to Release Sudan Arms Embargo Report",
+          "summary": "British diplomats want the United Nations to publish a report about the war in Sudan. The report claims the United Arab Emirates is giving weapons to fighting groups. This breaks a UN rule that bans sending weapons into the war zone.",
+          "whyItMatters": "Foreign intervention in the Sudan civil war has caused widespread violence and suffering, making it harder for the people there to be safe.",
+          "explainer": "A United Nations report finished months ago says that the United Arab Emirates has been sending weapons to armed groups in Sudan. This violates a rule meant to stop the flow of weapons into the country during its civil war. The United Kingdom is now pressuring the UN to release this report to the public. If confirmed, this shows how outside countries are helping to keep the war going, which has destroyed homes and forced many people to flee for their lives.",
+          "keyTerms": [
+            {
+              "term": "Embargo",
+              "definition": "An official ban on trade or the movement of goods with a certain country."
+            },
+            {
+              "term": "Mercenary",
+              "definition": "A soldier who is hired to fight in a war for a country that is not their own."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/6543c67ade280cd9f818c910ff14d9b431b42eaa/598_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=17388c6b9c39b3031b43851020b7d583",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+              "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-2",
+          "headline": "Uganda President's Son Calls to Repeal Anti-Gay Law",
+          "summary": "The son of Uganda’s president has called for the country to remove its laws against gay people. Gen Muhoozi Kainerugaba said he was told to repeal them. This is a surprise because he is a top army official.",
+          "whyItMatters": "Changing this law would directly affect the daily lives and legal rights of LGBTQ+ people in Uganda.",
+          "explainer": "Uganda has some of the strictest laws in the world regarding gay people. Now, Gen Muhoozi Kainerugaba, who is the president’s son and a powerful leader in the army, has said these laws should be removed. He claimed he felt led to make this decision. Many people are surprised by this news, and some critics think he is only saying this to help his future chances of becoming president.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/cf13b842e1e60225e6d8cacd4ae0fb4c8c0cebd8/15_0_1650_1320/master/1650.jpg?width=140&quality=85&auto=format&fit=max&s=1d7e9700831fd2e063d6dbab80b3e2e0",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
+              "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-3",
+          "headline": "South Africa Questions Nigeria and Kenya over G20",
+          "summary": "South Africa is unhappy that other African countries stayed quiet after it was left out of the G20 summit. Donald Trump decided not to invite South Africa to the meeting. Officials feel their neighbors should have spoken up for them.",
+          "whyItMatters": "This disagreement could change how African nations work together on the global stage, affecting their collective power in trade and politics.",
+          "explainer": "The G20 is a group of the world's largest economies. South Africa was not invited to a recent meeting of this group after Donald Trump criticized the country's government. South Africa’s leaders expressed frustration that other major African countries like Nigeria and Kenya did not stand up for them. This reveals growing tensions between these leading African nations over how they handle global politics.",
+          "keyTerms": [
+            {
+              "term": "G20",
+              "definition": "A group of 20 of the world's most powerful countries that meet to discuss global money and politics."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/186d/live/67bae720-f9f2-11f1-a051-a35bc9f6d60d.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+              "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-4",
+          "headline": "Nigeria Power Grid Collapse Causes Blackouts",
+          "summary": "A large part of Nigeria lost electricity after the country's power grid stopped working. This event shows how difficult it is for the nation to provide steady power to its citizens.",
+          "whyItMatters": "Losing power makes it hard for schools, hospitals, and businesses to operate, impacting the daily lives and money of millions of people.",
+          "explainer": "The power grid is the network of wires and stations that brings electricity to homes and businesses. When a grid collapses, the whole system shuts down. Nigeria has struggled with this for a long time. People rely on the grid for basic things like cooking, working, and safety, so these failures make life much harder for ordinary citizens across the country.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9e0/live/511ada10-f9e4-11f1-a09e-9fd21af0fd87.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Nigeria hit by nationwide blackout after power grid collapse",
+              "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-asia",
+      "title": "World · Asia & Pacific",
+      "bricks": [
+        {
+          "id": "region-asia-0",
+          "headline": "Philippines Vice-President Sara Duterte Impeached and Ousted",
+          "summary": "The Philippine Senate convicted Vice-President Sara Duterte of holding unexplained wealth. The decision removes her from office and prevents her from running for president in 2028. Prosecutors successfully argued she hid assets during her trial.",
+          "whyItMatters": "This ends the presidential bid of a top political figure and changes the leadership direction of the Philippines.",
+          "explainer": "Sara Duterte, the daughter of former President Rodrigo Duterte, faced a 23-week impeachment trial in the Philippine Senate. Senators found her guilty of possessing unexplained wealth, meaning her income and assets did not match what she reported to the government. Because she was convicted, she is forced to leave her position as vice-president immediately. A major consequence of this ruling is that she is now legally banned from running for president in the 2028 election. This is a significant shift in Philippine politics, as she was previously considered a frontrunner for the country's highest office.",
+          "keyTerms": [
+            {
+              "term": "Impeachment",
+              "definition": "A formal process where a government official is accused of wrongdoing and can be removed from office."
+            },
+            {
+              "term": "Unexplained wealth",
+              "definition": "Money or property that a person owns which cannot be clearly traced back to their known income."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/e3bb48988f9abd919ff2ba6e2c7926319236c979/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=464ce98e0bdd2128264ff315987480fc",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+              "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
+            },
+            {
+              "name": "BBC News",
+              "title": "Philippines' Sara Duterte has been impeached - what happens next?",
+              "url": "https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+              "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Filipino senator casts decisive vote in Sara Duterte impeachment",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Philippines vice-president Duterte faces a nail-biting impeachment vote. Will she survive?",
+              "url": "https://www.bbc.co.uk/news/articles/cw24e0pzply8o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-1",
+          "headline": "India and EU Sign Major Trade Agreement",
+          "summary": "India and the European Union signed a new trade deal. Leaders expect it to lower taxes on goods and open new markets for businesses. Some analysts are unsure if it will fully fix trade tensions.",
+          "whyItMatters": "This deal could lower prices for everyday goods and help create more jobs by making it easier for businesses to sell products between India and Europe.",
+          "explainer": "The trade agreement between India and the European Union is being called a major deal that aims to reshape global trade. By reducing taxes on imports and exports, the countries hope to make it cheaper and faster for businesses to move products across borders. Supporters believe this will help industries like agriculture and technology grow. However, some experts are cautious about how well this will work in practice, noting that trade tensions and different economic rules between the regions might still create challenges for a perfectly smooth partnership.",
+          "keyTerms": [
+            {
+              "term": "Trade deal",
+              "definition": "An agreement between countries to make it easier and cheaper to buy and sell goods and services."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+              "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Will the ‘mother of all deals’ solve all tensions between the EU and India?",
+              "url": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-2",
+          "headline": "Anger in Kashmir Over Unelected Appointments",
+          "summary": "India appointed five unelected members to the regional assembly in Kashmir. Critics worry this move weakens the power of local lawmakers in the disputed area. Many residents feel the decision ignores the voices of the people.",
+          "whyItMatters": "This change affects how laws are made in a disputed region, potentially altering daily life and political representation for millions of people.",
+          "explainer": "The government of India recently added five people to the regional assembly in Kashmir who were not chosen by voters. In a democracy, lawmakers are typically elected by the public to represent their interests. Critics claim that by adding these unelected members, the government is trying to reduce the influence of Muslim legislators who were voted in by the people. This has caused public anger, as many residents believe the move is a way for the central government in New Delhi to maintain more control over the region's laws.",
+          "keyTerms": [
+            {
+              "term": "Regional assembly",
+              "definition": "A group of elected representatives who make laws and decisions for a specific local area or state."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Anger in Kashmir as India appoints 5 unelected members to regional assembly",
+              "url": "https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-europe",
+      "title": "World · Europe",
+      "bricks": [
+        {
+          "id": "region-europe-0",
+          "headline": "EU Hits TikTok With Massive Fine and Sanctions Russia",
+          "summary": "The European Union issued a record €1.9 billion fine against TikTok for its addictive design. Separately, the EU announced its 22nd package of sanctions against Russia, which includes a ban on Russian athletes.",
+          "whyItMatters": "The fine signals tighter EU control over social media's impact on children, while new sanctions continue to isolate the Russian economy.",
+          "explainer": "The European Commission fined TikTok nearly €2 billion, arguing its app design is addictive and poses risks to minors and vulnerable adults. This follows stricter EU laws aimed at holding large tech platforms accountable for user safety. Meanwhile, the EU intensified its economic pressure on Russia by formalizing a new round of sanctions. This package targets 115 individuals and groups, and it prohibits Russian athletes from participating in sporting events held within the European Union. These moves reflect the EU's ongoing dual focus on regulating digital platforms to protect its citizens and using financial tools to respond to the war in Ukraine.",
+          "keyTerms": [
+            {
+              "term": "Sanctions",
+              "definition": "Official penalties, such as trade limits, used to force a country to follow laws or stop certain actions."
+            },
+            {
+              "term": "Addictive design",
+              "definition": "Features in apps or games meant to keep users engaged for a long time by triggering compulsive behavior."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/812358bceb9c7d3da137ef9b770cdda82b48d45d/429_0_3601_2882/master/3601.jpg?width=140&quality=85&auto=format&fit=max&s=1e430c14e0b351a98d1fce7a3241fed6",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
+              "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates"
+            },
+            {
+              "name": "The Guardian",
+              "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+              "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-1",
+          "headline": "Over 2,000 Prisoners Swapped in Largest Exchange",
+          "summary": "Russia and Ukraine completed a massive prisoner-of-war exchange in Belarus. This is the largest swap since the war between the two nations began.",
+          "whyItMatters": "This exchange helps thousands of families reunite and demonstrates that diplomatic talks can still result in major humanitarian cooperation during the war.",
+          "explainer": "A major prisoner-of-war swap took place between Tuesday and Wednesday in Belarus. Over 2,000 prisoners were exchanged, marking the largest such event since the conflict started. The event was attended by U.S. envoys, highlighting international interest in the humanitarian aspects of the war. Prisoner exchanges are significant because they return soldiers to their home countries and often serve as a rare point of direct contact between the warring sides, even when larger peace negotiations remain stalled.",
+          "keyTerms": [
+            {
+              "term": "Prisoner-of-war",
+              "definition": "A soldier or person captured by an enemy during a war."
+            }
+          ],
+          "disagreement": null,
+          "update": "This follows Tuesday's report of a prisoner exchange; today's update confirms the total number of prisoners involved reached over 2,000.",
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+              "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-2",
+          "headline": "EU Prosecutors Raid Spanish Party Headquarters",
+          "summary": "EU anti-corruption investigators searched the Madrid offices of Spain's far-right Vox party. The raid is part of an inquiry into fraud and the misuse of public funds.",
+          "whyItMatters": "The investigation into a major political party affects public trust in government and could impact the political landscape in Spain.",
+          "explainer": "The European Public Prosecutor's Office (EPPO) is looking into allegations of fraud, forgery, and the improper use of public money linked to the Vox party. The search of the party's headquarters is a significant step in the corruption inquiry. This comes at a sensitive time for the party, which has been working to build a coalition government following recent elections that focused heavily on promises to fight corruption. The results of the investigation could have long-term consequences for the party's future and its role in Spanish politics.",
+          "keyTerms": [
+            {
+              "term": "Coalition",
+              "definition": "A temporary group of political parties that work together to run a government."
+            },
+            {
+              "term": "Fraud",
+              "definition": "The crime of using dishonesty or cheating to gain money or other benefits."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/6abb9e1488219b8059dedcf00bd421b9f3e49934/458_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=616d1ed3cbda8554020ec8f9feaf7f30",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry",
+              "url": "https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-latam",
+      "title": "World · Latin America",
+      "bricks": [
+        {
+          "id": "region-latam-0",
+          "headline": "Former Venezuela President Maduro Seeks Immunity in US Court",
+          "summary": "Former Venezuelan leader Nicolás Maduro and his wife, Cilia Flores, are back in a New York court. They are trying to dismiss drug-trafficking and torture charges. The couple claims they have sovereign immunity because they were once heads of state.",
+          "whyItMatters": "This case involves serious international criminal charges against former national leaders and tests the limits of legal protection for heads of state.",
+          "explainer": "Sovereign immunity is a legal principle that can protect current or former heads of state from being sued or prosecuted in the courts of another country. Nicolás Maduro and his wife, Cilia Flores, were removed from their home in Caracas by the US military in January. They now face charges in the United States for drug trafficking and torture. Their lawyers are arguing that this immunity should protect them from these charges, even though they are no longer in power in Venezuela. The court must decide if these protections apply in this situation.",
+          "keyTerms": [
+            {
+              "term": "Sovereign immunity",
+              "definition": "A legal rule that may stop a country's government or leaders from being taken to court in another nation."
+            }
+          ],
+          "disagreement": null,
+          "update": "Maduro and his wife returned to a Manhattan federal court today to continue their legal arguments.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/c52384bf5d8dfddb331c0fccdc9e88f1a667dfb1/390_0_3903_3123/master/3903.jpg?width=140&quality=85&auto=format&fit=max&s=3e3e8d5716c584696716b6e8aa5b606e",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Venezuela’s Nicolás Maduro returns to US court to press immunity claim",
+              "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-1",
+          "headline": "Indigenous Amazon Leader Chief Raoni Laid to Rest",
+          "summary": "Brazilian Indigenous leader Chief Raoni Metuktire has been buried in his family's village in the Amazon rainforest. He was well known for working to protect the environment and Indigenous land for many years.",
+          "whyItMatters": "His death marks the end of a long career dedicated to defending the Amazon and the rights of the people who live there.",
+          "explainer": "Chief Raoni Metuktire was a famous leader from Brazil known for his work to save the Amazon rainforest. For many years, he traveled the world to tell people about the importance of protecting the environment and the land belonging to Indigenous groups. He became very well known in the 1980s for his efforts. He has now been laid to rest in his traditional home deep in the Amazon jungle.",
+          "keyTerms": [
+            {
+              "term": "Indigenous",
+              "definition": "People who are the original inhabitants of a region before others arrived."
+            }
+          ],
+          "disagreement": null,
+          "update": "Raoni Metuktire has now been laid to rest in his ancestral village.",
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Indigenous leader Chief Raoni laid to rest in the Amazon forest",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/indigenous-leader-chief-raoni-laid-to-rest-in-the-amazon-forest?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-2",
+          "headline": "Cuba Plans to Release Hundreds of Prisoners",
+          "summary": "The Cuban government says it will release more than 700 prisoners before Christmas. Reports from groups outside the government suggest that only a few people, including some political prisoners, have been set free so far.",
+          "whyItMatters": "This affects the families of the prisoners and is being watched by people interested in human rights in Cuba.",
+          "explainer": "The government of Cuba announced that it will release a large number of people from its prisons before the Christmas holiday. This total includes over 700 individuals. However, independent news sources and groups that watch human rights in Cuba report that only a small number of people have actually left prison at this time. This group includes some people who were jailed for their political beliefs.",
+          "keyTerms": [],
+          "disagreement": "The Cuban government says it is releasing over 700 prisoners, while opposition media reports that only a small number have been released so far.",
+          "update": null,
+          "importance": 4,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc7a/live/1b9e84f0-f966-11f1-aa4a-73337801dd7a.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+              "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-3",
+          "headline": "Peruvians Sue Energy Company Over Climate Damage",
+          "summary": "Four people from Peru are suing a German energy company called RWE. They fear that a melting glacier will destroy their homes due to climate change. They are hoping this lawsuit leads to more help for those hurt by global warming.",
+          "whyItMatters": "This case could set a legal rule for whether companies can be held responsible for climate damage in other countries.",
+          "explainer": "The lawsuit is brought by three women and one man who live in Peru near a glacier. They believe the energy company RWE, which is based in Germany, has contributed to climate change that is melting the ice. They argue this melting creates a risk of floods that could destroy their homes. They are filing their claim in a German court, hoping to build on previous legal decisions regarding climate responsibility.",
+          "keyTerms": [
+            {
+              "term": "Litigation",
+              "definition": "The act of taking a legal case to a court of law."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://i.guim.co.uk/img/media/334e4edd2b3406dee47ad8ca2c0cfb9dfc4abde9/570_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=370be0d366615f25927589490f828ae6",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
+              "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-mideast",
+      "title": "World · Middle East",
+      "bricks": [
+        {
+          "id": "region-mideast-0",
+          "headline": "Israeli artillery strike kills four UN peacekeepers in Syria",
+          "summary": "Israeli artillery fire hit a United Nations position in the Golan Heights, killing four peacekeepers from Nepal. The Israeli military described the incident as an accidental strike during its operations. The Israeli Prime Minister has ordered an investigation into the event.",
+          "whyItMatters": "This incident raises safety concerns for international workers and could increase military tensions between Israel and its neighbors.",
+          "explainer": "The Golan Heights is a hilly area that borders both Israel and Syria. Because of long-standing conflict in the region, the United Nations maintains a peacekeeping force there called the United Nations Disengagement Observer Force (UNDOF). These peacekeepers are not soldiers for one side; they are international observers tasked with maintaining peace. When military forces operate near these zones, accidents can happen, as the Israeli military stated occurred here. The deaths of UN personnel are considered very serious incidents in international politics because it puts the safety of neutral organizations at risk during active military operations.",
+          "keyTerms": [
+            {
+              "term": "Peacekeepers",
+              "definition": "Neutral international staff sent to conflict zones to help maintain peace and safety."
+            },
+            {
+              "term": "Artillery",
+              "definition": "Large-caliber guns or missile launchers used in land warfare."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 9,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+              "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+              "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-1",
+          "headline": "Israel approves new housing in occupied West Bank",
+          "summary": "The new Israeli government has approved plans to build 3,000 homes in the occupied West Bank. The move also gives official status to three illegal settlement outposts. Palestinians and Israeli peace groups have condemned the decision.",
+          "whyItMatters": "This expansion impacts the daily lives of Palestinians living in the region and complicates future peace efforts.",
+          "explainer": "Settlements are residential communities built by Israel in the West Bank, a territory captured by Israel in 1967. Most of the international community considers these settlements illegal under international law, though Israel disputes this. The 'outposts' mentioned are small settlement points that were built without official government permission. By giving them official status, the government is bringing them under state oversight, which critics argue encourages further expansion and tensions in the area. These policies are a central point of disagreement in the long-standing conflict between Israel and Palestinians.",
+          "keyTerms": [
+            {
+              "term": "Settlement",
+              "definition": "Communities built by Israeli citizens on land outside of Israel’s internationally recognized borders."
+            },
+            {
+              "term": "West Bank",
+              "definition": "A landlocked territory that is a major part of the Palestinian territories."
+            }
+          ],
+          "disagreement": "Palestinians and peace groups call the expansion harmful, while the Israeli defense minister says the government is committed to strengthening the settlements.",
+          "update": null,
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5b/live/4d625130-fa2c-11f1-857b-116d6e26972c.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
+              "url": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+              "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Israel approves new settlement expansion in occupied West Bank",
+              "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-2",
+          "headline": "Protests in Beirut over Hezbollah disarmament",
+          "summary": "Clashes have broken out in Beirut, the capital of Lebanon, as the government attempts to disarm the militia group Hezbollah. Supporters of the group have taken to the streets to protest the government’s pledge. This issue remains a major divider in Lebanese politics.",
+          "whyItMatters": "Widespread unrest can disrupt daily life for citizens and threatens the stability of the Lebanese government.",
+          "explainer": "Hezbollah is a powerful political party and armed group based in Lebanon. For many years, there has been a debate in the country about whether such a group should be allowed to keep its own weapons separate from the national military. The Lebanese government recently promised to disarm the group, leading to the current protests. Supporters of Hezbollah argue the group is needed for defense, while critics believe the state should be the only one with weapons to ensure stability and national safety.",
+          "keyTerms": [
+            {
+              "term": "Militia",
+              "definition": "A military force that is not part of a country's official, government-run army."
+            },
+            {
+              "term": "Disarm",
+              "definition": "To take weapons away from a group or person."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2632/live/144b34e0-f8b8-11f1-a11e-7d1d67700488.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Clashes erupt in Beirut amid Hezbollah crackdown threat",
+              "url": "https://www.bbc.co.uk/news/videos/cwkgr51gxm90o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+              "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "top-us",
+      "title": "Top Stories · United States",
+      "bricks": [
+        {
+          "id": "top-us-0",
+          "headline": "Trump Vetoes Bill Aimed at Releasing Epstein Records",
+          "summary": "President Trump vetoed a bill that would have required more government files about Jeffrey Epstein to be made public. Members of the House are now planning to try and override the president's decision.",
+          "whyItMatters": "This move keeps secret potential details about the late convicted sex offender, preventing the public from learning more about his crimes and associates.",
+          "explainer": "The bill was designed to force the government to release more records connected to Jeffrey Epstein, a convicted sex offender who died in prison. President Trump used his veto power to block the law, meaning he refused to sign it, even though it had broad support in Congress. Lawmakers are now working to 'override' this veto, which requires a two-thirds majority vote in both the House and the Senate to turn the bill into law without the president's approval.",
+          "keyTerms": [
+            {
+              "term": "Veto",
+              "definition": "The power of a president to stop a bill passed by Congress from becoming a law."
+            },
+            {
+              "term": "Override",
+              "definition": "When Congress votes to pass a law even after the president has used their veto power to block it."
+            }
+          ],
+          "disagreement": null,
+          "update": "After vetoing the bill on Wednesday, the President's action now heads to the House for an override attempt.",
+          "importance": 8,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T131542Z_305228924_RC2O9PA8GLDH_RTRMADP_3_USA-TRUMP-EPSTEIN-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump vetoes 2nd Epstein files bill, daring Congress to override him",
+              "url": "https://www.pbs.org/newshour/politics/trump-vetoes-2nd-epstein-files-bill-daring-congress-to-override-him"
+            },
+            {
+              "name": "NPR",
+              "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+              "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick"
+            },
+            {
+              "name": "BBC News",
+              "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+              "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "Morning news brief",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6075971/morning-news-brief"
+            },
+            {
+              "name": "BBC News",
+              "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+              "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "Trump vetoes Epstein transparency bill, as lawmakers look to override",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein"
+            }
+          ]
+        },
+        {
+          "id": "top-us-1",
+          "headline": "Commerce Secretary Testifies on Nvidia Chip Smuggling Probe",
+          "summary": "Commerce Secretary Howard Lutnick is testifying before the Senate about how powerful AI chips were smuggled to China. Lutnick said officials expect to soon indict a business person linked to the chip giant Nvidia.",
+          "whyItMatters": "The investigation explores potential national security risks regarding whether banned technology helped a global competitor of the United States.",
+          "explainer": "The Senate is questioning Secretary Lutnick about how Nvidia, a company that makes advanced computer chips used for artificial intelligence, had its products reach China. The U.S. government has rules that forbid sending certain high-tech chips to China to protect national security. Lawmakers are investigating what the administration knew and how the enforcement system failed to stop these shipments. The investigation also involves allegations of personal misconduct related to the company's leadership.",
+          "keyTerms": [
+            {
+              "term": "Indict",
+              "definition": "To formally accuse someone of a crime through a legal process."
+            },
+            {
+              "term": "Semiconductor",
+              "definition": "A material used to make the chips inside computers and phones that allow them to process information."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T143546Z_1711821366_RC2P9PAMVSHE_RTRMADP_3_NVIDIA-CEO-LUTNICK-1024x684.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH: Lutnick says indictments of Alice Huang and her husband are coming 'very, very soon'",
+              "url": "https://www.pbs.org/newshour/politics/watch-lutnick-says-indictments-of-alice-huang-and-her-husband-are-coming-very-very-soon"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Live Updates: Commerce Secretary Lutnick testifies in Senate hearing on AI chips and China",
+              "url": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china"
+            },
+            {
+              "name": "NPR",
+              "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia"
+            },
+            {
+              "name": "BBC News",
+              "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+              "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH LIVE: Lutnick faces Senate questioning on oversight of Nvidia chip exports to China",
+              "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china"
+            }
+          ]
+        },
+        {
+          "id": "top-us-2",
+          "headline": "Legal Fight Over Border Agent Charged With Murder",
+          "summary": "A legal dispute has started between Minnesota prosecutors and the federal government over a Border Patrol agent. Jesus Ochoa is charged with murder in the death of Alex Pretti, but the Justice Department opposes his arrest.",
+          "whyItMatters": "This case highlights a rare conflict between state criminal law and federal authority regarding border enforcement.",
+          "explainer": "Minnesota prosecutors have charged a Border Patrol agent named Jesus Ochoa with second-degree murder for the killing of Alex Pretti last winter. A warrant for his arrest was issued, but he has not been taken into custody and is believed to be in Texas. The U.S. Justice Department has taken the rare step of opposing the arrest, creating a conflict between state law enforcement and federal officials over legal jurisdiction.",
+          "keyTerms": [
+            {
+              "term": "Jurisdiction",
+              "definition": "The official power to make legal decisions and judgments."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/alexpretti-1-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Minnesota charges against agent in Pretti killing set up state-federal legal battle",
+              "url": "https://www.pbs.org/newshour/show/minnesota-charges-against-agent-in-pretti-killing-set-up-state-federal-legal-battle"
+            },
+            {
+              "name": "BBC News",
+              "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+              "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-us",
+      "title": "Politics · United States",
+      "bricks": [
+        {
+          "id": "politics-us-0",
+          "headline": "Commerce Secretary Testifies on Nvidia China Chip Probe",
+          "summary": "Commerce Secretary Howard Lutnick testified before the Senate regarding how Nvidia computer chips were sold to China. He told lawmakers that indictments are coming soon for people involved in the scandal. The investigation examines potential security risks and trade rule violations.",
+          "whyItMatters": "This scandal concerns national security and trade rules that could impact global technology businesses and the U.S. economy.",
+          "explainer": "The U.S. government has rules to stop high-tech computer chips from being sent to China for national security reasons. Nvidia, a major company that makes powerful artificial intelligence chips, is at the center of a probe into how these chips reached China despite those rules. The Senate Banking Committee is questioning Commerce Secretary Howard Lutnick to understand how these sales happened and if U.S. officials knew about them. Authorities are now looking at criminal charges for individuals linked to these shipments. This situation highlights the ongoing tension between U.S. technology policy and global trade, and shows how government oversight tries to manage the flow of advanced technology to foreign countries.",
+          "keyTerms": [
+            {
+              "term": "Indictment",
+              "definition": "A formal charge or accusation of a serious crime."
+            },
+            {
+              "term": "Artificial Intelligence (AI)",
+              "definition": "Computer systems designed to perform tasks that usually require human intelligence, like problem-solving."
+            },
+            {
+              "term": "Export controls",
+              "definition": "Government rules that limit or stop the shipping of certain goods or technology to other countries."
+            }
+          ],
+          "disagreement": null,
+          "update": "Commerce Secretary Howard Lutnick appeared before the Senate on Thursday to face questions about his department's oversight of chip exports.",
+          "importance": 8,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T143546Z_1711821366_RC2P9PAMVSHE_RTRMADP_3_NVIDIA-CEO-LUTNICK-1024x684.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH: Lutnick says indictments of Alice Huang and her husband are coming 'very, very soon'",
+              "url": "https://www.pbs.org/newshour/politics/watch-lutnick-says-indictments-of-alice-huang-and-her-husband-are-coming-very-very-soon"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Live Updates: Commerce Secretary Lutnick testifies in Senate hearing on AI chips and China",
+              "url": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china"
+            },
+            {
+              "name": "NPR",
+              "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia"
+            },
+            {
+              "name": "NPR",
+              "title": "Swing voters weigh in on Nvidia scandal",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6078654/swing-voters-weigh-in-on-nvidia-scandal"
+            },
+            {
+              "name": "NPR",
+              "title": "Former U.S.trade official discusses Lutnick's role in Nvidia and export controls",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6081313/former-u-s-trade-official-discusses-lutnicks-role-in-nvidia-and-export-controls"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH LIVE: Lutnick faces Senate questioning on oversight of Nvidia chip exports to China",
+              "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "AP report: New York attorney general is investigating Nvidia",
+              "url": "https://www.pbs.org/newshour/politics/ap-report-new-york-attorney-general-is-investigating-nvidia"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-1",
+          "headline": "Trump Vetoes Bill on Epstein Files",
+          "summary": "President Trump vetoed a bill that would have required more transparency regarding files related to Jeffrey Epstein. Members of the House plan to vote on whether to override his veto. This is one of the few times Trump has vetoed a bill this term.",
+          "whyItMatters": "This vote tests the power balance between the president and Congress on an issue that has gained bipartisan support.",
+          "explainer": "A veto is a power the president has to reject a law passed by Congress. If the president vetoes a bill, Congress can try to 'override' it, which means passing the bill anyway with a large enough majority of votes. The bill in question would have forced the release of more documents related to Jeffrey Epstein, a financier who was accused of serious crimes. By vetoing it, the president stopped it from becoming law for now. Congress is now preparing to vote again to see if they can pass the bill despite the president’s opposition.",
+          "keyTerms": [
+            {
+              "term": "Veto",
+              "definition": "A president's power to refuse to sign a bill into law."
+            },
+            {
+              "term": "Override",
+              "definition": "When Congress votes to make a bill law even though the president has rejected it."
+            }
+          ],
+          "disagreement": null,
+          "update": "After the president issued his veto, the House of Representatives scheduled a vote to attempt to override his decision.",
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T131542Z_305228924_RC2O9PA8GLDH_RTRMADP_3_USA-TRUMP-EPSTEIN-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump vetoes 2nd Epstein files bill, daring Congress to override him",
+              "url": "https://www.pbs.org/newshour/politics/trump-vetoes-2nd-epstein-files-bill-daring-congress-to-override-him"
+            },
+            {
+              "name": "NPR",
+              "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+              "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick"
+            },
+            {
+              "name": "NPR",
+              "title": "Trump vetoes Epstein transparency bill, as lawmakers look to override",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-2",
+          "headline": "Supreme Court to Review Trump Defamation Case",
+          "summary": "The Supreme Court agreed to hear an appeal regarding a lawsuit won by writer E. Jean Carroll against President Trump. The Justice Department argues that the president should not be sued for statements made while performing official duties. The case involves a multi-million dollar jury award.",
+          "whyItMatters": "The outcome will define the legal limits of presidential immunity for comments made while in office.",
+          "explainer": "E. Jean Carroll won a large court award after a jury found Trump liable for defamation. Defamation means saying false things about someone that hurt their reputation. Trump has challenged this result, and the case has now reached the Supreme Court. The government is arguing that because Trump was president when he spoke, he should be protected from such lawsuits. The Supreme Court will now decide if the president’s legal protections apply to these specific comments, which could set a major rule for future legal cases involving presidents.",
+          "keyTerms": [
+            {
+              "term": "Defamation",
+              "definition": "Making false statements about someone that harm their reputation."
+            },
+            {
+              "term": "Immunity",
+              "definition": "A legal protection that prevents someone from being sued or prosecuted for certain actions."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3444x2296+0+0/resize/3444x2296!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd4%2F78%2F984e87254c9da9b771bf281124e9%2Fap26119672196154.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+              "url": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump",
+              "url": "https://www.pbs.org/newshour/politics/supreme-court-will-hear-appeal-of-83-million-verdict-won-by-writer-e-jean-carroll-against-trump"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-us",
+      "title": "Economy · United States",
+      "bricks": [
+        {
+          "id": "economy-us-0",
+          "headline": "Congress Investigates Nvidia Chip Exports to China",
+          "summary": "Lawmakers are questioning the Trump administration about how Nvidia’s advanced AI chips were sent to China. This probe follows concerns that the technology could pose national security risks. Officials are now investigating the enforcement of trade rules.",
+          "whyItMatters": "This affects global technology trade and U.S. national security policies that could change how tech companies do business.",
+          "explainer": "Nvidia is a major company that makes powerful computer chips essential for artificial intelligence. The U.S. government has rules to stop high-tech products from reaching rivals like China to protect national security. Recent reports suggest these chips may have reached China anyway, leading to a government investigation. Commerce Secretary Howard Lutnick is being questioned by the Senate to see what officials knew about these shipments. This situation highlights the struggle to balance business interests with the need to keep advanced technology away from foreign adversaries. It also raises questions about whether current export laws are strong enough to prevent sensitive technology from slipping through.",
+          "keyTerms": [
+            {
+              "term": "Artificial Intelligence",
+              "definition": "Computer systems designed to perform tasks that usually require human intelligence."
+            },
+            {
+              "term": "Export",
+              "definition": "To send goods or services to another country for sale."
+            },
+            {
+              "term": "Semiconductor",
+              "definition": "A material used to make the chips that power almost all modern electronics."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T131521Z_383632662_RC2P9PA8W000_RTRMADP_3_NVIDIA-CEO-LUTNICK-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Live Updates: Commerce Secretary Lutnick testifies in Senate hearing on AI chips and China",
+              "url": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china"
+            },
+            {
+              "name": "NPR",
+              "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia"
+            },
+            {
+              "name": "NPR",
+              "title": "Who's behind a firm profiting from U.S. rare earth investments? Not even Congress knows",
+              "url": "https://www.npr.org/2026/12/16/nx-s1-6081054/whos-behind-a-firm-profiting-from-u-s-rare-earth-investments-not-even-congress-knows"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "AP report: New York attorney general is investigating Nvidia",
+              "url": "https://www.pbs.org/newshour/politics/ap-report-new-york-attorney-general-is-investigating-nvidia"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China",
+              "url": "https://www.pbs.org/newshour/world/chinas-xi-jinping-says-trump-told-him-the-u-s-could-export-more-computing-chips-to-china"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-1",
+          "headline": "Principal Financial CEO Links Cyberattack to AI",
+          "summary": "The CEO of Principal Financial Group said an AI-driven cyberattack caused a 12-day outage for their 401(k) platform. Meanwhile, Charles Schwab confirmed that suspicious activity led to an outage on its Thinkorswim trading app.",
+          "whyItMatters": "These outages show how cyber threats can temporarily block people from accessing their retirement savings and stock trading accounts.",
+          "explainer": "Financial companies are increasingly dealing with cyberattacks, which are attempts by hackers to break into computer systems. Principal Financial Group, which manages retirement accounts, suffered a long outage that the CEO linked to the use of artificial intelligence in the attack. Separately, Charles Schwab had to take its desktop trading platform offline after finding suspicious activity. These events highlight the risks financial institutions face as technology changes the way criminals operate. For regular people, this can mean a stressful time when they cannot check their balances or move money in their personal investment accounts.",
+          "keyTerms": [
+            {
+              "term": "401(k)",
+              "definition": "A type of retirement savings account where money is taken from a paycheck before taxes."
+            },
+            {
+              "term": "Cyberattack",
+              "definition": "An attempt to damage or gain illegal access to a computer system or network."
+            }
+          ],
+          "disagreement": null,
+          "update": "Yesterday, we reported Principal Financial restored its systems; today, the CEO confirmed that AI was involved in the attack.",
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+              "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html"
+            },
+            {
+              "name": "CNBC",
+              "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+              "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html"
+            },
+            {
+              "name": "CNBC",
+              "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+              "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-2",
+          "headline": "NYC Council Weighs Bill Opposed by Amazon",
+          "summary": "The New York City Council is voting on a delivery bill that Amazon strongly opposes. Amazon claims the bill could force them to add extra fees for customers or move their operations out of the city.",
+          "whyItMatters": "If passed, this law could lead to higher delivery costs for shoppers and impact thousands of warehouse jobs in New York City.",
+          "explainer": "The New York City Council is considering new rules for delivery companies. Amazon, one of the biggest employers in the city, has spoken out against the plan. The company says the regulations would make it harder to deliver packages quickly. Amazon has threatened to charge customers more and potentially cut jobs if the bill passes. Supporters of the bill argue it is necessary to manage traffic and the impact of delivery trucks on city streets. This conflict shows the tension between city leaders trying to manage local growth and big businesses that operate large logistics networks.",
+          "keyTerms": [
+            {
+              "term": "Logistics",
+              "definition": "The detailed organization and implementation of a complex operation, like moving goods."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "New York City Council votes on delivery bill Amazon has fought for months",
+              "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-3",
+          "headline": "Stellantis Shares Fall as Competition Increases",
+          "summary": "Jeep-maker Stellantis is temporarily closing some North American factories to lower costs. The company is struggling with lower sales and tougher competition from Chinese car brands.",
+          "whyItMatters": "This shift in production can impact job security for factory workers and suggests a cooling period for the company's growth.",
+          "explainer": "Stellantis, which owns brands like Jeep and Chrysler, is facing a difficult time. As more affordable vehicles from China enter the global market, older car companies are finding it harder to keep up. To handle having too many cars in stock and not enough buyers, the company is slowing down production at its factories. This is a common strategy to save money, but it often worries investors and employees. The company is now working on a turnaround plan to remain profitable as the car industry faces rapid changes in technology and competition.",
+          "keyTerms": [
+            {
+              "term": "Inventory",
+              "definition": "The supply of goods or materials that a business has on hand."
+            },
+            {
+              "term": "Turnaround",
+              "definition": "A plan or process to improve the financial performance of a company that is struggling."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
+              "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-top",
+      "title": "Sports · Top Headlines",
+      "bricks": [
+        {
+          "id": "sports-top-0",
+          "headline": "Arsenal and Chelsea advance in Women's Champions League",
+          "summary": "Arsenal and Chelsea both move forward in the Women's Champions League after recent wins. Arsenal defeated Inter Milan, while Chelsea beat OH Leuven. Both English clubs will now prepare for upcoming knockout matches.",
+          "whyItMatters": "These results determine which teams remain in contention for the prestigious European club trophy.",
+          "explainer": "The UEFA Women's Champions League is the top club competition for women's football in Europe. Teams play through group stages to qualify for the knockout rounds, where losing teams are eliminated. Arsenal and Chelsea are currently navigating these stages to reach the quarter-finals and beyond. While both teams have faced different challenges, they are among the top clubs aiming for the title. Being in the knockout play-offs or quarter-finals means these teams continue their pursuit of the trophy, impacting their season success and standing in European football.",
+          "keyTerms": [
+            {
+              "term": "Knockout play-offs",
+              "definition": "A series of matches where the loser is removed from the competition."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a7c/live/f082dbf0-fa0e-11f1-857b-116d6e26972c.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Russo scores hat-trick as Arsenal thrash Inter",
+              "url": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Man City put three past Austria Vienna but miss out on top four",
+              "url": "https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Chelsea ease past OH Leuven to reach Champions League quarter-finals",
+              "url": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Why Arsenal & Man City enter play-offs without fear",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-1",
+          "headline": "World Darts Championship begins at Alexandra Palace",
+          "summary": "The 2027 World Darts Championship is underway at Alexandra Palace. Luke Humphries started his campaign with a win, while Raymond van Barneveld also moved forward after a victory despite battling the flu.",
+          "whyItMatters": "This is the biggest tournament of the year for professional darts players and fans.",
+          "explainer": "The World Darts Championship is an annual professional tournament where top players compete for a major title and a significant cash prize. Players throw weighted darts at a target board to score points until one player wins. The tournament uses a bracket system, meaning players must win each match to advance to the next round. It is a major event for the sport, attracting global viewership and determining the best player in the world for the year.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/508e/live/40d9e2d0-f9a4-11f1-b7be-616b41f0c6e2.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Humphries wins as flu-hit Van Barneveld beats Hayter",
+              "url": "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-2",
+          "headline": "Former tennis official banned for match-fixing",
+          "summary": "A former Croatian tennis official received an 18-year ban. He was punished for helping a criminal group fix tennis matches by controlling tournament schedules and player wildcards.",
+          "whyItMatters": "Match-fixing harms the fairness and integrity of professional sports.",
+          "explainer": "Match-fixing happens when someone influences the outcome of a game for money or to help gamblers. In this case, a tennis official used his power to manage tournament schedules and give certain players 'wildcards'—which are spots in a tournament given to players who did not qualify on their own—to aid a criminal network. These actions are strictly against the rules of the sport, as they destroy the idea that games are played fairly based on player skill alone.",
+          "keyTerms": [
+            {
+              "term": "Wildcard",
+              "definition": "An entry into a tournament given to a player who did not meet standard qualifying rules."
+            },
+            {
+              "term": "Match-fixing",
+              "definition": "The illegal practice of changing the outcome of a game for profit."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d0b/live/a9f373c0-f8a6-11f1-94a5-a7bbb50a8a75.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Former tennis chief banned for 18 years for match-fixing",
+              "url": "https://www.bbc.co.uk/sport/tennis/articles/cwkgmj42dzp7o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nfl",
+      "title": "Sports · NFL",
+      "bricks": [
+        {
+          "id": "sports-nfl-0",
+          "headline": "NFL upholds one-game suspension for Lions' Chuck Clark",
+          "summary": "The NFL has confirmed a one-game suspension for Detroit Lions safety Chuck Clark. Hearing officer Ron Rivera upheld the penalty for unsportsmanlike conduct.",
+          "whyItMatters": "This decision removes a key defensive player from the Lions' lineup for their upcoming game against the Vikings.",
+          "explainer": "In the NFL, players can be suspended for violating league rules regarding on-field behavior. When a player receives a suspension for conduct that is deemed unsportsmanlike, they have the right to appeal the decision. In this case, hearing officer Ron Rivera reviewed the incident involving Lions safety Chuck Clark and determined that the one-game suspension should stand. This means Clark is not allowed to participate in his team's next game, impacting the team's defensive rotation.",
+          "keyTerms": [
+            {
+              "term": "Suspension",
+              "definition": "A disciplinary action that prevents a player from participating in team games or activities for a set period."
+            },
+            {
+              "term": "Unsportsmanlike conduct",
+              "definition": "Behavior on the field that violates the rules of fair play and respect for the game."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1213/r1759498_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Chuck Clark to miss Lions' game vs. Vikings after suspension upheld on appeal",
+              "url": "https://www.espn.com/nfl/story/_/id/50800830/clark-miss-lions-game-vs-vikings-suspension-upheld"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-1",
+          "headline": "Colts' Sauce Gardner out for season with neck injury",
+          "summary": "Indianapolis Colts cornerback Sauce Gardner will miss the rest of the season. He has a fractured vertebra in his neck from the recent game against Philadelphia.",
+          "whyItMatters": "The Colts will lose a key defensive player for the remainder of their season.",
+          "explainer": "A fractured vertebra is a serious injury that involves a crack in one of the bones of the spine. Because this injury affects the neck, doctors and team medical staff have placed Gardner on injured reserve. This designation means he is unable to play in any more games for the remainder of the 2026 NFL season. While he does not require surgery, his recovery prevents him from being on the field with his teammates.",
+          "keyTerms": [
+            {
+              "term": "Injured reserve",
+              "definition": "An NFL roster designation for players who are too injured to play and must sit out for a minimum period or the season."
+            },
+            {
+              "term": "Vertebra",
+              "definition": "Any of the bones that make up the backbone."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1209/r1757880_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Colts' Gardner placed on IR with fractured vertebra in neck, won't need surgery",
+              "url": "https://www.espn.com/nfl/story/_/id/50801277/colts-sauce-gardner-neck-placed-ir-need-surgery"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-2",
+          "headline": "Federal prosecutors to charge former Cardinals executive",
+          "summary": "Federal prosecutors plan to file felony charges against former Arizona Cardinals executive Ryan Gold. The move follows an investigation into a gambling policy violation.",
+          "whyItMatters": "The case highlights the NFL's strict rules regarding gambling and the serious legal consequences for team employees who violate them.",
+          "explainer": "The NFL has strict policies that forbid team employees from betting on league games. These rules are in place to maintain the integrity of the sport. Former Cardinals executive Ryan Gold was previously suspended for violating these gambling rules. Now, federal prosecutors have indicated their intent to move forward with a felony charge against him, showing that the league's internal investigations can lead to formal criminal legal action.",
+          "keyTerms": [
+            {
+              "term": "Felony",
+              "definition": "A serious crime that can be punishable by imprisonment or other severe penalties."
+            },
+            {
+              "term": "Integrity",
+              "definition": "The quality of being honest and having strong moral principles, essential for fair competition in sports."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2019/0810/r582086_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Cardinals exec suspended for violating gambling policy to be charged",
+              "url": "https://www.espn.com/nfl/story/_/id/50800048/cardinals-executive-ryan-gold-nfl-gambling-charged"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nba",
+      "title": "Sports · NBA",
+      "bricks": [
+        {
+          "id": "sports-nba-0",
+          "headline": "Nuggets trade Aaron Gordon to the Clippers",
+          "summary": "The Denver Nuggets are trading Aaron Gordon and other assets to the Los Angeles Clippers. In return, the Nuggets will receive Rui Hachimura, Derrick Jones Jr., and Kris Dunn. This is a major trade involving multiple players and draft picks.",
+          "whyItMatters": "This trade significantly changes the rosters for both teams, potentially impacting their playoff chances and team performance for the rest of the season.",
+          "explainer": "In the NBA, teams often trade players to improve their lineup or balance their salary cap. Trading involves moving players and future draft picks between organizations. By acquiring Rui Hachimura, Derrick Jones Jr., and Kris Dunn, the Denver Nuggets are changing their team's depth and style of play. Meanwhile, the Clippers receive Aaron Gordon, a key player expected to contribute to their current goals. Such moves are common as teams try to build the best roster possible to compete for a championship. These changes can affect fan expectations and the team's standing in their respective conferences.",
+          "keyTerms": [
+            {
+              "term": "Draft pick",
+              "definition": "The right for a team to choose a new player from a pool of amateur athletes."
+            },
+            {
+              "term": "Trade",
+              "definition": "A deal between two or more teams to swap players or assets."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/0928/r1723075_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Nuggets trading Aaron Gordon to Clippers for Hachimura, Jones, Dunn",
+              "url": "https://www.espn.com/nba/story/_/id/50805584/sources-nuggets-trading-gordon-clippers-three-players"
+            },
+            {
+              "name": "ESPN",
+              "title": "2026-27 NBA trade grades: Aaron Gordon, Michael Porter Jr. and more deals",
+              "url": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-1",
+          "headline": "Luka Doncic returns to Lakers with big performance",
+          "summary": "Luka Doncic returned to the Los Angeles Lakers lineup after an injury. He scored 31 points in the first quarter, setting a team record, and finished with 42 points in a 121-118 win over the Minnesota Timberwolves.",
+          "whyItMatters": "Doncic's return and high-scoring game are important for Lakers fans, as he is a key player whose performance often determines if the team wins or loses.",
+          "explainer": "Luka Doncic is a star player for the Los Angeles Lakers. When he is injured and cannot play, the team often struggles. His return to the court in a game against the Minnesota Timberwolves brought a huge boost to the team's offense. By scoring 31 points in just the first quarter, he set a new team record for most points in a single quarter. His final total of 42 points helped the Lakers secure a narrow victory, which is helpful for their overall position in the league standings.",
+          "keyTerms": [
+            {
+              "term": "Quarter",
+              "definition": "One of the four periods of time that make up a basketball game."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1217/r1761047_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Luka Doncic returns to Lakers with 31-point first quarter vs. Timberwolves",
+              "url": "https://www.espn.com/nba/story/_/id/50805800/lakers-luka-doncic-scores-31-points-first-quarter-vs-timberwolves"
+            },
+            {
+              "name": "ESPN",
+              "title": "Lakers hold off Timberwolves 121-118 with Luka Doncic's 42 points and tough late defense",
+              "url": "http://www.espn.com/nba/recap?gameId=401910129"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-2",
+          "headline": "Celtics extend Brad Stevens' contract",
+          "summary": "The Boston Celtics have signed Brad Stevens to a new multiyear contract. Stevens serves as the president of basketball operations for the team. This agreement ensures he will continue his leadership role with the franchise for several more seasons.",
+          "whyItMatters": "As the person in charge of basketball decisions, Stevens' leadership affects the team's future roster and overall strategy.",
+          "explainer": "Brad Stevens acts as the president of basketball operations for the Boston Celtics. His job is to manage the team's roster, oversee trades, and make decisions about players and coaches. By signing a multiyear extension, the team is showing confidence in his ability to lead the franchise. This kind of long-term commitment is meant to provide stability for the team, as it allows Stevens to continue building the roster according to his long-term plan.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/0428/r1650510_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "'Foundational part of the team's success': Celtics re-sign Brad Stevens",
+              "url": "https://www.espn.com/nba/story/_/id/50809331/celtics-re-sign-brad-stevens-multiyear-extension"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-wnba",
+      "title": "Sports · WNBA",
+      "bricks": [
+        {
+          "id": "sports-wnba-0",
+          "headline": "New York Liberty Name James Wade Head Coach",
+          "summary": "The New York Liberty hired James Wade as their new head coach. The team says he is a great fit for their goals.",
+          "whyItMatters": "A new head coach changes team tactics and play style, which directly impacts the team's chances of winning a championship.",
+          "explainer": "James Wade has been named the head coach of the New York Liberty. This move comes as the team looks to strengthen its chances of winning a WNBA title. General manager Jonathan Kolb expressed confidence in Wade, calling him the right person to lead the team at this moment. The Liberty have been focused on championship goals, and this change marks the team's second new head coach in just two years. Wade will be expected to guide the team as they compete against the best players in the league.",
+          "keyTerms": [
+            {
+              "term": "General Manager",
+              "definition": "The person who manages team operations, including player signings and staff hiring."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760908_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Liberty introduce coach James Wade as GM touts 'perfect fit at the perfect time'",
+              "url": "https://www.espn.com/wnba/story/_/id/50802565/new-york-liberty-introduce-new-head-coach-james-wade"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-1",
+          "headline": "Indiana Fever Searching for New Head Coach",
+          "summary": "The Indiana Fever fired head coach Stephanie White after making the playoffs for three straight years. Assistant coach Jenny Boucek will not be considered for the open position.",
+          "whyItMatters": "The choice of a head coach determines how a team is managed and how its star players are developed.",
+          "explainer": "The Indiana Fever have parted ways with head coach Stephanie White. The team is now looking for a new leader who can help them move from a playoff team to a championship contender. It was recently confirmed that Pacers assistant coach Jenny Boucek will not be a candidate for the job, as she continues to work in the NBA. The Fever are looking for someone who can help them improve their standing in the league following their recent playoff appearances.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The team confirmed that assistant coach Jenny Boucek is not being considered for the head coaching vacancy.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2025/0609/r1504496_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Pacers assistant Jenny Boucek not a candidate for WNBA's Fever job",
+              "url": "https://www.espn.com/wnba/story/_/id/50792294/pacers-assistant-jenny-boucek-not-candidate-fever-job"
+            },
+            {
+              "name": "ESPN",
+              "title": "With Stephanie White out in Indiana, who might be the Fever's next head coach?",
+              "url": "https://www.espn.com/wnba/story/_/id/50782574/indiana-fever-fire-stephanie-white-new-coach-candidates"
+            },
+            {
+              "name": "ESPN",
+              "title": "Fever fire coach Stephanie White in pivot for franchise",
+              "url": "https://www.espn.com/wnba/story/_/id/50782194/fever-fire-coach-stephanie-white-pivot-franchise"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-2",
+          "headline": "2027 WNBA Season Starts May 7",
+          "summary": "The 2027 WNBA season will begin on May 7. Each team will play a record 50 games this year.",
+          "whyItMatters": "A longer season means more games for fans to watch and more chances for teams to prove themselves over the year.",
+          "explainer": "The WNBA has announced that the 2027 season will start on May 7. A major change this year is that every team will play 50 games, which is the highest number in league history. The season will kick off with an opening game between the New York Liberty and the Houston Comets. The Comets have returned to the league after moving from Connecticut, adding more excitement to the start of the schedule.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1017/r1732093_3_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "The 12 must-see games for the 2027 WNBA season",
+              "url": "https://www.espn.com/wnba/story/_/id/50787121/2027-schedule-release-season-best-12-games"
+            },
+            {
+              "name": "ESPN",
+              "title": "WNBA's 2027 season to kick off May 7, feature record-high 50 games per team",
+              "url": "https://www.espn.com/wnba/story/_/id/50782577/wnba-releases-2027-regular-season-schedule-tipping-7"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-3",
+          "headline": "A'ja Wilson Narrowly Loses Athlete of the Year",
+          "summary": "WNBA star A'ja Wilson placed second for the Associated Press Female Athlete of the Year award. She lost the title by only one vote.",
+          "whyItMatters": "This recognizes the high level of individual success and public popularity a WNBA player has achieved among sports fans.",
+          "explainer": "A'ja Wilson, one of the most prominent players in the WNBA, was a top contender for the Associated Press Female Athlete of the Year award. She finished in second place, missing the top spot by just a single vote. The award ultimately went to figure skater Alysa Liu, who won an Olympic gold medal. This honor highlights Wilson's impressive performance and impact on sports over the past year.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 2,
+          "image": "https://a.espncdn.com/photo/2026/0215/r1615686_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Olympic champ Liu edges WNBA's Wilson for AP Female Athlete of the Year",
+              "url": "https://www.espn.com/olympics/story/_/id/50780284/olympic-figure-skating-champ-liu-voted-ap-female-athlete-year"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-4",
+          "headline": "Unrivaled Moving Headquarters to California",
+          "summary": "Unrivaled announced plans to move its headquarters from Miami to Santa Monica. The move will be completed by the 2028 season.",
+          "whyItMatters": "This move changes the business location of the organization, which may affect its local operations and future planning.",
+          "explainer": "Unrivaled is relocating its main office. The organization will move its headquarters from Miami, Florida, to Santa Monica, California. This change is scheduled to happen before the start of the 2028 season. No further details were provided about the reasons for the move or how it will impact the day-to-day operations of the group.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 1,
+          "image": "https://a.espncdn.com/photo/2026/0522/r1662189_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Unrivaled headquarters moving from Miami to Santa Monica",
+              "url": "https://www.espn.com/wnba/story/_/id/50799857/unrivaled-hq-moving-miami-santa-monica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mlb",
+      "title": "Sports · MLB",
+      "bricks": [
+        {
+          "id": "sports-mlb-0",
+          "headline": "Federal Probe Into Dodgers Owner Closes",
+          "summary": "U.S. officials say two companies owned by Mark Walter are no longer being investigated. The investigation looked into billions of dollars in alleged self-dealing.",
+          "whyItMatters": "This reduces legal uncertainty surrounding the leadership and business operations of the Los Angeles Dodgers organization.",
+          "explainer": "A federal investigation is an official inquiry conducted by government agencies to determine if laws were broken. In this case, the probe focused on Mark Walter, the owner of the Los Angeles Dodgers. It examined allegations of self-dealing, which occurs when a business owner makes decisions that benefit themselves or their own interests at the expense of their company. The government has now confirmed that two of his companies are no longer under scrutiny. This conclusion means these specific business units no longer face the threat of legal action from the investigators involved in this inquiry, providing more stability for the management and financial standing of the teams and organizations associated with those companies.",
+          "keyTerms": [
+            {
+              "term": "Self-dealing",
+              "definition": "When a person in charge of a business makes decisions that help themselves instead of the company."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2025/0618/r1508400_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Dodgers owner told two of his companies no longer under investigation",
+              "url": "https://www.espn.com/mlb/story/_/id/50801424/dodgers-owner-told-two-companies-no-longer-being-investigated"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-1",
+          "headline": "Paul Skenes Open to Long-Term Deal With Pirates",
+          "summary": "Pittsburgh Pirates pitcher Paul Skenes said he has not ruled out signing a long-term contract extension. He noted he has not spoken to the team about a new deal in over two years.",
+          "whyItMatters": "A long-term contract would keep a star player in Pittsburgh for many seasons, impacting the team's competitiveness.",
+          "explainer": "In Major League Baseball, players are often under team control for several years before they can choose which team to play for as a free agent. A contract extension allows a team to lock in a player for more years beyond their current agreement. For the Pittsburgh Pirates, keeping a key talent like Paul Skenes would be a major move to ensure the team remains competitive. Skenes mentioned that while there have been no recent talks, he is open to the possibility of staying with the franchise longer than his current deal requires.",
+          "keyTerms": [
+            {
+              "term": "Contract extension",
+              "definition": "An agreement to keep a player on a team for additional years beyond their current deal."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/0812/r1700725_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Paul Skenes says extension with Pirates not 'off the board'",
+              "url": "https://www.espn.com/mlb/story/_/id/50801161/paul-skenes-says-extension-pirates-not-board"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nhl",
+      "title": "Sports · NHL",
+      "bricks": [
+        {
+          "id": "sports-nhl-0",
+          "headline": "Sharks Stars Make NHL History",
+          "summary": "San Jose Sharks players Macklin Celebrini and Ivar Stenberg both kept 11-game point streaks alive. They beat a record previously held by Wayne Gretzky and Jari Kurri. The team also secured a 4-3 shootout win against the Vegas Golden Knights.",
+          "whyItMatters": "This performance is helping the Sharks compete for a playoff spot as their young players gain momentum.",
+          "explainer": "In professional hockey, a point streak is a series of games where a player records at least one goal or one assist. Macklin Celebrini and Ivar Stenberg are currently among the league's top young talents. By each recording a point in 11 straight games, they surpassed a record set by hockey legends Wayne Gretzky and Jari Kurri in 1981. This achievement highlights the current success of the San Jose Sharks, a team that is looking to reach the postseason. Their combined skill helped the team defeat the Vegas Golden Knights in a recent shootout.",
+          "keyTerms": [
+            {
+              "term": "Point Streak",
+              "definition": "A stretch of games where a player earns at least one goal or one assist in each game."
+            },
+            {
+              "term": "Shootout",
+              "definition": "A way to decide a tie game where players take turns skating toward the goalie to try and score."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1217/r1761068_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sharks' Celebrini, Stenberg make NHL history with matching 11-game point streaks",
+              "url": "https://www.espn.com/nhl/story/_/id/50806851/sharks-macklin-celebrini-ivar-stenberg-set-nhl-points-streak-mark"
+            },
+            {
+              "name": "ESPN",
+              "title": "Celebrini, Stenberg cap big night with shootout goals to lift the Sharks past the Golden Knights",
+              "url": "http://www.espn.com/nhl/recap?gameId=401892945"
+            },
+            {
+              "name": "ESPN",
+              "title": "Inside Ivar Stenberg's dominant rookie season for the Sharks",
+              "url": "https://www.espn.com/nhl/story/_/id/50792102/nhl-2026-27-ivar-stenberg-sharks-top-rookie-scoring-race-calder-trophy"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-1",
+          "headline": "Rangers Trade for Victor Mancini",
+          "summary": "The New York Rangers traded defenseman Vincent Iorio and a draft pick to the Vancouver Canucks. In exchange, the team brought Victor Mancini back to their roster.",
+          "whyItMatters": "This trade changes the defensive lineup for both the Rangers and the Canucks as they adjust their rosters for the season.",
+          "explainer": "The New York Rangers have made a roster change by trading defenseman Vincent Iorio and a future draft pick to the Vancouver Canucks. As part of this deal, Victor Mancini will return to the Rangers. Trades like this allow teams to swap players to balance their strengths, manage salary caps, or fill specific gaps in their lineup. For the players, it means moving to new organizations, adjusting to different coaches, and learning new systems mid-season.",
+          "keyTerms": [
+            {
+              "term": "Defenseman",
+              "definition": "A player who stays mostly near their own goal to stop the other team from scoring."
+            },
+            {
+              "term": "Roster",
+              "definition": "The list of players who are on a team and eligible to play in games."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760942_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Rangers acquire Victor Mancini, trade Vincent Iorio, pick to Canucks",
+              "url": "https://www.espn.com/nhl/story/_/id/50803060/rangers-add-victor-mancini-trade-vincent-iorio-canucks"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-2",
+          "headline": "Ovechkin Asks To Miss All-Star Game",
+          "summary": "Alex Ovechkin has reportedly asked the NHL to remove his name from the 2027 All-Star ballot. The star forward currently plays for the Washington Capitals.",
+          "whyItMatters": "Fans who vote for the All-Star game will not be able to choose Ovechkin, changing the lineup for the event.",
+          "explainer": "Alex Ovechkin is one of the most well-known players in the National Hockey League, currently captaining the Washington Capitals. Reports suggest that he has asked league officials to leave him off the ballot for the 2027 All-Star game. The All-Star game is a special event where the league's top players are chosen by fans, coaches, and players to compete in an exhibition match. If he is not on the ballot, fans cannot vote for him to participate in the festivities, though the league has not officially confirmed the change.",
+          "keyTerms": [
+            {
+              "term": "All-Star Game",
+              "definition": "An annual game that features the best players from the league playing for fun."
+            },
+            {
+              "term": "Ballot",
+              "definition": "A list of player names that fans use to vote for who should play in an All-Star game."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1211/r1758759_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Capitals star Alex Ovechkin asked NHL to leave him off All-Star ballot",
+              "url": "https://www.espn.com/nhl/story/_/id/50809771/sources-alex-ovechkin-asked-left-nhl-all-star-ballot"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cfb",
+      "title": "Sports · College Football",
+      "bricks": [
+        {
+          "id": "sports-cfb-0",
+          "headline": "Texas Tech QB Eligibility Faces Playoff Uncertainty",
+          "summary": "Officials are debating if Texas Tech quarterback Thomas Castellanos can play in Saturday's playoff game. Playoff leaders say the team could forfeit if he plays while ineligible. A university official expects him to play despite ongoing legal challenges.",
+          "whyItMatters": "The outcome determines if Texas Tech remains in the College Football Playoff, directly impacting the team's postseason path.",
+          "explainer": "College Football Playoff games follow strict rules regarding player eligibility. Texas Tech's quarterback, Thomas Castellanos, was recently ruled ineligible following a court order. While Texas Tech leadership has stated they believe he will play, the College Football Playoff organization is considering harsh penalties, such as a forfeit, if the team uses an ineligible player. This situation remains fluid as both legal and sports officials attempt to settle the matter before Saturday's kickoff. Miami, the opposing team, has stated they are continuing their game preparations as planned regardless of the uncertainty.",
+          "keyTerms": [
+            {
+              "term": "Eligibility",
+              "definition": "The set of rules a player must meet to be allowed to compete in a game."
+            },
+            {
+              "term": "Forfeit",
+              "definition": "To lose a game automatically due to breaking rules or failing to show up."
+            }
+          ],
+          "disagreement": "Texas Tech leadership claims the quarterback will play, while College Football Playoff officials are considering forcing a forfeit if he is deemed ineligible.",
+          "update": "Texas Tech leadership now insists the quarterback will play, even as playoff organizers threaten a forfeit if he is used.",
+          "importance": 8,
+          "image": "https://a.espncdn.com/photo/2026/1002/r1725127_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Texas Tech would forfeit CFP game if ineligible QB Castellanos plays",
+              "url": "https://www.espn.com/college-football/story/_/id/50800050/texas-tech-forfeit-cfp-game-ineligible-castellanos-plays"
+            },
+            {
+              "name": "ESPN",
+              "title": "What to know about Thomas Castellanos' eligibility, Texas Tech and the CFP",
+              "url": "https://www.espn.com/college-football/story/_/id/50800165/texas-tech-cfp-thomas-castellanos-questions"
+            },
+            {
+              "name": "ESPN",
+              "title": "Texas Tech board chair says Castellanos is 'going to play'",
+              "url": "https://www.espn.com/college-football/story/_/id/50799604/texas-tech-board-chair-says-castellanos-going-play"
+            },
+            {
+              "name": "ESPN",
+              "title": "Transfers, court orders and flashes of brilliance: Thomas Castellanos' timeline",
+              "url": "https://www.espn.com/college-football/story/_/id/50799731/thomas-castellanos-texas-tech-red-raiders-line-cfp"
+            },
+            {
+              "name": "ESPN",
+              "title": "Mario Cristobal says 'no change' to Miami's game plan for Texas Tech CFP game",
+              "url": "https://www.espn.com/college-football/story/_/id/50800359/mario-cristobal-no-change-miami-plan-texas-tech"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-1",
+          "headline": "Fresno State Wins Inaugural San Juan Bowl",
+          "summary": "Fresno State defeated South Alabama 38-7 in the first bowl game held in Puerto Rico. Khristian Martin threw two touchdowns to lead the win.",
+          "whyItMatters": "This victory concludes the season for both programs and marks the first time this bowl game has been played.",
+          "explainer": "The San Juan Bowl took place on Wednesday, marking the first college football bowl game held in Puerto Rico. Fresno State secured a decisive 38-7 victory over South Alabama. The win was fueled by two touchdown passes from quarterback Khristian Martin and 95 rushing yards from Bryson Donelson. Bowl games are post-season exhibition matches that reward teams for successful regular seasons.",
+          "keyTerms": [
+            {
+              "term": "Bowl game",
+              "definition": "A post-season college football game played after the regular season concludes."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401932016.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Fresno State defeats South Alabama 38-7 in first bowl game played in Puerto Rico",
+              "url": "http://www.espn.com/ncf/recap?gameId=401932016"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-2",
+          "headline": "Oklahoma Cornerback Involved in Crash",
+          "summary": "Oklahoma cornerback Courtland Guillory was in a single-car crash on Wednesday. Police are now seeking to charge him with driving under the influence.",
+          "whyItMatters": "This incident could lead to legal consequences for the player and potential discipline from his university football team.",
+          "explainer": "Following a single-car accident on Wednesday, Oklahoma cornerback Courtland Guillory faces potential charges. Local police are seeking to charge the athlete with driving under the influence, or DUI. The university has not yet announced specific disciplinary actions regarding his status on the football team, but such charges often lead to immediate team suspensions or other penalties.",
+          "keyTerms": [
+            {
+              "term": "DUI",
+              "definition": "Driving under the influence of alcohol or drugs, which is illegal."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760833_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Oklahoma CB Courtland Guillory suspected of DUI in single-car crash",
+              "url": "https://www.espn.com/college-football/story/_/id/50801218/oklahoma-cb-guillory-suspected-dui-single-car-crash"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cbb",
+      "title": "Sports · College Basketball",
+      "bricks": [
+        {
+          "id": "sports-cbb-0",
+          "headline": "Arkansas State Defeats South Alabama",
+          "summary": "Arkansas State beat South Alabama 83-53 on Wednesday. C.J. Geathers scored 20 points to lead his team to the win.",
+          "whyItMatters": "This win changes the standings for both teams during the college basketball season.",
+          "explainer": "Arkansas State defeated South Alabama in a basketball game on Wednesday with a final score of 83-53. C.J. Geathers was a key player for Arkansas State, scoring 20 points throughout the game to help secure the win. The result impacts how these teams are ranked within their conference as the season continues. College basketball games like this one occur throughout the winter, and individual performances often determine which schools move up in the national rankings or qualify for postseason tournaments.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401911948.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Geathers scores 20, Arkansas State knocks off South Alabama 83-53",
+              "url": "http://www.espn.com/ncb/recap?gameId=401911948"
+            }
+          ]
+        },
+        {
+          "id": "sports-cbb-1",
+          "headline": "Belmont Faces Bradley Tonight",
+          "summary": "The Belmont Bruins play against the Bradley Braves today. Belmont enters the game with eight wins, while Bradley has four wins so far.",
+          "whyItMatters": "The outcome of this game will impact the standing and confidence of both teams for the rest of their season.",
+          "explainer": "The Belmont Bruins are scheduled to play the Bradley Braves. Belmont has a record of eight wins and four losses, while Bradley enters the game with four wins and seven losses. Players like Jenkins, who recently scored 21 points, will be looked to for strong performances as the teams compete. These regular-season games are important for teams as they try to improve their records to qualify for larger tournaments later in the year.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401922514.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Jenkins leads Belmont against Bradley after 21-point game",
+              "url": "http://www.espn.com/ncb/preview?gameId=401922514"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mls",
+      "title": "Sports · MLS",
+      "bricks": [
+        {
+          "id": "sports-mls-0",
+          "headline": "Lionel Messi Wins Third Straight MLS MVP Award",
+          "summary": "Inter Miami star Lionel Messi was named the 2026 MLS MVP. This is the third year in a row he has won this award, which is a league record.",
+          "whyItMatters": "This award highlights the continued high-level performance of one of the world's most famous athletes in the American league.",
+          "explainer": "The Major League Soccer (MLS) Most Valuable Player (MVP) award is given to the player who performs best throughout the regular season. Lionel Messi, who plays for Inter Miami, earned this honor for the third year in a row in 2026. This is a historic achievement, as no other player in the league has ever won the award three times consecutively. Messi's performance this year was particularly notable because it occurred during a season that included his father's death, a mid-season World Cup tournament, and several changes to the team's coaching staff. His consistent level of play helped him secure the award once again.",
+          "keyTerms": [
+            {
+              "term": "MVP",
+              "definition": "The Most Valuable Player award is given to the athlete judged to be the most important to their team's success."
+            }
+          ],
+          "disagreement": null,
+          "update": "Messi sent a message thanking fans and the league for his record-breaking honor.",
+          "importance": 9,
+          "image": "https://a.espncdn.com/photo/2026/1019/r1733003_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Messi sends 'big hug and thank you' after winning record 3rd straight MVP award",
+              "url": "https://www.espn.com/soccer/story/_/id/50783420/inter-miami-lionel-messi-mls-mvp"
+            },
+            {
+              "name": "ESPN",
+              "title": "Lionel Messi had every reason to slump in 2026. Instead, he had another MVP year",
+              "url": "https://www.espn.com/soccer/story/_/id/50789675/lionel-messi-mls-mvp"
+            }
+          ]
+        },
+        {
+          "id": "sports-mls-1",
+          "headline": "New England and Vancouver Prepare for MLS Cup Final",
+          "summary": "The New England Revolution and the Vancouver Whitecaps are preparing for the MLS Cup championship game. Players are working to stay focused as they face off for the title on December 18.",
+          "whyItMatters": "This game will crown the champion of the league and decide which city takes home the trophy.",
+          "explainer": "The MLS Cup is the final match of the season to decide the champion of Major League Soccer. This year, the New England Revolution will play against the Vancouver Whitecaps on December 18. Both teams are seeking their first-ever league championship. Ahead of the match, players like New England's captain Carles Gil and goalkeeper Matt Turner are managing personal events and professional challenges to stay prepared. The winner of this game will be crowned the league champion for the 2026 season.",
+          "keyTerms": [
+            {
+              "term": "MLS Cup",
+              "definition": "The final championship game of the Major League Soccer season that determines the league winner."
+            }
+          ],
+          "disagreement": null,
+          "update": "Players are focusing on training while dealing with the pressure of the upcoming title match.",
+          "importance": 8,
+          "image": "https://a.espncdn.com/photo/2026/1215/r1760358_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "MLS Cup predictions: Will Vancouver's revenge tour extend Revs' winless run?",
+              "url": "https://www.espn.com/soccer/story/_/id/50789828/mls-cup-predictions-vancouver-new-england"
+            },
+            {
+              "name": "ESPN",
+              "title": "USMNT snubs left Revs keeper Turner '100%' with chip on shoulder",
+              "url": "https://www.espn.com/soccer/story/_/id/50804427/usmnt-snubs-revolution-matt-turner"
+            },
+            {
+              "name": "ESPN",
+              "title": "Sources: Gil travels to Spain on Kraft's jet for child's birth ahead of MLS Cup",
+              "url": "https://www.espn.com/soccer/story/_/id/50803589/mls-cup-final-carles-gil-new-england-revolution-spain-child"
+            }
+          ]
+        },
+        {
+          "id": "sports-mls-2",
+          "headline": "Questions Persist Regarding Vancouver Whitecaps' Future",
+          "summary": "MLS commissioner Don Garber says he is hopeful the Vancouver Whitecaps will stay in their home city. The team's manager says players are ignoring rumors about a possible move.",
+          "whyItMatters": "A team moving to a new city impacts the local fans, the regional economy, and the league structure.",
+          "explainer": "There has been ongoing discussion about the future of the Vancouver Whitecaps. Reports have suggested the team could be sold and moved to a different city. MLS commissioner Don Garber stated he is hopeful the team can find a way to stay in Vancouver, though he mentioned Sacramento as another city that could support a team. Meanwhile, the Whitecaps' manager, Jesper Sorenson, says his team is focused on their upcoming games and is not distracted by these rumors. The team's home field, which uses artificial turf, has also faced criticism from some opposing players.",
+          "keyTerms": [
+            {
+              "term": "Artificial turf",
+              "definition": "A surface made of synthetic fibers that looks like grass but is used instead of real soil and plants."
+            }
+          ],
+          "disagreement": null,
+          "update": "The league commissioner expressed optimism that the team will find a way to stay in Vancouver.",
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1215/r1760460_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Whitecaps players locked in for MLS Cup amid relocation 'rumors,' 'noise'",
+              "url": "https://www.espn.com/soccer/story/_/id/50791863/whitecaps-players-locked-mls-cup-amid-relocation-rumors-noise"
+            },
+            {
+              "name": "ESPN",
+              "title": "Garber optimistic Whitecaps stay in Vancouver; Sacramento still viable",
+              "url": "https://www.espn.com/soccer/story/_/id/50782845/mls-don-garber-vancouver-whitecaps"
+            },
+            {
+              "name": "ESPN",
+              "title": "Bürki slams Whitecaps turf field after loss: 'Not worth playing a final on'",
+              "url": "https://www.espn.com/soccer/story/_/id/50771931/burki-whitecaps-turf-field-loss-st-louis"
+            }
+          ]
+        },
+        {
+          "id": "sports-mls-3",
+          "headline": "Toronto FC Hires New Manager Brian Priske",
+          "summary": "Toronto FC has hired Brian Priske to lead the team as manager. The club aims to improve after missing the playoffs for six straight seasons.",
+          "whyItMatters": "A new manager can change how a team plays and its chances of winning in the future.",
+          "explainer": "Toronto FC is a professional soccer team that plays in Major League Soccer. After failing to qualify for the playoffs for the past six seasons, the team decided to make a leadership change. They have hired Brian Priske to take over as the club's manager. His primary goal will be to develop the players and improve the team's performance to return them to post-season competition.",
+          "keyTerms": [
+            {
+              "term": "Manager",
+              "definition": "The person in charge of training a soccer team and deciding which players start during matches."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1215/r1760227_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Toronto FC hires Priske after missing MLS playoffs for last six seasons",
+              "url": "https://www.espn.com/soccer/story/_/id/50787463/toronto-fc-brian-priske-mls"
+            }
+          ]
+        },
+        {
+          "id": "sports-mls-4",
+          "headline": "Soccer Player Tim Ream Announces Retirement",
+          "summary": "Longtime U.S. soccer player Tim Ream has retired from professional sports. He announced the news on social media.",
+          "whyItMatters": "The retirement of an established player changes the roster and depth for both his club and the national team.",
+          "explainer": "Tim Ream, a well-known American soccer player, has officially ended his professional career. He shared the news with his fans on social media, describing his time in the sport as a dream that has come to an end. Ream was a long-time contributor to the sport and the U.S. national team, and his departure marks the end of his active playing days.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2024/0903/r1381576_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "U.S. legend Ream retires from game as 'dream comes to an end'",
+              "url": "https://www.espn.com/soccer/story/_/id/50776080/united-states-legend-tim-ream-retires"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-epl",
+      "title": "Sports · Premier League",
+      "bricks": [
+        {
+          "id": "sports-epl-0",
+          "headline": "Manchester City Appeals Financial Ruling",
+          "summary": "Manchester City has begun a legal appeal against a ruling of serious financial misconduct. The club's lawyer stated they are confident, while the manager warned that focusing on the legal process is a waste of energy.",
+          "whyItMatters": "The outcome of this legal case could lead to severe penalties for the club, including potential points deductions that would impact their league standing.",
+          "explainer": "Manchester City is currently involved in a major legal challenge regarding a previous verdict that found the club guilty of breaking the Premier League's strict financial regulations. These rules are designed to ensure teams do not spend more money than they earn, creating a fair competition across the league. A team of lawyers representing the club has officially started the appeals process in London to contest the ruling. While club officials have expressed confidence in their legal position, the team's manager has asked his players to focus on their upcoming matches instead of the ongoing legal situation, calling the constant distraction a waste of energy for the squad.",
+          "keyTerms": [
+            {
+              "term": "Financial misconduct",
+              "definition": "The failure of a sports club to follow rules about how much money they can earn and spend."
+            }
+          ],
+          "disagreement": null,
+          "update": "Manchester City's legal team has officially arrived in court to begin the appeal process.",
+          "importance": 8,
+          "image": "https://a.espncdn.com/photo/2026/1215/r1760369_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Refs' chief: Officials who denied City penalty at Arsenal 'know they were wrong'",
+              "url": "https://www.espn.com/soccer/story/_/id/50790432/arsenal-man-city-penalty-howard-webb-error-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Enzo Maresca: Thinking about Man City appeal is a 'waste of energy'",
+              "url": "https://www.espn.com/soccer/story/_/id/50778722/man-city-appeal-guilty-verdict-premier-league-breaches"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man City lawyer 'confident' as appeal against guilty verdict begins in London",
+              "url": "https://www.espn.com/soccer/story/_/id/50778535/man-city-lawyer-confident-appeal-guilty-verdict"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-1",
+          "headline": "Hull City Defeats Tottenham Hotspur 2-0",
+          "summary": "Hull City beat Tottenham 2-0 to move into sixth place in the Premier League. During the match, Hull players celebrated goals by wearing masks of former Tottenham player Jamie O'Hara.",
+          "whyItMatters": "This win keeps Hull City in the top tier of the league standings while Tottenham struggles to find consistency.",
+          "explainer": "Hull City continues to exceed expectations in the Premier League after a recent 2-0 victory against Tottenham Hotspur. The win moved Hull into sixth place in the league standings, marking a very successful first half of the season. The game gained extra attention after two Hull players celebrated their goals by wearing masks of former Tottenham midfielder Jamie O'Hara. The Tottenham manager described the loss as a gift to the home team, as his side has now fallen to 12th place in the table after a disappointing performance.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1215/r1760220_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Why Hull players wore Jamie O'Hara masks -- and why their manager isn't happy",
+              "url": "https://www.espn.com/soccer/story/_/id/50787185/hull-tottenham-jamie-ohara-jason-cundy-masks"
+            },
+            {
+              "name": "ESPN",
+              "title": "Hull in the Champions League? No possession, no problem -- how they're defying odds",
+              "url": "https://www.espn.com/soccer/story/_/id/50787864/hull-city-premier-league-oli-mcburnie"
+            },
+            {
+              "name": "ESPN",
+              "title": "De Zerbi regrets big Christmas gift to Hull as Spurs sink to 12th in table",
+              "url": "https://www.espn.com/soccer/story/_/id/50783751/de-zerbi-hull-city-tottenham-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Matt Crooks, Oli McBurnie celebrate Hull goals with Jamie O'Hara masks",
+              "url": "https://www.espn.com/soccer/story/_/id/50783667/jamie-ohara-matt-crooks-oli-mcburnie-hull-tottenham"
+            },
+            {
+              "name": "ESPN",
+              "title": "Hull stun Tottenham to go sixth in Premier League",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401879205"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-2",
+          "headline": "Manchester United Faces Relegation Pressure",
+          "summary": "Manchester United remains in danger of falling out of the Premier League after recent losses. Manager Mauricio Pochettino is considering extra training sessions to improve the team's poor performance.",
+          "whyItMatters": "If the team continues to lose, they face relegation, which would result in significantly lower income and prestige for the club.",
+          "explainer": "Manchester United is currently struggling with poor results, leading to real concerns that the team could be relegated from the Premier League. Relegation means a team finishes at the bottom of the league and is moved to a lower division for the next season. The club's manager is trying to address these issues by planning extra training sessions for his squad. Critics have called the team's recent play embarrassing, and there is growing tension between the club's leadership and its supporters as they search for a way to improve their position in the standings.",
+          "keyTerms": [
+            {
+              "term": "Relegation",
+              "definition": "The process of moving a team from a higher sports league to a lower one based on poor performance."
+            }
+          ],
+          "disagreement": null,
+          "update": "Manager Mauricio Pochettino may start double training sessions to help the team escape the threat of relegation.",
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1215/r1760301_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "What next for the Glazers at Man United? Will they sell amid relegation battle or wait until February?",
+              "url": "https://www.espn.com/soccer/story/_/id/50788899/glazers-manchester-united-ratcliffe-sell-relegation"
+            },
+            {
+              "name": "ESPN",
+              "title": "'An embarrassment': Wayne Rooney rips into Man United, Bruno Fernandes a 'liability'",
+              "url": "https://www.espn.com/soccer/story/_/id/50788015/wayne-rooney-man-united-bruno-fernandes"
+            },
+            {
+              "name": "ESPN",
+              "title": "Mauricio Pochettino considering double training sessions for Man United",
+              "url": "https://www.espn.com/soccer/story/_/id/50779420/mauricio-pochettino-double-training-sessions-manchester-united"
+            },
+            {
+              "name": "ESPN",
+              "title": "Manchester United's relegation isn't certain ... yet. Plus: Lazio win Rome derby",
+              "url": "https://www.espn.com/soccer/story/_/id/50776692/man-united-relegation-premier-league-chelsea-man-city"
+            },
+            {
+              "name": "ESPN",
+              "title": "Thomas Frank warns Man United's Mauricio Pochettino 'it can take time' for things to improve",
+              "url": "https://www.espn.com/soccer/story/_/id/50779132/thomas-frank-mauricio-pochettino-crystal-palace-manchester-united"
+            },
+            {
+              "name": "ESPN",
+              "title": "If Man United keep defending this way, relegation from Premier League is certain",
+              "url": "https://www.espn.com/soccer/story/_/id/50771893/man-united-defense-relegation-premier-league-stats-analysis"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-3",
+          "headline": "Jurriën Timber Signs New Arsenal Contract",
+          "summary": "Arsenal defender Jurriën Timber has signed a new five-year contract. The deal keeps him with the current Premier League champions until 2031.",
+          "whyItMatters": "Retaining key players helps the team maintain stability as they defend their league title.",
+          "explainer": "Arsenal has secured the future of defender Jurriën Timber by signing him to a new long-term deal. The contract will keep the player at the club for five more years, extending his stay until 2031. For a team like Arsenal, which is currently the defending league champion, keeping important players on the roster is a common way to build success over multiple seasons.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760619_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Jurriën Timber signs new Arsenal contract through to 2031",
+              "url": "https://www.espn.com/soccer/story/_/id/50797212/jurrien-timber-arsenal-new-contract-arteta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-laliga",
+      "title": "Sports · La Liga",
+      "bricks": [
+        {
+          "id": "sports-laliga-0",
+          "headline": "Flick Praises Raphinha After Barcelona Cup Win",
+          "summary": "Barcelona coach Hansi Flick praised player Raphinha after a 3-0 win against Real Zaragoza. Raphinha scored two goals in the victory. This keeps the team moving forward in the tournament.",
+          "whyItMatters": "This win helps Barcelona advance in the tournament, which is important for the club's trophy goals this season.",
+          "explainer": "The Copa del Rey is a major knockout tournament in Spanish soccer, separate from the league season. Barcelona faced Real Zaragoza, a team from a lower division, and won 3-0. Raphinha, who has been in good form, scored two of those goals. Hansi Flick, the Barcelona manager, highlighted Raphinha's importance to the squad, suggesting he is currently a major factor in the team's success. For fans, these victories build momentum and keep the club in contention for seasonal honors.",
+          "keyTerms": [
+            {
+              "term": "Copa del Rey",
+              "definition": "A yearly knockout tournament for soccer teams in Spain."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760630_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Gabriel Jesus' biggest problem is Raphinha - Barcelona boss Flick",
+              "url": "https://www.espn.com/soccer/story/_/id/50797849/gabriel-jesus-barcelona-raphinha-hansi-flick"
+            }
+          ]
+        },
+        {
+          "id": "sports-laliga-1",
+          "headline": "Celta Vigo Goalkeeper Plays Well After Home Robbery",
+          "summary": "Celta Vigo goalkeeper Ionuț Radu played well in a match against Espanyol on Monday. He saved a penalty kick just days after his home was robbed. His team is proud of his focus during a hard time.",
+          "whyItMatters": "The athlete's personal safety and well-being are key factors in how he can perform for his team.",
+          "explainer": "Ionuț Radu, the goalkeeper for the professional soccer club Celta Vigo, made headlines for his professional conduct during a recent game against Espanyol. Despite experiencing a robbery at his private home days earlier, Radu performed well on the field and successfully saved a penalty kick. A penalty kick is a one-on-one shot from a set distance that usually results in a goal, making it a critical moment in any match. His ability to perform under such difficult personal stress was noted by fans and the team.",
+          "keyTerms": [
+            {
+              "term": "Penalty kick",
+              "definition": "A free shot at the goal from 12 yards out awarded after a foul in the penalty area."
+            }
+          ],
+          "disagreement": null,
+          "update": "This story continues yesterday's report, as the goalkeeper continues to be praised for his performance following the crime.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1215/r1760336_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Celta Vigo goalkeeper Radu saves penalty days after robbery at his home",
+              "url": "https://www.espn.com/soccer/story/_/id/50789850/celta-vigo-ionut-radu-home-robbery-espanyol-match"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-bundesliga",
+      "title": "Sports · Bundesliga",
+      "bricks": [
+        {
+          "id": "sports-bundesliga-0",
+          "headline": "Bayern Munich Falls Further After Another Loss",
+          "summary": "Bayern Munich lost 3-1 to Hoffenheim. The team has dropped to third place in the league standings after a series of poor performances. Manager Vincent Kompany says the team has no excuses for the slump.",
+          "whyItMatters": "This affects the team's chance to win the league title and worries fans who want to see the club succeed.",
+          "explainer": "Bayern Munich is one of the top soccer teams in Germany. Recently, the team has struggled to win games and lost 3-1 to Hoffenheim. This loss pushed them down to third place in the league standings. Manager Vincent Kompany said there are no excuses for the team's poor play. The club is also trying to figure out how to play without star striker Harry Kane, who has been out with an injury. Fans and experts are watching closely to see how the team will fix its problems and return to winning ways.",
+          "keyTerms": [
+            {
+              "term": "Bundesliga",
+              "definition": "The top professional soccer league in Germany."
+            },
+            {
+              "term": "Striker",
+              "definition": "A soccer player whose main job is to try to score goals."
+            }
+          ],
+          "disagreement": null,
+          "update": "Bayern Munich suffered another defeat with a 3-1 loss to Hoffenheim, deepening their recent slump.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760654_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "ESPN ScoutCenter: Who could Bayern Munich sign to replace the injured Harry Kane?",
+              "url": "https://www.espn.com/soccer/story/_/id/50796781/scoutcenter-bayern-striker-transfer-options-harry-kane"
+            },
+            {
+              "name": "ESPN",
+              "title": "Vincent Kompany on Bayern Munich's shocking slump: 'No excuse'",
+              "url": "https://www.espn.com/soccer/story/_/id/50778976/vincent-kompany-bayern-munich-shocking-slump-no-excuse"
+            },
+            {
+              "name": "ESPN",
+              "title": "Bayern Munich lose again to sink to third in Bundesliga",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401884707"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-seriea",
+      "title": "Sports · Serie A",
+      "bricks": [
+        {
+          "id": "sports-seriea-0",
+          "headline": "Roma Coach Gasperini Gets Two-Match Ban",
+          "summary": "Roma coach Gian Piero Gasperini received a two-match ban. The punishment follows his red card during the derby loss to Lazio.",
+          "whyItMatters": "This affects Roma's games because the team will have to play its next two matches without its head coach on the sideline.",
+          "explainer": "Roma soccer coach Gian Piero Gasperini has been suspended for two matches by league officials. The penalty comes after he was given a red card and sent off during a tense derby game against rival club Lazio. A red card is a serious punishment in soccer given by the referee for bad behavior or rough fouls, which forces a player or coach to leave the field and face future suspensions. Without their main coach on the bench for the next two games, Roma will need their assistant coaches and players to step up to keep the team focused and winning.",
+          "keyTerms": [
+            {
+              "term": "red card",
+              "definition": "A card shown by the referee to signal a serious rule violation, forcing the person to leave the game."
+            }
+          ],
+          "disagreement": null,
+          "update": "Roma coach Gian Piero Gasperini has officially received his two-match ban following his red card in the loss to Lazio.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1215/r1760356_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Roma coach Gasperini gets 2-match ban after red card in Lazio loss",
+              "url": "https://www.espn.com/soccer/story/_/id/50790071/as-roma-coach-gasperini-2-match-ban-red-card-lazio-loss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-ligue1",
+      "title": "Sports · Ligue 1",
+      "bricks": [
+        {
+          "id": "sports-ligue1-0",
+          "headline": "PSG Wins FIFA Intercontinental Cup",
+          "summary": "Paris Saint-Germain defeated Mamelodi Sundowns to win the FIFA Intercontinental Cup. Ferran Torres led the team to victory in the final match held in Qatar.",
+          "whyItMatters": "This victory confirms Paris Saint-Germain as a top international soccer club by securing another major trophy.",
+          "explainer": "The FIFA Intercontinental Cup is a global soccer tournament where champion clubs from different regions play against each other to decide the best team. Paris Saint-Germain, the champions of Europe, played against Mamelodi Sundowns, who represent South Africa and the African region. By winning this match, Paris Saint-Germain successfully kept the title they won the previous year. For the fans and the club, this trophy adds to their history and shows their dominance on the world stage. The game was played in Al Rayyan, Qatar, as part of FIFA's effort to host major events outside of the traditional soccer powerhouses.",
+          "keyTerms": [
+            {
+              "term": "Intercontinental Cup",
+              "definition": "A soccer tournament where top teams from different continents compete for a world title."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760847_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "World Cup hero Torres leads PSG past Sundowns to win Intercontinental Cup",
+              "url": "https://www.espn.com/soccer/story/_/id/50800613/2026-intercontinental-cup-final-psg-mamelodi-sundowns"
+            },
+            {
+              "name": "ESPN",
+              "title": "Paris Saint-Germain vs. Mamelodi Sundowns - Kick-off time, how to watch FIFA Intercontinental Cup final",
+              "url": "https://www.espn.com/espn/story/_/id/50787280/paris-saint-germain-vs-mamelodi-sundowns-kick-how-watch-fifa-intercontinental-cup-final"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-ucl",
+      "title": "Sports · Champions League",
+      "bricks": []
+    },
+    {
+      "id": "sports-ligamx",
+      "title": "Sports · Liga MX",
+      "bricks": [
+        {
+          "id": "sports-ligamx-0",
+          "headline": "Red Bull New York makes offer for Brian Gutierrez",
+          "summary": "Red Bull New York has made an offer to sign midfielder Brian Gutierrez. He currently plays for the Liga MX team Chivas.",
+          "whyItMatters": "This move could change the roster and future performance of the Chivas team.",
+          "explainer": "A professional soccer team in the United States, Red Bull New York, is trying to buy the contract of Brian Gutierrez. Gutierrez is a player for Chivas, a famous team in Mexico's top soccer league known as Liga MX. When a team makes an offer like this, they are asking to pay money to the current club to allow the player to switch teams and join them. If the deal goes through, Gutierrez will leave his current club to play in a different country and league.",
+          "keyTerms": [
+            {
+              "term": "Midfielder",
+              "definition": "A soccer player who plays in the middle of the field and helps both with scoring and defense."
+            },
+            {
+              "term": "Contract",
+              "definition": "A legal agreement between a player and a team that says where the player will work."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/0115/r1601180_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Red Bull New York make offer for Mexico, Chivas midfielder Gutiérrez",
+              "url": "https://www.espn.com/soccer/story/_/id/50801131/red-bull-ny-talks-chivas-sign-mexico-brian-gutierrez-sources"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-f1",
+      "title": "Sports · Formula 1",
+      "bricks": [
+        {
+          "id": "sports-f1-0",
+          "headline": "Ferrari Boss Fred Vasseur Resigns From Team",
+          "summary": "Ferrari leader Fred Vasseur has quit his job after a difficult racing season. His exit surprised drivers Lewis Hamilton and Charles Leclerc. The team says they do not need a famous replacement to fill the role.",
+          "whyItMatters": "The change in leadership could affect how Ferrari performs in future races and impacts the team environment for their star drivers.",
+          "explainer": "A Formula 1 team principal is the person in charge of running the entire racing team, from choosing engineers to making final decisions on race strategy. Fred Vasseur was the team principal at Ferrari, a historic racing team. His sudden resignation follows a season that was difficult for Ferrari drivers Lewis Hamilton and Charles Leclerc. While the exact reason for his exit is not fully clear, some observers believe the decision was related to tensions between the drivers, though others suggest different reasons. Ferrari's CEO stated that the team does not necessarily need another famous person to replace Vasseur as they look to improve their results on the track for next season.",
+          "keyTerms": [
+            {
+              "term": "Team Principal",
+              "definition": "The person who manages the daily operations, staff, and strategies of a Formula 1 team."
+            }
+          ],
+          "disagreement": "Bernie Ecclestone claims drivers Lewis Hamilton and Charles Leclerc forced Vasseur out because he lost control of them, while other reports focus on the team's season struggles.",
+          "update": "Ferrari's CEO says they do not need a famous name to replace the outgoing leader.",
+          "importance": 7,
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760767_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Ferrari CEO won't comment on Christian Horner links but says 'big name' not needed",
+              "url": "https://www.espn.com/f1/story/_/id/50798391/ferrari-f1-christian-horner-benedetto-vigna"
+            },
+            {
+              "name": "ESPN",
+              "title": "Martin Brundle: Lewis Hamilton, Charles Leclerc 'shocked' by Vasseur exit",
+              "url": "https://www.espn.com/f1/story/_/id/50787669/martin-brundle-fred-vasseur-ferrari"
+            },
+            {
+              "name": "ESPN",
+              "title": "Lewis Hamilton pays heartfelt tribute to Fred Vasseur after Ferrari exit",
+              "url": "https://www.espn.com/f1/story/_/id/50789233/lewis-hamilton-fred-vasseur-ferrari-exit"
+            },
+            {
+              "name": "ESPN",
+              "title": "Why Fred Vasseur quit Ferrari -- and is Christian Horner the answer?",
+              "url": "https://www.espn.com/f1/story/_/id/50779310/ferrari-fred-vasseur-christian-horner-why"
+            },
+            {
+              "name": "ESPN",
+              "title": "Fred Vasseur quits as Ferrari F1 boss after season of struggles for Hamilton, Leclerc",
+              "url": "https://www.espn.com/f1/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton"
+            },
+            {
+              "name": "ESPN",
+              "title": "Lewis Hamilton and Charles Leclerc 'got rid of' Fred Vasseur - Bernie Ecclestone",
+              "url": "https://www.espn.com/f1/story/_/id/50779270/ferrari-lewis-hamilton-charles-leclerc-fred-vasseur-bernie-ecclestone"
+            }
+          ]
+        },
+        {
+          "id": "sports-f1-1",
+          "headline": "McLaren Hires New Racing Chief for July",
+          "summary": "McLaren will add Gianpiero Lambiase to their team next summer. He will serve as the chief racing officer starting July 1. Lambiase is well-known for his past work with world champion Max Verstappen.",
+          "whyItMatters": "Hiring a well-known engineer can change how a team builds their car and manages strategy during important races.",
+          "explainer": "In Formula 1, a race engineer works very closely with a driver to manage the car's performance during a race. Gianpiero Lambiase was the long-time race engineer for champion driver Max Verstappen at Red Bull. Now, McLaren has hired him to take on a leadership role as their chief racing officer. He will begin this new job in July of next year. This move is significant because McLaren is looking to strengthen its leadership team and improve its competitive standing against other top racing squads in the sport.",
+          "keyTerms": [
+            {
+              "term": "Chief Racing Officer",
+              "definition": "A high-level leader who helps manage a team's racing technology and strategy."
+            }
+          ],
+          "disagreement": null,
+          "update": "McLaren confirmed the official start date for their new hire is July 1.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1215/r1760365_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Max Verstappen's long-time engineer to start as McLaren racing chief in July",
+              "url": "https://www.espn.com/f1/story/_/id/50790393/max-verstappen-gianpiero-lambiase-red-bull-mclaren"
+            }
+          ]
+        },
+        {
+          "id": "sports-f1-2",
+          "headline": "Aston Martin Ends Deal With Technology Company",
+          "summary": "The Aston Martin racing team has ended its partnership with a company called Ondas. The deal was cancelled less than a month after it was first announced. No reason was given for the decision.",
+          "whyItMatters": "Sponsorship deals provide money that teams use to build better, faster cars and pay their staff.",
+          "explainer": "Formula 1 teams often sign sponsorship deals with outside companies to help fund their operations. These companies get their names on the racing cars and uniforms in exchange for money. Aston Martin had recently agreed to a partnership with a U.S.-based technology firm named Ondas. However, the team decided to end this agreement quickly, stopping the partnership less than 30 days after it began. While the team did not explain exactly why they chose to stop working with the company, such changes can affect how much money a team has to spend during the racing season.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1213/r1759507_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Aston Martin terminate sponsorship deal with Israel-linked defence firm Ondas",
+              "url": "https://www.espn.com/f1/story/_/id/50771320/aston-martin-ondas-israel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-tennis",
+      "title": "Sports · Tennis",
+      "bricks": [
+        {
+          "id": "sports-tennis-0",
+          "headline": "Cruz Hewitt receives Australian Open wild card",
+          "summary": "Cruz Hewitt will play in the Australian Open this January. The 18-year-old is the son of former tennis star Lleyton Hewitt.",
+          "whyItMatters": "This entry allows a young player to compete in a major international tournament, which helps him gain experience and build his professional tennis career.",
+          "explainer": "In professional tennis, a wild card is a special entry spot given to players who did not qualify through their official ranking. These spots are often granted to rising young stars or local players to help them gain experience in high-level tournaments like the Australian Open. Cruz Hewitt, the son of former champion Lleyton Hewitt, will use this spot to compete in the main draw of the tournament in January. This gives him the opportunity to play against some of the best tennis players in the world, which is a major step in his professional development.",
+          "keyTerms": [
+            {
+              "term": "Wild card",
+              "definition": "A special invitation allowing a player to join a tournament even if they did not meet the usual qualification rules."
+            },
+            {
+              "term": "Main draw",
+              "definition": "The final group of players in a tournament who compete for the championship title."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1214/r1760052_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Cruz Hewitt, son of Lleyton, gets Australian Open wild card",
+              "url": "https://www.espn.com/tennis/story/_/id/50783107/cruz-hewitt-son-lleyton-gets-australian-open-wild-card"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-golf",
+      "title": "Sports · Golf",
+      "bricks": [
+        {
+          "id": "sports-golf-0",
+          "headline": "Scottie Scheffler Wins Player of the Year Award",
+          "summary": "Scottie Scheffler was voted PGA Tour Player of the Year. This is his third time winning the award, marking a five-year streak for the honor. He matches a record set by Tiger Woods.",
+          "whyItMatters": "This award highlights the best performance by a professional golfer on the main tour over the past season.",
+          "explainer": "The PGA Tour Player of the Year award is given to the golfer who performed best throughout the season based on votes from other players. Scottie Scheffler has been a dominant force in the sport, consistently winning high-profile tournaments. By earning this award for a fifth year in a row, he has tied the record previously held by legendary golfer Tiger Woods for the most consecutive wins of this honor. The award is named after Jack Nicklaus, another golf icon. This recognition reflects the respect Scheffler has earned from his fellow competitors for his skill and consistency on the course.",
+          "keyTerms": [
+            {
+              "term": "PGA Tour",
+              "definition": "The main organization that runs professional golf tournaments for men in North America."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/0830/r1709223_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Scheffler matches Woods with 5th straight PGA Tour Player of Year award",
+              "url": "https://www.espn.com/golf/story/_/id/50797787/scheffler-matches-woods-5th-straight-pga-tour-player-year"
+            }
+          ]
+        },
+        {
+          "id": "sports-golf-1",
+          "headline": "Five Golfers Earn Spots on PGA Tour",
+          "summary": "Five golfers earned their spots on the PGA Tour after finishing at the top of the Q-school tournament. These players will now compete on the main tour starting next season.",
+          "whyItMatters": "These players have earned the chance to compete at the highest level of professional golf next season.",
+          "explainer": "Q-school, short for Qualifying School, is a high-stakes tournament series where golfers compete for a chance to play on the PGA Tour. It is the primary way for professional players who do not already have status to earn an exemption, which allows them to enter official tour events. The five golfers who finished at the top of the leaderboard this year have officially secured their playing cards. This gives them the opportunity to compete against the world's best golfers and earn money based on their performance in weekly tournaments throughout the upcoming season.",
+          "keyTerms": [
+            {
+              "term": "Q-school",
+              "definition": "A series of golf tournaments where players compete to earn the right to play on a professional tour."
+            }
+          ],
+          "disagreement": null,
+          "update": "This is the same news as yesterday; these five players have officially confirmed their spots.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1213/r1759610_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sigg, Hoey, Dumont de Chassart, Watkins, Ponder get PGA Tour cards at Q-school",
+              "url": "https://www.espn.com/golf/story/_/id/50773417/greyson-sigg-5-secure-pga-tour-cards-q-school"
+            }
+          ]
+        },
+        {
+          "id": "sports-golf-2",
+          "headline": "Rory McIlroy to Help Design Ryder Cup Course",
+          "summary": "Pro golfer Rory McIlroy will help design the course for the 2031 Ryder Cup in Spain. He will work alongside professional course architects to plan the site.",
+          "whyItMatters": "The Ryder Cup is one of golf's biggest team events, and the design of the host course can change how the tournament is played.",
+          "explainer": "The Ryder Cup is a major tournament held every two years where teams of professional golfers from the United States and Europe compete against each other. Since it is a team competition, the layout of the golf course often plays a role in the strategy used by each team. Rory McIlroy, a veteran golfer, has been selected to help design the course in Spain that will host the event in 2031. He will work with professional architects who specialize in building golf courses to ensure the site is ready for the international event.",
+          "keyTerms": [
+            {
+              "term": "Ryder Cup",
+              "definition": "A big international golf tournament where teams from the United States and Europe play against each other."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2025/0929/r1552784_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Rory McIlroy to help design course for 2031 Ryder Cup in Spain",
+              "url": "https://www.espn.com/golf/story/_/id/50800141/rory-mcilroy-help-design-golf-course-2031-ryder-cup"
+            }
+          ]
+        },
+        {
+          "id": "sports-golf-3",
+          "headline": "McIlroy Performs Rare Shot with Putter",
+          "summary": "During an event, Rory McIlroy hit a ball nearly 150 yards using only a putter. This shot was widely noted for being a very difficult and unusual move in professional golf.",
+          "whyItMatters": "This performance shows the high level of skill professional golfers demonstrate even when using unconventional tools.",
+          "explainer": "In professional golf, players carry different clubs for different types of shots, such as woods for long distances and putters for rolling the ball on the green. A putter is generally meant for short, precise strokes. During the Optum Golf Channel Games, Rory McIlroy successfully hit a ball nearly 150 yards while using a putter. This is considered an exceptional feat because putters are not designed to launch the ball into the air for such a long distance, making the shot technically difficult to control.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1217/r1761060_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Rory McIlroy wows at Golf Channel Games with near hole-in-one via putter",
+              "url": "https://www.espn.com/golf/story/_/id/50806386/rory-mcilroy-nearly-holes-shot-golf-games-putter"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
