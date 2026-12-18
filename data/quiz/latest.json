@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-16T06:21:55.527Z",
-  "weekEnding": "2026-12-16",
+  "generatedAt": "2026-12-18T15:55:30.615Z",
+  "weekEnding": "2026-12-18",
   "questions": [
     {
       "storyId": "top-us-0",
-      "question": "Where was the G20 summit held this year?",
+      "question": "What did Congress do after the President blocked the Epstein records bill?",
       "options": [
-        "In a public park in New York",
-        "At a private resort in Florida",
-        "In a government building in Washington, D.C.",
-        "At a hotel in California"
-      ],
-      "answer": 1,
-      "explanation": "The summit took place at a private resort owned by the U.S. President in Florida."
-    },
-    {
-      "storyId": "top-world-0",
-      "question": "About how many prisoners were swapped between Russia and Ukraine?",
-      "options": [
-        "100",
-        "500",
-        "1,000",
-        "5,000"
+        "They canceled the bill",
+        "They rewrote the bill",
+        "They voted to override the veto",
+        "They sued the President"
       ],
       "answer": 2,
-      "explanation": "Reports state that approximately 1,000 prisoners were exchanged during the event."
+      "explanation": "Congress used its constitutional power to override the President's veto and pass the bill."
     },
     {
-      "storyId": "region-mideast-0",
-      "question": "Who is the new prime minister of Israel?",
+      "storyId": "politics-world-0",
+      "question": "Which bridge between Russia and Crimea was hit by Ukrainian drones?",
       "options": [
-        "Benjamin Netanyahu",
-        "Gadi Eisenkot",
-        "Ulrich Siegmund",
-        "Friedrich Merz"
+        "The London Bridge",
+        "The Kerch bridge",
+        "The Golden Gate",
+        "The Danube bridge"
       ],
       "answer": 1,
-      "explanation": "Gadi Eisenkot replaced Benjamin Netanyahu to become the new prime minister."
-    },
-    {
-      "storyId": "region-europe-0",
-      "question": "Which party does the new leader of the German state of Saxony-Anhalt belong to?",
-      "options": [
-        "The Democratic Party",
-        "The Alternative for Germany (AfD)",
-        "The Green Party",
-        "The Socialist Party"
-      ],
-      "answer": 1,
-      "explanation": "Ulrich Siegmund, who became the premier of Saxony-Anhalt, belongs to the far-right Alternative for Germany party."
+      "explanation": "Ukrainian drones hit the Kerch rail bridge that connects Russia to Crimea."
     },
     {
       "storyId": "region-asia-0",
-      "question": "What natural disaster hit north-west China?",
+      "question": "Why was the Vice-President of the Philippines removed from office?",
       "options": [
-        "A hurricane",
-        "A flood",
-        "An earthquake",
-        "A wildfire"
+        "She lost a regular election",
+        "She quit her job",
+        "She was found guilty of unexplained wealth",
+        "She moved to another country"
       ],
       "answer": 2,
-      "explanation": "A strong earthquake with a magnitude of 5.4 occurred in the Gansu province."
+      "explanation": "The Philippine Senate convicted her of having unexplained wealth, which led to her removal."
+    },
+    {
+      "storyId": "region-mideast-0",
+      "question": "What happened to the UN peacekeepers in the Golan Heights?",
+      "options": [
+        "They were captured by rebels",
+        "They were killed by Israeli artillery fire",
+        "They were moved to a new country",
+        "They won a peace award"
+      ],
+      "answer": 1,
+      "explanation": "Israeli artillery fire accidentally hit a UN position, killing four peacekeepers."
+    },
+    {
+      "storyId": "region-europe-0",
+      "question": "Why did the European Union fine TikTok nearly €2 billion?",
+      "options": [
+        "For not paying taxes",
+        "For its addictive app design",
+        "For losing user data",
+        "For ignoring new laws"
+      ],
+      "answer": 1,
+      "explanation": "The EU fined TikTok because its app design is considered addictive and poses risks to users."
     }
   ]
 }
