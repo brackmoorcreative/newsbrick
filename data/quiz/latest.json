@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-18T15:55:30.615Z",
-  "weekEnding": "2026-12-18",
+  "generatedAt": "2026-12-19T15:08:08.271Z",
+  "weekEnding": "2026-12-19",
   "questions": [
     {
       "storyId": "top-us-0",
-      "question": "What did Congress do after the President blocked the Epstein records bill?",
+      "question": "What did Congress do to make sure more government files about Jeffrey Epstein are released?",
       "options": [
-        "They canceled the bill",
-        "They rewrote the bill",
-        "They voted to override the veto",
-        "They sued the President"
+        "They signed a new petition",
+        "They voted to override a veto",
+        "They sued the Department of Justice",
+        "They asked the Supreme Court for help"
       ],
-      "answer": 2,
-      "explanation": "Congress used its constitutional power to override the President's veto and pass the bill."
+      "answer": 1,
+      "explanation": "Congress used their power to override the president's veto to make the bill a law."
     },
     {
       "storyId": "politics-world-0",
-      "question": "Which bridge between Russia and Crimea was hit by Ukrainian drones?",
+      "question": "What part of the bridge between Russia and Crimea did Ukrainian drones hit?",
       "options": [
-        "The London Bridge",
-        "The Kerch bridge",
-        "The Golden Gate",
-        "The Danube bridge"
+        "The car tunnel",
+        "The pedestrian path",
+        "The rail bridge",
+        "The support pillars"
       ],
-      "answer": 1,
-      "explanation": "Ukrainian drones hit the Kerch rail bridge that connects Russia to Crimea."
+      "answer": 2,
+      "explanation": "The story notes that Ukrainian drones hit the Kerch rail bridge connecting Russia to Crimea."
     },
     {
       "storyId": "region-asia-0",
-      "question": "Why was the Vice-President of the Philippines removed from office?",
+      "question": "Why was Philippine Vice-President Sara Duterte removed from office?",
       "options": [
-        "She lost a regular election",
-        "She quit her job",
-        "She was found guilty of unexplained wealth",
-        "She moved to another country"
+        "She moved to another country",
+        "She failed to win a local election",
+        "She was convicted of having unexplained wealth",
+        "She decided to resign to start a business"
       ],
       "answer": 2,
-      "explanation": "The Philippine Senate convicted her of having unexplained wealth, which led to her removal."
+      "explanation": "The Senate convicted her of holding unexplained wealth, which removed her from office."
     },
     {
       "storyId": "region-mideast-0",
-      "question": "What happened to the UN peacekeepers in the Golan Heights?",
+      "question": "Which country did the UN peacekeepers come from who were killed in the Israeli artillery strike?",
       "options": [
-        "They were captured by rebels",
-        "They were killed by Israeli artillery fire",
-        "They were moved to a new country",
-        "They won a peace award"
+        "Nepal",
+        "Syria",
+        "India",
+        "Vietnam"
       ],
-      "answer": 1,
-      "explanation": "Israeli artillery fire accidentally hit a UN position, killing four peacekeepers."
+      "answer": 0,
+      "explanation": "The report states that the four peacekeepers who died in the incident were from Nepal."
     },
     {
-      "storyId": "region-europe-0",
-      "question": "Why did the European Union fine TikTok nearly €2 billion?",
+      "storyId": "politics-us-1",
+      "question": "What is one thing the new five-year farm bill does?",
       "options": [
-        "For not paying taxes",
-        "For its addictive app design",
-        "For losing user data",
-        "For ignoring new laws"
+        "It bans all gasoline sales",
+        "It lowers the price of milk",
+        "It delays cuts to nutrition aid",
+        "It builds new farms in cities"
       ],
-      "answer": 1,
-      "explanation": "The EU fined TikTok because its app design is considered addictive and poses risks to users."
+      "answer": 2,
+      "explanation": "The new law includes a two-year delay on planned cuts to federal nutrition aid."
     }
   ]
 }

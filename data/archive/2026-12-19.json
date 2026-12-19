@@ -1,0 +1,2408 @@
+{
+  "version": 1,
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T15:08:05.732Z",
+  "model": "gemini-3.8-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+  "categories": [
+    {
+      "id": "top-world",
+      "title": "Top Stories · World",
+      "bricks": [
+        {
+          "id": "top-world-0",
+          "headline": "Trump Threatens to Pull US Troops From South Korea",
+          "summary": "Donald Trump warned South Korea he will withdraw American troops unless trade deficits fall. He met with South Korea's president in Florida. Trump also said he plans to meet North Korea's leader next year.",
+          "whyItMatters": "Withdrawing tens of thousands of American troops could change security in East Asia and raise the risk of conflict on the Korean peninsula.",
+          "explainer": "United States President Donald Trump issued the warning during a meeting with South Korean President Lee Jae Myung at his Mar-a-Lago resort in Florida. Trump stated that South Korea must take on more financial responsibility for the military partnership and lower the trade imbalance between the two countries. The United States has kept thousands of soldiers stationed in South Korea for decades to help protect the nation against possible aggression from North Korea. In addition to demanding economic concessions, Trump announced that he intends to meet North Korean leader Kim Jong Un sometime in the coming year. This demand has raised worries about stability in the region.",
+          "keyTerms": [
+            {
+              "term": "trade deficit",
+              "definition": "When a country buys more goods from another nation than it sells to it."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=140&quality=85&auto=format&fit=max&s=3b36015f74147d91b08914053d50c828",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+              "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+              "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+            }
+          ]
+        },
+        {
+          "id": "top-world-1",
+          "headline": "Israel Launches Major Military Operation Across Occupied West Bank",
+          "summary": "The Israeli military started large raids across the occupied West Bank. Forces shut down 50 checkpoints and restricted movement on roads. Officials cited security threats, but the shutdowns disrupt daily life for over two million Palestinians.",
+          "whyItMatters": "Closing checkpoints and roads cuts off Palestinians from jobs, schools, and medical care while raising the risk of broader violence.",
+          "explainer": "Israeli armed forces launched what they called a large-scale military operation across the occupied West Bank. The military closed 50 checkpoints and shut down multiple roadways, severely restricting travel for more than two million Palestinians living in the territory. Israeli officials stated the wide-ranging operation was needed to address unspecified security threats. However, local residents face major disruptions to their everyday routines, making it difficult to travel to work, attend school, or access hospitals. The widespread closures come amid ongoing regional tensions and armed conflict in the Middle East, deepening humanitarian concerns for civilians living under occupation.",
+          "keyTerms": [
+            {
+              "term": "checkpoint",
+              "definition": "A guarded barrier where soldiers stop people to check their identities and bags."
+            },
+            {
+              "term": "West Bank",
+              "definition": "An area of land where millions of Palestinians live under Israeli military control."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "What is the scale of Israel’s ‘operation’ in the occupied West Bank?",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
+              "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-2",
+          "headline": "Severe El Niño Triggers Deadly Landslides Across South America",
+          "summary": "Deadly weather powered by El Niño caused major damage in South America. A landslide killed 21 people in Peru. Floods also killed 11 people in Ecuador and forced over 30,000 families from their homes in Paraguay.",
+          "whyItMatters": "Extreme weather ruins homes, cuts off roads, and endangers thousands of families who live in vulnerable areas.",
+          "explainer": "A historically strong El Niño climate pattern has triggered widespread weather disasters across several South American nations. In Peru, a massive landslide claimed at least 21 lives. Meanwhile, severe flooding struck western Ecuador, killing 11 people in the coastal towns of San Vicente and Manta, with several others reported missing. In Paraguay, torrential waters forced more than 30,000 households to evacuate their homes. El Niño occurs naturally when the waters of the eastern Pacific Ocean warm up, but scientists note this year's event is one of the strongest seen in decades. The resulting storms, mudslides, and floods have overwhelmed local infrastructure and displaced thousands of residents.",
+          "keyTerms": [
+            {
+              "term": "El Niño",
+              "definition": "A natural climate event where Pacific Ocean waters warm up and change global weather patterns."
+            },
+            {
+              "term": "landslide",
+              "definition": "A mass of earth and rock falling rapidly down a slope or mountain."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Powerful floods leave 11 dead and more missing in Ecuador",
+              "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+              "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
+            }
+          ]
+        },
+        {
+          "id": "top-world-3",
+          "headline": "Romania Accuses Russia of Striking Cargo Ships in NATO Waters",
+          "summary": "Romania accused Russia of attacking three cargo ships in its waters. Romania belongs to the Western NATO alliance. European officials warned that Russia is increasing attacks on nations that support Ukraine.",
+          "whyItMatters": "An attack inside NATO waters raises fears of a direct military confrontation between Russia and Western countries.",
+          "explainer": "The government of Romania announced that Russian forces attacked three commercial cargo ships operating within Romanian territorial waters. Romania is a member of the North Atlantic Treaty Organization, or NATO, which has pledged collective defense among its allies. The reported strikes come amid growing European concerns over Russian hybrid operations, which include sabotage and indirect attacks aimed at destabilizing nations that provide military or humanitarian support to Ukraine. Western leaders have worried that escalating Russian actions near or inside NATO territory could risk drawing the broader military alliance into direct conflict with Moscow as the war in Ukraine continues.",
+          "keyTerms": [
+            {
+              "term": "NATO",
+              "definition": "A military alliance of North American and European nations that promise to defend each other."
+            },
+            {
+              "term": "territorial waters",
+              "definition": "The area of the ocean near a country's coast that legally belongs to that country."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/619d/live/345317c0-fbb1-11f1-9e45-9b61e08bd868.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+              "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-4",
+          "headline": "Japan Boosts Defense Spending Citing Regional Security Threats",
+          "summary": "Japan approved a large increase in military spending due to regional security fears. Officials named China as Japan's biggest challenge. China criticized the decision and said it threatens peace.",
+          "whyItMatters": "Higher military spending shifts Japan away from its traditional peaceful stance and could raise tensions across East Asia.",
+          "explainer": "The Japanese government approved a substantial boost in its national defense budget, citing a growing sense of security crisis in East Asia. Official documents described China as Japan's greatest strategic challenge, pointing to regional military activities as a primary concern. The sharp increase in defense funds marks a major move away from Japan's long-standing post-World War II pacifist policies, which strictly limited military capability to self-defense. In response to the budget announcement, the Chinese government strongly criticized Tokyo, asserting that the buildup threatens peace and regional stability and could trigger an arms race among neighboring countries.",
+          "keyTerms": [
+            {
+              "term": "defense spending",
+              "definition": "Money that a government pays to train, equip, and run its armed forces."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afc7/live/e5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+              "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-world",
+      "title": "Politics · World",
+      "bricks": [
+        {
+          "id": "politics-world-0",
+          "headline": "Trump threatens to pull US troops from South Korea over trade",
+          "summary": "President Trump told South Korea's president that US troops will leave unless Seoul cuts the trade deficit. Trump also stated he plans to meet North Korea's leader next year.",
+          "whyItMatters": "This affects national security and trade rules between close allies, which can impact jobs, living costs, and regional safety.",
+          "explainer": "During a meeting at his Mar-a-Lago estate with South Korean President Lee Jae Myung, US President Donald Trump threatened to withdraw American troops from South Korea unless the country reduces the US trade deficit and pays more for military costs. Trump also mentioned that he plans to meet with North Korean leader Kim Jong-un sometime next year. The demand highlights tensions over military alliances and international trade agreements.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=140&quality=85&auto=format&fit=max&s=3b36015f74147d91b08914053d50c828",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+              "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+              "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-1",
+          "headline": "Nepal and Syria demand accountability for peacekeepers killed by Israel",
+          "summary": "Officials from Nepal and Syria are demanding accountability after an Israeli strike killed four Nepali peacekeepers in southern Syria. Nepal's foreign minister called for justice during a diplomatic trip.",
+          "whyItMatters": "The safety of international peacekeepers affects global diplomacy and the stability of conflict zones around the world.",
+          "explainer": "Nepal and Syria are pressing Israel for accountability following an airstrike in southern Syria that killed four Nepali United Nations peacekeepers. Nepal's foreign minister traveled to Damascus and Tel Aviv to demand that those responsible face justice. The incident has drawn sharp international focus on the safety and legal protections of UN personnel working in volatile regions.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+              "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+              "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-2",
+          "headline": "US State Department says Somali refugees face deportation",
+          "summary": "The US State Department determined that Somali refugees without permanent residence present a persistent terrorist threat. The decision allows the Department of Homeland Security to begin removal proceedings.",
+          "whyItMatters": "This decision directly threatens thousands of refugees with deportation and family separation, impacting their safety and future.",
+          "explainer": "The US State Department announced that Somali refugees who do not have permanent legal residence can be deported. Officials claimed these refugees present a persistent terrorist threat to the United States. The ruling allows the Department of Homeland Security to start removal proceedings for affected individuals who have lived in the country.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "US says thousands of Somali refugees could be deported",
+              "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Somali refugees without permanent residence can be deported, Rubio determines",
+              "url": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-3",
+          "headline": "Iraq seizes weapons and disarms Iran-backed brigades amid US pressure",
+          "summary": "Iraq's prime minister dissolved three Popular Mobilization Forces brigades linked to Kataib Hezbollah. Iran-backed fighters withdrew from a central Iraq stronghold as part of the disarmament push.",
+          "whyItMatters": "Changes in local security forces can alter daily safety and political stability for ordinary people living in Iraq.",
+          "explainer": "Iraq is moving to disarm certain armed groups, with Prime Minister Ali al-Zaidi dissolving three brigades of the Popular Mobilization Forces tied to the Iran-aligned group Kataib Hezbollah. Fighters from the group have withdrawn from their stronghold in central Iraq. An Iranian scholar criticized the Iraqi prime minister, claiming he has no legitimacy and is obeying US pressure.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
+              "url": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
+              "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-4",
+          "headline": "Hungary domestic intelligence conducted unlawful surveillance on opposition",
+          "summary": "A declassified national security report revealed that Hungary's domestic intelligence service spied on Peter Magyar. Magyar unseated Prime Minister Viktor Orban to become prime minister.",
+          "whyItMatters": "Unlawful state surveillance of political opponents touches on citizens' rights, democracy, and government accountability.",
+          "explainer": "According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on political opposition figures. The targets included Peter Magyar, who unseated Viktor Orban to become prime minister. The findings highlight issues of state power and political privacy under Orban's administration.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "DW",
+              "title": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
+              "url": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-world-4025-rdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-world",
+      "title": "Economy · World",
+      "bricks": [
+        {
+          "id": "economy-world-0",
+          "headline": "Japan Lifts Interest Rates Again to Fight Inflation",
+          "summary": "The Bank of Japan has raised interest rates for the third time this year. This is the most rate hikes the country has seen since 1989. The move aims to control rising prices.",
+          "whyItMatters": "Higher interest rates make borrowing money more expensive for ordinary people and businesses, which can slow down everyday spending.",
+          "explainer": "The Bank of Japan is the country's central bank, responsible for setting monetary policy and managing the national currency. Raising interest rates is a common tool central banks use to slow down inflation, which is the general increase in prices over time. When borrowing becomes costlier, people and businesses tend to spend less, which helps cool off the economy and stabilize prices. Japan has spent many years with very low or even negative interest rates, making this series of hikes a major shift for its financial system.",
+          "keyTerms": [
+            {
+              "term": "interest rates",
+              "definition": "The extra cost paid to a bank when you borrow money, or the money earned when you save."
+            },
+            {
+              "term": "inflation",
+              "definition": "A general rise in prices over time that makes your money buy less than it used to."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3981/live/a2b240c0-fa98-11f1-b982-b1a5039789b5.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+              "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-1",
+          "headline": "Congress Votes to Make E15 Gasoline Legal Year-Round",
+          "summary": "Congress has voted to allow the year-round sale of E15 gasoline. The change could slightly lower fuel costs for drivers. It also provides a boost for the farming industry.",
+          "whyItMatters": "Cheaper gasoline can help lower transportation costs and save everyday drivers money at the pump.",
+          "explainer": "E15 is a type of gasoline that contains fifteen percent ethanol, a plant-based fuel usually made from corn. Previously, federal rules restricted the sale of E15 during the hot summer months due to air quality concerns. By voting to make E15 legal all year long, lawmakers aim to give drivers more affordable fuel options while creating a steadier market for agricultural products like corn.",
+          "keyTerms": [
+            {
+              "term": "ethanol",
+              "definition": "A type of alcohol made from plants, like corn, that is mixed with gasoline to power vehicles."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4032x3024+0+0/resize/4032x3024!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb0%2Fda%2F41ebdbca4a5e8633033378aace9c%2Fap26344037965924.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+              "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-2",
+          "headline": "Firms Accused of Overcharging for Public Projects",
+          "summary": "An illegal cartel of construction companies rigged bids for public projects. A market regulator found that the firms overcharged for building schools and hospitals.",
+          "whyItMatters": "Bid rigging on public projects wastes taxpayer money that could otherwise be used for vital community services and infrastructure.",
+          "explainer": "A cartel is a group of competing businesses that secretly work together to fix prices or control a market, instead of genuinely competing against each other. In this case, construction firms coordinated their bids for building schools and hospitals so they could charge artificially high prices. The Competition and Markets Authority, which is a government agency that protects fair competition, uncovered the illegal scheme.",
+          "keyTerms": [
+            {
+              "term": "cartel",
+              "definition": "A secret group of businesses that work together to control prices and avoid fair competition."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+              "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-africa",
+      "title": "World · Africa",
+      "bricks": [
+        {
+          "id": "region-africa-0",
+          "headline": "Kenya Cancer Patients Face Heavy Financial Burden",
+          "summary": "Cancer patients in Kenya struggle with high costs for care and medicine. A new deal for cheaper drugs helps some people, but experts say it does not fix the whole problem.",
+          "whyItMatters": "High medical costs can push families into poverty and make it hard for ordinary people to get life-saving care.",
+          "explainer": "Cancer treatment requires expensive drugs, tests, and hospital stays that many families in Kenya struggle to afford. While the government and health groups try to lower costs through special deals for cheaper medications, doctors and advocates point out that the financial strain remains too high for most patients. Many people have to rely on charity, donations, or go without proper treatment entirely.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7bf1/live/2e6c55f0-fb85-11f1-b462-6bbda1ac84cb.png",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+              "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-1",
+          "headline": "Floods Kill Eight People in Tanzania's Main City",
+          "summary": "Severe floods in Tanzania's main city have killed eight people. Weather agencies warn that heavy rain will continue in the coming days.",
+          "whyItMatters": "Severe weather can destroy homes, block roads, and put local residents in physical danger.",
+          "explainer": "Heavy downpours have caused widespread flooding in Tanzania's largest city, leading to loss of life and property damage. Local weather experts warn that the rainy season is not over yet, and more severe storms are expected to hit the area soon. City officials and emergency workers are monitoring the situation to help people in flood-prone neighborhoods.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Heavy rains continue to impact the country, following earlier reports of eight deaths from flooding in the main city.",
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a37/live/9b0f1030-fae0-11f1-9a3b-5d1eca5dc5f4.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Eight people die as floods hit Tanzania's main city",
+              "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-2",
+          "headline": "UK and Mauritius Hold New Talks on Chagos Islands",
+          "summary": "Officials from the United Kingdom and Mauritius met to discuss the future of the Chagos Islands. Both governments plan to hold fresh talks in the new year.",
+          "whyItMatters": "The talks could change who controls these strategic islands and affect regional security agreements.",
+          "explainer": "The United Kingdom and Mauritius are locked in a long-running dispute over who rightfully owns the Chagos Islands in the Indian Ocean. Representatives from both nations held diplomatic meetings this week to find a peaceful resolution. They agreed to continue negotiations early next year to work out a lasting agreement.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63ef/live/533a9e50-0c7a-11f1-bbff-03527479c958.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Fresh talks on future of Chagos Islands set for new year",
+              "url": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-3",
+          "headline": "UN Warns Deported Man May Be Sent to Eritrea",
+          "summary": "United Nations experts warn that an Eritrean man deported from the US to Equatorial Guinea might be sent back to Eritrea. A US judge had previously ruled he should not return there due to fear of persecution.",
+          "whyItMatters": "This case highlights the legal risks faced by asylum seekers when governments deport them despite court protections.",
+          "explainer": "Filimon Ghirmay sought refuge in the United States and received legal protection preventing his removal to Eritrea because he faced danger there. However, he was deported to Equatorial Guinea instead. Now, UN human rights experts report that he faces the risk of being sent onward to Eritrea anyway, ignoring the previous judicial protections.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/7ed364a2f3e83f4e855b77a14807ebc4f3a06742/336_0_3363_2691/master/3363.jpg?width=140&quality=85&auto=format&fit=max&s=d19c72aad785e1a8dea0d253c95520d3",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+              "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-asia",
+      "title": "World · Asia & Pacific",
+      "bricks": [
+        {
+          "id": "region-asia-0",
+          "headline": "Trump threatens to pull US troops from South Korea",
+          "summary": "President Donald Trump says he will withdraw American troops from South Korea unless the country reduces its trade deficit and pays more for defense costs. He also indicated plans to potentially meet with North Korean leader Kim Jong-un next year.",
+          "whyItMatters": "The presence of US troops is a key part of South Korea's national security, and any withdrawal could shift the balance of power in the region.",
+          "explainer": "The United States maintains a large military presence in South Korea as a defense measure against North Korea. President Trump has frequently argued that allies should pay more for the cost of hosting these forces. By linking troop presence to trade imbalances, the administration is using military security as leverage in economic negotiations. Meanwhile, the prospect of a meeting with Kim Jong-un marks a significant shift in diplomatic strategy toward North Korea, which has historically maintained a nuclear weapons program and tense relations with the international community.",
+          "keyTerms": [
+            {
+              "term": "Trade deficit",
+              "definition": "This happens when a country buys more goods and services from other countries than it sells to them."
+            },
+            {
+              "term": "Leverage",
+              "definition": "Using something as a tool to gain an advantage in a negotiation or decision."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=140&quality=85&auto=format&fit=max&s=3b36015f74147d91b08914053d50c828",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+              "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+              "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-1",
+          "headline": "Japan boosts military spending and prepares for potential conflict",
+          "summary": "Japan announced its largest military buildup since World War II, calling China its greatest strategic challenge. The government says citizens must prepare for a possible long conflict amid rising tensions over Taiwan.",
+          "whyItMatters": "This shift in defense policy signals a major change in how Japan manages its safety and regional influence, affecting its neighbors and trade partners.",
+          "explainer": "Japan has long followed a constitution that limits its military activity to self-defense. However, the government's new security strategy suggests that global instability, particularly the war in Ukraine and China's military pressure near Taiwan, requires a stronger force. The plan calls for increased spending on new equipment and technology to ensure Japan can handle potential threats. China has criticized these moves, claiming that Japan's military expansion threatens peace in the region.",
+          "keyTerms": [
+            {
+              "term": "Strategic challenge",
+              "definition": "A long-term issue that affects a nation's security and future plans."
+            },
+            {
+              "term": "Taiwan Strait",
+              "definition": "The narrow body of water between China and Taiwan that is a point of major military and political tension."
+            }
+          ],
+          "disagreement": null,
+          "update": "The government confirmed the details of the security plan today, emphasizing that citizens must prepare for a long-term conflict.",
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afc7/live/e5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+              "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
+              "url": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-2",
+          "headline": "US denies China's account of Trump's Taiwan comments",
+          "summary": "The US government says China gave an inaccurate account of a conversation between Donald Trump and Xi Jinping. China claimed Trump said the US does not support the actions of Taiwan's leader.",
+          "whyItMatters": "Accurate communication between global leaders is vital to preventing misunderstandings that could lead to military or economic tension.",
+          "explainer": "When national leaders speak, their words often have significant meaning for global alliances. After a meeting between President Trump and President Xi, China stated that Trump spoke against Taiwan's recent leadership actions. The US government disputes this, saying the report misrepresents what was actually said. These kinds of public disagreements over private meetings show how difficult it is for countries to agree on the facts, which can affect the stability of the entire region.",
+          "keyTerms": [],
+          "disagreement": "China claims Trump spoke against Taiwan's leadership, while the US insists that version of the conversation is inaccurate.",
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/b66fe537ddf2dc842bded63d8b2bb4d56bd89c04/392_97_3608_2887/master/3608.jpg?width=140&quality=85&auto=format&fit=max&s=502cd84c636589397070a33e1c84849b",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
+              "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-3",
+          "headline": "Philippines Vice-President Sara Duterte accepts conviction",
+          "summary": "Sara Duterte has accepted the Senate's decision to convict her for unexplained wealth. This ruling removes her from the vice-presidency and prevents her from running for president in 2028.",
+          "whyItMatters": "This decision changes the political future of the Philippines by removing a leading presidential candidate from the upcoming race.",
+          "explainer": "In many countries, a high-ranking official can be impeached or removed from office if they are found guilty of legal wrongdoing. In this case, the Philippine Senate investigated claims regarding Sara Duterte's personal finances. The final ruling not only takes her out of her current job but also legally blocks her from running for the highest office in the country during the next election cycle.",
+          "keyTerms": [
+            {
+              "term": "Conviction",
+              "definition": "A formal decision by a court or legal body that someone is guilty of a crime or wrong act."
+            },
+            {
+              "term": "Impeachment",
+              "definition": "A process by which a government official is accused of unlawful activity, which may lead to their removal from office."
+            }
+          ],
+          "disagreement": null,
+          "update": "Duterte confirmed today that she will step down and follow the ruling after yesterday's conviction.",
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3008/live/96aaff20-faa6-11f1-85a8-35c443523bff.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+              "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-europe",
+      "title": "World · Europe",
+      "bricks": [
+        {
+          "id": "region-europe-0",
+          "headline": "15 migrants die after boat hits rocks near Italy",
+          "summary": "At least 15 migrants died when their boat hit rocks off the coast of an Italian island. Rescuers saved 32 people, but several others are still missing.",
+          "whyItMatters": "This tragic event highlights the ongoing dangers migrants face when trying to reach safety in Europe.",
+          "explainer": "Migrants often use small, crowded boats to cross the Mediterranean Sea in hopes of reaching Europe. These journeys are extremely dangerous because the boats are not built for the open sea and often face bad weather or accidents. In this incident, a boat hit rocks near an Italian island, causing a deadly wreck. While emergency teams managed to rescue many survivors, the event remains a serious humanitarian concern. Authorities continue to search for those who are missing, while the incident raises more questions about how countries can better manage migration and ensure safety at sea.",
+          "keyTerms": [
+            {
+              "term": "Migrants",
+              "definition": "People who move from one place to another, often across countries, to find work or safety."
+            }
+          ],
+          "disagreement": null,
+          "update": "The death toll has risen from 14 to 15, and the group included children.",
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0c1/live/43ccbcb0-fb07-11f1-b462-6bbda1ac84cb.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+              "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-1",
+          "headline": "German states seek to examine ban on AfD party",
+          "summary": "Twelve of Germany's 16 states voted to study if a ban on the far-right AfD party is possible. Supporters want to protect the constitution, while critics fear it could make the party more popular.",
+          "whyItMatters": "A ban on a major political party would be a rare and historic move that could significantly change German politics.",
+          "explainer": "The Alternative für Deutschland (AfD) is a far-right political party in Germany. Because of its views, many other politicians believe it threatens the country's democratic rules. German law allows for a party to be banned if it tries to destroy the constitutional order, but this is a very high legal bar to meet. By voting to study a potential ban, state leaders are taking the first official step in a long and difficult legal process. If they move forward, the highest courts in Germany would ultimately decide if the party is allowed to continue operating.",
+          "keyTerms": [
+            {
+              "term": "Constitution",
+              "definition": "A set of rules that defines how a country is governed."
+            },
+            {
+              "term": "Far-right",
+              "definition": "A political position that often supports strong nationalism and strict social rules."
+            }
+          ],
+          "disagreement": null,
+          "update": "Twelve out of 16 states have now officially voted to start this legal study.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92cd/live/c3fc1920-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "German states back commission to assess possible ban on far-right AfD",
+              "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "German states appoint working group to examine possible AfD ban",
+              "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-2",
+          "headline": "Ukraine strikes Russian bridge to Crimea",
+          "summary": "Ukraine used drones to attack the Kerch rail bridge connecting Russia to the annexed territory of Crimea. Russian officials said train traffic was stopped but has since started again.",
+          "whyItMatters": "The bridge is a key supply route for Russia's military, and these attacks disrupt their ability to move goods and troops.",
+          "explainer": "The Kerch bridge is an important link that connects mainland Russia to Crimea, an area that Russia took control of in 2014. Because it is used to transport military supplies and personnel, it is a frequent target for Ukraine during the ongoing war. Drones, which are remote-controlled flying machines, were used in this strike. While the damage caused by the attack was not described as severe, it serves as a way for Ukraine to challenge Russia's control over the region and slow down their operations.",
+          "keyTerms": [
+            {
+              "term": "Annexed",
+              "definition": "When one country takes control of another country's territory by force."
+            },
+            {
+              "term": "Drone",
+              "definition": "An aircraft that flies without a pilot on board, often controlled from the ground."
+            }
+          ],
+          "disagreement": null,
+          "update": "Rail traffic has restarted following a temporary suspension caused by the drone strike.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+              "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+              "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-latam",
+      "title": "World · Latin America",
+      "bricks": [
+        {
+          "id": "region-latam-0",
+          "headline": "Extreme Weather Causes Deaths and Health Crisis in Peru",
+          "summary": "A deadly mudslide in Peru killed at least 21 people after heavy rains. Meanwhile, the country has declared a 90-day state of emergency due to a massive dengue fever outbreak made worse by intense heat. Both disasters are linked to strong El Niño conditions.",
+          "whyItMatters": "These disasters are straining local hospitals and threatening the safety of thousands of people in Peru.",
+          "explainer": "El Niño is a climate pattern where the Pacific Ocean becomes warmer than usual, which often causes extreme weather around the world. In Peru, this has led to heavy rains and record-breaking heat. These conditions triggered a mudslide in the Andes that buried homes and destroyed communities. At the same time, the warm weather has created the perfect environment for mosquitoes to breed, leading to the worst dengue fever outbreak in the country's history. Dengue is a viral infection spread by mosquitoes that can cause high fevers and severe pain. Hospitals are currently struggling to care for the large number of sick people arriving for treatment.",
+          "keyTerms": [
+            {
+              "term": "El Niño",
+              "definition": "A natural climate event that makes the Pacific Ocean warmer, leading to extreme weather patterns."
+            },
+            {
+              "term": "Dengue fever",
+              "definition": "A painful illness spread to humans by the bite of an infected mosquito."
+            }
+          ],
+          "disagreement": null,
+          "update": "New reports confirm at least 21 deaths from the mudslide as the country struggles with an ongoing medical emergency.",
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+              "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
+            },
+            {
+              "name": "BBC News",
+              "title": "At least 21 killed by mudslide in Peruvian Andes",
+              "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "‘Worst dengue season in history’: El Niño fuels health emergency in Peru",
+              "url": "https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-1",
+          "headline": "Flooding Kills Eleven People in Ecuador",
+          "summary": "Severe flooding has left 11 people dead in western Ecuador. The dangerous weather is part of strong El Niño storms hitting the region. More people remain missing as search efforts continue.",
+          "whyItMatters": "This disaster is causing loss of life and property damage for families living in western Ecuador.",
+          "explainer": "Western Ecuador is experiencing heavy storms tied to a strong El Niño, a climate event that creates extreme weather conditions across parts of Latin America. The flooding has impacted several towns, including San Vicente and Manta, causing significant destruction. Local authorities and rescue teams are working to find people reported missing, but the intensity of the water has made these efforts difficult for those on the ground.",
+          "keyTerms": [
+            {
+              "term": "El Niño",
+              "definition": "A natural climate event that makes the Pacific Ocean warmer, leading to extreme weather patterns."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Powerful floods leave 11 dead and more missing in Ecuador",
+              "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-2",
+          "headline": "Chile Jails Firefighters for Deadly 2024 Blazes",
+          "summary": "Seven people in Chile were sentenced to prison terms ranging from 20 to 38 years. They were found guilty of starting intentional fires that killed 138 people last year. Among those convicted were former firefighters and forestry workers.",
+          "whyItMatters": "This conviction addresses a major tragedy that killed many people and destroyed large areas of Chile.",
+          "explainer": "In 2024, a series of massive wildfires devastated parts of Chile, resulting in the deaths of 138 people. Authorities investigated the causes of these fires and determined that they were started intentionally. Seven individuals, including people who worked as firefighters and in forestry, were brought to trial and convicted for their roles in the disaster. The court issued long prison sentences to the defendants, marking a significant legal conclusion to one of the deadliest fire events in the country's recent history.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+              "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-mideast",
+      "title": "World · Middle East",
+      "bricks": [
+        {
+          "id": "region-mideast-0",
+          "headline": "Nepal and Syria demand justice for peacekeepers",
+          "summary": "Nepal and Syria are calling for accountability after an Israeli artillery strike killed four Nepali UN peacekeepers in Syria. Officials from Nepal have visited Damascus and Tel Aviv to push for a full investigation into the deaths.",
+          "whyItMatters": "This incident highlights the dangers faced by international aid and peacekeeping workers in active conflict zones.",
+          "explainer": "United Nations peacekeepers are soldiers from member countries sent to help keep peace in areas experiencing conflict. These groups often patrol borders or monitor agreements. The Israeli military has described the strike that killed the four Nepali soldiers as an accident, but this account is being questioned. Families of the victims and the governments of Nepal and Syria are seeking a formal investigation to determine how the incident happened and who is responsible. Such events can strain diplomatic relations and raise questions about the safety of international personnel operating near unstable borders.",
+          "keyTerms": [
+            {
+              "term": "Peacekeepers",
+              "definition": "Military and police personnel provided by UN member countries to help maintain peace in conflict zones."
+            },
+            {
+              "term": "Accountability",
+              "definition": "The requirement to explain one's actions and accept responsibility for the results."
+            }
+          ],
+          "disagreement": "The Israeli military claims the strike was an accident, while Syrian officials dispute that claim.",
+          "update": "Nepal's foreign minister is visiting Damascus and Tel Aviv to demand justice for the four peacekeepers killed.",
+          "importance": 8,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+              "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+              "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-1",
+          "headline": "Iraq disarms groups as forces withdraw",
+          "summary": "Prime Minister Ali al-Zaidi has moved to dissolve three brigades of the Popular Mobilization Forces linked to the Iran-aligned group Kataib Hezbollah. Following these orders, the group has withdrawn fighters from the central Iraqi town of Jurf al-Nasr.",
+          "whyItMatters": "These changes reflect a shift in Iraqi internal politics and power, which can impact local stability and regional security.",
+          "explainer": "The Popular Mobilization Forces (PMF) are a state-sponsored organization in Iraq composed of various armed groups. Some of these groups have close ties to Iran. Prime Minister al-Zaidi has been working to limit the power of these groups as part of a disarmament plan. The withdrawal from Jurf al-Nasr is a notable development in this ongoing campaign, as the area has long been a stronghold for these fighters. By dissolving these specific brigades, the government is attempting to centralize military authority and reduce the influence of outside powers on Iraqi soil.",
+          "keyTerms": [
+            {
+              "term": "Disarmament",
+              "definition": "The act of reducing or removing weapons from a military group."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
+              "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-2",
+          "headline": "Israel launches military operation in West Bank",
+          "summary": "Israeli forces have begun a large-scale military operation across the occupied West Bank. The army has closed 50 checkpoints and tightened movement restrictions for over two million people, citing unspecified security threats.",
+          "whyItMatters": "These restrictions significantly disrupt the daily lives, jobs, and travel of millions of Palestinians in the region.",
+          "explainer": "The occupied West Bank is a territory where Israeli military forces often conduct operations to search for suspects or weapons. During these operations, the military may limit the movement of people and goods to improve what it terms security control. These actions frequently involve setting up or closing military checkpoints that act as gates between towns. The current large-scale operation has created widespread difficulties for residents attempting to go to work, school, or medical appointments, as movement across the area is severely restricted by these new barriers.",
+          "keyTerms": [
+            {
+              "term": "Checkpoints",
+              "definition": "Places where security forces stop and search people or vehicles moving between areas."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "What is the scale of Israel’s ‘operation’ in the occupied West Bank?",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
+              "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-3",
+          "headline": "New casualties reported in central Gaza",
+          "summary": "An Israeli air attack in central Gaza has killed a mother and her teenage daughter. Residents continue to face extreme challenges, including harsh winter weather and limited access to basic aid supplies.",
+          "whyItMatters": "Ongoing fighting and aid restrictions contribute to a worsening humanitarian situation for civilians in Gaza.",
+          "explainer": "Civilians in Gaza are currently living through a conflict that has caused widespread destruction and limited the flow of essential goods like food, fuel, and heating supplies. The combination of active military operations and severe winter cold has made daily survival very difficult. Humanitarian groups often report that these conditions, paired with damaged infrastructure, put vulnerable groups like children and the elderly at high risk of death or illness due to lack of shelter, heat, and medical care.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "This follows previous reports of child deaths linked to the winter cold in Gaza.",
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+              "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "top-us",
+      "title": "Top Stories · United States",
+      "bricks": [
+        {
+          "id": "top-us-0",
+          "headline": "Luigi Mangione sentenced to 35+ years for CEO killing",
+          "summary": "Luigi Mangione received a prison sentence of over 35 years for the murder of UnitedHealthcare CEO Brian Thompson. During the hearing, Thompson’s family shared emotional statements and Mangione apologized for the 2024 attack on a Manhattan street.",
+          "whyItMatters": "This case highlights the impact of targeted violence against public figures and the legal consequences for such acts.",
+          "explainer": "Luigi Mangione was convicted in the targeted killing of Brian Thompson, the CEO of UnitedHealthcare, which occurred on a sidewalk in Manhattan in 2024. The sentencing process included victim impact statements, where Thompson's family members spoke about their loss, and a formal apology from the defendant. The judge handed down a sentence of over 35 years in prison. This event drew significant national attention due to the high-profile nature of the victim and the violence of the act in a public space.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrap-6-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "News Wrap: Luigi Mangione sentenced to 35 years in health insurance CEO killing",
+              "url": "https://www.pbs.org/newshour/show/news-wrap-luigi-mangione-sentenced-to-35-years-in-health-insurance-ceo-killing"
+            },
+            {
+              "name": "BBC News",
+              "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+              "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "'A narcissistic spoiled kid' - Brian Thompson's tearful family address Mangione in court",
+              "url": "https://www.bbc.co.uk/news/articles/cqd010ej0977o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
+              "url": "https://www.pbs.org/newshour/nation/luigi-mangione-sentenced-to-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-ceo"
+            }
+          ]
+        },
+        {
+          "id": "top-us-1",
+          "headline": "Congress passes farm bill, legalizing E15 fuel year-round",
+          "summary": "Congress approved a major farm bill that includes a two-year delay to federal food stamp cuts. The new law also allows for the year-round sale of E15 gasoline, which may slightly lower pump prices.",
+          "whyItMatters": "The bill affects families relying on federal food aid and could lower fuel costs for drivers across the country.",
+          "explainer": "The farm bill is a comprehensive piece of legislation that governs food, agriculture, and nutrition policy in the United States. This version includes a two-year delay to planned cuts to SNAP, a federal program that provides nutrition assistance to low-income individuals. Additionally, it contains a provision that makes E15 gasoline legal for sale year-round. E15 is a fuel blend containing 15% ethanol. Supporters believe this change will benefit the agricultural sector and help reduce gasoline costs for consumers at the pump.",
+          "keyTerms": [
+            {
+              "term": "SNAP",
+              "definition": "A federal program that provides food benefits to help low-income households buy groceries."
+            },
+            {
+              "term": "Ethanol",
+              "definition": "A type of alcohol made from crops like corn that is often mixed into gasoline."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5487x3658+0+0/resize/5487x3658!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F17%2F8b%2F1ae6e89644f38796ea6672b7629e%2Fgettyimages-2309933353.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+              "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts"
+            },
+            {
+              "name": "NPR",
+              "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+              "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill"
+            }
+          ]
+        },
+        {
+          "id": "top-us-2",
+          "headline": "Trump threatens to pull troops from South Korea",
+          "summary": "President Donald Trump said he may remove U.S. troops from the Korean Peninsula. He linked the potential withdrawal to the need for a new trade and military cost deal with South Korea.",
+          "whyItMatters": "This could change national security in the region and impact the U.S. military presence abroad.",
+          "explainer": "President Trump announced during a meeting with South Korean President Lee Jae Myung that the United States might pull its troops out of South Korea. The President indicated that this withdrawal would happen unless the two nations reach a new agreement regarding trade and the costs associated with hosting American military forces in the country. U.S. troops have been stationed in South Korea for decades as part of a mutual defense agreement to maintain stability on the peninsula.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-18T215255Z_91434908_RC2LAPANDK58_RTRMADP_3_USA-TRUMP-SOUTH-KOREA-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump threatens to pull U.S. troops from South Korea unless deal on trade is reached",
+              "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached"
+            }
+          ]
+        },
+        {
+          "id": "top-us-3",
+          "headline": "Whistleblower warns new FAA AI tool risks air safety",
+          "summary": "A veteran air traffic controller claims that the FAA rushed a new AI-enhanced software system into use. The whistleblower warns that the tool could put air travelers in danger.",
+          "whyItMatters": "This warning suggests potential safety risks for anyone traveling by air in the United States.",
+          "explainer": "A whistleblower, identified as an air traffic controller, has written to Congress to warn about the Federal Aviation Administration's (FAA) new AI-enhanced software. The individual alleges that the implementation of this system was rushed and lacks proper safety checks. The FAA is the government agency responsible for managing the safety and efficiency of civil aviation in the U.S. The concerns raised suggest that if the software behaves unexpectedly, it could affect the ability of air traffic controllers to safely manage planes in the sky.",
+          "keyTerms": [
+            {
+              "term": "Whistleblower",
+              "definition": "A person who exposes information about illegal or unsafe activities inside an organization."
+            },
+            {
+              "term": "FAA",
+              "definition": "The agency that regulates all parts of civil aviation in the United States."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F87%2Fc3%2F4917b815415c8da5a3cd826fe4ad%2Fgettyimages-2306835412.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+              "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-us",
+      "title": "Politics · United States",
+      "bricks": [
+        {
+          "id": "politics-us-0",
+          "headline": "Trump Threatens to Withdraw U.S. Troops from South Korea",
+          "summary": "President Trump stated he may pull American troops from South Korea. He linked this potential decision to trade and military cost disputes. He is currently seeking a new agreement with the South Korean government.",
+          "whyItMatters": "The presence of U.S. troops in South Korea is a key part of national security and regional stability in East Asia.",
+          "explainer": "The United States maintains a significant military presence in South Korea to deter aggression and protect mutual interests. President Trump's threat to remove these forces is a negotiation tactic intended to pressure the South Korean government to pay more for the costs of these troops and to reach a better trade deal. Such a move would significantly shift the military balance in the Pacific region and change the nature of the long-standing alliance between the two nations.",
+          "keyTerms": [
+            {
+              "term": "Trade deal",
+              "definition": "An agreement between countries to change taxes or rules on goods bought and sold between them."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 9,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-18T215255Z_91434908_RC2LAPANDK58_RTRMADP_3_USA-TRUMP-SOUTH-KOREA-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump threatens to pull U.S. troops from South Korea unless deal on trade is reached",
+              "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-1",
+          "headline": "Congress Passes Five-Year Farm Bill",
+          "summary": "The Senate passed a new five-year farm bill to support farmers. The law includes a two-year delay on planned cuts to federal nutrition aid. It also allows year-round sales of E15 gasoline to support agriculture.",
+          "whyItMatters": "The bill affects food prices, support for American farmers, and federal funding for nutrition programs like SNAP.",
+          "explainer": "The farm bill is a major piece of legislation that typically covers agricultural programs, nutrition assistance, and rural development every few years. This new version focuses on providing a financial safety net for farmers while protecting current levels of food assistance for families by delaying upcoming cuts. It also includes an energy provision that legalizes the sale of E15, a type of ethanol-blended gasoline, throughout the entire year, which is intended to help the agricultural sector.",
+          "keyTerms": [
+            {
+              "term": "SNAP",
+              "definition": "A federal program that helps low-income people buy food."
+            },
+            {
+              "term": "E15",
+              "definition": "A type of gasoline that contains 15 percent ethanol made from plants like corn."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-27T235753Z_86241524_RC2LWOAG7W99_RTRMADP_3_IOWA-ARMY-DETONATION-1024x682.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH LIVE: Senate approves 5-year farm bill, sending to Trump to sign",
+              "url": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump"
+            },
+            {
+              "name": "NPR",
+              "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+              "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts"
+            },
+            {
+              "name": "NPR",
+              "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+              "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-2",
+          "headline": "House Ethics Committee Investigates Rep. Cory Mills",
+          "summary": "The House Ethics Committee asked the Justice Department to investigate Rep. Cory Mills. The request follows a review of his finances and the origin of over $450,000 in cash deposits. The committee cited potential crimes in its referral.",
+          "whyItMatters": "This investigation concerns the legal and ethical conduct of a sitting member of Congress.",
+          "explainer": "The House Ethics Committee is responsible for reviewing the conduct of members of the U.S. House of Representatives. After investigating Rep. Cory Mills, the committee found irregularities regarding his personal finances and travel. Specifically, they flagged large cash deposits totaling more than $450,000. Because the origin of this money is not clear, the committee referred the matter to the Department of Justice, which handles criminal investigations at the federal level.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Yesterday's update noted the committee referred two representatives; today's details specifically confirm the criminal investigation referral for Rep. Mills regarding his cash deposits.",
+          "importance": 7,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5572x3714+0+0/resize/5572x3714!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2Fc4%2F4759928d42b3b2fca6f40c33cc9e%2Fgettyimages-2272586695.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
+              "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "House Ethics Committee refers GOP Rep. Cory Mills for criminal probe over $450,000 in cash deposits",
+              "url": "https://www.pbs.org/newshour/politics/house-ethics-committee-refers-gop-rep-cory-mills-for-criminal-probe-over-450000-in-cash-deposits"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-3",
+          "headline": "U.S. Population Growth Hits Record Low",
+          "summary": "New census data shows the United States population grew at its slowest rate ever. This follows new immigration rules under President Trump. For the first time in decades, more people left the country than moved into it.",
+          "whyItMatters": "Slower population growth can affect the economy, the workforce, and the funding for public services.",
+          "explainer": "Population growth is driven by births, deaths, and migration. The U.S. Census Bureau tracks these numbers to understand changes in the country. Recent data indicates that strict immigration policies have significantly reduced the number of people arriving in the U.S. When fewer people enter the country and more people leave, it leads to a drop in total population growth. This trend can have long-term effects on the number of workers available and the overall growth of the national economy.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T171741Z_863295243_RC2RPDAGXVB8_RTRMADP_3_USA-CENSUS-MIGRATION-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "The U.S. population grew at the slowest rate ever recorded amid Trump's immigration crackdown",
+              "url": "https://www.pbs.org/newshour/politics/the-u-s-population-grew-at-the-slowest-rate-ever-recorded-amid-trumps-immigration-crackdown"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-4",
+          "headline": "Rubio Orders Deportation of Some Somali Refugees",
+          "summary": "Senator Marco Rubio has determined that Somali refugees without permanent residence can be deported. The State Department says this allows the government to begin removing these individuals. This applies to those who have not yet become permanent residents.",
+          "whyItMatters": "This decision changes the status and safety of many individuals currently living in the United States without permanent legal papers.",
+          "explainer": "In the United States, refugees are people who have fled their home countries due to fear of persecution. Some are granted permanent status, while others may be waiting or living under different rules. This decision by Rubio, acting in a government role, authorizes the Department of Homeland Security to begin the legal process of removing refugees who lack permanent residence. This creates a new path for deportations affecting people from Somalia who do not have full legal documentation.",
+          "keyTerms": [
+            {
+              "term": "Deportation",
+              "definition": "The act of removing a person from a country and sending them back to another place."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-09T174350Z_909188434_RC2G4PAMP8QV_RTRMADP_3_USA-RUBIO-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Somali refugees without permanent residence can be deported, Rubio determines",
+              "url": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-us",
+      "title": "Economy · United States",
+      "bricks": [
+        {
+          "id": "economy-us-0",
+          "headline": "U.S. Takes Action Against Chip Export Rule Violations",
+          "summary": "The Commerce Department blacklisted several companies following concerns that advanced chips were reaching restricted areas. Nvidia is now requiring cloud providers to report suspected violations of these trade rules.",
+          "whyItMatters": "These rules affect international trade and the supply of advanced technology, which can impact global business and national security.",
+          "explainer": "The U.S. government restricts the sale of high-tech computer chips to certain countries to protect national security. Recently, there were reports that powerful chips made by Nvidia were being smuggled into prohibited regions. In response, U.S. officials are tightening rules. The Commerce Department added more companies to a 'blacklist,' which limits their ability to do business with U.S. firms. Additionally, Nvidia is now asking the companies that use its technology to watch their own customers to ensure no one is breaking these rules. These actions are intended to ensure that advanced AI technology does not help foreign competitors develop military or surveillance tools.",
+          "keyTerms": [
+            {
+              "term": "Export controls",
+              "definition": "Rules that limit or forbid the sale of certain goods or technology to other countries."
+            },
+            {
+              "term": "Blacklist",
+              "definition": "A list of companies or people that are banned from trading or doing business with U.S. firms."
+            }
+          ],
+          "disagreement": null,
+          "update": "The Commerce Department has now added new companies to a blacklist to stop advanced chips from reaching restricted regions.",
+          "importance": 8,
+          "image": null,
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+              "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
+            },
+            {
+              "name": "CNBC",
+              "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+              "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+            },
+            {
+              "name": "CNBC",
+              "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+              "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-1",
+          "headline": "Congress Passes New Retirement and Tax Protection Bill",
+          "summary": "Congress passed new laws to update retirement savings rules. The bill also improves how taxpayers can track their IRS refunds.",
+          "whyItMatters": "These changes impact how people save for their future and interact with the tax system.",
+          "explainer": "Congress has passed a package of laws aimed at retirement and tax administration. These updates modify existing rules known as 'Secure 2.0,' which help people save for their later years. The legislation also introduces new tools to help taxpayers track their tax refunds more easily and increases oversight of people who prepare taxes for others. The goal of these changes is to make the tax system more efficient and to help more people build savings for retirement.",
+          "keyTerms": [
+            {
+              "term": "IRS",
+              "definition": "The government agency in charge of collecting taxes in the United States."
+            },
+            {
+              "term": "Retirement savings",
+              "definition": "Money set aside during a working life to pay for expenses after stopping work."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": null,
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+              "url": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-2",
+          "headline": "Fed President Warns AI Growth May Raise Interest Rates",
+          "summary": "New York Fed President John Williams stated that increased demand caused by AI might drive up prices. This situation could lead to higher interest rates to manage inflation.",
+          "whyItMatters": "Higher interest rates make it more expensive for people to borrow money for things like homes, cars, and business loans.",
+          "explainer": "The Federal Reserve is the central bank of the United States. Its job is to keep prices stable and the economy healthy. When the economy grows too fast, it can cause inflation, which is when the price of goods and services goes up. John Williams, a leader at the Fed, suggested that the current boom in artificial intelligence is creating a lot of new demand in the economy. He warned that if this demand causes inflation, the Federal Reserve might have to raise interest rates to slow things down.",
+          "keyTerms": [
+            {
+              "term": "Federal Reserve",
+              "definition": "The U.S. central bank that manages the country's money supply and interest rates."
+            },
+            {
+              "term": "Inflation",
+              "definition": "A general rise in prices that makes money worth less over time."
+            },
+            {
+              "term": "Interest rates",
+              "definition": "The cost of borrowing money, usually shown as a percentage of the loan amount."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": null,
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+              "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-3",
+          "headline": "Congress Votes to Allow Year-Round E15 Gasoline Sales",
+          "summary": "Congress voted to make E15 gasoline available all year. This move is expected to lower gas prices slightly while supporting the farming industry.",
+          "whyItMatters": "This could lead to lower costs at the pump for drivers and provides a stable market for corn farmers.",
+          "explainer": "E15 is a type of gasoline that contains 15% ethanol, a fuel made from corn. Previously, there were seasonal rules that made it difficult to sell this blend during warmer months. By voting to make E15 available year-round, lawmakers hope to offer drivers a cheaper fuel option. This change is part of a larger bill that helps the agricultural sector by creating more demand for corn, which is used to produce ethanol.",
+          "keyTerms": [
+            {
+              "term": "Ethanol",
+              "definition": "A type of alcohol used as a fuel, often made from corn."
+            },
+            {
+              "term": "E15",
+              "definition": "A fuel blend that is 15 percent ethanol and 85 percent gasoline."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4032x3024+0+0/resize/4032x3024!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb0%2Fda%2F41ebdbca4a5e8633033378aace9c%2Fap26344037965924.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+              "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-top",
+      "title": "Sports · Top Headlines",
+      "bricks": [
+        {
+          "id": "sports-top-0",
+          "headline": "Vancouver Whitecaps Win First MLS Cup",
+          "summary": "Former Germany forward Thomas Muller helped the Vancouver Whitecaps win their first MLS Cup. They beat the New England Revolution with a score of 1-0.",
+          "whyItMatters": "This historic win gives the Vancouver fans and team their first major league championship title.",
+          "explainer": "The Major League Soccer Cup is the final match of the MLS season, deciding the champion of the top professional soccer league in the United States and Canada. Winning it is the ultimate goal for any club in the league. For the Vancouver Whitecaps, claiming this trophy marks a historic milestone in the team's history, bringing joy to their supporters and putting their city on the map as a soccer champion after years of striving for the top spot.",
+          "keyTerms": [
+            {
+              "term": "MLS Cup",
+              "definition": "The championship game of Major League Soccer."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/daac/live/9412fbd0-fb7a-11f1-867e-272f5974891f.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Muller and Gauld help Vancouver win first MLS Cup",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-1",
+          "headline": "Charlotte Dujardin Wins Record London Dressage Title",
+          "summary": "Charlotte Dujardin won her seventh dressage World Cup freestyle title at the London International Horse Show. She rode her horse Brave Heart to secure two wins in two days.",
+          "whyItMatters": "This victory adds another historic record to the career of a top Olympic equestrian athlete.",
+          "explainer": "Dressage is an equestrian sport where riders guide horses through a series of precise, graceful movements based on hidden cues. Charlotte Dujardin, a three-time Olympic champion, added to her legendary status by winning her record-breaking seventh title at the London International Horse Show. Riding Brave Heart, she proved her mastery of the discipline once again, dominating the competition over two days and thrilling equestrian fans who gathered to watch the prestigious event.",
+          "keyTerms": [
+            {
+              "term": "Dressage",
+              "definition": "An equestrian sport where horses perform precise, trained movements."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/098f/live/455ab610-fb0f-11f1-a65e-c357c97eeb8b.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Dujardin secures double triumph in London",
+              "url": "https://www.bbc.co.uk/sport/equestrian/articles/cr78289l533go?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Dujardin wins record seventh London dressage title",
+              "url": "https://www.bbc.co.uk/sport/equestrian/videos/cj62p2lv31k4o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nfl",
+      "title": "Sports · NFL",
+      "bricks": [
+        {
+          "id": "sports-nfl-0",
+          "headline": "Ravens Place Trey Hendrickson on IR with Elbow Injury",
+          "summary": "The Baltimore Ravens are placing edge rusher Trey Hendrickson on the injured reserve list due to an elbow injury. This ends a disappointing first season in Baltimore for the player.",
+          "whyItMatters": "This injury removes a key defensive player from the Ravens lineup for the rest of the season.",
+          "explainer": "The Baltimore Ravens announced they are placing edge rusher Trey Hendrickson on the injured reserve list because of an elbow injury. This move ends a disappointing first season with the team for Hendrickson. Edge rushers play a vital role on defense by trying to tackle the opposing quarterback before he can throw the ball. Without him, the Ravens defense will have to find other ways to put pressure on opposing offenses.",
+          "keyTerms": [
+            {
+              "term": "injured reserve",
+              "definition": "A list in professional football where injured players are placed so the team can bring in a replacement."
+            },
+            {
+              "term": "edge rusher",
+              "definition": "A defensive player whose main job is to rush around the outside of the line to tackle the quarterback."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1211/r1758752_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Ravens to place Trey Hendrickson (elbow) on IR",
+              "url": "https://www.espn.com/nfl/story/_/id/50820296/ravens-place-trey-hendrickson-elbow-ir"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-1",
+          "headline": "Jaguars Rule Out Trevor Lawrence Due to Concussion Protocol",
+          "summary": "Jacksonville Jaguars quarterback Trevor Lawrence will miss the game against the Texans. He remains in the concussion protocol, leaving Quinn Ewers to start in his place.",
+          "whyItMatters": "The Jaguars must play a crucial division game without their star starting quarterback.",
+          "explainer": "Jacksonville Jaguars quarterback Trevor Lawrence will not play against the Houston Texans. Coach Liam Coen told reporters that Lawrence remains in the concussion protocol and cannot play. Because of this, quarterback Quinn Ewers will take over the starting job in a big game that could help the Jaguars win their division. The concussion protocol is a strict set of medical checks players must pass before returning safely to the field after a head injury.",
+          "keyTerms": [
+            {
+              "term": "concussion protocol",
+              "definition": "A strict set of medical steps an athlete must pass to ensure it is safe to play after a head injury."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1213/r1759499_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Jaguars rule out Trevor Lawrence, task Quinn Ewers with division-clinching shot",
+              "url": "https://www.espn.com/nfl/story/_/id/50818733/jaguars-rule-qb-trevor-lawrence-vs-texans"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-2",
+          "headline": "49ers Optimistic Mike Evans and Deebo Samuel Injuries Minor",
+          "summary": "San Francisco 49ers coach Kyle Shanahan said injuries to Mike Evans and Deebo Samuel are being monitored. He expressed hope that neither player will miss a long time.",
+          "whyItMatters": "Fans and the team will learn if key offensive weapons can return soon to help the season.",
+          "explainer": "San Francisco 49ers coach Kyle Shanahan shared an update on the injuries suffered by receivers Mike Evans and Deebo Samuel. Shanahan said the team is monitoring both players and is optimistic that neither injury will keep them out for the long term. Both players are important parts of the team's offense, and fans are hoping for a quick recovery so they can return to the field.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Coach Kyle Shanahan said the team is optimistic that the injuries to Mike Evans and Deebo Samuel are not long term.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1218/r1761725_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "49ers' Mike Evans, Deebo Samuel likely not out long term",
+              "url": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nba",
+      "title": "Sports · NBA",
+      "bricks": [
+        {
+          "id": "sports-nba-0",
+          "headline": "Kings beat Pelicans behind Sabonis and Achiuwa",
+          "summary": "The Sacramento Kings beat the New Orleans Pelicans 123-112 on Friday. Domantas Sabonis and Precious Achiuwa both scored high numbers and grabbed many rebounds to help lead their team to victory.",
+          "whyItMatters": "This win changes the standings for both teams in the NBA season.",
+          "explainer": "The Sacramento Kings secured a 123-112 victory over the New Orleans Pelicans on Friday night. Domantas Sabonis led the charge with 22 points and 18 rebounds. His teammate Precious Achiuwa also played a major role in the win, adding 21 points and 11 rebounds. Strong performances by key players like Sabonis and Achiuwa help teams win games and improve their positions in the league standings as the long basketball season continues.",
+          "keyTerms": [
+            {
+              "term": "Rebound",
+              "definition": "Recovering the ball after a missed shot."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910143.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Achiuwa, Sabonis double-doubles power the Kings to a 123-112 win over the Pelicans",
+              "url": "http://www.espn.com/nba/recap?gameId=401910143"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-wnba",
+      "title": "Sports · WNBA",
+      "bricks": [
+        {
+          "id": "sports-wnba-0",
+          "headline": "Comets Add Two New Coaches to Staff",
+          "summary": "The Houston Comets hired Austin Kelly and Karima Christmas-Kelly to join their coaching staff. Both new coaches previously worked for the Indiana Fever.",
+          "whyItMatters": "This helps fans see how team staff change ahead of the new season.",
+          "explainer": "Sports teams often change their coaching staff to help improve their performance on the court. In this case, the Houston Comets brought in two coaches who used to work for the Indiana Fever. Teams hope that adding experienced coaches will help players win more games and perform better during the season.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The Houston Comets officially added the two former Indiana Fever assistants to their coaching staff.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2023/0710/r1196279_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Source: Comets add pair of former Fever assistants to staff",
+              "url": "https://www.espn.com/wnba/story/_/id/50811450/comets-add-pair-former-fever-assistants-staff"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-1",
+          "headline": "Liberty Introduce James Wade as New Head Coach",
+          "summary": "The New York Liberty introduced James Wade as their new head coach. The team's general manager called him a great fit for the championship-minded team.",
+          "whyItMatters": "Fans will watch to see if the new coach can lead the team to a championship.",
+          "explainer": "The New York Liberty hired James Wade to be their new head coach, making him their second new coach in two years. The team's general manager, Jonathan Kolb, said Wade is a well-rounded coach and a perfect fit for the team at this time. Coaches are responsible for leading practices, choosing game strategies, and helping players work together to win games.",
+          "keyTerms": [
+            {
+              "term": "General Manager",
+              "definition": "A person who runs the business side of a sports team, including hiring coaches and trading players."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760908_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Liberty introduce coach James Wade as GM touts 'perfect fit at the perfect time'",
+              "url": "https://www.espn.com/wnba/story/_/id/50802565/new-york-liberty-introduce-new-head-coach-james-wade"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-2",
+          "headline": "U.S. Senate Passes Resolution to Honor Valkyries",
+          "summary": "The U.S. Senate passed a resolution to honor the WNBA champion Valkyries. The team was also invited to visit the California State Capitol.",
+          "whyItMatters": "This is a special honor for the team and its fans after winning a championship.",
+          "explainer": "The U.S. Senate unanimously passed a resolution to honor the Valkyries for winning a WNBA title. A resolution is an official statement of praise or agreement by lawmakers. After an initial attempt failed, the Senate tried again and passed it. The team was also invited to visit the California State Capitol to celebrate their victory.",
+          "keyTerms": [
+            {
+              "term": "Resolution",
+              "definition": "An official statement passed by lawmakers to honor someone or express an opinion."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1219/r1761792_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "U.S. Senate unanimously passes resolution to honor Valkyries for WNBA title",
+              "url": "https://www.espn.com/wnba/story/_/id/50822046/golden-state-valkyries-visit-california-state-capitol"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-3",
+          "headline": "Unrivaled Moving Headquarters to California",
+          "summary": "Unrivaled announced it will move its headquarters from Miami to Santa Monica, California. The move will happen before the 2028 season.",
+          "whyItMatters": "This changes where the league's main business operations are based.",
+          "explainer": "Unrivaled announced that it is packing up its main offices and moving across the country. The organization will shift its headquarters from Miami, Florida, to Santa Monica, California. The move is scheduled to take place before the 2028 season begins, changing where the league handles its business and planning.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/0522/r1662189_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Unrivaled headquarters moving from Miami to Santa Monica",
+              "url": "https://www.espn.com/wnba/story/_/id/50799857/unrivaled-hq-moving-miami-santa-monica"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-4",
+          "headline": "Jenny Boucek Will Not Coach Fever",
+          "summary": "Pacers assistant Jenny Boucek will not be a candidate for the Indiana Fever head coaching job. Coach Rick Carlisle said she is staying in the NBA.",
+          "whyItMatters": "This removes one potential name from the list of coaches for the team.",
+          "explainer": "The Indiana Fever are searching for a new head coach, but Jenny Boucek will not be one of the choices. Rick Carlisle explained that she is staying with the NBA. Teams often look at many different coaches before making a final choice on who will lead them.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "It was confirmed that Jenny Boucek is not a candidate for the Indiana Fever job because she is staying in the NBA.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2025/0609/r1504496_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Pacers assistant Jenny Boucek not a candidate for WNBA's Fever job",
+              "url": "https://www.espn.com/wnba/story/_/id/50792294/pacers-assistant-jenny-boucek-not-candidate-fever-job"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mlb",
+      "title": "Sports · MLB",
+      "bricks": [
+        {
+          "id": "sports-mlb-0",
+          "headline": "MLB Lockout Heads Into 2027",
+          "summary": "Major League Baseball and its players union ended their talks for the year without a deal. The league remains in a lockout, meaning no official games can be played until a new agreement is reached.",
+          "whyItMatters": "Fans will not be able to watch regular season baseball games until the league and the players union reach a new agreement.",
+          "explainer": "Major League Baseball is currently in a labor dispute between team owners and the Major League Baseball Players Association, which is the union representing the players. The two sides are trying to negotiate a new Collective Bargaining Agreement, known as a CBA, which sets the rules for player pay, benefits, and team finances. Because they have not reached a deal, owners have placed the league in a lockout. A lockout stops all official team business and games until a contract is signed. The latest talks ended without any progress toward a solution, meaning the lockout will continue into the new year, threatening the upcoming baseball schedule for fans and players alike.",
+          "keyTerms": [
+            {
+              "term": "Lockout",
+              "definition": "A situation where team owners shut down league operations and stop games until a new labor agreement is reached."
+            },
+            {
+              "term": "Union",
+              "definition": "An organization that helps workers negotiate for better pay, benefits, and rules with their employers."
+            }
+          ],
+          "disagreement": null,
+          "update": "Negotiations between the league and the players union wrapped up for the year with no progress made toward ending the lockout.",
+          "importance": 9,
+          "image": "https://a.espncdn.com/photo/2026/0717/r1690411_608x342_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "MLB labor battle: Latest updates, full coverage on CBA, salary cap, more",
+              "url": "https://www.espn.com/mlb/story/_/id/49425027/mlb-labor-cba-owners-players-union-salary-cap-draft-proposals-mlbpa-negotiations-latest-updates"
+            },
+            {
+              "name": "ESPN",
+              "title": "MLB lockout news: Updates on where CBA negotiations stand",
+              "url": "https://www.espn.com/mlb/story/_/id/50800395/mlb-lockout-updates-cba-negotiations-stand"
+            },
+            {
+              "name": "ESPN",
+              "title": "MLB, MLBPA hold final CBA talks of year as lockout heads into 2027",
+              "url": "https://www.espn.com/mlb/story/_/id/50811250/mlb-mlbpa-hold-final-cba-talks-year-no-movement"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-1",
+          "headline": "Dodgers Owner Cleared in Federal Probe",
+          "summary": "Federal officials told Mark Walter, the owner of the Dodgers, that two of his companies are no longer being investigated. The investigation looked into claims regarding billions of dollars in self-dealing.",
+          "whyItMatters": "The financial security and legal standing of a major sports team owner can affect the stability and reputation of the franchise.",
+          "explainer": "Federal investigators have cleared two companies belonging to Los Angeles Dodgers owner Mark Walter. The companies were previously part of an inquiry looking into claims of billions of dollars in self-dealing, a practice where a person in a position of trust uses their power for personal financial gain rather than the benefit of the company or its members. While the investigation into those two specific companies has ended, the legal scrutiny surrounding business dealings of prominent sports figures is closely watched because it can impact team ownership, leadership stability, and the overall business operations of a major professional sports franchise.",
+          "keyTerms": [
+            {
+              "term": "Self-dealing",
+              "definition": "When a person uses their official position or control to benefit themselves financially instead of the group they represent."
+            }
+          ],
+          "disagreement": null,
+          "update": "Federal officials confirmed that two companies tied to the Dodgers owner are no longer part of the ongoing probe.",
+          "importance": 7,
+          "image": "https://a.espncdn.com/photo/2025/0618/r1508400_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Dodgers owner told two of his companies no longer under investigation",
+              "url": "https://www.espn.com/mlb/story/_/id/50801424/dodgers-owner-told-two-companies-no-longer-being-investigated"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-2",
+          "headline": "Paul Skenes Open to Long-Term Deal",
+          "summary": "Pittsburgh Pirates pitcher Paul Skenes said he would consider a long-term contract with the team. He noted that he has not spoken to the team about a new deal for over two years.",
+          "whyItMatters": "Fans of the Pittsburgh Pirates want to know if their star pitcher will stay with the team for the long run.",
+          "explainer": "Pittsburgh Pirates star pitcher Paul Skenes has addressed questions about his future with the franchise. He stated that he is open to signing a long-term contract extension to stay in Pittsburgh. However, he also mentioned that he and the team have not discussed a new deal in more than two years. For sports fans, a star player's willingness to stay with a smaller-market team is a major talking point because it affects the team's chances of winning in future seasons and keeps supporters hopeful about the direction of the franchise.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The star pitcher clarified his stance, noting a new deal has not been discussed in over two years but remains a possibility.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/0812/r1700725_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Paul Skenes says extension with Pirates not 'off the board'",
+              "url": "https://www.espn.com/mlb/story/_/id/50801161/paul-skenes-says-extension-pirates-not-board"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-3",
+          "headline": "MLB Bans Pride Night Uniforms for Teams",
+          "summary": "Major League Baseball will no longer let teams wear special uniforms or hats for Pride Night celebrations. Previously, teams like the Dodgers and Giants had worn special gear for these events.",
+          "whyItMatters": "Teams and fans who participate in themed nights will see changes in how their clubs can show support on the field.",
+          "explainer": "Major League Baseball has sent a memo to all teams stating that special uniforms and hats for Pride Night celebrations are no longer permitted on the field. In past seasons, certain clubs, such as the Los Angeles Dodgers and the San Francisco Giants, had worn specialized gear to celebrate LGBTQ+ communities during their stadium events. Under the new league-wide directive, on-field apparel will be standardized, meaning players can no longer wear these specific themed items during games. The rule change affects how teams visually participate in heritage and awareness nights going forward.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1219/r1761835_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "MLB, in memo to teams, says Pride Night uniforms no longer allowed",
+              "url": "https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nhl",
+      "title": "Sports · NHL",
+      "bricks": [
+        {
+          "id": "sports-nhl-0",
+          "headline": "Barzal Overtime Goal Lifts Islanders Over Golden Knights",
+          "summary": "Mathew Barzal scored in overtime to give the New York Islanders a 3-2 win over the Vegas Golden Knights. The victory handed Vegas its fourth loss in a row.",
+          "whyItMatters": "This win changes the standings for the Islanders and adds to a tough losing streak for the Golden Knights.",
+          "explainer": "In a close game on Friday night, the New York Islanders defeated the Vegas Golden Knights with a score of 3-2. The game went into overtime, an extra period played when teams are tied at the end of regulation time. Mathew Barzal secured the victory for the Islanders by scoring a goal off a faceoff just over two minutes into the extra period. For the Golden Knights, this defeat marks their fourth loss in a row, making it a difficult stretch for the team as they try to get back on a winning track.",
+          "keyTerms": [
+            {
+              "term": "overtime",
+              "definition": "An extra period of play added to break a tie at the end of a regular game."
+            },
+            {
+              "term": "faceoff",
+              "definition": "A way of starting play where two opposing players try to gain control of the puck dropped between them."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892960.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Barzal scores in overtime to lift the Islanders past the Golden Knights, 3-2",
+              "url": "http://www.espn.com/nhl/recap?gameId=401892960"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-1",
+          "headline": "Capitals Forward Boone Jenner Out With Finger Injury",
+          "summary": "Washington Capitals forward Boone Jenner is out week-to-week. He had a procedure to fix a broken right index finger.",
+          "whyItMatters": "The injury forces the Capitals to play without one of their key forwards for upcoming games.",
+          "explainer": "The Washington Capitals announced that forward Boone Jenner will miss time due to an injury. Jenner underwent a medical procedure to stabilize a fracture in his right index finger. The team stated that he will be out on a week-to-week basis while he recovers from the surgery. Injuries like this require players to sit out until the bone heals safely, meaning the team must adjust their lineup without him.",
+          "keyTerms": [
+            {
+              "term": "fracture",
+              "definition": "A break or crack in a bone."
+            },
+            {
+              "term": "week-to-week",
+              "definition": "A status update meaning a player's return is uncertain and evaluated before each new week."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2025/0221/r1454856_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Capitals' Boone Jenner out week-to-week with finger fracture",
+              "url": "https://www.espn.com/nhl/story/_/id/50819258/capitals-boone-jenner-week-week-finger-fracture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cfb",
+      "title": "Sports · College Football",
+      "bricks": [
+        {
+          "id": "sports-cfb-0",
+          "headline": "BYU Defeats Indiana in College Football Playoff",
+          "summary": "BYU beat Indiana 31-21 in the first round of the College Football Playoff. Indiana lost a key chance when a goal-line drive turned into a 100-yard interception return for a touchdown.",
+          "whyItMatters": "This postseason loss ends Indiana's championship run, while BYU advances to the next round.",
+          "explainer": "The College Football Playoff brings together top teams to compete for the national championship. In this first-round game, No. 10 BYU defeated Indiana 31-21. Indiana started strong by driving the ball to the 1-yard line, but the play turned into a disastrous 100-yard interception return for a touchdown by BYU. BYU held on to win, backed by strong defense and team pride. Following the game, BYU social media mocked comments made by Indiana coach Curt Cignetti. Indiana now looks ahead to the future after seeing its playoff hopes come to an end.",
+          "keyTerms": [
+            {
+              "term": "Interception",
+              "definition": "A defensive player catching a pass thrown by the opposing team's quarterback."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://a.espncdn.com/photo/2026/1219/r1761760_1296x1296_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Curt Cignetti rues goal-line disaster that sank Indiana's CFP hopes against BYU",
+              "url": "https://www.espn.com/college-football/story/_/id/50824999/indiana-curt-cignetti-rues-goal-line-disaster-cfp-loss-byu"
+            },
+            {
+              "name": "ESPN",
+              "title": "BYU flexes Big 12 pride, plays 'our brand of football' in win over Indiana",
+              "url": "https://www.espn.com/college-football/story/_/id/50824248/byu-muzzles-indiana-secures-berth-cfp-quarterfinals"
+            },
+            {
+              "name": "ESPN",
+              "title": "Bachmeier leads No. 10 BYU to 31-21 CFP win over defending champion Indiana",
+              "url": "http://www.espn.com/ncf/recap?gameId=401874295"
+            },
+            {
+              "name": "ESPN",
+              "title": "BYU trolls Curt Cignetti after beating Indiana in College Football Playoff",
+              "url": "https://www.espn.com/college-football/story/_/id/50824255/byu-cougars-troll-curt-cignetti"
+            },
+            {
+              "name": "ESPN",
+              "title": "2026 College Football Playoff first round: What's next for Indiana?",
+              "url": "https://www.espn.com/college-football/story/_/id/50822557/2026-college-football-playoff-first-round-elimination-teams"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-1",
+          "headline": "Alabama Beats Cincinnati in Gasparilla Bowl",
+          "summary": "No. 13 Alabama defeated Cincinnati 37-27 in the Gasparilla Bowl. Quarterback Keelon Russell threw four touchdown passes to lead the team to victory.",
+          "whyItMatters": "This bowl game win marks a successful finish to the season for Alabama and its fans.",
+          "explainer": "The Gasparilla Bowl is one of the many postseason college football games played at the end of the year. No. 13 Alabama faced Cincinnati and secured a 37-27 win. Quarterback Keelon Russell had a standout performance, throwing for 263 yards and four touchdowns. Teammate Trae'shawn Brown also contributed heavily with 112 yards rushing. The victory highlights a strong end to Alabama's season in front of postseason crowds.",
+          "keyTerms": [
+            {
+              "term": "Bowl Game",
+              "definition": "A postseason football game played by college teams at the end of the year."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1218/r1761754_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Keelon Russell, Alabama beat Cincinnati in Gasparilla Bowl",
+              "url": "https://www.espn.com/college-football/story/_/id/50821728/keelon-russell-alabama-beat-cincinnati-gasparilla-bowl"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-2",
+          "headline": "Oregon State Quarterback Plans to Enter Transfer Portal",
+          "summary": "Oregon State quarterback Braden Atkinson plans to enter the transfer portal, according to his agent. He is expected to be a top player available and might still consider returning to Oregon State.",
+          "whyItMatters": "This change could significantly alter the roster and future performance of the Oregon State football team.",
+          "explainer": "The college football transfer portal is an online database that allows players to officially declare their intent to move to a different school. Braden Atkinson, the quarterback for Oregon State, plans to enter this portal. His agent noted that he will be one of the most sought-after quarterbacks available on the market. However, Atkinson is still open to considering a return to the Beavers.",
+          "keyTerms": [
+            {
+              "term": "Transfer Portal",
+              "definition": "A database where college athletes put their names when they want to switch to a different school."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1219/r1761818_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Oregon State QB Braden Atkinson plans to enter transfer portal, agent says",
+              "url": "https://www.espn.com/college-football/story/_/id/50822695/oregon-state-qb-braden-atkinson-plans-enter-college-football-transfer-portal"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-3",
+          "headline": "Wake Forest Expected to Hire Matt Entz as Coach",
+          "summary": "Wake Forest is expected to hire Matt Entz as its new head coach. Entz previously won two titles at North Dakota State and led Fresno State to bowl wins.",
+          "whyItMatters": "A new head coach can change the direction, morale, and success of a college football program.",
+          "explainer": "Wake Forest is making a change in leadership by targeting Matt Entz for its vacant head coaching job. Entz brings a winning background to the position, having previously secured two FCS national championships at North Dakota State. He also coached Fresno State to back-to-back bowl game victories. The hire aims to bring stability and winning momentum to Wake Forest's football program.",
+          "keyTerms": [
+            {
+              "term": "Head Coach",
+              "definition": "The main leader in charge of running a sports team and making game strategies."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2023/1210/r1264801_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Wake Forest expected to hire Fresno State's Matt Entz as coach",
+              "url": "https://www.espn.com/college-football/story/_/id/50823484/wake-forest-hire-fresno-state-matt-entz-next-coach"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-4",
+          "headline": "Louisiana Monroe Hires Chip Lindsey as Coach",
+          "summary": "Louisiana Monroe hired Missouri offensive coordinator Chip Lindsey as its new head coach. The team finished this season with a 2-10 record.",
+          "whyItMatters": "The struggling team hopes a new coach will help improve its performance in future seasons.",
+          "explainer": "Louisiana Monroe finished its recent college football season with a disappointing 2-10 record. To turn things around, the university hired Chip Lindsey, who previously served as the offensive coordinator at Missouri. Lindsey will be officially introduced to the public during a news conference. The school hopes his experience will help rebuild the football program.",
+          "keyTerms": [
+            {
+              "term": "Offensive Coordinator",
+              "definition": "An assistant coach who plans the strategies and plays for the team's offense."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1219/r1761808_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Louisiana Monroe hires Missouri offensive coordinator Chip Lindsey as coach",
+              "url": "https://www.espn.com/college-football/story/_/id/50822558/louisiana-monroe-hires-chip-lindsey-new-coach"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cbb",
+      "title": "Sports · College Basketball",
+      "bricks": [
+        {
+          "id": "sports-cbb-0",
+          "headline": "Pacific Beats Southern 88-83 Behind Jones' 20 Points",
+          "summary": "CJ Jones scored 20 points to help Pacific win a close basketball game against Southern with a final score of 88 to 83. The game took place on Friday.",
+          "whyItMatters": "This win adds another victory to Pacific's record as the college basketball season moves forward.",
+          "explainer": "In college basketball, every game helps teams build momentum for the rest of the season. CJ Jones led his team with 20 points, which was key to securing the 88-83 victory for Pacific against Southern on Friday. Wins like this help teams improve their standing and prepare for tougher opponents later in the year.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401917578.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Jones' 20 lead Pacific over Southern 88-83",
+              "url": "http://www.espn.com/ncb/recap?gameId=401917578"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mls",
+      "title": "Sports · MLS",
+      "bricks": [
+        {
+          "id": "sports-mls-0",
+          "headline": "Vancouver Whitecaps Win First MLS Cup Title",
+          "summary": "The Vancouver Whitecaps beat the New England Revolution 1-0 on Friday night to win their first MLS Cup title. The win comes while rumors circulate about a possible team relocation.",
+          "whyItMatters": "This historic victory brings a championship trophy to Vancouver fans, though questions about the team's long-term future in the city remain.",
+          "explainer": "The Vancouver Whitecaps secured their first-ever MLS Cup by defeating the New England Revolution in a tight 1-0 final game. Despite off-field rumors about a potential team move, the players focused on the match to lift the championship trophy. Goalkeeper Matt Turner played strongly for New England, but his team still suffered its sixth straight loss in the final. Vancouver star Thomas Müller celebrated the win, noting how special it is to bring a title to an entire city.",
+          "keyTerms": [
+            {
+              "term": "MLS Cup",
+              "definition": "The championship game that ends the Major League Soccer season."
+            }
+          ],
+          "disagreement": null,
+          "update": "Vancouver defeated New England 1-0 on Friday to capture the franchise's first-ever MLS Cup title.",
+          "importance": 7,
+          "image": "https://a.espncdn.com/photo/2026/1219/r1761861_2_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Vancouver wins 1st MLS Cup title as New England loses 6th straight final",
+              "url": "https://www.espn.com/soccer/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution"
+            },
+            {
+              "name": "ESPN",
+              "title": "Müller celebrates 36th career title with Vancouver's MLS Cup",
+              "url": "https://www.espn.com/soccer/story/_/id/50825054/thomas-muller-celebrates-36th-career-title-vancouver-mls-cup"
+            },
+            {
+              "name": "ESPN",
+              "title": "'Amazing' Matt Turner can't save New England from latest MLS Cup heartbreak",
+              "url": "https://www.espn.com/soccer/story/_/id/50824869/matt-turner-mls-cup-final-saves-new-england-revolution-vancouver"
+            },
+            {
+              "name": "ESPN",
+              "title": "Amid relocation threat, Whitecaps win Vancouver an emotional MLS Cup",
+              "url": "https://www.espn.com/soccer/story/_/id/50823420/relocation-vancouver-whitecaps-win-mls-cup"
+            },
+            {
+              "name": "ESPN",
+              "title": "For Vancouver, more than just MLS Cup is at stake -- so is the Whitecaps' future",
+              "url": "https://www.espn.com/soccer/story/_/id/50813380/mls-cup-vancouver-whitecaps-relocation-savethecaps"
+            },
+            {
+              "name": "ESPN",
+              "title": "Sorensen defends Whitecaps' turf field, predicts 'electric' final with Revs",
+              "url": "https://www.espn.com/soccer/story/_/id/50812017/sorensen-defends-whitecaps-turf-field-predicts-electric-final-revs"
+            },
+            {
+              "name": "ESPN",
+              "title": "Whitecaps players locked in for MLS Cup amid relocation 'rumors,' 'noise'",
+              "url": "https://www.espn.com/soccer/story/_/id/50791863/whitecaps-players-locked-mls-cup-amid-relocation-rumors-noise"
+            }
+          ]
+        },
+        {
+          "id": "sports-mls-1",
+          "headline": "New York City FC Hires Lee Johnson as Manager",
+          "summary": "New York City FC has hired Lee Johnson as its new manager. He takes over the team ahead of the upcoming 2027 MLS Sprint Season.",
+          "whyItMatters": "A new manager will try to shape the team's strategy and improve player performance for the upcoming season.",
+          "explainer": "New York City FC has chosen Lee Johnson to serve as its next head coach. Johnson comes to the MLS club from a sister club, Lommel. He will lead the team as they prepare to compete in the 2027 MLS Sprint Season.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2018/0122/r317798_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "NYCFC hire Lee Johnson from sister club Lommel after Robbie Keane links",
+              "url": "https://www.espn.com/soccer/story/_/id/50819851/new-york-city-fc-hire-lee-johnson-new-manager"
+            }
+          ]
+        },
+        {
+          "id": "sports-mls-2",
+          "headline": "Toronto FC Hires Brian Priske as New Manager",
+          "summary": "Toronto FC has named Brian Priske as its next head coach. The club made the change after missing the MLS playoffs for the last six seasons.",
+          "whyItMatters": "Fans hope a new manager can turn things around after six straight years of missing the playoffs.",
+          "explainer": "Toronto FC has hired Brian Priske to take over as manager. The club has struggled recently, missing the MLS playoffs for six consecutive seasons. The team hopes Priske can bring fresh leadership and better results in the future.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1215/r1760227_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Toronto FC hires Priske after missing MLS playoffs for last six seasons",
+              "url": "https://www.espn.com/soccer/story/_/id/50787463/toronto-fc-brian-priske-mls"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-epl",
+      "title": "Sports · Premier League",
+      "bricks": [
+        {
+          "id": "sports-epl-0",
+          "headline": "Manchester United Faces Relegation Fight Amid Struggles",
+          "summary": "Manchester United is struggling in the Premier League, sparking fears about potential relegation. Manager Mauricio Pochettino has met with players regarding team standards while pundits and other managers discuss the team's poor form.",
+          "whyItMatters": "Fans and players face a stressful season as one of the league's biggest clubs fights to avoid dropping out of the top division.",
+          "explainer": "Manchester United is enduring a very difficult season in the English Premier League, leading to worries about relegation, which is when the worst-performing teams are dropped to a lower league. Manager Mauricio Pochettino is trying to fix the team's poor form without relying only on heavy spending in the January transfer window. Rival managers and observers have weighed in on the club's struggles, noting that the team remains dangerous despite its current position at the bottom of the table.",
+          "keyTerms": [
+            {
+              "term": "Relegation",
+              "definition": "The system where the worst-performing teams are moved down to a lower league at the end of a season."
+            }
+          ],
+          "disagreement": null,
+          "update": "Manager Mauricio Pochettino insists he will not punish players like schoolchildren following a player's night out.",
+          "importance": 8,
+          "image": "https://a.espncdn.com/photo/2026/1219/r1761921_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Ten-man Brentford thumped at home by Newcastle",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401879203"
+            },
+            {
+              "name": "ESPN",
+              "title": "Mauricio Pochettino vows not to punish Man United players like schoolchildren",
+              "url": "https://www.espn.com/soccer/story/_/id/50826583/man-united-mauricio-pochettino-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Mauricio Pochettino: Man United transfers not 'the only way to survive'",
+              "url": "https://www.espn.com/soccer/story/_/id/50817141/man-united-transfers-mauricio-pochettino-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Mikel Arteta: 'Very dangerous' Man United will avoid Premier League relegation",
+              "url": "https://www.espn.com/soccer/story/_/id/50818573/mikel-arteta-man-united-arsenal"
+            },
+            {
+              "name": "ESPN",
+              "title": "Marcus Rashford talks to Mauricio Pochettino about 'rules' after night out",
+              "url": "https://www.espn.com/soccer/story/_/id/50817132/man-united-marcus-rashford-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Matheus Cunha: Man United 'completely capable' of beating Arsenal at Emirates",
+              "url": "https://www.espn.com/soccer/story/_/id/50807815/man-united-arsenal-matheus-cunha-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Erling Haaland takes dig at Man United struggles -- while dressed as Santa Claus",
+              "url": "https://www.espn.com/soccer/story/_/id/50807896/erling-haaland-man-united-santa-claus-man-city"
+            },
+            {
+              "name": "ESPN",
+              "title": "What next for the Glazers at Man United? Will they sell amid relegation battle or wait until February?",
+              "url": "https://www.espn.com/soccer/story/_/id/50788899/glazers-manchester-united-ratcliffe-sell-relegation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-laliga",
+      "title": "Sports · La Liga",
+      "bricks": [
+        {
+          "id": "sports-laliga-0",
+          "headline": "La Liga Chief Wants Beer Sales at Stadiums",
+          "summary": "La Liga president Javier Tebas wants to allow beer sales at Spanish soccer stadiums. He is asking lawmakers to change the current rules.",
+          "whyItMatters": "Fans attending matches in person could soon be able to buy alcoholic drinks at the stadium.",
+          "explainer": "La Liga president Javier Tebas has stated that he wants to bring beer back to Spanish football grounds. Currently, there are rules that keep stadiums from selling beer during matches. Tebas is actively asking for these rules to be changed so that fans can purchase the beverages while watching games in person. This change would affect the matchday experience for supporters visiting stadiums across Spain.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "La Liga chief Javier Tebas continues his push to change rules and allow beer sales at Spanish stadiums.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1218/r1761512_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Beer at Real Madrid and Barcelona? LaLiga chief wants ban ended",
+              "url": "https://www.espn.com/soccer/story/_/id/50817093/beer-barcelona-real-madrid-laliga"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-bundesliga",
+      "title": "Sports · Bundesliga",
+      "bricks": [
+        {
+          "id": "sports-bundesliga-0",
+          "headline": "Bayern Munich Beats Werder Bremen 2-0",
+          "summary": "Bayern Munich beat Werder Bremen 2-0 at home. The win puts Bayern just one point behind the top of the league standings as the year ends.",
+          "whyItMatters": "This win keeps Bayern Munich close to first place in the league title race.",
+          "explainer": "Bayern Munich secured a 2-0 victory against Werder Bremen to close out the year. Coach Vincent Kompany said his team deserved the win after getting through some tough games in recent weeks. The three points move Bayern to within one point of the top spot in the Bundesliga standings. Fans can take comfort in seeing their team finish the year on a strong note despite earlier struggles.",
+          "keyTerms": [
+            {
+              "term": "Bundesliga",
+              "definition": "The top professional soccer league in Germany."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1219/r1761815_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bayern overcome 'difficult times' to end 'outstanding' year with latest record",
+              "url": "https://www.espn.com/soccer/story/_/id/50822547/bayern-munich-wereder-bremen-2026-bundesliga-kompany"
+            },
+            {
+              "name": "ESPN",
+              "title": "Díaz helps Bayern get back on track with win over Bremen",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401884700"
+            }
+          ]
+        },
+        {
+          "id": "sports-bundesliga-1",
+          "headline": "Masked Man Climbs Light Pole at Bayern Munich Training",
+          "summary": "Police went to Bayern Munich's training ground on Thursday. A masked person climbed a light pole and asked to speak to player Joshua Kimmich.",
+          "whyItMatters": "This unusual security event disrupted team practice and brought emergency workers to the facility.",
+          "explainer": "Emergency services and police rushed to the Bayern Munich training facility on Thursday. A person wearing a mask climbed up a floodlight pole at the grounds. The individual reportedly demanded to speak with Bayern player Joshua Kimmich. Police handled the situation at the training center where the team prepares for its matches.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Police responded after a masked person climbed a light pole to demand a meeting with player Joshua Kimmich.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2018/1019/r449201_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Police rush to Bayern Munich's training ground after masked man climbs floodlight",
+              "url": "https://www.espn.com/soccer/story/_/id/50810299/bayern-munich-police-training-masked-man"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-seriea",
+      "title": "Sports · Serie A",
+      "bricks": [
+        {
+          "id": "sports-seriea-0",
+          "headline": "Roma Coach Gets Two-Match Ban After Red Card",
+          "summary": "Roma coach Gian Piero Gasperini received a two-match ban. He got a red card during a loss to Lazio.",
+          "whyItMatters": "Fans will see their team play two important games without their head coach on the sidelines.",
+          "explainer": "Roma coach Gian Piero Gasperini must stay away from the sideline for two games. The punishment came after he was sent off with a red card during a match against Lazio. A red card is a penalty given by the referee for bad behavior or a serious rule break, which forces a player or coach to leave the field. A ban means the coach cannot lead his team from the bench during the next games, which can make things harder for the players.",
+          "keyTerms": [
+            {
+              "term": "Red card",
+              "definition": "A penalty card shown by the referee that forces a player or coach to leave the game."
+            },
+            {
+              "term": "Ban",
+              "definition": "An official rule stopping someone from taking part in an event for a set time."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1215/r1760356_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Roma coach Gasperini gets 2-match ban after red card in Lazio loss",
+              "url": "https://www.espn.com/soccer/story/_/id/50790071/as-roma-coach-gasperini-2-match-ban-red-card-lazio-loss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-ligue1",
+      "title": "Sports · Ligue 1",
+      "bricks": [
+        {
+          "id": "sports-ligue1-0",
+          "headline": "Paris Saint-Germain Wins Intercontinental Cup",
+          "summary": "Ferran Torres led Paris Saint-Germain to a win over South Africa's Mamelodi Sundowns. The team kept its Intercontinental Cup title in a game played in Qatar.",
+          "whyItMatters": "This win means Paris Saint-Germain keeps its trophy as the top club in this global tournament.",
+          "explainer": "Soccer teams from around the world compete in major international tournaments to prove who is the best club. Paris Saint-Germain faced Mamelodi Sundowns in the final match held in Qatar. Led by player Ferran Torres, the French club won the game and kept the Intercontinental Cup crown.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1216/r1760847_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "World Cup hero Torres leads PSG past Sundowns to win Intercontinental Cup",
+              "url": "https://www.espn.com/soccer/story/_/id/50800613/2026-intercontinental-cup-final-psg-mamelodi-sundowns"
+            },
+            {
+              "name": "ESPN",
+              "title": "Paris Saint-Germain vs. Mamelodi Sundowns - Kick-off time, how to watch FIFA Intercontinental Cup final",
+              "url": "https://www.espn.com/espn/story/_/id/50787280/paris-saint-germain-vs-mamelodi-sundowns-kick-how-watch-fifa-intercontinental-cup-final"
+            }
+          ]
+        },
+        {
+          "id": "sports-ligue1-1",
+          "headline": "Marseille Loses One Point",
+          "summary": "The French league's financial group took one point away from the soccer club Marseille. The penalty comes after a check of the team's money records.",
+          "whyItMatters": "Losing a point can hurt Marseille's place in the league standings.",
+          "explainer": "Sports leagues have strict rules about money and budgets that teams must follow. When a team fails to meet financial standards, watchdogs can hand out punishments. In this case, the French league's financial group reviewed Marseille's money records and decided to take away one league point.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The points penalty for Marseille was confirmed following a review of the team's money records.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/0920/r1719690_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Marseille docked one point in financial watchdog ruling",
+              "url": "https://www.espn.com/soccer/story/_/id/50817775/marseille-docked-one-point-financial-watchdog-ruling"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-ligamx",
+      "title": "Sports · Liga MX",
+      "bricks": [
+        {
+          "id": "sports-ligamx-0",
+          "headline": "Red Bull New York makes offer for Chivas midfielder Gutirrez",
+          "summary": "Red Bull New York has made an offer to sign Mexico midfielder Brian Gutirrez. He currently plays for Chivas.",
+          "whyItMatters": "This trade could change the player's team and affect both clubs' midfields for the season.",
+          "explainer": "Red Bull New York wants to add a new player to its team. Sources say the club has made an offer for Brian Gutirrez. Gutirrez is a Mexico midfielder who plays for Chivas, a team that finished as the runner-up in Liga MX. A transfer would mean Gutirrez moves from his current club in Mexico to play in the United States.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/0115/r1601180_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Red Bull New York make offer for Mexico, Chivas midfielder Gutiérrez",
+              "url": "https://www.espn.com/soccer/story/_/id/50801131/red-bull-ny-talks-chivas-sign-mexico-brian-gutierrez-sources"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-f1",
+      "title": "Sports · Formula 1",
+      "bricks": [
+        {
+          "id": "sports-f1-0",
+          "headline": "Ferrari Searches for New Boss After More Staff Leave",
+          "summary": "Ferrari is looking for a new team leader after Fred Vasseur resigned. Another top engineer has also left the team. Drivers Lewis Hamilton and Charles Leclerc are said to be shocked.",
+          "whyItMatters": "These sudden staff changes could affect how well the Ferrari team performs and how happy its star drivers are.",
+          "explainer": "Formula 1 teams rely heavily on strong leadership and engineering to build fast cars and win races. Ferrari is currently going through a major shakeup after team principal Fred Vasseur stepped down, followed closely by the departure of its head of track engineering, Matteo Togninalli. The company's CEO says they do not need a big-name replacement, leaving fans and experts to guess who will take over the famous racing team next. Meanwhile, drivers Lewis Hamilton and Charles Leclerc are reportedly shocked by the sudden changes happening behind the scenes.",
+          "keyTerms": [
+            {
+              "term": "team principal",
+              "definition": "The person in charge of running a Formula 1 racing team."
+            }
+          ],
+          "disagreement": null,
+          "update": "Matteo Togninalli has left the team, following the earlier departure of team principal Fred Vasseur.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1218/r1761562_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Who will be Ferrari's next F1 boss? Rivola, Horner and the leading candidates",
+              "url": "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner"
+            },
+            {
+              "name": "ESPN",
+              "title": "Ferrari shaken by second senior exit after Fred Vasseur",
+              "url": "https://www.espn.com/f1/story/_/id/50817001/ferrari-matteo-togninalli-fred-vasseur"
+            },
+            {
+              "name": "ESPN",
+              "title": "Ferrari want harmony and humility from next F1 boss. So, no Christian Horner?",
+              "url": "https://www.espn.com/f1/story/_/id/50809147/ferrari-next-f1-boss-christian-horner"
+            },
+            {
+              "name": "ESPN",
+              "title": "Ferrari CEO won't comment on Christian Horner links but says 'big name' not needed",
+              "url": "https://www.espn.com/f1/story/_/id/50798391/ferrari-f1-christian-horner-benedetto-vigna"
+            },
+            {
+              "name": "ESPN",
+              "title": "Martin Brundle: Lewis Hamilton, Charles Leclerc 'shocked' by Vasseur exit",
+              "url": "https://www.espn.com/f1/story/_/id/50787669/martin-brundle-fred-vasseur-ferrari"
+            }
+          ]
+        },
+        {
+          "id": "sports-f1-1",
+          "headline": "McLaren Confirms New Racing Chief Starts in July",
+          "summary": "Gianpiero Lambiase will join McLaren as its new chief racing officer. He will begin his new role on July 1.",
+          "whyItMatters": "This leadership change brings a veteran engineer to McLaren, which could impact the team's car development and race strategy.",
+          "explainer": "McLaren has officially announced that Gianpiero Lambiase will join the racing organization as its chief racing officer. Lambiase previously worked as a long-time race engineer for champion driver Max Verstappen. He is scheduled to start his new job with McLaren on July 1 of next year, marking a notable shift in leadership for the team.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "McLaren confirmed that Gianpiero Lambiase will officially start his new role on July 1.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1215/r1760365_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Max Verstappen's long-time engineer to start as McLaren racing chief in July",
+              "url": "https://www.espn.com/f1/story/_/id/50790393/max-verstappen-gianpiero-lambiase-red-bull-mclaren"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-golf",
+      "title": "Sports · Golf",
+      "bricks": [
+        {
+          "id": "sports-golf-0",
+          "headline": "Scottie Scheffler Wins Player of the Year",
+          "summary": "Golfer Scottie Scheffler won the PGA Tour Player of the Year award. He won this award five times in a row. He now ties a record set by Tiger Woods.",
+          "whyItMatters": "This marks a historic achievement in professional golf, matching a record set by one of the sport's greatest players.",
+          "explainer": "Scottie Scheffler has won the Jack Nicklaus Award as the PGA Tour Player of the Year for the fifth consecutive season. This honor is given to the top golfer based on vote results from fellow PGA Tour members. By winning five times in a row, Scheffler tied the record previously set by golf legend Tiger Woods for the longest streak in winning this award. Scheffler is currently ranked as the number one golfer in the world.",
+          "keyTerms": [
+            {
+              "term": "PGA Tour",
+              "definition": "The main organization that runs professional golf tournaments for men."
+            }
+          ],
+          "disagreement": null,
+          "update": "Scottie Scheffler was officially confirmed as the winner of the PGA Tour Player of the Year award.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/0830/r1709223_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Scheffler matches Woods with 5th straight PGA Tour Player of Year award",
+              "url": "https://www.espn.com/golf/story/_/id/50797787/scheffler-matches-woods-5th-straight-pga-tour-player-year"
+            }
+          ]
+        },
+        {
+          "id": "sports-golf-1",
+          "headline": "Patrick Reed Returns to PGA Tour",
+          "summary": "Golfer Patrick Reed will play at The American Express tournament next month. This will be his return to the PGA Tour.",
+          "whyItMatters": "Fans will see a major professional golfer return to compete on the tour.",
+          "explainer": "Professional golfer Patrick Reed is set to make his return to the PGA Tour. His first tournament back will be at The American Express event next month. Reed has spent time playing in other golf leagues, and his upcoming appearance marks a notable return to the PGA Tour schedule.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Patrick Reed's return to the PGA Tour is officially set to happen at The American Express tournament next month.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2025/0629/r1512872_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Patrick Reed to make PGA Tour return at The American Express",
+              "url": "https://www.espn.com/golf/story/_/id/50814200/patrick-reed-make-pga-tour-return-american-express"
+            }
+          ]
+        },
+        {
+          "id": "sports-golf-2",
+          "headline": "Rory McIlroy to Design 2031 Ryder Cup Course",
+          "summary": "Rory McIlroy will help design the golf course for the 2031 Ryder Cup in Spain. He will work with expert course architects on the project.",
+          "whyItMatters": "This project shapes the venue where a major international golf team competition will take place.",
+          "explainer": "Professional golfer Rory McIlroy is taking on a new role off the course. He will assist golf course architects Gil Hanse and Jim Wagner in designing the site for the 2031 Ryder Cup. The tournament will be held in Spain, and McIlroy will help plan and build the course that the top players from Europe and the United States will use.",
+          "keyTerms": [
+            {
+              "term": "Ryder Cup",
+              "definition": "A big golf tournament held every two years where teams from the United States and Europe play against each other."
+            }
+          ],
+          "disagreement": null,
+          "update": "Rory McIlroy is confirmed to be assisting architects Gil Hanse and Jim Wagner with the 2031 Ryder Cup course design.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2025/0929/r1552784_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Rory McIlroy to help design course for 2031 Ryder Cup in Spain",
+              "url": "https://www.espn.com/golf/story/_/id/50800141/rory-mcilroy-help-design-golf-course-2031-ryder-cup"
+            }
+          ]
+        },
+        {
+          "id": "sports-golf-3",
+          "headline": "Rory McIlroy Hits Amazing Putter Shot",
+          "summary": "Rory McIlroy hit a golf ball almost 150 yards using only a putter. His unusual shot nearly went straight into the hole.",
+          "whyItMatters": "Fans enjoyed a fun and unusual moment of skill during an exhibition golf event.",
+          "explainer": "During the Optum Golf Channel Games, golfer Rory McIlroy showed off a very unusual skill. Instead of using a normal iron or wood club, he used a putter to hit a golf ball nearly 150 yards. The ball flew a long way and almost landed in the hole for a rare shot.",
+          "keyTerms": [
+            {
+              "term": "putter",
+              "definition": "A golf club with a flat face used mostly for rolling the ball softly across the green."
+            }
+          ],
+          "disagreement": null,
+          "update": "More details emerged about Rory McIlroy's impressive putter shot from the Optum Golf Channel Games.",
+          "importance": 2,
+          "image": "https://a.espncdn.com/photo/2026/1217/r1761060_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Rory McIlroy wows at Golf Channel Games with near hole-in-one via putter",
+              "url": "https://www.espn.com/golf/story/_/id/50806386/rory-mcilroy-nearly-holes-shot-golf-games-putter"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
