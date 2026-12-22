@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-21T19:16:35.069Z",
-  "weekEnding": "2026-12-21",
+  "generatedAt": "2026-12-22T17:09:23.237Z",
+  "weekEnding": "2026-12-22",
   "questions": [
     {
       "storyId": "top-us-0",
-      "question": "What did Congress do to override President Trump's veto regarding Jeffrey Epstein's records?",
+      "question": "What did Congress do regarding President Trump's veto of the Epstein records bill?",
       "options": [
-        "They needed a simple majority vote",
-        "They held a public trial",
-        "They needed a two-thirds vote in both the House and the Senate",
-        "They asked the Supreme Court to sign it"
+        "They supported the veto",
+        "They overrode the veto",
+        "They started a new investigation",
+        "They ignored the veto"
+      ],
+      "answer": 1,
+      "explanation": "Congress used a two-thirds vote to pass the bill despite the president's attempt to block it."
+    },
+    {
+      "storyId": "top-world-1",
+      "question": "What did Iran do after a U.S. strike killed three Iranians in Iraq?",
+      "options": [
+        "They apologized to the U.S.",
+        "They closed their borders",
+        "They fired missiles at a U.S. airbase in Kuwait",
+        "They held a peaceful protest"
       ],
       "answer": 2,
-      "explanation": "Congress can override a presidential veto with a two-thirds vote from both the House and the Senate."
+      "explanation": "Iran responded to the strike by launching missiles at a U.S. military installation."
+    },
+    {
+      "storyId": "region-europe-0",
+      "question": "Why did Russia stop train traffic on the Kerch bridge?",
+      "options": [
+        "It was too cold",
+        "They wanted to paint the bridge",
+        "The bridge was damaged by a Ukrainian attack",
+        "They lost the keys to the bridge"
+      ],
+      "answer": 2,
+      "explanation": "Ukraine used drones and missiles to attack the bridge, forcing Russia to halt trains to inspect the damage."
+    },
+    {
+      "storyId": "economy-world-0",
+      "question": "Why did lawmakers grill Commerce Secretary Howard Lutnick?",
+      "options": [
+        "He raised taxes",
+        "He did not show up to work",
+        "He failed to stop AI chips from being smuggled to China",
+        "He sold his own computer chips"
+      ],
+      "answer": 2,
+      "explanation": "Lawmakers questioned the Commerce Secretary because Nvidia AI chips were being smuggled to China despite export rules."
     },
     {
       "storyId": "region-asia-0",
-      "question": "What reason did President Trump give for potentially pulling U.S. troops out of South Korea?",
+      "question": "Why was the Vice-President of the Philippines removed from office?",
       "options": [
-        "To start a new war",
-        "To save money on defense and improve trade deals",
-        "Because South Korea asked them to leave",
-        "Because the troops were needed in Europe"
+        "She moved to another country",
+        "She was convicted of having unexplained wealth",
+        "She lost the popular vote",
+        "She retired early"
       ],
       "answer": 1,
-      "explanation": "Trump linked the potential withdrawal of troops to concerns about trade deficits and the costs of hosting military forces."
-    },
-    {
-      "storyId": "region-latam-0",
-      "question": "What are two disasters currently happening in Peru that are linked to El Niño?",
-      "options": [
-        "A volcanic eruption and an earthquake",
-        "A hurricane and a forest fire",
-        "A deadly mudslide and a dengue fever outbreak",
-        "A blizzard and a flood"
-      ],
-      "answer": 2,
-      "explanation": "Peru is facing a deadly mudslide caused by heavy rains and a dengue fever outbreak worsened by heat, both linked to El Niño."
-    },
-    {
-      "storyId": "economy-us-0",
-      "question": "Why is the U.S. government concerned about Nvidia chips being smuggled to China?",
-      "options": [
-        "Because they are too expensive",
-        "Because they are used for dangerous military technology",
-        "Because they cause computer viruses",
-        "Because the chips are made of plastic"
-      ],
-      "answer": 1,
-      "explanation": "The U.S. restricts these chips because they are vital for advanced Artificial Intelligence that could be used for military purposes."
-    },
-    {
-      "storyId": "region-asia-1",
-      "question": "Why is Japan making its largest military buildup since World War II?",
-      "options": [
-        "To help build new schools",
-        "To prepare for potential conflicts due to global instability",
-        "To sell weapons to other countries",
-        "To stop citizens from traveling abroad"
-      ],
-      "answer": 1,
-      "explanation": "Japan says rising tensions and global instability require a stronger military force to handle potential threats."
+      "explanation": "The Philippine Senate found Sara Duterte guilty of holding wealth that did not match her reported income."
     }
   ]
 }
