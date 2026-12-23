@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-22T17:09:23.237Z",
-  "weekEnding": "2026-12-22",
+  "generatedAt": "2026-12-23T16:50:22.541Z",
+  "weekEnding": "2026-12-23",
   "questions": [
     {
-      "storyId": "top-us-0",
-      "question": "What did Congress do regarding President Trump's veto of the Epstein records bill?",
+      "storyId": "region-europe-0",
+      "question": "What did Russia do to Ukraine right before a planned holiday ceasefire?",
       "options": [
-        "They supported the veto",
-        "They overrode the veto",
-        "They started a new investigation",
-        "They ignored the veto"
+        "They stopped all fighting",
+        "They launched missiles and drones",
+        "They sent food and aid",
+        "They opened a new border"
       ],
       "answer": 1,
-      "explanation": "Congress used a two-thirds vote to pass the bill despite the president's attempt to block it."
+      "explanation": "Russia launched a wave of jet-powered drones and ballistic missiles despite the plan for a holiday truce."
     },
     {
-      "storyId": "top-world-1",
-      "question": "What did Iran do after a U.S. strike killed three Iranians in Iraq?",
+      "storyId": "top-us-0",
+      "question": "Why did Congress vote to override the president's veto?",
       "options": [
-        "They apologized to the U.S.",
-        "They closed their borders",
-        "They fired missiles at a U.S. airbase in Kuwait",
-        "They held a peaceful protest"
+        "To stop the release of files about Jeffrey Epstein",
+        "To start a new war",
+        "To release more government files about Jeffrey Epstein",
+        "To lower the price of gas"
       ],
       "answer": 2,
-      "explanation": "Iran responded to the strike by launching missiles at a U.S. military installation."
+      "explanation": "Congress used its power to ensure the Epstein Files Transparency Act II would become law so that more records could be released."
     },
     {
-      "storyId": "region-europe-0",
-      "question": "Why did Russia stop train traffic on the Kerch bridge?",
+      "storyId": "region-mideast-0",
+      "question": "What happened to oil prices after President Trump met with Israel's new prime minister?",
       "options": [
-        "It was too cold",
-        "They wanted to paint the bridge",
-        "The bridge was damaged by a Ukrainian attack",
-        "They lost the keys to the bridge"
+        "Oil prices fell",
+        "Oil prices went up",
+        "Oil prices stayed the same",
+        "Oil was banned from trade"
       ],
-      "answer": 2,
-      "explanation": "Ukraine used drones and missiles to attack the bridge, forcing Russia to halt trains to inspect the damage."
-    },
-    {
-      "storyId": "economy-world-0",
-      "question": "Why did lawmakers grill Commerce Secretary Howard Lutnick?",
-      "options": [
-        "He raised taxes",
-        "He did not show up to work",
-        "He failed to stop AI chips from being smuggled to China",
-        "He sold his own computer chips"
-      ],
-      "answer": 2,
-      "explanation": "Lawmakers questioned the Commerce Secretary because Nvidia AI chips were being smuggled to China despite export rules."
+      "answer": 0,
+      "explanation": "Global oil prices dropped after the president said there were no immediate plans for military action against Iran."
     },
     {
       "storyId": "region-asia-0",
-      "question": "Why was the Vice-President of the Philippines removed from office?",
+      "question": "Why was Philippine Vice-President Sara Duterte removed from her job?",
       "options": [
         "She moved to another country",
+        "She quit because of the weather",
         "She was convicted of having unexplained wealth",
-        "She lost the popular vote",
-        "She retired early"
+        "She failed to win an election"
       ],
-      "answer": 1,
-      "explanation": "The Philippine Senate found Sara Duterte guilty of holding wealth that did not match her reported income."
+      "answer": 2,
+      "explanation": "The Senate convicted her of having unexplained wealth, which removed her from office and blocked her from running for president in 2028."
+    },
+    {
+      "storyId": "region-latam-0",
+      "question": "What is causing the dangerous flooding and mudslides in South America?",
+      "options": [
+        "A busy holiday season",
+        "A large winter storm from the U.S.",
+        "The El Niño climate pattern",
+        "New mining laws in Bolivia"
+      ],
+      "answer": 2,
+      "explanation": "El Niño is a natural climate pattern that causes unusual ocean warming and extreme weather like heavy rains in South America."
     }
   ]
 }

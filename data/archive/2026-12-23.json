@@ -1,0 +1,2464 @@
+{
+  "version": 1,
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T16:50:20.164Z",
+  "model": "gemini-3.1-flash-lite",
+  "categories": [
+    {
+      "id": "top-world",
+      "title": "Top Stories · World",
+      "bricks": [
+        {
+          "id": "top-world-0",
+          "headline": "Russian Missile Strikes Hit Ukraine Before Christmas Truce",
+          "summary": "Russian missile and drone attacks hit several areas of Ukraine, including the capital, Kyiv. The strikes killed at least 14 to 19 people just hours before a scheduled Christmas ceasefire.",
+          "whyItMatters": "The attacks disrupt daily life and electricity for thousands of Ukrainians and threaten the stability of the planned holiday truce.",
+          "explainer": "Ukraine is a nation in Eastern Europe currently involved in a major war following a full-scale invasion by Russia. A ceasefire is a temporary pause in fighting agreed upon by two sides, often to allow for humanitarian aid or holidays. Russian forces launched waves of aerial attacks using both explosive drones and missiles, which damaged residential buildings and local infrastructure. These strikes caused widespread power outages and loss of life, complicating the efforts to implement a three-day holiday peace agreement between the two countries.",
+          "keyTerms": [
+            {
+              "term": "Ceasefire",
+              "definition": "A temporary agreement between warring groups to stop fighting."
+            },
+            {
+              "term": "Drone",
+              "definition": "An uncrewed aircraft that can be controlled remotely or fly automatically to carry out surveillance or attacks."
+            }
+          ],
+          "disagreement": null,
+          "update": "Russia conducted heavy missile and drone strikes against Ukraine shortly before a planned Christmas ceasefire was set to begin.",
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/a5454e1454edc999a649fc924a202407d8377c9c/30_0_2472_1979/master/2472.jpg?width=140&quality=85&auto=format&fit=max&s=5100db653e2727927c4015e8e430cd46",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+              "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+            },
+            {
+              "name": "BBC News",
+              "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+              "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-1",
+          "headline": "Trump Meets New Israeli Prime Minister Eisenkot",
+          "summary": "President Trump met with new Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago to discuss regional security. Trump stated there are no immediate plans for US military action against Iran following recent tensions.",
+          "whyItMatters": "The meeting signals a potential shift in US foreign policy and may affect oil prices and the ongoing conflict in the Middle East.",
+          "explainer": "Gadi Eisenkot is the newly elected prime minister of Israel. His visit to the United States and his meeting with President Trump are being watched closely by global leaders. During the talks, the two discussed Iran and the situation in Gaza. As a result of the president’s statement that there are no current plans to strike Iran, global oil prices fell, providing a small shift in energy markets. Analysts suggest the meeting may also mark a change in how the US manages its alliances and military posture in the Middle East.",
+          "keyTerms": [
+            {
+              "term": "Foreign policy",
+              "definition": "A government's strategy for dealing with other nations."
+            },
+            {
+              "term": "Brent crude",
+              "definition": "A common type of oil used to set global energy prices."
+            }
+          ],
+          "disagreement": null,
+          "update": "President Trump and Prime Minister Eisenkot held their first meeting, resulting in a public statement that the US does not plan immediate military action against Iran.",
+          "importance": 9,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+              "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+              "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
+              "url": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+              "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
+              "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel"
+            }
+          ]
+        },
+        {
+          "id": "top-world-2",
+          "headline": "Serbia’s Student Movement Nominates New Prime Minister",
+          "summary": "Following a landslide election victory in October, Serbia's student-led movement has nominated Dejan Šoškić as prime minister. He is the former governor of the country's central bank.",
+          "whyItMatters": "This nomination marks a major shift in Serbian politics following a period of unrest and a deadly factory explosion.",
+          "explainer": "In many countries, a prime minister is the head of the government who runs the country alongside a parliament. Serbia recently held elections where a student-led movement gained significant power. The movement's new nomination for prime minister is Dejan Šoškić, who previously served as the head of the nation's central bank, the institution responsible for managing the country's money and interest rates. This transition comes as the nation works to address internal instability and the consequences of a recent, fatal industrial accident at a local factory.",
+          "keyTerms": [
+            {
+              "term": "Central bank",
+              "definition": "The national institution that manages a country's currency and money supply."
+            },
+            {
+              "term": "Prime Minister",
+              "definition": "The head of government in countries with a parliamentary system."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/166e37725fac8ab25259d56187d8e81d3324bc19/555_0_3328_2662/master/3328.jpg?width=140&quality=85&auto=format&fit=max&s=f0b70305642dc59c8f27a61f85655fb7",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
+              "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic"
+            }
+          ]
+        },
+        {
+          "id": "top-world-3",
+          "headline": "Kenya Declared Ebola-Free",
+          "summary": "Kenya’s Health Ministry has officially declared the country free of Ebola. This follows 42 days with no new reported cases after an outbreak was linked to a traveler.",
+          "whyItMatters": "The end of the outbreak restores safety to the region and allows for the resumption of normal travel and health operations.",
+          "explainer": "Ebola is a serious and often deadly virus that causes severe fever and internal bleeding. It spreads through contact with infected bodily fluids. Kenya experienced a small outbreak earlier this year, which was identified when a traveler arrived from the Democratic Republic of Congo. Health officials monitor an outbreak for 42 days, which is double the maximum time it usually takes for symptoms to appear. Since no new cases were found during this window, the country is now considered safe from the virus.",
+          "keyTerms": [
+            {
+              "term": "Outbreak",
+              "definition": "A sudden increase in the number of people who get a specific disease."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22a/live/43ede250-fec2-11f1-b629-6b90790b66f4.png",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+              "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+              "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-4",
+          "headline": "Former UK Police Officer Jailed for Rape",
+          "summary": "A former Metropolitan police officer in the UK, Mark Tyrrell, was sentenced to 11 years and three months in prison. He was found guilty of rape and sexual assault against a vulnerable woman he met while on duty.",
+          "whyItMatters": "The case highlights concerns regarding public trust and the conduct of police officers in the UK.",
+          "explainer": "In the United Kingdom, the Metropolitan Police is the force responsible for law enforcement in Greater London. Mark Tyrrell was a member of this force who used his position to meet and harm a vulnerable woman. In the legal system, a jury or judge decides if someone is guilty of a crime, leading to a prison sentence. This case has drawn attention because the officer served in the same unit as another convicted killer, Wayne Couzens, leading to public questions about internal police standards.",
+          "keyTerms": [
+            {
+              "term": "Convicted",
+              "definition": "Declared guilty of a criminal offense by the verdict of a court."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/967d6abd7a29fe7502c6fa6b946cdac538ba37cf/0_0_2472_1978/master/2472.jpg?width=140&quality=85&auto=format&fit=max&s=90f8d117dc00013e7a1ab2008650eafa",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Ex-Met officer who served in same unit as Sarah Everard’s killer jailed for rape",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/23/mark-tyrrell-police-jailed-raping-vulnerable-woman"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-world",
+      "title": "Politics · World",
+      "bricks": [
+        {
+          "id": "politics-world-0",
+          "headline": "Russia launches heavy attacks on Ukraine before truce",
+          "summary": "Russia hit Ukraine with many missiles and drones hours before a holiday ceasefire was to start. At least 19 people died across the country, and Kyiv lost power. Both nations had agreed to the temporary pause in fighting.",
+          "whyItMatters": "This fighting puts the safety of civilians in danger and leaves many people without power or heat during the winter holidays.",
+          "explainer": "A ceasefire is an agreement to stop fighting for a set period. In this case, Russia and Ukraine planned to pause their conflict for the holidays. Despite this, Russian forces launched a major wave of missile and drone attacks. The strikes caused significant damage, killing at least 19 people and cutting off electricity to many homes in the capital, Kyiv. This attack represents a major escalation of hostilities just before the peace period was supposed to begin, highlighting how fragile the situation is for those living in the war zone.",
+          "keyTerms": [
+            {
+              "term": "Ceasefire",
+              "definition": "A temporary agreement between sides in a war to stop fighting."
+            },
+            {
+              "term": "Drone",
+              "definition": "An aircraft controlled remotely by a person or a computer."
+            }
+          ],
+          "disagreement": null,
+          "update": "New strikes occurred on Wednesday, killing at least 19 people just before a planned holiday pause in fighting.",
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/a5454e1454edc999a649fc924a202407d8377c9c/30_0_2472_1979/master/2472.jpg?width=140&quality=85&auto=format&fit=max&s=5100db653e2727927c4015e8e430cd46",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+              "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+            },
+            {
+              "name": "BBC News",
+              "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+              "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-1",
+          "headline": "Trump meets with new Israeli Prime Minister",
+          "summary": "U.S. President Donald Trump met with Israel’s new Prime Minister, Gadi Eisenkot, in Florida. They discussed regional security, including Syria and Iran. Trump indicated there are no immediate plans for U.S. military strikes on Iran.",
+          "whyItMatters": "The meeting between these two leaders could change the future of major conflicts in the Middle East.",
+          "explainer": "President Trump held his first official meeting with Gadi Eisenkot, who recently became Israel's leader. The two leaders discussed how to handle ongoing conflicts in Gaza and Syria, as well as the situation with Iran. Trump told reporters that the U.S. does not currently plan to take military action against Iran. Analysts suggest this meeting marks a shift in how the U.S. government interacts with Israeli leadership, moving away from previous relationships. The meeting is seen as an important moment for international diplomacy in the region.",
+          "keyTerms": [
+            {
+              "term": "Diplomacy",
+              "definition": "The way countries manage their relationships and talk to each other."
+            }
+          ],
+          "disagreement": null,
+          "update": "President Trump said there are no immediate plans for military strikes on Iran following his meeting with the new Israeli leader.",
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+              "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
+              "url": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
+              "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-2",
+          "headline": "Serbia names new prime minister after factory blast",
+          "summary": "A student-led movement in Serbia has picked a new prime minister after winning a large election victory. The nominee is Dejan Šoškić, a former central bank leader. This follows a deadly explosion at an explosives plant in the country.",
+          "whyItMatters": "The change in government may lead to new policies and leadership style in Serbia following a period of political unrest.",
+          "explainer": "Serbia is seeing a major shift in its government after a movement led by students won a landslide victory in a recent parliamentary election. This change comes while the country is also dealing with the aftermath of a tragic explosion at an explosives factory that resulted in several deaths. The new student-backed movement has nominated Dejan Šoškić, a former governor of the central bank, to lead the country as prime minister. This selection is a major step in the ongoing political changes occurring in the nation.",
+          "keyTerms": [
+            {
+              "term": "Prime Minister",
+              "definition": "The head of the government in many countries."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/166e37725fac8ab25259d56187d8e81d3324bc19/555_0_3328_2662/master/3328.jpg?width=140&quality=85&auto=format&fit=max&s=f0b70305642dc59c8f27a61f85655fb7",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
+              "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-world",
+      "title": "Economy · World",
+      "bricks": [
+        {
+          "id": "economy-world-0",
+          "headline": "Global Criticism of New US AI Chip Rules",
+          "summary": "China and the European Union are criticizing new US laws that limit the sale of advanced AI chips to China. Experts say these rules might be hard to enforce because of loopholes in the trade system.",
+          "whyItMatters": "These restrictions could change the supply of tech goods globally and impact the companies that build high-end computers.",
+          "explainer": "The US government recently passed laws to stop the export of powerful artificial intelligence chips to China. These chips are essential for building advanced AI technology. The Chinese government said it will take steps to fight back against these rules, while officials in the European Union have also voiced concerns. Industry experts believe the plan faces big challenges. They say existing loopholes in the trade process and difficulties monitoring customs will make it nearly impossible to fully stop the chips from reaching China, potentially making the new laws less effective than intended.",
+          "keyTerms": [
+            {
+              "term": "Artificial Intelligence (AI)",
+              "definition": "Computer systems designed to perform tasks that typically require human intelligence, like learning or solving problems."
+            },
+            {
+              "term": "Export",
+              "definition": "Sending goods or services to another country to sell them."
+            }
+          ],
+          "disagreement": null,
+          "update": "China and the European Union have officially criticized the new US laws regarding AI chip exports.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "China and EU criticise US move to restrict AI chip exports",
+              "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Why new US chip controls will be all but impossible to enforce",
+              "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-1",
+          "headline": "SpaceX Donates Shares to Children's Accounts",
+          "summary": "SpaceX and its leader, Elon Musk, are giving two company shares to millions of children in the United States. President Donald Trump announced the gift for special youth savings accounts.",
+          "whyItMatters": "This move adds roughly 13 billion dollars to youth savings funds, which could help those children build wealth for the future.",
+          "explainer": "SpaceX is donating company shares to millions of youth accounts in the United States. President Donald Trump shared the news, explaining that the company is giving one share per account, while CEO Elon Musk is matching that with a second share. Officials stated that these combined donations increase the total value of these specific youth accounts by about 13 billion dollars. The accounts are designed to help American families save money for their children's long-term financial needs.",
+          "keyTerms": [
+            {
+              "term": "Shares",
+              "definition": "Units of ownership in a company that can be bought or sold."
+            }
+          ],
+          "disagreement": null,
+          "update": "This follows yesterday's announcement regarding the donation of shares to millions of children's accounts.",
+          "importance": 6,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7987x5325+0+0/resize/7987x5325!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F26%2Fc3530c7e41aab913e718761d4398%2Fap26355750394839.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+              "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-2",
+          "headline": "Electricity Prices Set to Rise by 21 Percent",
+          "summary": "A major power supplier says it must raise electricity prices by 21 percent. The company claims it can no longer afford to pay the higher wholesale costs for energy.",
+          "whyItMatters": "Higher electricity bills make it harder for families to pay for basic household needs and manage their monthly budgets.",
+          "explainer": "Energy companies buy electricity from wholesale markets before selling it to homes and businesses. When the price of electricity goes up on that wholesale market, suppliers sometimes pass those costs on to their customers. Share Energy announced it will increase its rates by 21 percent because it can no longer absorb these rising costs itself. This means many households will see a significant increase in their monthly utility bills, which is a major part of the overall cost of living.",
+          "keyTerms": [
+            {
+              "term": "Wholesale cost",
+              "definition": "The price companies pay to buy goods in large quantities before they are sold to individual customers."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/559d/live/90da4090-fe4f-11f1-83aa-1be806eb3ef7.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Share Energy set to increase electricity prices by 21%",
+              "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-africa",
+      "title": "World · Africa",
+      "bricks": [
+        {
+          "id": "region-africa-0",
+          "headline": "South African Farm Workers Exposed to Banned Pesticides",
+          "summary": "An investigation found vineyard workers in South Africa tested positive for pesticides banned in Europe. These workers often lacked protective gear while handling chemicals during their shifts.",
+          "whyItMatters": "This affects the health and safety of workers who handle chemicals without protection in the agricultural industry.",
+          "explainer": "A recent report revealed that workers on South African wine farms had traces of harmful pesticides in their hair. These chemicals are restricted or banned in the European Union because of potential health risks. The investigation found that many staff members do not have masks, gloves, or protective goggles. They are often working in fields while chemicals are being sprayed nearby, leaving them exposed to toxic mist. Experts are now questioning the safety standards in these vineyards, as the health of local residents and workers appears to be at risk due to the lack of safety equipment.",
+          "keyTerms": [
+            {
+              "term": "Pesticides",
+              "definition": "Chemicals used to kill insects or other pests that might damage crops."
+            },
+            {
+              "term": "Vineyard",
+              "definition": "A farm where grapes are grown for making wine."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/24af66b0b383d6a6c9b0c9643870e1230b1a5a6f/401_0_6440_5152/master/6440.jpg?width=140&quality=85&auto=format&fit=max&s=c736840085ddcb04b36d68a07408369d",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "‘A blatant double standard’: South African wine farm workers test positive for pesticides banned in EU",
+              "url": "https://www.theguardian.com/global-development/2026/dec/23/south-african-wine-farm-workers-pesticides-banned-in-eu-chemicals-winery"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-1",
+          "headline": "Ancient Botswana Fault Challenges Understanding of Earth",
+          "summary": "Geologists discovered an ancient continental core in Botswana is cracking open. This finding challenges old beliefs about how Earth's giant tectonic plates form and move.",
+          "whyItMatters": "This scientific discovery changes how we understand the stability of the land we live on and how continents change over millions of years.",
+          "explainer": "For a long time, scientists thought that ancient continental cores, known as cratons, were the most stable and unbreakable parts of Earth's crust. However, researchers discovered that a 3.7 billion-year-old craton in Botswana is now cracking. This discovery followed a large earthquake in 2017. Geologists are studying this crack to learn more about plate tectonics, which is the theory that explains how the Earth's outer shell is divided into large plates that move over time. This new information suggests that even the oldest parts of our continents may not be as permanent as previously thought.",
+          "keyTerms": [
+            {
+              "term": "Plate Tectonics",
+              "definition": "The scientific theory explaining how the large pieces of the Earth's surface move and shift."
+            },
+            {
+              "term": "Craton",
+              "definition": "A very old and stable part of the Earth's crust that usually forms the center of a continent."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=3305b0499dde39910b8787fb0456e6b0",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+              "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-2",
+          "headline": "Kenya Declared Ebola-Free by Health Ministry",
+          "summary": "Kenya is officially free of Ebola. The country went 42 days without a new case after reporting its first infection linked to a traveler from the DR Congo.",
+          "whyItMatters": "This protects public health and shows that local containment efforts successfully stopped the virus from spreading further.",
+          "explainer": "Health officials in Kenya have declared the country Ebola-free. An outbreak is considered over once a country records no new cases for 42 days. Kenya’s only case involved a traveler who arrived from the Democratic Republic of Congo earlier this year. In total, the country recorded nine cases and two deaths. Authorities monitored those exposed to the virus to ensure it did not spread, and their efforts have been declared successful by the national health department.",
+          "keyTerms": [
+            {
+              "term": "Ebola",
+              "definition": "A rare and very dangerous disease that causes severe bleeding and fever."
+            }
+          ],
+          "disagreement": null,
+          "update": "Kenya has now completed the required 42-day waiting period to be officially declared free of the virus.",
+          "importance": 4,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22a/live/43ede250-fec2-11f1-b629-6b90790b66f4.png",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+              "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+              "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-3",
+          "headline": "Johannesburg Cuts Services to Nigerian Diplomatic Mission",
+          "summary": "The city of Johannesburg has cut off services to a Nigerian diplomatic office because of unpaid bills. The city is currently facing financial pressure to increase its revenue.",
+          "whyItMatters": "This highlights the financial struggles of the city and its attempts to collect money owed to local services.",
+          "explainer": "Johannesburg, the largest city in South Africa, is experiencing a serious budget shortage. Because of this, city leaders have started turning off water and electricity services to businesses and government offices that have not paid their bills. This includes a Nigerian diplomatic mission. The city reports it has less than two weeks of cash left to keep basic services running. Officials say they must collect all money owed to the city to avoid running out of funds to support local infrastructure.",
+          "keyTerms": [
+            {
+              "term": "Diplomatic mission",
+              "definition": "A group of people from one country living in another to represent their government."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0379/live/7e70a9b0-fe1f-11f1-8a12-ff4890b186c7.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+              "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-asia",
+      "title": "World · Asia & Pacific",
+      "bricks": [
+        {
+          "id": "region-asia-0",
+          "headline": "Concerns grow over hospitalized Hong Kong publisher Jimmy Lai",
+          "summary": "Supporters and UK officials are calling for the release of Jimmy Lai. The jailed media mogul was reportedly taken to a hospital while serving a 20-year sentence.",
+          "whyItMatters": "The health and safety of high-profile political prisoners can impact international relations and human rights advocacy efforts.",
+          "explainer": "Jimmy Lai is the founder of Apple Daily, a pro-democracy newspaper in Hong Kong. He was sentenced to 20 years in prison under a strict national security law imposed by Beijing. Lai is a UK citizen, leading the British government to advocate for his release. His family has long expressed worry that his age and time in prison are damaging his health. His recent reported hospitalization has increased pressure from international observers regarding his treatment while in custody.",
+          "keyTerms": [
+            {
+              "term": "National Security Law",
+              "definition": "A strict law in Hong Kong that gives the government power to punish actions seen as endangering the country."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/9d1182fdbc1c0de1acd3d97532db93ab5201b532/990_0_5042_4034/master/5042.jpg?width=140&quality=85&auto=format&fit=max&s=1692aab5cd863ebbb6ed5fb9c15eefd0",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+              "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital"
+            },
+            {
+              "name": "BBC News",
+              "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+              "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-1",
+          "headline": "China may limit rare earth exports to hurt US tech",
+          "summary": "China is reportedly looking at banning rare earth metal exports to other nations. This move would respond to US limits on China's access to advanced computer chips.",
+          "whyItMatters": "Restricting these metals could disrupt the global production of electronics, including phones and car parts, making them more expensive.",
+          "explainer": "Rare earth minerals are a group of elements needed to make high-tech items, such as electric vehicle batteries and computer chips. China produces a vast majority of the world's supply of these minerals. The potential export ban is a retaliatory step against US government rules that prevent China from buying advanced artificial intelligence chips. If China stops selling these materials, it could create a global shortage for tech companies that rely on them for manufacturing.",
+          "keyTerms": [
+            {
+              "term": "Rare earth minerals",
+              "definition": "A group of natural elements used to make many modern technologies and electronics."
+            },
+            {
+              "term": "Semiconductor",
+              "definition": "A material used to build the computer chips that power almost all modern electronic devices."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/0e7915edfb633884bc7797b6b67eca895fe755c3/0_9_4821_3856/master/4821.jpg?width=140&quality=85&auto=format&fit=max&s=ab7cfd6030a667519f6b7d4907ab7f3b",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+              "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-2",
+          "headline": "Taliban says Pakistani attack killed 12 in Afghanistan",
+          "summary": "The Taliban government claims a military attack from Pakistan killed 12 people in Afghanistan. The group says most victims were women and children.",
+          "whyItMatters": "Violent cross-border attacks between nations increase regional instability and risk further conflict between the two countries.",
+          "explainer": "The Taliban is the group that currently governs Afghanistan. They report that 12 people died during an attack originating from Pakistan. Relations between Afghanistan and Pakistan are often tense, as the two countries share a long border and frequently trade accusations regarding security and border control. This incident highlights the ongoing instability in the region.",
+          "keyTerms": [
+            {
+              "term": "Taliban",
+              "definition": "A political and military group that currently holds power in Afghanistan."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Children killed in Pakistani attack on Afghanistan, says Taliban",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-3",
+          "headline": "North Korea criticizes Japan for increasing military strength",
+          "summary": "North Korea warns that Japan's new military plans are dangerous. Pyongyang says Japan's increased defense budget and security changes could cause future war.",
+          "whyItMatters": "Increased military activity in the region raises the risk of accidental conflict or a regional arms race.",
+          "explainer": "Japan recently announced a major change to its security strategy, including plans to spend more money on its military. North Korea claims these actions make Japan a target and escalate regional tensions. The two nations have a history of complex relations, and North Korea often releases public statements to express disapproval of defense policies in Japan and South Korea.",
+          "keyTerms": [
+            {
+              "term": "Pyongyang",
+              "definition": "The capital city of North Korea."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/eab6e977f5cfc7dc15d7168ca557da03d0bcda9a/0_856_3373_2696/master/3373.jpg?width=140&quality=85&auto=format&fit=max&s=b2992c4fab90b3d2da1b771cd7ae508d",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
+              "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-europe",
+      "title": "World · Europe",
+      "bricks": [
+        {
+          "id": "region-europe-0",
+          "headline": "Russian attacks hit Ukraine before holiday truce",
+          "summary": "Russian missiles and drones killed at least 19 people across Ukraine. The attacks occurred shortly before a planned Christmas ceasefire was set to begin. The strikes caused widespread power outages in Kyiv and significant damage to buildings.",
+          "whyItMatters": "The attacks disrupt daily life and safety for millions of Ukrainians, causing loss of life and essential utility services during the holidays.",
+          "explainer": "The conflict in Ukraine remains the deadliest in Europe since the second world war. Despite plans for a series of holiday ceasefires meant to cover Christmas, New Year, and Orthodox Christmas, fighting continues. Russia launched a large-scale wave of jet-powered drones and ballistic missiles, targeting both the capital city of Kyiv and the southern city of Zaporizhzhia. These strikes destroyed residential areas and cut electricity for many residents. Both sides of the conflict are under pressure to pause the fighting, but the situation remains volatile as families struggle to stay safe during the holiday period.",
+          "keyTerms": [
+            {
+              "term": "Ceasefire",
+              "definition": "A temporary agreement between opposing sides to stop fighting."
+            },
+            {
+              "term": "Ballistic missile",
+              "definition": "A weapon that travels high into space before falling down onto a target."
+            }
+          ],
+          "disagreement": null,
+          "update": "Russia launched a major wave of attacks across Ukraine just hours before a scheduled Christmas truce was supposed to begin.",
+          "importance": 10,
+          "image": "https://i.guim.co.uk/img/media/a5454e1454edc999a649fc924a202407d8377c9c/30_0_2472_1979/master/2472.jpg?width=140&quality=85&auto=format&fit=max&s=5100db653e2727927c4015e8e430cd46",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+              "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+            },
+            {
+              "name": "BBC News",
+              "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+              "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "'When will this finally end?': 19 killed in Ukraine hours before Christmas truce – video",
+              "url": "https://www.theguardian.com/world/video/2026/dec/23/when-will-this-finally-end-10-killed-in-ukraine-hours-before-christmas-truce-video"
+            },
+            {
+              "name": "DW",
+              "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+              "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-1",
+          "headline": "Serbia's student movement nominates new prime minister",
+          "summary": "The student-led movement that won a recent election in Serbia has chosen Dejan Šoškić as their candidate for prime minister. Šoškić is a former head of the country's central bank. This decision marks a major political shift following an October landslide victory.",
+          "whyItMatters": "This move signals a change in national leadership, which will impact government policy, the economy, and the future direction of the country.",
+          "explainer": "After winning a national election, Serbia's student-led protest movement is working to form a new government. They have nominated Dejan Šoškić, a former governor of the National Bank of Serbia, to lead the country. This is a significant development because the student movement previously ousted the former leadership. Šoškić is one of the few members of this new group with experience managing a large government institution, which supporters hope will bring stability to the nation during this period of political transition.",
+          "keyTerms": [
+            {
+              "term": "Prime Minister",
+              "definition": "The head of government in some countries."
+            },
+            {
+              "term": "Central Bank",
+              "definition": "A national institution that manages a country's money supply and interest rates."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/166e37725fac8ab25259d56187d8e81d3324bc19/555_0_3328_2662/master/3328.jpg?width=140&quality=85&auto=format&fit=max&s=f0b70305642dc59c8f27a61f85655fb7",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
+              "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic"
+            },
+            {
+              "name": "BBC News",
+              "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+              "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-2",
+          "headline": "Sweden reports high post-Brexit residency rejections",
+          "summary": "New data shows Sweden rejected more residency applications from British citizens than any other European Union country. One in 10 total refusals across the EU happened in Sweden, despite it hosting few British residents.",
+          "whyItMatters": "This affects the ability of British citizens to live, work, and stay long-term in Sweden, complicating their legal status after Brexit.",
+          "explainer": "Since the United Kingdom left the European Union, British citizens need to apply for residency to continue living in EU countries. New information analyzed by the UK Foreign Office shows that Sweden has a much higher rejection rate for these applications than other member states. While Sweden hosted only a small portion of all British citizens living in the EU, it accounted for 10% of all residency application denials in the bloc. This creates significant uncertainty for British individuals currently living or trying to move to Sweden.",
+          "keyTerms": [
+            {
+              "term": "Brexit",
+              "definition": "The process where the United Kingdom left the European Union."
+            },
+            {
+              "term": "Residency",
+              "definition": "Legal permission to live in a country."
+            }
+          ],
+          "disagreement": null,
+          "update": "Data analyzed by the UK Foreign Office confirms Sweden has the highest rejection rate for British residency applications in the EU.",
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/3172fb7a9441eeba4b6c36f8018ae8d8d14adedd/0_656_2096_1676/master/2096.jpg?width=140&quality=85&auto=format&fit=max&s=7070d5a11865cf905bdc69f0e36cb9c3",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Sweden has highest rate of post-Brexit residency rejections in EU, data shows",
+              "url": "https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-latam",
+      "title": "World · Latin America",
+      "bricks": [
+        {
+          "id": "region-latam-0",
+          "headline": "Deadly floods and mudslides hit Bolivia and Peru",
+          "summary": "Powerful El Niño storms are causing severe flooding across South America. In Bolivia, dozens of miners are trapped after a flash flood. Meanwhile, multiple deadly mudslides have occurred in Peru, causing significant loss of life.",
+          "whyItMatters": "Extreme weather events like these threaten the safety and livelihoods of thousands of people across the region.",
+          "explainer": "El Niño is a natural climate pattern that causes unusual warming of the Pacific Ocean, leading to extreme weather events like heavy rains and flooding in many parts of South America. These current storms are causing widespread destruction. In Bolivia, a gold mine was flooded, trapping workers underground. Peru is also facing a series of mudslides caused by the intense rain. Governments and rescue teams are struggling to manage the disasters as families are displaced from their homes and local infrastructure is damaged by the rising water and mud.",
+          "keyTerms": [
+            {
+              "term": "El Niño",
+              "definition": "A climate pattern that warms the ocean and changes weather around the world."
+            },
+            {
+              "term": "Mudslide",
+              "definition": "A mass of mud and rocks that slides down a slope, often triggered by heavy rain."
+            }
+          ],
+          "disagreement": null,
+          "update": "New reports show dozens of miners are trapped in Bolivia following severe flooding, adding to the ongoing regional crisis.",
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/6ded44e40e528db3341a7e0d8758b8754b185509/67_261_1475_1180/master/1475.jpg?width=140&quality=85&auto=format&fit=max&s=95a32e631d66ccae8019bd0cc6b3d111",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+              "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods"
+            },
+            {
+              "name": "BBC News",
+              "title": "Dozens killed in second deadly mudslide in Peru in a week",
+              "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-1",
+          "headline": "Chile and Brazil face severe environmental crises",
+          "summary": "Toxic waste from a copper mine has contaminated a major river in Chile, leading to calls to close the mine. Meanwhile, Brazil is experiencing record-breaking flooding in the southwest, with residents reporting the worst storms they have seen in decades.",
+          "whyItMatters": "These events threaten local drinking water supplies and the safety of homes in multiple communities.",
+          "explainer": "In Chile, a copper mine allegedly leaked toxic chemicals into the Mapocho River. Local officials are calling for the mine to lose its operating license due to the severity of the contamination. In Brazil, heavy rains linked to the El Niño weather pattern have submerged large areas in the state of Mato Grosso do Sul. People in these regions are dealing with both polluted water systems and the loss of property due to flooding, creating a difficult situation for local governments to resolve.",
+          "keyTerms": [
+            {
+              "term": "Contamination",
+              "definition": "When something is made impure or dangerous by adding harmful substances."
+            },
+            {
+              "term": "License",
+              "definition": "Official permission to do something, such as operate a business."
+            }
+          ],
+          "disagreement": null,
+          "update": "Local officials in Chile are now calling for the mining company's permit to be revoked due to the recent chemical spill.",
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/a47886cdcff8afc74780f6e12c5394ea7019ffb2/689_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=e17859165f4e28f2de4d992afd302b8f",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
+              "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill"
+            },
+            {
+              "name": "The Guardian",
+              "title": "'We are suffering': parts of south-west Brazil submerged by flooding - video",
+              "url": "https://www.theguardian.com/world/video/2026/dec/23/we-are-suffering-parts-of-south-west-brazil-submerged-by-flooding-video"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-2",
+          "headline": "Mexican author charged after murder",
+          "summary": "A Mexican horror author has been arrested and charged with inciting a murder. Prosecutors claim that one of his novels encouraged a reader to kill a woman last year.",
+          "whyItMatters": "This case has sparked a debate about whether authors are responsible for the actions of their readers.",
+          "explainer": "Sergio-Jesús Rodríguez, a writer in Guadalajara, was arrested after authorities alleged his vampire book influenced a young man to commit a murder. The law used against the author targets those who glorify or incite criminal acts. The case has drawn national attention, with Mexico's president questioning the legal basis for the arrest. The outcome could set a precedent for how creative writing and literature are treated under the law when linked to real-world violence.",
+          "keyTerms": [
+            {
+              "term": "Inciting",
+              "definition": "Encouraging or causing someone to do something, often something unlawful."
+            }
+          ],
+          "disagreement": "The Mexican president has questioned the arrest and charges, while local prosecutors maintain that the author's work helped incite the crime.",
+          "update": null,
+          "importance": 3,
+          "image": "https://i.guim.co.uk/img/media/79c16018cf5b54468d011c9f2c9dd5a043559b6a/1510_0_5301_4245/master/5301.jpg?width=140&quality=85&auto=format&fit=max&s=8442b0684816dd74b8ea14a82a35ae31",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
+              "url": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-mideast",
+      "title": "World · Middle East",
+      "bricks": [
+        {
+          "id": "region-mideast-0",
+          "headline": "Trump, Israeli PM Eisenkot Discuss Iran and Gaza",
+          "summary": "President Donald Trump and Israeli Prime Minister Gadi Eisenkot met in Florida to discuss regional security. Trump said there are no immediate plans for military action against Iran. Global oil prices dropped following these comments.",
+          "whyItMatters": "Decisions about military action in the Middle East can change global gas prices and affect safety in the region.",
+          "explainer": "In his first meeting with Israel's new leader Gadi Eisenkot, President Trump addressed rising tensions in the Middle East. The two leaders discussed Iran, the ongoing war in Gaza, and violence in the West Bank. Following the talks, President Trump stated there were no immediate plans for further military strikes against Iran. This news calmed international energy markets, leading to a drop in the price of oil. The meeting marks a change in U.S. relations, as it is the first time President Trump has met with an Israeli leader other than Benjamin Netanyahu. The talks are expected to influence how the U.S. approaches the security situation in Syria and the ongoing conflict in Gaza.",
+          "keyTerms": [
+            {
+              "term": "Brent crude",
+              "definition": "A common type of oil that is used as a benchmark for setting global oil prices."
+            },
+            {
+              "term": "Strike",
+              "definition": "A military attack, often using aircraft or missiles, against a target."
+            }
+          ],
+          "disagreement": null,
+          "update": "President Trump stated there are no immediate plans for military action against Iran following his first meeting with the new Israeli prime minister.",
+          "importance": 9,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+              "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+              "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran"
+            },
+            {
+              "name": "BBC News",
+              "title": "What did Gadi Eisenkot and Donald Trump discuss in first meeting?",
+              "url": "https://www.bbc.co.uk/news/videos/crjee3qwk3kyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+              "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-1",
+          "headline": "Humanitarian Crisis in Gaza Deepens Amid Aid Blockade",
+          "summary": "A 12-day-old baby has died from cold as winter conditions worsen in Gaza. Aid organizations say the new Israeli government continues to block essential supplies, making survival difficult for civilians.",
+          "whyItMatters": "The lack of food, fuel, and medical supplies directly impacts the health and safety of civilians living in Gaza.",
+          "explainer": "The humanitarian situation in Gaza has become more dangerous due to severe winter weather and limited access to basic needs. Aid groups, including the World Central Kitchen, report that the new Israeli government has not relaxed strict import rules. These restrictions prevent food, heating fuel, and shelter materials from reaching those in need. International observers and humanitarian agencies warn that these limits are causing extreme suffering, noting that several children have recently died due to the cold and lack of proper medical care.",
+          "keyTerms": [
+            {
+              "term": "Blockade",
+              "definition": "When a country prevents goods or people from entering or leaving a specific area."
+            },
+            {
+              "term": "Hypothermia",
+              "definition": "A dangerous drop in body temperature that happens when someone is exposed to extreme cold."
+            }
+          ],
+          "disagreement": null,
+          "update": "Aid groups say the new Israeli government is still blocking essential supplies as a fifth child has died from cold-related causes this winter.",
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/cc1513c08ef3bcfafa90cb38ba82d0c7e6ef0e7e/333_0_3334_2667/master/3334.jpg?width=140&quality=85&auto=format&fit=max&s=159755883dcde32d955009d4222be244",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+              "url": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Cold weather inflicts more misery on Gaza - in pictures",
+              "url": "https://www.theguardian.com/world/gallery/2026/dec/23/cold-weather-winter-gaza-in-photos"
+            },
+            {
+              "name": "The Guardian",
+              "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+              "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-2",
+          "headline": "Iran Vows Revenge After Deadly Strike in Iraq",
+          "summary": "Iran promised a painful response after a strike killed three Iranians and an Iraqi militant in Iraq. Iran also fired missiles at a U.S. airbase in Kuwait in what it called a separate response to U.S. actions.",
+          "whyItMatters": "Rising tensions between Iran and the U.S. increase the risk of a wider conflict in the Middle East.",
+          "explainer": "Tensions between Iran and the United States escalated after a drone strike killed three Iranian citizens and one Iraqi militant on a highway in Iraq. Iran accused the U.S. of terrorism and violating Iraq's sovereignty. Following this, Iran launched missiles at a U.S. airbase in Kuwait. Iran claims these actions were a response to U.S. interference. The situation remains volatile as both sides accuse each other of violating international laws and attacking sovereign territories.",
+          "keyTerms": [
+            {
+              "term": "Sovereignty",
+              "definition": "The right of a country to have complete control over its own land and government."
+            },
+            {
+              "term": "Militant",
+              "definition": "A person who is part of a group that uses force or violence to achieve political goals."
+            }
+          ],
+          "disagreement": "Iran blames the U.S. for the deadly strike, but the U.S. has not officially commented on the specific event.",
+          "update": "Iran has vowed a painful revenge following the strike and has already launched missile attacks at a U.S. airbase in Kuwait.",
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/3f6e14d57a7bf8bf06e02156e9d52360fdecef00/338_0_4169_3335/master/4169.jpg?width=140&quality=85&auto=format&fit=max&s=459bfc8b2729669e40fe337931f200b4",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+              "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq"
+            },
+            {
+              "name": "BBC News",
+              "title": "Iran blames US for deadly drone strike in Iraq",
+              "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-3",
+          "headline": "UN Experts Urge Oman to Halt Deportations",
+          "summary": "UN human rights experts asked Oman not to send 11 Yemeni men back to their home country. The experts warned that returning the men to Yemen would put their lives at grave risk.",
+          "whyItMatters": "This affects the human rights and safety of individuals who are being held or processed by foreign governments.",
+          "explainer": "A panel of experts from the United Nations has asked the government of Oman to stop the planned deportation of 11 Yemeni men. These men were previously held at the Guantánamo Bay prison camp and were sent to live in Oman by the U.S. government in early 2025. The UN experts argue that the security situation in Yemen is currently too dangerous for the men to return safely. They believe that if the men are sent back, they could face serious harm or death.",
+          "keyTerms": [
+            {
+              "term": "Deportation",
+              "definition": "The act of sending a person back to their home country, often against their will."
+            },
+            {
+              "term": "Human rights",
+              "definition": "Basic rights and freedoms that belong to every person in the world."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/bf8be39b1eaf761918208077633ce664aa18c1f2/422_0_3640_2912/master/3640.jpg?width=140&quality=85&auto=format&fit=max&s=d148440a09bbfd165f42077f844b8e6c",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Human rights experts urge Oman to call off deportation of Guantánamo Yemenis",
+              "url": "https://www.theguardian.com/world/2026/dec/22/human-rights-experts-oman-deportation-guantanamo-yemenis"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-4",
+          "headline": "Hezbollah Protests Cause Traffic Chaos in Beirut",
+          "summary": "Supporters of Hezbollah blocked roads in Beirut with burning tires to protest against the group's disarmament. The demonstrations have disrupted travel to the city's airport and increased political tensions.",
+          "whyItMatters": "Roadblocks and civil unrest can limit access to essential services and disrupt the daily routines of people living in the city.",
+          "explainer": "Large protests in Lebanon's capital, Beirut, have caused significant traffic problems for residents. Protesters who support the political and militant group Hezbollah are burning tires and blocking roads as part of an effort to resist calls for the group to give up its weapons. These protests have made it difficult for travelers to get to the airport and have raised concerns about political stability in the country. The tension reflects a deep divide in Lebanon over the role and influence of Hezbollah.",
+          "keyTerms": [
+            {
+              "term": "Disarmament",
+              "definition": "The act of taking away or giving up weapons."
+            },
+            {
+              "term": "Civil unrest",
+              "definition": "Public protests or demonstrations that create disorder in a city or country."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+              "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "top-us",
+      "title": "Top Stories · United States",
+      "bricks": [
+        {
+          "id": "top-us-0",
+          "headline": "Winter Storms Complicate Holiday Travel Across U.S.",
+          "summary": "A massive winter storm is moving across the U.S., causing rainy and windy weather from the Midwest to the East Coast. Officials warn that these conditions will create difficult travel for millions of people during the busy holiday season.",
+          "whyItMatters": "This severe weather may cause major flight delays and dangerous road conditions for families traveling for the holidays.",
+          "explainer": "A significant winter storm system is currently moving across the United States, stretching from the Northwest into the Midwest and toward the East Coast. Meteorologists and travel officials are tracking these heavy rains, snow, and strong winds, noting that they could overlap with one of the busiest holiday travel weeks in decades. These conditions make driving hazardous and often lead to large-scale flight cancellations or delays. Travelers are advised to check their flight status frequently and remain cautious while driving, as the weather is expected to affect travel plans for millions of Americans attempting to reach their destinations in time for Christmas.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The storm is moving eastward today, bringing dangerous weather conditions to more parts of the country.",
+          "importance": 8,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26356801703432-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Blizzard conditions disrupt holiday travel in Midwest, while a tornado leaves 1 person dead in Texas",
+              "url": "https://www.pbs.org/newshour/nation/blizzard-conditions-disrupt-holiday-travel-in-midwest-while-a-tornado-leaves-1-person-dead-in-texas"
+            },
+            {
+              "name": "BBC News",
+              "title": "Severe weather threatens busy US holiday travel",
+              "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+              "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "News Wrap: Winter weather and storms make travel treacherous",
+              "url": "https://www.pbs.org/newshour/show/news-wrap-winter-weather-and-storms-make-travel-treacherous"
+            }
+          ]
+        },
+        {
+          "id": "top-us-1",
+          "headline": "Trump and Israeli Prime Minister Discuss War",
+          "summary": "President Donald Trump and new Israeli Prime Minister Gadi Eisenkot held their first face-to-face meeting. Both leaders confirmed they currently have no plans to take further military action against Iran.",
+          "whyItMatters": "Decisions about military action in the Middle East directly impact global security, oil prices, and the risk of wider regional conflict.",
+          "explainer": "President Donald Trump recently met with Israel's newly elected Prime Minister Gadi Eisenkot to discuss key regional issues, including the ongoing war and relationships with nations like Iran, Syria, and Lebanon. The meeting occurred shortly after Eisenkot took office. A major focus of the discussion was the potential for military escalation, with both leaders signaling that they do not intend to launch immediate strikes against Iran. This meeting is significant given the current political climate in Israel and the complex security challenges facing the Middle East, which influence U.S. foreign policy and international stability.",
+          "keyTerms": [
+            {
+              "term": "Prime Minister",
+              "definition": "The head of government in countries with a parliamentary system."
+            }
+          ],
+          "disagreement": null,
+          "update": "The two leaders have explicitly stated they do not plan to take immediate military action against Iran.",
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+              "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+              "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "What's at stake as Israel's Eisenkot meets with Trump",
+              "url": "https://www.pbs.org/newshour/show/israeli-prime-minister-visit"
+            }
+          ]
+        },
+        {
+          "id": "top-us-2",
+          "headline": "Trump Administration Plans Sale of Red Cross Headquarters",
+          "summary": "The Trump administration is moving to sell the historic American Red Cross headquarters to the president's library foundation for $25 million. Critics argue the price is far below the building's true value, while the administration maintains the sale is legal.",
+          "whyItMatters": "This sale involves a prominent building near the White House and raises questions about how government property is managed and sold.",
+          "explainer": "The Trump administration has announced plans to sell the historic American Red Cross headquarters, located near the White House, to a library foundation associated with the president. The sale price is set at $25 million, which critics claim is significantly lower than the site's actual assessed market value of $111 million. While some lawmakers have called the deal inappropriate or illegal, the administration asserts that they have followed all proper legal procedures for the transaction. This has sparked a debate in Washington D.C. regarding the use of federal land and buildings for private or personal foundation projects.",
+          "keyTerms": [],
+          "disagreement": "Critics claim the sale price is far below the property's market value, while the administration says the process is legal.",
+          "update": "The Trump administration has confirmed the deal is moving forward despite ongoing criticism.",
+          "importance": 7,
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6088890",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
+              "url": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq"
+            },
+            {
+              "name": "BBC News",
+              "title": "What we know about the planned sale of Red Cross HQ to Trump foundation",
+              "url": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+              "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump's plan to sell Red Cross HQ to his library foundation draws scrutiny",
+              "url": "https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny"
+            }
+          ]
+        },
+        {
+          "id": "top-us-3",
+          "headline": "New Law Tightens Rules on AI Chip Exports",
+          "summary": "Congress passed a law to limit the sale of advanced AI chips and manufacturing tools to foreign adversaries, specifically China. China and the European Union have criticized the move, with Beijing threatening to take counteractions to protect its companies.",
+          "whyItMatters": "These rules affect tech companies and may change how electronics and advanced artificial intelligence tools are made or sold globally.",
+          "explainer": "The United States has passed new legislation to restrict the export of sophisticated artificial intelligence chips and the machinery required to produce them. These controls are aimed at preventing countries deemed U.S. adversaries, primarily China, from obtaining technology that could be used for military or intelligence purposes. The European Union and China have expressed opposition to the new rules. Experts note that these restrictions could be difficult to enforce due to global supply chain complexities and potential loopholes. China has warned it will implement countermeasures to safeguard its technology industry from these restrictions.",
+          "keyTerms": [
+            {
+              "term": "Artificial Intelligence (AI)",
+              "definition": "Computer systems designed to perform tasks that usually require human intelligence."
+            },
+            {
+              "term": "Semiconductor",
+              "definition": "A material used to build computer chips that run everything from smartphones to missiles."
+            }
+          ],
+          "disagreement": null,
+          "update": "China has now issued a formal warning that it will take countermeasures to protect its businesses.",
+          "importance": 7,
+          "image": "https://www.pbs.org/newshour/app/uploads/2026/12/AP26343305354724-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "European Union and the Netherlands push back on new U.S. chip restrictions",
+              "url": "https://www.pbs.org/newshour/world/european-union-and-the-netherlands-push-back-on-new-u-s-chip-restrictions"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "China warns of countermeasures if U.S. proceeds with AI export controls",
+              "url": "https://www.pbs.org/newshour/world/china-warns-of-countermeasures-if-u-s-proceeds-with-ai-export-controls"
+            },
+            {
+              "name": "BBC News",
+              "title": "Why new US chip controls will be all but impossible to enforce",
+              "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "What a new bill to restrict AI chip exports means for the U.S. and China",
+              "url": "https://www.pbs.org/newshour/show/what-a-new-bill-to-restrict-ai-chip-exports-means-for-the-u-s-and-china"
+            }
+          ]
+        },
+        {
+          "id": "top-us-4",
+          "headline": "Legendary Actor and Director Clint Eastwood Dies at 96",
+          "summary": "Clint Eastwood, a famous actor and Oscar-winning director, has died at age 96. Known for his roles in Westerns and the 'Dirty Harry' films, he was a major figure in the history of American cinema.",
+          "whyItMatters": "The death of a major cultural icon marks the end of a significant era in the American entertainment industry.",
+          "explainer": "Clint Eastwood was a highly influential figure in Hollywood, transitioning from a famous actor in the Western genre to a respected director. Throughout his long career, he directed and starred in films that earned multiple Academy Awards, including 'Unforgiven.' He is remembered by peers and fans worldwide for his long-standing impact on film, spanning seven decades. Tributes have poured in from other major stars who worked with him or were inspired by his dedication to storytelling both in front of and behind the camera.",
+          "keyTerms": [
+            {
+              "term": "Oscar",
+              "definition": "A prestigious award given annually for excellence in the film industry."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2011-11-04T000000Z_835621964_GM1E7B410VN01_RTRMADP_3_USA-1024x827.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "From Arnold Schwarzenegger to Martin Scorsese, tributes pour in for Clint Eastwood",
+              "url": "https://www.pbs.org/newshour/arts/from-arnold-schwarzenegger-to-martin-scorsese-tributes-pour-in-for-clint-eastwood"
+            },
+            {
+              "name": "BBC News",
+              "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+              "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
+              "url": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "In pictures: Clint Eastwood's life on screen and off",
+              "url": "https://www.bbc.co.uk/news/articles/cly2nxk1dxgo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
+              "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Clint Eastwood, 'Dirty Harry' actor and Oscar-winning director of 'Unforgiven,' has died at 96",
+              "url": "https://www.pbs.org/newshour/arts/clint-eastwood-dirty-harry-actor-and-oscar-winning-director-of-unforgiven-has-died-at-96"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-us",
+      "title": "Politics · United States",
+      "bricks": [
+        {
+          "id": "politics-us-0",
+          "headline": "China warns of consequences over new U.S. chip laws",
+          "summary": "Congress passed a law to limit the sale of advanced computer chips and manufacturing gear to China. China warned it may take actions against U.S. companies in response. The European Union also expressed regret over the new U.S. restrictions.",
+          "whyItMatters": "These trade rules could affect the price and availability of technology products and may impact the global economy.",
+          "explainer": "Semiconductor chips are small, powerful pieces of hardware inside almost every modern electronic device, from smartphones to cars and military equipment. The U.S. government passed new legislation to stop foreign adversaries, specifically China, from obtaining the most advanced AI chips and the tools needed to build them. The goal is to prevent competitors from gaining a lead in military technology. China has called these actions 'frantic' and promised to use countermeasures to protect its own companies. Trade experts suggest this could lead to a 'chip war' that disrupts global supply chains, making it harder or more expensive for everyday consumers to buy electronic devices.",
+          "keyTerms": [
+            {
+              "term": "Semiconductor",
+              "definition": "A material used to make the tiny electronic parts that power computers and modern gadgets."
+            },
+            {
+              "term": "Countermeasures",
+              "definition": "Actions taken by one country to offset or respond to the actions of another."
+            }
+          ],
+          "disagreement": null,
+          "update": "China has now issued a formal warning that it will take countermeasures following the passage of the U.S. legislation.",
+          "importance": 7,
+          "image": "https://www.pbs.org/newshour/app/uploads/2026/12/AP26343305354724-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "European Union and the Netherlands push back on new U.S. chip restrictions",
+              "url": "https://www.pbs.org/newshour/world/european-union-and-the-netherlands-push-back-on-new-u-s-chip-restrictions"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "China warns of countermeasures if U.S. proceeds with AI export controls",
+              "url": "https://www.pbs.org/newshour/world/china-warns-of-countermeasures-if-u-s-proceeds-with-ai-export-controls"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "What a new bill to restrict AI chip exports means for the U.S. and China",
+              "url": "https://www.pbs.org/newshour/show/what-a-new-bill-to-restrict-ai-chip-exports-means-for-the-u-s-and-china"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-1",
+          "headline": "Congress members challenge sale of Red Cross building",
+          "summary": "The Trump administration plans to sell the American Red Cross headquarters to a foundation for the president's future library. The sale price is 25 million dollars, though the building is valued at 111 million dollars. Democrats in Congress plan to block the sale.",
+          "whyItMatters": "The deal involves public property and raises questions about how government assets are sold and used for private interests.",
+          "explainer": "The General Services Administration, which manages government buildings, reached a deal to sell the historic American Red Cross headquarters in Washington, D.C. The buyer is the Trump Library Foundation. President Trump stated the goal is to make the building part of the White House complex. However, critics and some members of Congress argue the sale price is far too low compared to the building's market value. Incoming Democratic leaders have labeled the transaction illegal and are planning oversight hearings to stop the transfer, claiming it is an improper use of taxpayer-owned property.",
+          "keyTerms": [],
+          "disagreement": "Democrats claim the sale is illegal and undervalued, while the Trump administration maintains the building is needed for a White House expansion.",
+          "update": null,
+          "importance": 6,
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6088918",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Groups raise concerns about Trump's plan to sell Red Cross building to his foundation",
+              "url": "https://www.npr.org/2026/12/23/nx-s1-6088918/groups-raise-concerns-about-trumps-plan-to-sell-red-cross-building-to-his-foundation"
+            },
+            {
+              "name": "NPR",
+              "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
+              "url": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump's plan to sell Red Cross HQ to his library foundation draws scrutiny",
+              "url": "https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny"
+            },
+            {
+              "name": "NPR",
+              "title": "Rep. Jamie Raskin talks about Democrats' plan to stop Red Cross headquarters sale",
+              "url": "https://www.npr.org/2026/12/22/nx-s1-6088834/rep-jamie-raskin-talks-about-democrats-plan-to-stop-red-cross-headquarters-sale"
+            },
+            {
+              "name": "NPR",
+              "title": "Democrats plan to fight Red Cross building sale",
+              "url": "https://www.npr.org/2026/12/22/nx-s1-6088900/democrats-plan-to-fight-red-cross-building-sale"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump says his library foundation is buying Red Cross headquarters for White House expansion project",
+              "url": "https://www.pbs.org/newshour/politics/trump-says-his-library-foundation-is-buying-red-cross-headquarters-for-white-house-expansion-project"
+            },
+            {
+              "name": "NPR",
+              "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
+              "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-2",
+          "headline": "Trump and Israeli leader discuss regional wars",
+          "summary": "President Trump held his first meeting with Israeli Prime Minister Gadi Eisenkot. The two leaders discussed ongoing conflicts in Iran, Syria, Lebanon, and Gaza. Both leaders said they do not plan to strike Iran at this time.",
+          "whyItMatters": "Decisions about military action in the Middle East can affect global oil prices, international relations, and the safety of people in the region.",
+          "explainer": "President Trump and Prime Minister Gadi Eisenkot met in Florida to talk about security in the Middle East. This meeting is significant because it is their first face-to-face discussion since Eisenkot became Israel's new leader. The leaders focused on how to handle the wars in Gaza and surrounding areas, as well as tensions with Iran. By stating they do not plan to attack Iran soon, the leaders signaled an attempt to lower the chance of a larger regional war for now.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Trump and Eisenkot held their first face-to-face meeting, where they agreed not to strike Iran for now.",
+          "importance": 8,
+          "image": "https://www.pbs.org/newshour/app/uploads/2026/12/AP26356796414515-1024x683.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+              "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks",
+              "url": "https://www.pbs.org/newshour/world/trump-and-israels-eisenkot-will-meet-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-3",
+          "headline": "U.S. and Brazil settle ambassador dispute",
+          "summary": "The U.S. and Brazil have agreed to recognize each other's ambassadors. The agreement follows months of diplomatic tension. Secretary of State Marco Rubio and Brazil's Foreign Minister confirmed the plan by phone on Tuesday.",
+          "whyItMatters": "Better relations between these two large nations can help improve trade and cooperation on regional issues.",
+          "explainer": "Diplomacy involves countries talking to each other to solve problems. When countries have 'friction,' it means their leaders are having a hard time agreeing on policy, which can lead to blocked trade or travel. By agreeing to accept each other's ambassadors, the U.S. and Brazil are resetting their relationship. This process means both countries will now allow official representatives to live and work in the other country, which makes it easier for the two governments to talk and solve future disagreements.",
+          "keyTerms": [
+            {
+              "term": "Ambassador",
+              "definition": "An official sent by one country to live in another as a representative."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26348040327902-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "U.S. and Brazil recognize each other's ambassadors, easing months of tension",
+              "url": "https://www.pbs.org/newshour/politics/u-s-and-brazil-recognize-each-others-ambassadors-easing-months-of-tension"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-us",
+      "title": "Economy · United States",
+      "bricks": [
+        {
+          "id": "economy-us-0",
+          "headline": "Inflation rises, hurting U.S. consumer confidence",
+          "summary": "Prices rose more than expected last month, staying above the Federal Reserve's goals. This news has made some Americans feel less confident about the country's economy. High interest rates remain a concern as investors watch for future changes.",
+          "whyItMatters": "Higher prices mean families have less money to spend on everyday needs, and high interest rates make it more expensive to borrow money for things like cars or houses.",
+          "explainer": "The Federal Reserve is the central bank of the United States. Its job is to keep prices stable and the economy healthy. When the Fed sees inflation, or rising prices, it often raises interest rates to slow down spending. Recent data shows that prices climbed 3.8% last month, which is higher than what the Fed wants. Because prices are still going up, investors are worried about the future. This news also affects regular people because it means their money does not buy as much as it did before. It is also linked to the cost of borrowing, which stays high as long as the Fed tries to fight inflation.",
+          "keyTerms": [
+            {
+              "term": "Inflation",
+              "definition": "A general increase in prices that makes the value of money go down."
+            },
+            {
+              "term": "Federal Reserve",
+              "definition": "The central bank of the U.S. that manages the country's money and interest rates."
+            }
+          ],
+          "disagreement": null,
+          "update": "New data shows inflation rose 3.8% last month, which is higher than experts expected.",
+          "importance": 8,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26356191500196-1024x683.jpg",
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
+              "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above the central bank's target",
+              "url": "https://www.pbs.org/newshour/economy/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-the-central-banks-target"
+            },
+            {
+              "name": "CNBC",
+              "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+              "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+            },
+            {
+              "name": "CNBC",
+              "title": "Our top 10 things to watch in the stock market Wednesday",
+              "url": "https://www.cnbc.com/investingclub/2026/12/23/our-top-10-things-to-watch-in-the-stock-market-wednesday.html"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-1",
+          "headline": "New U.S. home sales drop to four-year low",
+          "summary": "Sales of newly built homes fell 11.1% in November. This is the lowest number of sales seen in more than four years. High costs continue to make it hard for many people to buy houses.",
+          "whyItMatters": "Fewer people buying homes can slow down the construction industry and might signal that the overall economy is struggling.",
+          "explainer": "A new home sale happens when a contract is signed for a house that is not yet built or is currently being built. When these sales drop, it often means that people are choosing not to buy or cannot afford to buy new homes. Several factors contribute to this, including high home prices and interest rates on mortgages. When the housing market slows down, it affects builders, real estate agents, and many other businesses linked to building and decorating homes. This decline to a four-year low is a significant change in the housing market.",
+          "keyTerms": [
+            {
+              "term": "Mortgage",
+              "definition": "A special loan used to buy a home or land."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "U.S. new home sales drop to more than four-year low in November",
+              "url": "https://www.cnbc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november.html"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-2",
+          "headline": "Children receive SpaceX shares in Trump Accounts",
+          "summary": "Millions of children with Trump Accounts have received two shares of SpaceX stock. This gift includes one share from the rocket company and one matched by its CEO. These accounts are a new way for children to hold assets.",
+          "whyItMatters": "This distribution introduces millions of families to the stock market, though it also creates new questions about how these specific accounts work compared to traditional savings plans.",
+          "explainer": "Trump Accounts are a financial product that allows children to hold investments like stocks. The recent distribution of SpaceX shares is part of an initiative where the rocket company and its leader donated stock to these accounts. For parents, this raises questions about how these accounts differ from 529 plans, which are tax-advantaged accounts meant for education expenses. Managing stock investments carries risks, as the value of companies like SpaceX can go up or down depending on the market and the success of their space missions.",
+          "keyTerms": [
+            {
+              "term": "Stock",
+              "definition": "A small piece of ownership in a company."
+            },
+            {
+              "term": "529 Plan",
+              "definition": "A savings plan designed to help families set aside money for future college or school costs."
+            }
+          ],
+          "disagreement": null,
+          "update": "The distribution of shares was completed earlier than some had expected.",
+          "importance": 5,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7987x5325+0+0/resize/7987x5325!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F26%2Fc3530c7e41aab913e718761d4398%2Fap26355750394839.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+              "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children"
+            },
+            {
+              "name": "CNBC",
+              "title": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
+              "url": "https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nfl",
+      "title": "Sports · NFL",
+      "bricks": [
+        {
+          "id": "sports-nfl-0",
+          "headline": "Eagles QB Joe Milton out for season",
+          "summary": "Philadelphia Eagles quarterback Joe Milton III will miss the rest of the season. He is suffering from a high ankle sprain.",
+          "whyItMatters": "The loss of a starting quarterback forces teams to rely on backup players, which often changes the team's chances of winning games.",
+          "explainer": "A high ankle sprain occurs when the ligaments above the ankle joint are stretched or torn. Unlike a common low ankle sprain, a high ankle sprain often requires a much longer recovery period because these ligaments hold the two bones of the lower leg together. For a professional football player, this injury makes it nearly impossible to plant their foot firmly to throw the ball or run effectively. Because of the limited time remaining in the NFL season, the team has confirmed that Milton will not be able to return to the field before the final games.",
+          "keyTerms": [
+            {
+              "term": "High ankle sprain",
+              "definition": "An injury to the ligaments above the ankle that connect the two lower leg bones."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1220/r1762572_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Eagles QB Joe Milton's season over due to high ankle sprain",
+              "url": "https://www.espn.com/nfl/story/_/id/50867307/eagles-qb-joe-milton-season-due-ankle-injury"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-1",
+          "headline": "Annabel Bowlen, wife of late Broncos owner, dies at 74",
+          "summary": "Annabel Bowlen has died at the age of 74. She was the wife of the late Denver Broncos owner Pat Bowlen.",
+          "whyItMatters": "This marks the end of an era for the family that owned the Denver Broncos for many years.",
+          "explainer": "Annabel Bowlen was a significant figure in the history of the Denver Broncos organization. Her husband, Pat Bowlen, purchased the team in 1984 and helped it become one of the most successful franchises in the NFL during his tenure. After Pat Bowlen was diagnosed with Alzheimer's disease, Annabel took a prominent role in advocating for Alzheimer's awareness and research. She remained a well-known presence in the Denver community and around the NFL until her passing this week.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2018/0627/r392673_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Annabel Bowlen, wife of late Broncos owner Pat, dies at 74",
+              "url": "https://www.espn.com/nfl/story/_/id/50861198/annabel-bowlen-wife-late-broncos-owner-pat-dies-74"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nba",
+      "title": "Sports · NBA",
+      "bricks": [
+        {
+          "id": "sports-nba-0",
+          "headline": "NBA Approves New Team in Las Vegas",
+          "summary": "NBA owners voted to add a new team in Las Vegas. The team will be owned by Nancy and Bill Laurie. The expansion is part of a plan to grow the league into more cities.",
+          "whyItMatters": "This move changes the makeup of the NBA and will create new jobs and entertainment opportunities in the Las Vegas area.",
+          "explainer": "The NBA board of governors has officially voted to award an expansion team to Las Vegas. This marks a major moment for the league, which is currently looking to increase the number of teams competing each season. The new franchise will be led by owners Nancy Walton Laurie and Bill Laurie. Expansion teams like this usually go through a long process of building staff, a home arena, and a roster of players before joining the league schedule. This growth is expected to impact the league's layout and regional travel for other teams.",
+          "keyTerms": [
+            {
+              "term": "Expansion team",
+              "definition": "A brand new professional sports team added to an existing league."
+            },
+            {
+              "term": "Board of governors",
+              "definition": "A group made up of the owners of every team that makes major rules for the league."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 9,
+          "image": "https://a.espncdn.com/photo/2026/1025/r1736092_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "NBA owners unanimously approve Las Vegas expansion team",
+              "url": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team"
+            },
+            {
+              "name": "ESPN",
+              "title": "FAQ: Everything we know about Vegas and Seattle expansion, plus NBA's next steps",
+              "url": "https://www.espn.com/nba/story/_/id/50801947/expansion-las-vegas-seattle-ownership-updates"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-1",
+          "headline": "Bucks Fire General Manager Jon Horst",
+          "summary": "The Milwaukee Bucks fired general manager Jon Horst. The team made the decision after the NBA suspended him for breaking salary cap rules in a recent trade.",
+          "whyItMatters": "The change in leadership could impact the team's strategy and performance for the rest of the season.",
+          "explainer": "The Milwaukee Bucks have dismissed general manager Jon Horst following an investigation by the NBA. Horst was previously suspended by the league for his role in a deal to acquire Gary Trent Jr. The NBA found that the team tried to get around the league's salary cap, which is a set limit on how much money a team can spend on player contracts. By firing their top executive, the Bucks are now searching for a new leader to manage their player roster and future trades.",
+          "keyTerms": [
+            {
+              "term": "Salary cap",
+              "definition": "A rule that limits the total amount of money teams can pay their players."
+            },
+            {
+              "term": "General manager",
+              "definition": "The person who manages a team's roster, player trades, and hiring."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2024/0125/r1282026_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bucks fire GM Jon Horst in wake of suspension over Gary Trent Jr. deal",
+              "url": "https://www.espn.com/nba/story/_/id/50862295/bucks-fire-gm-horst-wake-suspension-trent-deal"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-2",
+          "headline": "Mavericks Beat Short-Handed Warriors",
+          "summary": "The Dallas Mavericks defeated the Golden State Warriors 128-118 on Tuesday. The Warriors rested star players Stephen Curry and Draymond Green during the loss.",
+          "whyItMatters": "Resting key players is a common strategy to keep stars healthy for a long season, but it impacts the team's ability to win individual games.",
+          "explainer": "In a regular-season game, the Dallas Mavericks secured a win against the Golden State Warriors. Cooper Flagg led the Mavericks with 29 points. The Warriors chose to sit several veteran stars, including Stephen Curry, Draymond Green, and Al Horford, to manage their fatigue during a busy part of the schedule. Teams often rest players to prevent injuries when they have multiple games in a row.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763534_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Warriors rest Stephen Curry, Draymond Green, Al Horford in loss to Mavericks",
+              "url": "https://www.espn.com/nba/story/_/id/50861397/warriors-sit-curry-green-horford-tuesday-vs-mavericks"
+            },
+            {
+              "name": "ESPN",
+              "title": "Cooper Flagg has 29 points to lead Mavericks past Warriors without Curry",
+              "url": "http://www.espn.com/nba/recap?gameId=401910171"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-wnba",
+      "title": "Sports · WNBA",
+      "bricks": [
+        {
+          "id": "sports-wnba-0",
+          "headline": "U.S. Senate Honors WNBA Champion Valkyries",
+          "summary": "The U.S. Senate passed a resolution to honor the WNBA champion Valkyries. The team was also invited to the California State Capitol.",
+          "whyItMatters": "This formal recognition highlights the team's achievement and its impact on the local community.",
+          "explainer": "The United States Senate passed a resolution to officially recognize the WNBA champion Valkyries. A resolution is a formal statement of opinion or intent by a legislative body. This vote followed an earlier attempt that did not succeed. In addition to the Senate recognition, the franchise has received an invitation to visit the California State Capitol, which is the building where state lawmakers meet. These actions serve as public honors for the team's victory and success during the most recent basketball season.",
+          "keyTerms": [
+            {
+              "term": "Resolution",
+              "definition": "A formal document or statement passed by a group like the Senate to show support or approval."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1219/r1761792_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "U.S. Senate unanimously passes resolution to honor Valkyries for WNBA title",
+              "url": "https://www.espn.com/wnba/story/_/id/50822046/golden-state-valkyries-visit-california-state-capitol"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-1",
+          "headline": "Diana Taurasi Named Hall of Fame Candidate",
+          "summary": "WNBA star Diana Taurasi is among the first-time candidates for the Basketball Hall of Fame. She is a former No. 1 overall pick and league MVP.",
+          "whyItMatters": "Being a candidate for the Hall of Fame recognizes a player's significant legacy and influence on the sport of basketball.",
+          "explainer": "Diana Taurasi has been named a first-time candidate for the Naismith Memorial Basketball Hall of Fame. The Hall of Fame honors the greatest players, coaches, and contributors in basketball history. To be considered, candidates must have made a lasting impact on the game. Taurasi was selected as a No. 1 overall draft pick earlier in her career and has won the league MVP award. Being a candidate is a major milestone in a professional athlete's career, reflecting her long-term performance and success on the court.",
+          "keyTerms": [
+            {
+              "term": "Hall of Fame",
+              "definition": "A museum or group that honors people who have achieved the highest levels of success in a sport."
+            },
+            {
+              "term": "MVP",
+              "definition": "The Most Valuable Player award given to the best performing player in a league."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1221/r1763027_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Diana Taurasi, Derrick Rose among first-time Hall of Fame candidates",
+              "url": "https://www.espn.com/nba/story/_/id/50860920/diana-taurasi-derrick-rose-1st-naismith-hof-candidates"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-2",
+          "headline": "A'ja Wilson Announces Engagement and Pregnancy",
+          "summary": "WNBA star A'ja Wilson and NBA player Bam Adebayo shared that they are engaged. The couple is also expecting their first child.",
+          "whyItMatters": "This is a personal life event for two well-known professional athletes.",
+          "explainer": "Professional basketball players A'ja Wilson of the WNBA and Bam Adebayo of the NBA have announced they are engaged to be married. They also shared that they are expecting their first child together. These personal announcements are shared with fans and the public to communicate updates about the athletes' lives outside of their professional basketball careers.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 2,
+          "image": "https://a.espncdn.com/photo/2026/1219/r1761978_608x342_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "A'ja Wilson, Bam Adebayo announce they're engaged and expecting first child",
+              "url": "https://www.espn.com/wnba/story/_/id/50828013/aja-wilson-bam-adebayo-pregnant-engaged"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mlb",
+      "title": "Sports · MLB",
+      "bricks": [
+        {
+          "id": "sports-mlb-0",
+          "headline": "Angels Narrow Search for Baseball Operations Leader",
+          "summary": "The Los Angeles Angels have shortened their list of people being considered to lead their baseball operations. The team's new owners are looking for a new leader to guide the club.",
+          "whyItMatters": "The person hired for this role will make major decisions about the team's roster, which directly affects the Angels' future success and competitiveness.",
+          "explainer": "Baseball operations are the business and strategy side of a professional baseball team. This department is responsible for scouting, drafting, and signing players to build the team roster. They also hire coaches and decide on the team's overall strategy. When a team searches for a new leader for this department, they are looking for someone who can effectively manage these tasks to win more games. The Angels' ownership is currently working through this hiring process to find someone who can improve the team's performance. This position is vital for fans because the success of the team often depends on the quality of the decisions made by these leaders.",
+          "keyTerms": [
+            {
+              "term": "Baseball Operations",
+              "definition": "The part of a team that handles scouting, player contracts, and building the team's roster."
+            }
+          ],
+          "disagreement": null,
+          "update": "The team has further reduced its list of candidates to lead baseball operations.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2020/0506/r695896_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Angels significantly pare down candidate list for head of baseball ops",
+              "url": "https://www.espn.com/mlb/story/_/id/50838704/sources-angels-pare-candidate-list-head-baseball-ops"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-1",
+          "headline": "MLB Union Leader Defends Solidarity During Talks",
+          "summary": "A top official for the players' union said he disagrees with claims that Latino players might leave the group. The union chief called the idea offensive during ongoing contract talks.",
+          "whyItMatters": "Unity in the players' union is important because it changes how much leverage players have when negotiating their pay and working conditions with team owners.",
+          "explainer": "The Major League Baseball Players Association (MLBPA) is the union that represents professional baseball players. A union is a group of workers who join together to negotiate with employers for better pay and safe working conditions. During labor disputes, owners and players often disagree on money and league rules. If a union stays together, they have more power to reach a fair deal. Recently, there has been tension regarding whether certain groups of players would remain part of the union. A top union official stated that he is confident in the unity of all players, including Latino players, during these contract negotiations.",
+          "keyTerms": [
+            {
+              "term": "Union",
+              "definition": "A group of workers who organize to negotiate with employers for better pay and benefits."
+            },
+            {
+              "term": "Labor Dispute",
+              "definition": "A disagreement between employees and management regarding pay or working conditions."
+            }
+          ],
+          "disagreement": null,
+          "update": "Union chief Bruce Meyer responded to claims about potential divisions within the player group.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/0218/r1616883_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "MLBPA's Meyer defends union solidarity after liaison to Latino players resigns",
+              "url": "https://www.espn.com/mlb/story/_/id/50822637/mlbpa-meyer-rips-owners-view-latino-players-break-ranks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nhl",
+      "title": "Sports · NHL",
+      "bricks": [
+        {
+          "id": "sports-nhl-0",
+          "headline": "Rangers Sign Tye Kartye to Extension",
+          "summary": "The New York Rangers signed Tye Kartye to a new four-year contract. Kartye joined the team in February and has since become one of their leading scorers.",
+          "whyItMatters": "This contract secures a key player for the team's offense for the next several seasons.",
+          "explainer": "The New York Rangers have extended the contract of forward Tye Kartye for four additional years. Kartye has been a productive member of the team since the organization claimed him off waivers in February. By keeping him on the roster, the Rangers ensure that one of their top scorers will remain with the team for the foreseeable future. Contract extensions are common in professional sports, allowing teams to maintain consistency in their player lineup while providing financial security for the athletes.",
+          "keyTerms": [
+            {
+              "term": "Waivers",
+              "definition": "A process where an NHL team makes a player available for other teams to pick up."
+            }
+          ],
+          "disagreement": null,
+          "update": "This follows yesterday's news regarding the contract agreement.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1222/r1763239_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Tye Kartye, among Rangers' leading scorers, agrees to 4-year extension",
+              "url": "https://www.espn.com/nhl/story/_/id/50858473/rangers-forward-tye-kartye-agrees-4-year-extension"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-1",
+          "headline": "Stars Forward Jason Robertson Injured",
+          "summary": "Dallas Stars forward Jason Robertson left a game against the Calgary Flames early. He suffered a lower-body injury in the first period. Robertson is currently the team's leading scorer.",
+          "whyItMatters": "Losing a top scorer for any amount of time can make it much harder for the Stars to win games.",
+          "explainer": "Jason Robertson, a key offensive player for the Dallas Stars, left the ice during the first period of a 5-2 win against the Calgary Flames. He is dealing with a lower-body injury. As the team's leader in both goals and total points, Robertson is central to the Stars' scoring strategy. The team has not yet released a timeline for his return, leaving his status for upcoming games uncertain as he recovers.",
+          "keyTerms": [
+            {
+              "term": "Lower-body injury",
+              "definition": "A general term for an injury to the legs, feet, or hips."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763500_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Stars forward Jason Robertson exits win in first period with lower-body injury",
+              "url": "https://www.espn.com/nhl/story/_/id/50863951/stars-forward-robertson-exits-first-period-injury"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-2",
+          "headline": "Sharks Defeat Kraken 5-2",
+          "summary": "The San Jose Sharks beat the Seattle Kraken 5-2 on Tuesday. Kiefer Sherwood scored two goals to help the win. Meanwhile, Macklin Celebrini kept his scoring streak alive for 13 games.",
+          "whyItMatters": "The win adds two points to the Sharks' season total, while Celebrini's performance helps his individual stats.",
+          "explainer": "In a recent NHL matchup, the San Jose Sharks earned a victory over the Seattle Kraken. Kiefer Sherwood was a major factor in the win, recording two goals, including the one that gave the Sharks the lead in the second period. Additionally, young player Macklin Celebrini continued his impressive performance by extending his personal scoring streak to 13 consecutive games. The result reflects the team's recent efforts to climb in the standings as the regular season continues.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892992.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sherwood scores two goals as the Sharks beat the Kraken 5-2",
+              "url": "http://www.espn.com/nhl/recap?gameId=401892992"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cfb",
+      "title": "Sports · College Football",
+      "bricks": [
+        {
+          "id": "sports-cfb-0",
+          "headline": "New Law Affects College Athletes",
+          "summary": "The Protect College Sports Act will soon become law. The NCAA says it allows athletes in court battles to play a fifth year, but some coaches worry about new limits on international players.",
+          "whyItMatters": "This law changes the rules for how many years athletes can play and may impact the makeup of college rosters.",
+          "explainer": "The Protect College Sports Act recently passed the U.S. Senate and awaits the president's signature. The new law aims to create national standards for college sports. The NCAA states that it will specifically help athletes currently involved in lawsuits over their playing time by clearing them to compete for a fifth year. However, the law also introduces rules that cap roster spots for international players at 20 percent. Some coaches have spoken out against this, arguing that the rule is discriminatory toward athletes from other countries and could negatively impact their team building.",
+          "keyTerms": [
+            {
+              "term": "NCAA",
+              "definition": "The organization that manages most college sports in the United States."
+            },
+            {
+              "term": "Transfer Portal",
+              "definition": "A database where college athletes can place their names to show they want to change schools."
+            }
+          ],
+          "disagreement": null,
+          "update": "The NCAA confirmed the act will allow athletes in active lawsuits to play a fifth year, while coaches have raised concerns about the new limits on international players.",
+          "importance": 8,
+          "image": "https://a.espncdn.com/photo/2024/1008/r1398075_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "NCAA says PCSA clears disputed athletes to play fifth year",
+              "url": "https://www.espn.com/college-sports/story/_/id/50862393/ncaa-says-pcsa-clears-disputed-athletes-play-fifth-year"
+            },
+            {
+              "name": "ESPN",
+              "title": "UCLA coach Mick Cronin rips 'discriminatory' Protect College Sports Act",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50867017/ucla-coach-rips-discriminatory-protect-college-sports-act"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-1",
+          "headline": "Washington Wins Independence Bowl",
+          "summary": "Washington defeated Arizona State 41-23 in the Independence Bowl on Tuesday. Quarterback Demond Williams Jr. led the team by scoring two total touchdowns.",
+          "whyItMatters": "This bowl game win marks a successful end to the season for Washington fans.",
+          "explainer": "The Independence Bowl is one of the many college football games played after the regular season concludes. In this matchup, No. 19 Washington faced Arizona State, a team they previously played against in the Pac-12 conference. Washington took control of the game with a 41-23 victory. Demond Williams Jr. was a major factor in the win, throwing for 275 yards and one touchdown while also running for another score himself. The bowl game season continues through early January as teams wrap up their yearly schedules.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401874411.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "No. 19 Washington beats former Pac-12 foe Arizona State 41-23 in Independence Bowl",
+              "url": "http://www.espn.com/ncf/recap?gameId=401874411"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-2",
+          "headline": "Memphis Mourns Death of Football Player",
+          "summary": "Memphis defensive lineman Xavier Miles died Monday after a medical emergency. The incident took place at the school's football practice facility.",
+          "whyItMatters": "The sudden loss of a student-athlete affects the university community, teammates, and families deeply.",
+          "explainer": "Xavier Miles, a defensive lineman for the University of Memphis football team, passed away following a medical emergency that occurred at the team's practice site. The university confirmed the news in a formal statement. Such events are rare, but they trigger deep sadness across the campus and the broader college sports community as schools offer support to the player's teammates and family members during this time.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2019/1213/r641070_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Memphis DL Xavier Miles dies after medical emergency at facility",
+              "url": "https://www.espn.com/college-football/story/_/id/50859049/memphis-dl-xavier-miles-dies-medical-emergency-facility"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cbb",
+      "title": "Sports · College Basketball",
+      "bricks": [
+        {
+          "id": "sports-cbb-0",
+          "headline": "UConn's Silas Demary Jr. to have hand surgery",
+          "summary": "UConn guard Silas Demary Jr. will have surgery on his left hand. He is expected to be out for at least four to six weeks while he recovers.",
+          "whyItMatters": "The loss of a key player for over a month can impact a team's chances during their season.",
+          "explainer": "Silas Demary Jr., a guard for the University of Connecticut, sustained an injury to his left hand during a practice session. Medical staff determined that surgery is necessary to repair the damage. Following the operation, Demary Jr. will undergo a recovery period, with team doctors planning to reevaluate his progress in four to six weeks. This timeline means he will miss several games, forcing the coaching staff to adjust their lineup and strategy to compensate for his absence on the court during the peak of the college basketball season.",
+          "keyTerms": [
+            {
+              "term": "Guard",
+              "definition": "A basketball position usually played by a player who handles the ball and sets up plays."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763589_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "UConn's Silas Demary Jr. set for hand surgery, out at least 4-6 weeks",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50866480/uconn-silas-demary-jr-suffers-hand-injury-practice"
+            }
+          ]
+        },
+        {
+          "id": "sports-cbb-1",
+          "headline": "UCLA coach criticizes new college sports act",
+          "summary": "UCLA coach Mick Cronin says the Protect College Sports Act is unfair. He dislikes that it limits the number of international players on a team to 20 percent.",
+          "whyItMatters": "This act could change how college teams build their rosters and recruit players from other countries.",
+          "explainer": "The Protect College Sports Act is a proposal that aims to change how college athletic teams are managed. One part of this act would set a limit, or cap, on how many international players a team can have, restricted to 20 percent of the total roster. UCLA head coach Mick Cronin publicly stated that he believes this rule is discriminatory. This debate highlights ongoing discussions in college sports about how to regulate teams and provide fair opportunities for athletes coming from countries outside of the United States.",
+          "keyTerms": [
+            {
+              "term": "Roster",
+              "definition": "A list of the players who are on a specific sports team."
+            },
+            {
+              "term": "Discriminatory",
+              "definition": "Treating a person or group unfairly because of who they are or where they are from."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763614_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "UCLA coach Mick Cronin rips 'discriminatory' Protect College Sports Act",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50867017/ucla-coach-rips-discriminatory-protect-college-sports-act"
+            }
+          ]
+        },
+        {
+          "id": "sports-cbb-2",
+          "headline": "Hawaii defeats Alabama State 79-67",
+          "summary": "The Hawaii basketball team beat Alabama State on Tuesday night. Zack Davidson led the way with 20 points and 10 rebounds.",
+          "whyItMatters": "This win helps Hawaii improve its standing for the season.",
+          "explainer": "In a college basketball game played on Tuesday, the University of Hawaii secured a 79-67 victory over Alabama State. A standout performance came from player Zack Davidson, who recorded a double-double, meaning he achieved double-digit numbers in two statistics: points and rebounds. The win is a positive result for Hawaii as they continue through their schedule and attempt to build momentum for conference play later in the year.",
+          "keyTerms": [
+            {
+              "term": "Double-double",
+              "definition": "When a player reaches 10 or more in two different stats, like points and rebounds, in one game."
+            },
+            {
+              "term": "Rebound",
+              "definition": "When a player catches the ball after a missed shot by either team."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401925666.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Zack Davidson has 20 points and 10 rebounds as Hawaii takes down Alabama State 79-67",
+              "url": "http://www.espn.com/ncb/recap?gameId=401925666"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mls",
+      "title": "Sports · MLS",
+      "bricks": [
+        {
+          "id": "sports-mls-0",
+          "headline": "High TV Ratings for MLS Cup Final",
+          "summary": "The Vancouver Whitecaps' recent win in the MLS Cup final drew 1.3 million viewers. This is the largest television audience for the game in four years.",
+          "whyItMatters": "High viewership shows that more people are watching and interested in Major League Soccer.",
+          "explainer": "The MLS Cup is the championship game that decides which team wins the league trophy for the year. This year's final between the Vancouver Whitecaps and the New England Revolution was watched by 1.3 million people on television. Experts note that this is the highest number of viewers for the match in four years. Higher ratings often suggest that a league is growing in popularity and reaching more fans across the country. As more people watch the games, it can help the teams earn more money from sponsors and television deals, which helps them build better rosters and improve stadiums.",
+          "keyTerms": [
+            {
+              "term": "MLS Cup",
+              "definition": "The championship game that decides the winner of Major League Soccer."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1219/r1761857_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Whitecaps win in MLS Cup nears 1.3M viewers, biggest audience in 4 years",
+              "url": "https://www.espn.com/soccer/story/_/id/50862984/whitecaps-mls-cup-biggest-audience"
+            }
+          ]
+        },
+        {
+          "id": "sports-mls-1",
+          "headline": "Thomas Müller Criticizes MLS Player Effort",
+          "summary": "Vancouver Whitecaps player Thomas Müller stated that some MLS players lack hard work. He believes these players would not be in the league if they worked harder.",
+          "whyItMatters": "This criticism from a high-profile player highlights ongoing debates about the league's level of play and professional standards.",
+          "explainer": "Thomas Müller, a player for the Vancouver Whitecaps, shared his thoughts on the quality of the league. He said that some players in Major League Soccer do not work hard enough. According to Müller, if these players put in more effort, they would likely be playing in different leagues instead of MLS. His comments have started a conversation about how much effort players put into their training and games. This type of critique is common in sports as players and coaches share their views on how to improve the quality of play.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Thomas Müller spoke again about his belief that some MLS players do not work hard enough.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1219/r1762051_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Thomas Müller says some MLS players 'wouldn't play here' if they worked harder",
+              "url": "https://www.espn.com/soccer/story/_/id/50829342/thomas-muller-mls-players-work-cup-final-vancouver-whitecaps"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-epl",
+      "title": "Sports · Premier League",
+      "bricks": [
+        {
+          "id": "sports-epl-0",
+          "headline": "Manchester United struggles continue at bottom of league",
+          "summary": "Manchester United remains in last place after a loss to Arsenal. Experts and former players suggest the team faces a difficult time attracting new players to help avoid relegation. The club is currently looking at potential January transfers to improve its performance.",
+          "whyItMatters": "The team's poor performance affects the job security of staff and the emotional well-being of the club's large global fanbase.",
+          "explainer": "Manchester United is currently at the bottom of the Premier League table, which is the top division of English soccer. Being in last place means the team is at high risk of relegation, meaning they would be moved down to a lower league next season. Former players and experts have raised concerns about the club's ability to sign high-quality new players during the January transfer window due to these poor results. The club is evaluating potential new signings to help improve their standing before the season concludes.",
+          "keyTerms": [
+            {
+              "term": "Relegation",
+              "definition": "The process of moving a sports team to a lower league because they performed poorly."
+            },
+            {
+              "term": "Transfer window",
+              "definition": "A specific period during the year when soccer clubs can buy or sell players."
+            }
+          ],
+          "disagreement": null,
+          "update": "Manchester United remains at the bottom of the table, with ongoing discussions about their need for new players during the upcoming transfer period.",
+          "importance": 9,
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763542_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Transfer rumors, news: Monaco open to exit for Man United target Folarin Balogun",
+              "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man United should have had penalty in Crystal Palace defeat - KMI panel",
+              "url": "https://www.espn.com/soccer/story/_/id/50865886/manchester-united-crystal-palace-penalty-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man United should sign Robert Lewandowski to avoid relegation - Paul Scholes",
+              "url": "https://www.espn.com/soccer/story/_/id/50865573/man-united-robert-lewandowski-relegation-paul-scholes"
+            },
+            {
+              "name": "ESPN",
+              "title": "Transfer rumors, news: Man United revive pursuit of USMNT's Antonee Robinson",
+              "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt"
+            },
+            {
+              "name": "ESPN",
+              "title": "Can Manchester United's African stars save the club from relegation?",
+              "url": "https://www.espn.com/espn/story/_/id/50855812/manchester-united-mbeumo-diallo-premier-league-relegation"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man United's Arsenal loss leaves them bottom, but they can get out of this mess",
+              "url": "https://www.espn.com/soccer/story/_/id/50847289/man-united-relegation-premier-league-arsenal"
+            },
+            {
+              "name": "ESPN",
+              "title": "Sir Jim Ratcliffe's Man United dream has become a nightmare, and it could get worse",
+              "url": "https://www.espn.com/soccer/story/_/id/50847012/manchester-united-ratcliffe-relegation-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man United will struggle to attract new players in January - Wayne Rooney",
+              "url": "https://www.espn.com/soccer/story/_/id/50847429/manchester-united-transfers-wayne-rooney-alan-shearer"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-1",
+          "headline": "Manchester City awaits verdict on financial misconduct case",
+          "summary": "The appeal hearing for Manchester City regarding serious financial misconduct charges has finished. The club is now waiting for the final decision from the authorities.",
+          "whyItMatters": "The outcome of this case could lead to significant penalties, including fines or point deductions, which would impact the team's standing in the league.",
+          "explainer": "Manchester City has been involved in a legal process concerning allegations of financial misconduct. A special panel conducted hearings to review whether the club broke the league's financial rules. These rules are in place to ensure all teams operate with fairness and transparency regarding their budgets and spending. With the appeal hearings now closed, the club and its fans are waiting for an official ruling. The results could have major consequences for the club's future in the Premier League.",
+          "keyTerms": [
+            {
+              "term": "Financial misconduct",
+              "definition": "Acting in a way that breaks established rules regarding money and business operations."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://a.espncdn.com/photo/2026/1001/r1724393_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Man City charges: Appeal hearing ends, club awaits verdict",
+              "url": "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-2",
+          "headline": "Aston Villa extends unbeaten run after beating Chelsea",
+          "summary": "Aston Villa beat Chelsea 2-0 to extend their unbeaten streak to 12 games. The win leaves manager Unai Emery satisfied as the team prepares for a busy holiday schedule.",
+          "whyItMatters": "Aston Villa's strong form keeps them competitive at the top of the league standings, providing fans with a successful season.",
+          "explainer": "Aston Villa has continued a strong run of results in the Premier League, recently defeating Chelsea in a competitive match. Despite playing with 10 men for part of the game, Villa managed to win 2-0. This result marks 12 straight league games without a loss, keeping the team in a strong position for the rest of the season. Manager Unai Emery has expressed pride in the team's performance, as they prepare for several more games during the festive period.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Aston Villa maintains its positive momentum following the victory over Chelsea, which was part of yesterday's news cycle.",
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1221/r1763043_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "VAR review: Why João Gomes shouldn't have been sent off vs. Chelsea",
+              "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology"
+            },
+            {
+              "name": "ESPN",
+              "title": "Unai Emery: Aston Villa's win at Chelsea 'is my Christmas'",
+              "url": "https://www.espn.com/soccer/story/_/id/50851991/unai-emery-aston-villa-chelsea"
+            },
+            {
+              "name": "ESPN",
+              "title": "Ten-man Aston Villa survive VAR drama to beat Chelsea at Stamford Bridge",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401879202"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-laliga",
+      "title": "Sports · La Liga",
+      "bricks": [
+        {
+          "id": "sports-laliga-0",
+          "headline": "Barcelona Leads La Liga at Winter Break",
+          "summary": "Barcelona holds the top spot in La Liga as the league enters its winter break. Goalkeeper Joan García will miss time after suffering a broken nose during a win against Real Sociedad.",
+          "whyItMatters": "This result affects the standings and championship race for fans of the league's top team.",
+          "explainer": "La Liga is the top professional soccer league in Spain. It is currently at the halfway point of the season, known as the winter break. Barcelona is in first place, followed by Real Madrid and Atlético Madrid. During their most recent game, Barcelona won 3-0 against Real Sociedad thanks to two early goals from Raphinha. However, the team suffered a setback when their goalkeeper, Joan García, broke his nose after a collision with a teammate. He will need time to recover before he can return to the field.",
+          "keyTerms": [
+            {
+              "term": "La Liga",
+              "definition": "The top soccer league in Spain consisting of twenty professional teams."
+            },
+            {
+              "term": "Winter break",
+              "definition": "A short period in the middle of the season where teams stop playing league matches to rest."
+            }
+          ],
+          "disagreement": null,
+          "update": "Barcelona holds the top spot as the league enters its break, with news that goalkeeper Joan García is out with a broken nose.",
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1026/r1736644_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "LaLiga 2026-27 midseason awards: José Mourinho, Lamine Yamal among winners",
+              "url": "https://www.espn.com/soccer/story/_/id/50820474/laliga-awards-mourinho-yamal-real-madrid-barcelona"
+            },
+            {
+              "name": "ESPN",
+              "title": "Barcelona keeper Joan García suffers broken nose after collision with Cubarsí",
+              "url": "https://www.espn.com/soccer/story/_/id/50831566/barcelona-goalkeeper-joan-garcia-broken-nose-cubarsi"
+            },
+            {
+              "name": "ESPN",
+              "title": "Raphinha scores 2 early goals as Barça cruise to win over Real Sociedad",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401882762"
+            }
+          ]
+        },
+        {
+          "id": "sports-laliga-1",
+          "headline": "Real Madrid and Atlético Madrid Win Before Break",
+          "summary": "Real Madrid ended the year with a win led by two goals from Kylian Mbappé. Atlético Madrid also secured a 2-0 victory against Celta Vigo to move back into third place.",
+          "whyItMatters": "These wins impact the competitive race at the top of the league table for fans of these clubs.",
+          "explainer": "Real Madrid and Atlético Madrid are two of the most successful clubs in Spanish soccer. In their final games before the winter break, both teams earned wins to stay near the top of the standings. Kylian Mbappé scored twice for Real Madrid in a win against Deportivo La Coruña. Meanwhile, Atlético Madrid beat Celta Vigo 2-0 with goals from Marcos Llorente and Dávid Hancko. These results keep the teams close to league-leader Barcelona as the competition takes a temporary pause.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Kylian Mbappé scored twice for Real Madrid in his final game of the year, while Atlético Madrid also earned a win.",
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1220/r1762577_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Mourinho defends Vini Jr. benching as Mbappé brace lifts Real Madrid",
+              "url": "https://www.espn.com/soccer/story/_/id/50842722/mourinho-defends-vinicius-junior-benching-madrid-win"
+            },
+            {
+              "name": "ESPN",
+              "title": "Mbappé scores twice as Real Madrid top Deportivo to keep pace with Barcelona",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401882763"
+            },
+            {
+              "name": "ESPN",
+              "title": "Atlético Madrid return to winning ways with 2-0 win over Celta Vigo",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401882764"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-bundesliga",
+      "title": "Sports · Bundesliga",
+      "bricks": [
+        {
+          "id": "sports-bundesliga-0",
+          "headline": "Arsenal Plans Bid for Antonio Nusa",
+          "summary": "Arsenal is reportedly ready to pay 100 million euros to sign Antonio Nusa from RB Leipzig. This would be a record amount for the club.",
+          "whyItMatters": "Large transfer fees show how much clubs value young players and can impact future team performance.",
+          "explainer": "In professional soccer, a transfer fee is the money one club pays another to sign a player who is still under contract. When a club like Arsenal is prepared to pay a very high amount, such as 100 million euros, it shows they believe the player will significantly help them win games in the future. Antonio Nusa currently plays for RB Leipzig, a team in Germany's top league, the Bundesliga. If this deal goes through, it would be the highest price Arsenal has ever paid for a single player.",
+          "keyTerms": [
+            {
+              "term": "Transfer fee",
+              "definition": "The money a club pays to another club to sign a player."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762950_2_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Transfer rumors, news: Arsenal prepared to sign Antonio Nusa in club-record deal",
+              "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-seriea",
+      "title": "Sports · Serie A",
+      "bricks": [
+        {
+          "id": "sports-seriea-0",
+          "headline": "Pulisic reaches goal milestone for AC Milan",
+          "summary": "Christian Pulisic scored his 50th goal for AC Milan in a recent game. The match against Como ended in a 1-1 tie.",
+          "whyItMatters": "This result affects AC Milan's position in the league standings.",
+          "explainer": "AC Milan played against Como in a Serie A soccer match that ended in a draw. A draw means both teams scored the same number of goals and finished with no winner. During this game, AC Milan player Christian Pulisic reached a personal milestone by scoring his 50th goal for the club. Serie A is the top professional soccer league in Italy, featuring many of the best teams and players in the world. Performance in these league matches determines the final rankings at the end of the season.",
+          "keyTerms": [
+            {
+              "term": "Draw",
+              "definition": "A game where both teams end with the same score."
+            },
+            {
+              "term": "Serie A",
+              "definition": "The top professional soccer league in Italy."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1219/r1762009_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "USMNT star Christian Pulisic scores 50th AC Milan goal in draw with Como",
+              "url": "https://www.espn.com/soccer/story/_/id/50828608/christian-pulisic-milan-usmnt-como"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-ucl",
+      "title": "Sports · Champions League",
+      "bricks": []
+    },
+    {
+      "id": "sports-ligamx",
+      "title": "Sports · Liga MX",
+      "bricks": [
+        {
+          "id": "sports-ligamx-0",
+          "headline": "Ten Players Banned for Match-Fixing",
+          "summary": "The Mexican Football Federation suspended ten players from lower leagues. They received bans for betting on games and fixing match results.",
+          "whyItMatters": "Match-fixing harms the fairness of sports and can lead to people losing trust in the games they watch.",
+          "explainer": "The Mexican Football Federation has issued long suspensions to ten soccer players who played in the country's second and third divisions. These players were found to be involved in match-fixing, which means they influenced the outcome of a game on purpose to profit from betting. In total, the group received bans that add up to 100 years. Match-fixing is considered a serious violation of sporting rules because it ruins the competition and fairness of the game. Sports leagues use strict rules to make sure players are not betting on matches or trying to change game results for money.",
+          "keyTerms": [
+            {
+              "term": "Match-fixing",
+              "definition": "The act of dishonestly changing the result of a sports game."
+            },
+            {
+              "term": "Suspended",
+              "definition": "When a player is officially told they cannot play for a set amount of time."
+            }
+          ],
+          "disagreement": null,
+          "update": "The total length of the bans has been clarified as a combined 100 years for the ten players.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2023/0727/r1202966_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Mexico federation suspends 10 players over match-fixing",
+              "url": "https://www.espn.com/soccer/story/_/id/50856838/mexico-federation-suspends-10-players-match-fixing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-f1",
+      "title": "Sports · Formula 1",
+      "bricks": [
+        {
+          "id": "sports-f1-0",
+          "headline": "Ferrari Considers New Boss Candidates",
+          "summary": "Ferrari is looking for a new leader to replace Fred Vasseur. Several people in the racing world are being considered for the job.",
+          "whyItMatters": "The team principal makes decisions that directly affect the car's performance and the team's chances of winning races.",
+          "explainer": "A team principal is the top boss of a Formula 1 team. They oversee everything from the engineering of the car to the strategies used during a race. Ferrari is currently exploring who should take this role next, with experts looking at leaders from other racing series like MotoGP and other F1 teams. The choice of a new leader is a big deal because it shapes how the team builds its future cars and works with its drivers. Fans often watch these changes closely because they can signal if a team will become faster or if it will struggle to keep up with rivals.",
+          "keyTerms": [
+            {
+              "term": "Team Principal",
+              "definition": "The person in charge of managing an entire Formula 1 racing team."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1218/r1761562_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Who will be Ferrari's next F1 boss? Rivola, Horner and the leading candidates",
+              "url": "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner"
+            }
+          ]
+        },
+        {
+          "id": "sports-f1-1",
+          "headline": "Debate Over Formula 1's 2026 Rules",
+          "summary": "People are questioning the impact of the 2026 Formula 1 rules. Some say the rules had problems, while others look for long-term benefits.",
+          "whyItMatters": "Changes to racing rules impact the speed of cars and how exciting the sport is for viewers.",
+          "explainer": "Formula 1 updates its rulebook every few years to keep the racing fair and exciting. The 2026 rules have sparked a lot of conversation among teams and fans about whether they will actually improve the sport. Critics point to flaws in the plan, while others argue that these rules are needed to push technology forward and ensure the sport stays relevant. These rules control everything from how much fuel a car uses to how much the car weighs, which changes how they drive on the track.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/0408/r1640382_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Were F1's 2026 rules a disaster? Or could they help shape the sport's future?",
+              "url": "https://www.espn.com/racing/f1/story/_/id/50849535/formula-1-2026-regulations"
+            }
+          ]
+        },
+        {
+          "id": "sports-f1-2",
+          "headline": "Driver Franco Colapinto Plays in Soccer Match",
+          "summary": "Formula 1 driver Franco Colapinto recently played in a soccer match. He thanked Carlos Tevez for the chance to play in the game.",
+          "whyItMatters": "This highlights the personal interests of professional athletes outside of their primary sport.",
+          "explainer": "Franco Colapinto, a Formula 1 driver, recently took part in a special soccer match organized for a player's farewell. Athletes often participate in exhibition matches or other sports during their off-time. Colapinto expressed excitement about being part of the event, calling it a dream come true to play alongside professional soccer players.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762869_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Colapinto thanks Tevez after 'fulfilling dream' of playing in farewell match",
+              "url": "https://www.espn.com/f1/story/_/id/50849380/franco-colapinto-carlos-tevez-exhibition-dream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-tennis",
+      "title": "Sports · Tennis",
+      "bricks": [
+        {
+          "id": "sports-tennis-0",
+          "headline": "Tennis player banned for seven years",
+          "summary": "Akira Santillan was banned from tennis for seven years. He used a banned drug and gave fake medical papers to officials.",
+          "whyItMatters": "This case highlights how tennis organizations monitor players to ensure they follow rules regarding performance-enhancing drugs.",
+          "explainer": "Professional tennis players are subject to strict drug testing rules to keep the sport fair. Akira Santillan faced a seven-year ban after he was found guilty of using a banned substance and providing false medical evidence to cover it up. These rules exist to make sure every player competes on a level playing field without relying on prohibited substances that could provide an unfair advantage. Such bans are common in professional sports as part of maintaining integrity, safety, and fairness for all athletes competing at a high level.",
+          "keyTerms": [
+            {
+              "term": "Doping",
+              "definition": "The use of banned drugs by athletes to make them perform better."
+            }
+          ],
+          "disagreement": null,
+          "update": "There is no new information today regarding the Akira Santillan case.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2024/0905/r1382406_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Akira Santillan banned 7 years for doping, providing false medical evidence",
+              "url": "https://www.espn.com/tennis/story/_/id/50858547/santillan-banned-7-years-doping-false-medical-evidence"
+            }
+          ]
+        },
+        {
+          "id": "sports-tennis-1",
+          "headline": "Federer and Wawrinka win doubles match",
+          "summary": "Roger Federer and Stan Wawrinka played together in a final doubles match. They won the exhibition game in Geneva during Wawrinka's farewell event.",
+          "whyItMatters": "This match marks a symbolic moment for two long-time partners in tennis as Wawrinka celebrates the end of his career.",
+          "explainer": "Roger Federer and Stan Wawrinka, two of Switzerland's most famous tennis players, teamed up for one final doubles match. They competed against Andy Murray and Gael Monfils in Geneva, winning the match 6-3, 6-2. The event was held to celebrate Stan Wawrinka as he prepares to retire from professional tennis. Federer and Wawrinka share a long history, including winning a gold medal together at the 2008 Olympics. This exhibition match serves as a way for fans and peers to honor Wawrinka's contributions to the sport before he steps away from professional competition.",
+          "keyTerms": [
+            {
+              "term": "Exhibition",
+              "definition": "A sports game played for fun or charity that does not count toward tournament standings."
+            }
+          ],
+          "disagreement": null,
+          "update": "There is no new information today regarding the farewell exhibition match.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1219/r1762145_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Roger Federer, retiring Stan Wawrinka team up for one last doubles win in Geneva",
+              "url": "https://www.espn.com/tennis/story/_/id/50831531/roger-federer-stan-wawrinka-team-one-last-doubles-win"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-golf",
+      "title": "Sports · Golf",
+      "bricks": [
+        {
+          "id": "sports-golf-0",
+          "headline": "PGA Tour Announces Schedule Change for 2027",
+          "summary": "The PGA Tour will reduce its fall season to six tournaments in 2027. This move prepares the tour for a new schedule model starting in 2028.",
+          "whyItMatters": "These schedule changes affect when and where fans can watch professional golf tournaments.",
+          "explainer": "The PGA Tour is making adjustments to its calendar before launching a new system for the 2028 season. For 2027, the tour will host only six official events during the fall months. These events are part of the tour's effort to structure its year more effectively. The tour organizes professional golf tournaments for the world's best players. By changing the number of events, the organization hopes to improve the flow of the season for athletes and viewers. This is a step toward a larger plan for future tour years.",
+          "keyTerms": [
+            {
+              "term": "PGA Tour",
+              "definition": "The main organization that runs professional golf tournaments for men in North America."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2024/0520/r1335341_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "PGA Tour trims '27 fall schedule to 6 events ahead of new model in '28",
+              "url": "https://www.espn.com/golf/story/_/id/50849768/pga-tour-trims-fall-schedule-6-events-ahead-new-model"
+            }
+          ]
+        },
+        {
+          "id": "sports-golf-1",
+          "headline": "David and Brady Duval Win PNC Championship",
+          "summary": "David Duval and his son, Brady, won the PNC Championship on Sunday. They used a scramble format to beat the other teams by three shots.",
+          "whyItMatters": "The win is a notable achievement for the father-son team in this popular family golf tournament.",
+          "explainer": "The PNC Championship is a special golf event where professional players team up with a family member, often their child. In the scramble format used during this tournament, each player on the team hits a shot, and they choose the best ball position for their next stroke. This continues until the ball is in the hole. David Duval, a former professional champion, played alongside his son Brady to secure the victory. They finished the event three shots ahead of the rest of the field.",
+          "keyTerms": [
+            {
+              "term": "Scramble format",
+              "definition": "A type of golf game where teammates play from the location of the best shot hit by the group."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1220/r1762573_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "David Duval and his son, Brady, win PNC Championship by 3 shots",
+              "url": "https://www.espn.com/golf/story/_/id/50842331/david-duval-son-brady-win-pnc-championship-3-shots"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
