@@ -1,0 +1,2295 @@
+{
+  "version": 1,
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T16:47:38.456Z",
+  "model": "gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-3.5-flash",
+  "categories": [
+    {
+      "id": "top-world",
+      "title": "Top Stories · World",
+      "bricks": [
+        {
+          "id": "top-world-0",
+          "headline": "Russia and Ukraine Begin Christmas Ceasefire",
+          "summary": "A 48-hour Christmas ceasefire between Russia and Ukraine has started. Both sides accuse each other of breaking the truce with artillery and drone attacks. Ukraine and European allies want the pause extended, but the Kremlin has dismissed calls for a longer break.",
+          "whyItMatters": "This temporary pause affects the safety and daily lives of millions of people living in war zones, offering a brief moment of calm amidst ongoing conflict.",
+          "explainer": "A temporary 48-hour Christmas ceasefire between Russia and Ukraine has begun following deadly missile and drone strikes. Ukrainian President Volodymyr Zelenskyy and several European allies have called for the pause to be extended for two weeks, lasting until Orthodox Christmas in January. However, the Kremlin has dismissed calls for a longer break. Both Moscow and Kyiv have accused each other of violating the current truce almost immediately after it took effect, with reports of artillery shelling and drone attacks in various areas.",
+          "keyTerms": [
+            {
+              "term": "Ceasefire",
+              "definition": "A temporary stop in fighting agreed upon by the opposing sides."
+            },
+            {
+              "term": "Kremlin",
+              "definition": "The center of the Russian government located in Moscow."
+            }
+          ],
+          "disagreement": "Russia and Ukraine each accuse the other side of violating the Christmas ceasefire.",
+          "update": "The Kremlin has formally dismissed Ukrainian and European calls to extend the current 48-hour ceasefire into January.",
+          "importance": 9,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F12%2F87%2F6271b4094a57ab9f840861349890%2Fap26357481254003.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+              "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+              "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Zelenskyy calls for two-week Christmas ceasefire as Ukraine and Russia accuse each other of violations",
+              "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+            },
+            {
+              "name": "BBC News",
+              "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+              "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+              "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+              "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-1",
+          "headline": "Pakistan Funeral Bombing Kills 27 People",
+          "summary": "A suicide bomber killed at least 27 people and wounded about 20 others at a funeral in northwestern Pakistan. The blast in the Khyber Pakhtunkhwa province is one of the deadliest attacks in the country in recent years.",
+          "whyItMatters": "Such violent attacks threaten public safety and create fear for families attending community gatherings.",
+          "explainer": "A suicide bomber detonated an explosive vest among mourners gathered for a funeral in northwestern Pakistan's Khyber Pakhtunkhwa province. The attack killed at least 27 people and left about 20 others wounded. Local officials report that the death toll from the explosion could rise further, making it one of the deadliest incidents of its kind in Pakistan in recent years.",
+          "keyTerms": [
+            {
+              "term": "Suicide bomber",
+              "definition": "A person who sets off an explosive device they are carrying, killing themselves and others."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+              "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+              "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
+            }
+          ]
+        },
+        {
+          "id": "top-world-2",
+          "headline": "Winter Storm Disrupts US Holiday Travel",
+          "summary": "A powerful winter storm brought heavy rain and blizzard-like conditions across the central and eastern United States. The severe weather delayed thousands of flights during one of the busiest travel weeks of the year.",
+          "whyItMatters": "Severe weather delays travel plans, causing stress and uncertainty for families trying to get together for the holidays.",
+          "explainer": "A powerful winter storm swept across the United States just ahead of the Christmas holiday, bringing heavy rain to the north-east and blizzard-like conditions to the midwest. The severe weather caused widespread travel chaos, leading to thousands of flight delays nationwide and threatening to disrupt holiday plans for many travelers.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/6764b66f71ac1c270628e35077c376bbb072319c/388_0_3878_3103/master/3878.jpg?width=140&quality=85&auto=format&fit=max&s=59b04497af7f08d6d87af4c3b08eb5ae",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
+              "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us"
+            },
+            {
+              "name": "NPR",
+              "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+              "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Holiday travellers face delays as storms sweep across US",
+              "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-3",
+          "headline": "Dutch Court Bans Sale of Meta Smart Glasses",
+          "summary": "A Dutch court banned the sale of Meta smart glasses in the Netherlands over privacy concerns. The court ruled that the built-in cameras can cause large-scale privacy breaches. Meta stated it fundamentally disagrees and plans to appeal.",
+          "whyItMatters": "This ruling sets a legal precedent for how personal privacy laws apply to new wearable technologies with cameras.",
+          "explainer": "A court in the Netherlands ordered an immediate ban on the sale of Meta smart glasses, finding that the built-in cameras could lead to large-scale and structural privacy breaches that prevent people from living without inhibition. Meta Ray-Ban smart glasses have grown rapidly in popularity since their introduction in 2021. Meta announced it fundamentally disagrees with the court's findings and will appeal the decision.",
+          "keyTerms": [
+            {
+              "term": "Smart glasses",
+              "definition": "Glasses with built-in digital features like cameras and internet access."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/a7f6aef141b7eca9a7ab54e6631eca44ffde7b95/279_0_2788_2231/master/2788.jpg?width=140&quality=85&auto=format&fit=max&s=3af454132d30ba91ab5796fa711eee97",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+              "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+            },
+            {
+              "name": "BBC News",
+              "title": "Sale of Meta smart glasses banned in Netherlands",
+              "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-4",
+          "headline": "Bolivian Miners Rescued After Flash Floods",
+          "summary": "Twenty-six trapped miners were rescued in Bolivia after spending nearly two days underground. Flash floods linked to the El Niño weather phenomenon blocked the exit of the goldmine, resulting in one death.",
+          "whyItMatters": "This incident highlights the dangerous working conditions miners face and the severe impact of extreme weather events on local jobs and safety.",
+          "explainer": "Military divers helped rescue 26 workers who were trapped underground for nearly two days at a goldmine in Sorata, Bolivia. The workers had been trapped since early Tuesday after flash floods, linked to the El Niño weather phenomenon, blocked the mine's exit. Tragically, one miner died during the incident before the rest could be brought to safety.",
+          "keyTerms": [
+            {
+              "term": "El Niño",
+              "definition": "A climate pattern that causes unusual weather changes around the world."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/dc4e671bdeb5f5711cc9716eef924b246f3f435a/684_0_4159_3327/master/4159.jpg?width=140&quality=85&auto=format&fit=max&s=3cd8bd02086da99a809e1977ff9e7640",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+              "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-world",
+      "title": "Politics · World",
+      "bricks": [
+        {
+          "id": "politics-world-0",
+          "headline": "Ukraine and Russia in 48-hour Christmas truce",
+          "summary": "A 48-hour ceasefire between Ukraine and Russia began for Christmas. Leaders in Ukraine and several European countries have asked to extend this pause for two weeks, but the Kremlin rejected the request.",
+          "whyItMatters": "A longer ceasefire could pause the fighting and reduce the immediate danger to civilians in the conflict zone.",
+          "explainer": "The ceasefire, which began late Wednesday, is meant to provide a short break in the ongoing war. Despite the agreement, both sides have accused each other of violating the terms with drone and artillery strikes. Ukrainian President Volodymyr Zelenskyy proposed extending this truce until the Orthodox Christmas in January, hoping to provide a longer period of peace. However, Russian officials have dismissed these calls for an extension. The conflict has caused significant loss of life and destruction, and any pause in fighting is closely watched by global leaders and the public hoping for a path to long-term stability.",
+          "keyTerms": [
+            {
+              "term": "Ceasefire",
+              "definition": "An agreement between opposing groups to stop fighting for a set period."
+            },
+            {
+              "term": "Kremlin",
+              "definition": "The government of Russia, named after the historic building where its leaders work."
+            }
+          ],
+          "disagreement": "Russia and Ukraine accuse one another of violating the initial 48-hour truce with artillery and drone attacks.",
+          "update": "The Kremlin has now rejected requests from Ukraine and European leaders to extend the current 48-hour ceasefire.",
+          "importance": 10,
+          "image": "https://i.guim.co.uk/img/media/2f166bf071a7bd94bb2fc640c740102b50a4ecbf/437_0_6663_5333/master/6663.jpg?width=140&quality=85&auto=format&fit=max&s=1fc220941ad19f7b4ea9248060d9517a",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+              "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Zelenskyy calls for two-week Christmas ceasefire as Ukraine and Russia accuse each other of violations",
+              "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+            },
+            {
+              "name": "BBC News",
+              "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+              "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+              "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+              "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+              "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-1",
+          "headline": "Suicide bombing at Pakistan funeral kills many",
+          "summary": "A suicide bomber attacked a funeral in Pakistan's Khyber Pakhtunkhwa province. Reports say at least 12 people were killed, with concerns that the number of deaths may rise.",
+          "whyItMatters": "Acts of violence at public gatherings threaten safety and community stability in the region.",
+          "explainer": "The attack occurred during a funeral ceremony near Peshawar. Suicide bombings are often used to target large crowds or specific groups, creating fear and causing high numbers of casualties. Local officials and medical teams are responding to the tragedy, while investigators work to determine who was behind the incident. Such events often lead to increased security measures and heightened tensions in the area as authorities try to prevent further violence.",
+          "keyTerms": [
+            {
+              "term": "Suicide bombing",
+              "definition": "An attack where a person carries a bomb and detonates it, usually intending to kill others and themselves."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+              "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Suicide attack kills several at funeral in Pakistan",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-2",
+          "headline": "US and China extend trade truce",
+          "summary": "The United States and China agreed to pause new trade restrictions for six months. This follows debate over possible US limits on the sale of computer chips to China.",
+          "whyItMatters": "Trade deals between these nations affect global markets, the prices of electronics, and the strength of the economy.",
+          "explainer": "A trade truce means both countries agree not to put new taxes or rules on goods coming from the other for a specific time. This agreement is important because the US and China are two of the world's largest economies. They have been arguing over technology, specifically the computer chips used in everything from phones to military equipment. While this six-month extension cools tensions, the US is still considering future rules, which the Chinese government has criticized as harmful to business.",
+          "keyTerms": [
+            {
+              "term": "Trade truce",
+              "definition": "A temporary agreement to stop changing rules or taxes on imported goods."
+            },
+            {
+              "term": "Computer chips",
+              "definition": "Small electronic parts that act as the 'brain' for phones, computers, and many other machines."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "US and China agree to extend trade truce by six months",
+              "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-3",
+          "headline": "Dutch court bans Meta smart glasses",
+          "summary": "A Dutch court banned the sale of Meta smart glasses that include built-in cameras. The court ruled that the glasses could violate people's privacy.",
+          "whyItMatters": "This decision sets a limit on how new technology can be used in public, protecting the privacy rights of everyday people.",
+          "explainer": "Meta’s smart glasses allow users to record video or take photos of what they see. A court in the Netherlands decided these features risk recording people without their permission in a way that is hard to manage. The court called this a privacy breach. Meta disagreed with the ruling and said it would appeal the decision, meaning the company will ask a higher court to look at the case again and potentially change the outcome.",
+          "keyTerms": [
+            {
+              "term": "Privacy",
+              "definition": "The right to keep your personal information and activities hidden from others."
+            },
+            {
+              "term": "Appeal",
+              "definition": "A formal request to a higher court to review a decision made by a lower court."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/a7f6aef141b7eca9a7ab54e6631eca44ffde7b95/279_0_2788_2231/master/2788.jpg?width=140&quality=85&auto=format&fit=max&s=3af454132d30ba91ab5796fa711eee97",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+              "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+            },
+            {
+              "name": "BBC News",
+              "title": "Sale of Meta smart glasses banned in Netherlands",
+              "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-world",
+      "title": "Economy · World",
+      "bricks": [
+        {
+          "id": "economy-world-0",
+          "headline": "US and China agree to extend trade truce",
+          "summary": "The US and China agreed to pause new trade conflicts for six months. The deal keeps current taxes low and eases rules on selling materials like rare earth elements used in high-tech products.",
+          "whyItMatters": "Keeping trade open helps stabilize the prices of electronics, cars, and other goods that rely on parts made in both countries.",
+          "explainer": "The United States and China are the world's two largest economies. They have been locked in a long-standing trade disagreement involving taxes on goods and strict rules about what companies can sell to each other. By extending this \"truce,\" both nations have agreed to maintain current tax rates and soften some limits on exporting important minerals and parts. These materials are essential for building things like electric vehicles, fighter jets, and missiles. This agreement helps prevent sudden price jumps for these items and offers businesses more certainty as they plan for the next half-year.",
+          "keyTerms": [
+            {
+              "term": "Trade truce",
+              "definition": "An agreement to stop fighting over trade rules and taxes for a set period of time."
+            },
+            {
+              "term": "Rare earth elements",
+              "definition": "A group of natural materials used to make high-tech devices like smartphones, batteries, and defense equipment."
+            }
+          ],
+          "disagreement": null,
+          "update": "The US and China have now officially extended their trade truce for another six months.",
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "US and China agree to extend trade truce by six months",
+              "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "U.S. and China agree to extend their trade truce for 6 months",
+              "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-1",
+          "headline": "Global oil prices fall after Iran strike report",
+          "summary": "Oil prices dipped after President Trump said he had no immediate plans for military action against Iran. Experts still expect major oil companies to earn record profits this year due to high prices.",
+          "whyItMatters": "When oil prices drop, it can eventually lead to lower costs for gasoline and heating oil for families.",
+          "explainer": "Energy markets react strongly to news of war or military tension. Because much of the world's oil is produced in the Middle East, conflict in countries like Iran can make oil harder to get, which raises prices globally. This week, oil prices dropped by about 3% following statements from the US government that there were no immediate plans for strikes. Even with this slight dip, many large global oil companies are expected to earn billions of dollars in total profit this year, as prices have remained much higher than they were in previous years.",
+          "keyTerms": [
+            {
+              "term": "Brent crude",
+              "definition": "A common type of oil that is used as a benchmark to set prices for oil around the world."
+            },
+            {
+              "term": "Profit",
+              "definition": "The money a company has left over after it pays for all of its costs."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/ae268c045247b0d1c7040c9df0ee085080baf8aa/909_196_4499_3601/master/4499.jpg?width=140&quality=85&auto=format&fit=max&s=825b8e25ab00675e80e2e5718ee06eee",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+              "url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+              "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-2",
+          "headline": "Big companies face changes in tobacco and tech",
+          "summary": "Imperial Brands may leave the UK stock market as part of a major takeover. Meanwhile, Nvidia faces a surplus of chips after orders were cancelled following new US export rules.",
+          "whyItMatters": "Changes in large companies can affect stock market stability and the availability of technology products used in the global economy.",
+          "explainer": "Two major business stories are shifting markets. First, Imperial Brands, a large tobacco and vape company, is involved in a potential takeover that could remove it from the UK's top stock market index. Second, the computer chip maker Nvidia is seeing a glut, or extra supply, of secondhand AI chips. This happened after some buyers cancelled orders following new US government rules that restrict how advanced chips can be sold to other countries. This shows how quickly government trade laws can change how global businesses sell their goods.",
+          "keyTerms": [
+            {
+              "term": "Stock market",
+              "definition": "A place where people buy and sell small pieces of ownership in companies."
+            },
+            {
+              "term": "Takeover",
+              "definition": "When one company buys another company to take control of it."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+              "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+              "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-africa",
+      "title": "World · Africa",
+      "bricks": [
+        {
+          "id": "region-africa-0",
+          "headline": "Ghana Police Use Drones to Fight Crime",
+          "summary": "Police in Ghana are using drones to help stop pickpockets during the busy holiday season. This new project aims to reduce petty crime in public areas.",
+          "whyItMatters": "This could help shoppers and travelers feel safer while moving through public spaces during the holidays.",
+          "explainer": "Ghanaian police are testing drone technology as a tool to improve safety during the Christmas season. Petty crime, such as pickpocketing, often increases during this time as crowds gather in shopping areas and public spaces. By using drones, police hope to monitor crowds more effectively and stop thefts before they happen. This initiative is a trial program meant to help authorities respond faster to criminal activity in crowded urban areas.",
+          "keyTerms": [
+            {
+              "term": "Drone",
+              "definition": "A small aircraft that flies without a pilot on board and is controlled by a person on the ground."
+            },
+            {
+              "term": "Petty crime",
+              "definition": "A minor or less serious criminal offense like stealing small items."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/441f/live/194408f0-ffa2-11f1-ac92-95e673322aa2.png",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Ghana's police deploy drones to tackle festive-season pickpockets",
+              "url": "https://www.bbc.co.uk/news/articles/cqvgg4n24v48o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-1",
+          "headline": "Huge Fire Destroys Homes in Cape Town",
+          "summary": "A large fire swept through an informal settlement in Cape Town, South Africa. Hundreds of people have lost their homes in the blaze.",
+          "whyItMatters": "Many families have lost their shelter and personal belongings, creating an urgent need for housing and emergency aid.",
+          "explainer": "A massive fire broke out in a densely packed informal settlement in Cape Town, destroying hundreds of structures. Informal settlements often consist of homes built closely together using materials that can catch fire quickly. Because the houses are so close, fires can spread very fast, leaving residents with little time to escape or save their property. Local authorities and aid groups are now responding to help those who have been left homeless by the disaster.",
+          "keyTerms": [
+            {
+              "term": "Informal settlement",
+              "definition": "A community of homes built by people without legal ownership of the land and often lacking basic services."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Huge fire rips through hundreds of homes in Cape Town",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-2",
+          "headline": "Sahel Leaders Vow to Protect Alliance",
+          "summary": "Military leaders in Burkina Faso, Mali, and Niger are promising to stop plots against their alliance. They say they will fight any attempt to destabilize their countries.",
+          "whyItMatters": "The security and political stability of these three countries affect the safety and daily lives of millions of people living in the region.",
+          "explainer": "The military governments of Burkina Faso, Mali, and Niger formed the AES alliance to work together on security and political goals. These nations have faced significant instability in recent years, including changes in government. The leaders are now warning against outside or internal groups they claim are trying to disrupt their cooperation. This move is part of their effort to maintain control and strengthen their collective security posture in a region struggling with conflict.",
+          "keyTerms": [
+            {
+              "term": "Destabilize",
+              "definition": "To cause a government or a country to become weak or fall apart."
+            },
+            {
+              "term": "Alliance",
+              "definition": "A group of countries that agree to work together to support one another."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-3",
+          "headline": "Zimbabwean Activist Shot Dead in South Africa",
+          "summary": "A 40-year-old activist from Zimbabwe was shot and killed in South Africa. He was known for speaking out against sanctions and later criticizing Zimbabwe's president.",
+          "whyItMatters": "The death of a prominent activist can lead to protests or political tension for citizens living in and outside of Zimbabwe.",
+          "explainer": "The victim was a well-known figure who campaigned against international sanctions placed on Zimbabwe. Sanctions are official restrictions placed on a country to try and change its government's behavior. In recent years, he had become more vocal in his criticism of the Zimbabwean government. He was killed while living in South Africa, a country where many Zimbabweans reside. Police are currently investigating the circumstances of his death.",
+          "keyTerms": [
+            {
+              "term": "Sanctions",
+              "definition": "Penalties or restrictions applied by one country against another to change its behavior."
+            },
+            {
+              "term": "Activist",
+              "definition": "A person who works hard to bring about political or social change."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/84de/live/9291de50-ff91-11f1-857b-116d6e26972c.png",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+              "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-4",
+          "headline": "Nigeria Freezes Assets of Suspected Terror Financiers",
+          "summary": "The Nigerian government has blacklisted people suspected of funding militant groups. Their bank accounts have been frozen to stop money from reaching these organizations.",
+          "whyItMatters": "Cutting off money to these groups is a strategy used by the government to reduce violence and improve safety for civilians.",
+          "explainer": "Nigeria is targeting individuals accused of providing financial support to local militant groups, including jihadist organizations and separatist groups. By blacklisting these individuals and freezing their accounts, the government aims to stop the flow of money used to buy weapons or fund attacks. The government says this is a necessary step to weaken these groups and restore peace in areas where they operate.",
+          "keyTerms": [
+            {
+              "term": "Blacklist",
+              "definition": "A list of people or groups who are forbidden from doing something or are considered untrustworthy."
+            },
+            {
+              "term": "Jihadist",
+              "definition": "A member of a militant group that uses violence to achieve religious or political goals."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/901d/live/96d001a0-feeb-11f1-857b-116d6e26972c.png",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Nigeria blacklists suspected financiers of terror groups and freezes their accounts",
+              "url": "https://www.bbc.co.uk/news/articles/cw1mm9vyv0yzo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-asia",
+      "title": "World · Asia & Pacific",
+      "bricks": [
+        {
+          "id": "region-asia-0",
+          "headline": "Singapore police shoot and kill bus driver after rampage",
+          "summary": "Police in Singapore shot and killed a bus driver after he drove an empty bus into many vehicles. The crash hurt 21 people and damaged 45 cars. Police said the driver showed signs of mental illness.",
+          "whyItMatters": "This rare violent incident on public roads caused injuries and major traffic disruption for ordinary commuters in the city.",
+          "explainer": "Singapore is generally known for having very low rates of violent crime and strict public safety laws. In this unusual event, a 40-year-old bus driver took an employer vehicle and drove it erratically across city expressways, hitting numerous cars and injuring people. Police officers ultimately used gunfire to stop the vehicle. Authorities later stated that the driver had a history of mental health struggles and was exhibiting signs of an altered state of mind during the chase.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/d3f3daeea52e4bbda650dfb52619ea35c60fcdf9/0_0_3544_2837/master/3544.jpg?width=140&quality=85&auto=format&fit=max&s=0e329b3807e0e0927e364b31dc10b9dc",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
+              "url": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage"
+            },
+            {
+              "name": "BBC News",
+              "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+              "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-1",
+          "headline": "UK urges release of hospitalized Hong Kong publisher Jimmy Lai",
+          "summary": "British officials and family members are asking for the release of jailed media tycoon Jimmy Lai. Reports show he was taken to a hospital while serving a 20-year prison sentence in Hong Kong. Supporters worry about his declining health.",
+          "whyItMatters": "It highlights ongoing concerns over human rights, press freedom, and the treatment of political prisoners under strict security laws.",
+          "explainer": "Jimmy Lai is a well-known media owner and pro-democracy campaigner in Hong Kong who founded a major newspaper. He was convicted under a strict national security law imposed by Beijing and received a long prison sentence. Recently, reports surfaced that his health had worsened enough to require hospital care. His family and international supporters, including politicians in the United Kingdom where he holds citizenship, have repeatedly called for his freedom.",
+          "keyTerms": [
+            {
+              "term": "National Security Law",
+              "definition": "A strict set of legal rules used to prosecute actions considered subversion or threats to the state."
+            }
+          ],
+          "disagreement": null,
+          "update": "Supporters and UK officials renewed demands for his freedom after reports emerged that he had been sent to a hospital.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/9d1182fdbc1c0de1acd3d97532db93ab5201b532/990_0_5042_4034/master/5042.jpg?width=140&quality=85&auto=format&fit=max&s=1692aab5cd863ebbb6ed5fb9c15eefd0",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+              "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital"
+            },
+            {
+              "name": "BBC News",
+              "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+              "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-2",
+          "headline": "China considers banning rare earth exports to hurt US tech",
+          "summary": "China may ban the export of rare earth metals in response to United States limits on advanced computer chips. Beijing uses its control over these critical minerals to gain leverage in trade disputes.",
+          "whyItMatters": "This trade friction can increase costs and disrupt the supply chains for technology products used by everyday consumers.",
+          "explainer": "Rare earth elements are a group of specialized minerals that are crucial for making modern electronics, green energy technology, and computer chips. China produces a large portion of the world's supply of these materials. In response to restrictions placed by Washington on China's access to advanced artificial intelligence chips, Beijing is weighing whether to cut off rare earth exports entirely or limit foreign chipmaking equipment that relies on them.",
+          "keyTerms": [
+            {
+              "term": "Rare Earth Elements",
+              "definition": "A group of seventeen specialized metals vital for manufacturing modern electronics and advanced technology."
+            }
+          ],
+          "disagreement": null,
+          "update": "Reports indicate Beijing is moving closer to an outright export ban in its ongoing trade conflict with the United States.",
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/0e7915edfb633884bc7797b6b67eca895fe755c3/0_9_4821_3856/master/4821.jpg?width=140&quality=85&auto=format&fit=max&s=ab7cfd6030a667519f6b7d4907ab7f3b",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+              "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-3",
+          "headline": "South Korea court ends massive divorce settlement battle",
+          "summary": "A South Korean court finalized a large divorce settlement for the chairman of SK Group. The decision closes a legal battle that lasted nine years.",
+          "whyItMatters": "The outcome affects the personal wealth and corporate leadership stability of one of the country's largest business families.",
+          "explainer": "SK Group is one of South Korea's massive family-run conglomerates, known as chaebols, which dominate the country's economy. The company's chairman became embroiled in a lengthy court battle with his ex-wife regarding the division of assets. The final ruling settles the financial dispute, putting an end to years of intense media attention and legal maneuvers over a massive monetary settlement.",
+          "keyTerms": [
+            {
+              "term": "Conglomerate",
+              "definition": "A large corporation made up of several different smaller companies across various business sectors."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a38e/live/7bffbb50-ff80-11f1-83aa-1be806eb3ef7.png",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+              "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-4",
+          "headline": "North Korea criticizes Japan's new military plans",
+          "summary": "North Korea warned that Japan's new military strategy and increased defense budget are dangerous. Pyongyang stated that these actions could push the region toward future war.",
+          "whyItMatters": "Rising military tensions in East Asia can increase the risk of armed conflict and impact the safety of people living in the region.",
+          "explainer": "Japan has been working to update its national security policies and increase spending on its defense forces, citing growing security threats in its neighborhood. North Korea strongly opposes these changes, releasing official statements through state media to condemn the buildup. Pyongyang argues that Japan's revised defense posture violates regional peace and serves as a guarantee for turning the country back into a military aggressor.",
+          "keyTerms": [
+            {
+              "term": "Pyongyang",
+              "definition": "The capital city of North Korea, often used to refer to the country's government."
+            }
+          ],
+          "disagreement": null,
+          "update": "North Korea issued a fresh condemnation calling Japan's recent defense budget increase reckless and destabilizing.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/eab6e977f5cfc7dc15d7168ca557da03d0bcda9a/0_856_3373_2696/master/3373.jpg?width=140&quality=85&auto=format&fit=max&s=b2992c4fab90b3d2da1b771cd7ae508d",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
+              "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-europe",
+      "title": "World · Europe",
+      "bricks": [
+        {
+          "id": "region-europe-0",
+          "headline": "Russia and Ukraine Dispute Ceasefire Violations",
+          "summary": "Ukraine and its allies want a short holiday truce extended to two weeks. Russia has rejected calls for a longer pause. Both sides accused each other of breaking the initial agreement.",
+          "whyItMatters": "A longer ceasefire could pause the fighting and protect ordinary people from deadly attacks, but ongoing violations keep families in danger.",
+          "explainer": "Ukraine and several European nations proposed extending a short holiday ceasefire with Russia into a longer break lasting until January. Ukrainian President Volodymyr Zelenskyy called for a two-week pause, but the Kremlin dismissed the idea. While some areas experienced calm, both Kyiv and Moscow reported ongoing artillery and drone attacks, showing how fragile the temporary agreements remain.",
+          "keyTerms": [
+            {
+              "term": "Ceasefire",
+              "definition": "A temporary stop to fighting agreed upon by both sides in a conflict."
+            }
+          ],
+          "disagreement": "Ukraine and Russia accuse each other of violating the Christmas ceasefire with drone and artillery strikes.",
+          "update": "The Kremlin has officially rejected proposals from Ukraine and European allies to extend the current holiday truce into January.",
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/2f166bf071a7bd94bb2fc640c740102b50a4ecbf/437_0_6663_5333/master/6663.jpg?width=140&quality=85&auto=format&fit=max&s=1fc220941ad19f7b4ea9248060d9517a",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+              "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Zelenskyy calls for two-week Christmas ceasefire as Ukraine and Russia accuse each other of violations",
+              "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+            },
+            {
+              "name": "BBC News",
+              "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+              "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+              "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+              "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "DW",
+              "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+              "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-1",
+          "headline": "Dutch Court Bans Meta Smart Glasses",
+          "summary": "A Dutch court banned the sale of Meta smart glasses in the Netherlands. The court said built-in cameras create large privacy breaches. Meta disagreed with the ruling and plans to appeal.",
+          "whyItMatters": "This ruling sets a strict legal limit on wearable tech and surveillance, protecting people's daily privacy in public spaces.",
+          "explainer": "A court in the Netherlands ordered an immediate ban on Meta smart glasses, ruling that their built-in cameras violate local privacy laws and prevent people from living without inhibition. Meta expressed strong disagreement with the decision, arguing the product's privacy protections were misunderstood, and announced plans to appeal the court order.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/a7f6aef141b7eca9a7ab54e6631eca44ffde7b95/279_0_2788_2231/master/2788.jpg?width=140&quality=85&auto=format&fit=max&s=3af454132d30ba91ab5796fa711eee97",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+              "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+            },
+            {
+              "name": "BBC News",
+              "title": "Sale of Meta smart glasses banned in Netherlands",
+              "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-latam",
+      "title": "World · Latin America",
+      "bricks": [
+        {
+          "id": "region-latam-0",
+          "headline": "Bolivian miners rescued after two days trapped underground",
+          "summary": "Twenty-six miners were rescued after being trapped for nearly two days by flash floods in a gold mine. The floods were caused by heavy rains linked to a strong El Niño weather event. One miner died during the incident.",
+          "whyItMatters": "Severe weather patterns like El Niño can cause dangerous accidents and threaten the safety of workers in remote areas.",
+          "explainer": "El Niño is a climate pattern that happens when surface waters in the Pacific Ocean get warmer than usual. This change affects weather across the world. In parts of South America, it often leads to much heavier rain than normal, which can cause flash floods and mudslides. These events can destroy homes and block paths, making it hard for rescue teams to reach people who are in trouble. Mining is often dangerous work, and when weather events like this occur, workers in underground mines are at a much higher risk of becoming trapped.",
+          "keyTerms": [
+            {
+              "term": "El Niño",
+              "definition": "A climate pattern caused by warming ocean waters that changes weather around the world."
+            }
+          ],
+          "disagreement": null,
+          "update": "While dozens were trapped, rescue teams successfully saved 26 miners today.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/dc4e671bdeb5f5711cc9716eef924b246f3f435a/684_0_4159_3327/master/4159.jpg?width=140&quality=85&auto=format&fit=max&s=3cd8bd02086da99a809e1977ff9e7640",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+              "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+              "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-1",
+          "headline": "Call to close mine after toxic river spill in Chile",
+          "summary": "The governor of Santiago is calling for a major mining company to lose its operating license. This follows reports that the company’s copper mine spilled toxic chemicals into a local river, contaminating the city's water supply.",
+          "whyItMatters": "Environmental contamination directly threatens the water supply and health of people living in affected regions.",
+          "explainer": "The governor of Santiago, Claudio Orrego, has asked to revoke the license of Anglo American, a large mining company. He argues that the company is responsible for repeated spills of toxic chemicals into the Mapocho River. This river is a critical source of water for many residents in the capital of Chile. Local leaders and citizens have expressed anger over the pollution, claiming it is one of the worst environmental disasters in the city's history. The company's future in the area remains uncertain as local government officials push for stricter consequences.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The governor of Santiago has publicly demanded the mine's license be taken away following the spill.",
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/a47886cdcff8afc74780f6e12c5394ea7019ffb2/689_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=e17859165f4e28f2de4d992afd302b8f",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
+              "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-2",
+          "headline": "Six arrested in Panama after two American women killed",
+          "summary": "Authorities in Panama have arrested six people in connection with the deaths of two American women. The victims were found fatally shot at a cacao farm last month. Officials are investigating the case as a possible targeted killing.",
+          "whyItMatters": "Violent crime remains a concern for both local residents and visitors, impacting travel and community safety.",
+          "explainer": "Lyn Bishop and Desiree Wells were found dead on November 14 at a farm owned by Bishop. Both women had suffered gunshot wounds to the head. Following an investigation, Panamanian authorities took six suspects into custody. While the investigation is ongoing, officials are treating the incident as a serious case of violence. Such cases often draw international attention and highlight local challenges with law enforcement and crime prevention.",
+          "keyTerms": [
+            {
+              "term": "Femicide",
+              "definition": "The violent killing of a woman, often by someone she knows or because of her gender."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/38e76ea3f3602842143e366675fb7a32a80a54b2/0_0_1000_800/master/1000.jpg?width=140&quality=85&auto=format&fit=max&s=65405b9ce0969aba0000979226da2ae7",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Six people arrested in Panama over deaths of two American women",
+              "url": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-3",
+          "headline": "Mexican author charged after murder",
+          "summary": "A horror author was arrested and charged with inciting murder. Prosecutors claim that one of his novels encouraged a reader to kill a woman last year. The author denies wrongdoing.",
+          "whyItMatters": "This case has sparked a debate about whether creators should be held responsible for the actions of their readers.",
+          "explainer": "Sergio-Jesús Rodríguez, a 59-year-old author from Guadalajara, was arrested after officials linked his book to a real-life crime. Prosecutors allege that the book, which features vampire themes, inspired a young man to commit a murder. The case is unusual because it attempts to hold a writer legally accountable for the criminal actions of a person who read their work. The charges have caused a public outcry, and even the president of Mexico has questioned the arrest.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The author has now been formally charged by prosecutors.",
+          "importance": 3,
+          "image": "https://i.guim.co.uk/img/media/79c16018cf5b54468d011c9f2c9dd5a043559b6a/1510_0_5301_4245/master/5301.jpg?width=140&quality=85&auto=format&fit=max&s=8442b0684816dd74b8ea14a82a35ae31",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
+              "url": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-mideast",
+      "title": "World · Middle East",
+      "bricks": [
+        {
+          "id": "region-mideast-0",
+          "headline": "Gaza humanitarian crisis worsens as aid access remains restricted",
+          "summary": "Medical units in Gaza are struggling with severe shortages as aid deliveries remain below agreed levels. Doctors report that basic supplies for newborn care are unavailable, while cold weather further endangers civilians.",
+          "whyItMatters": "Restricted aid access directly impacts the survival, health, and basic daily living conditions of civilians in Gaza.",
+          "explainer": "Gaza is currently experiencing a severe humanitarian crisis. Humanitarian groups and international aid workers report that the new Israeli government continues to enforce strict limits on the entry of essential goods, including food and medical supplies. Reports indicate that these shipments are falling significantly below the minimum levels promised in recent agreements. As a result, hospitals lack basic life-saving equipment, such as incubators for newborns, and families struggle to find heating fuel and warm shelter during the winter. Aid organizations are urging leaders to lift these restrictions to prevent further loss of life among the civilian population.",
+          "keyTerms": [
+            {
+              "term": "Neonatal",
+              "definition": "Relating to newborn children."
+            },
+            {
+              "term": "Incubator",
+              "definition": "A protected, heated container used to care for premature or ill babies."
+            }
+          ],
+          "disagreement": null,
+          "update": "Recent data shows aid remains below required levels, while freezing winter weather has increased the danger for families.",
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/c6f1b7261600847447e5fc25d7cabb46f52a483f/257_0_3839_3072/master/3839.jpg?width=140&quality=85&auto=format&fit=max&s=e202195da4d94bd9fce2563d80cb5322",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "‘We had to put three babies in one incubator’: life, death and hope on a Gaza neonatal ward",
+              "url": "https://www.theguardian.com/global-development/2026/dec/24/life-death-hope-on-gaza-neonatal-ward"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Israeli strike kills two in Gaza as children’s hospital generator fails",
+              "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan",
+              "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza"
+            },
+            {
+              "name": "The Guardian",
+              "title": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+              "url": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Cold weather inflicts more misery on Gaza - in pictures",
+              "url": "https://www.theguardian.com/world/gallery/2026/dec/23/cold-weather-winter-gaza-in-photos"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-1",
+          "headline": "Trump, Israeli PM Eisenkot meet to discuss Iran",
+          "summary": "President Trump and Israeli Prime Minister Gadi Eisenkot met in Florida to discuss regional security. Trump said there are no immediate plans for military action against Iran. Global oil prices dropped following his comments.",
+          "whyItMatters": "Changes in military policy and tensions with Iran affect global fuel prices and regional stability.",
+          "explainer": "In his first meeting with the new Israeli Prime Minister, Gadi Eisenkot, President Donald Trump focused on security in the Middle East. The discussion was centered on the threat posed by Iran. Following the talks, President Trump stated that the United States does not have plans for immediate military action. This announcement caused global oil prices to fall, as conflict often makes oil more expensive. The meeting is viewed as a shift in the U.S. relationship with Israeli leadership following the transition from former Prime Minister Benjamin Netanyahu.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "President Trump confirmed after meeting the new Israeli leader that no immediate military strikes against Iran are planned.",
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+              "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+              "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran"
+            },
+            {
+              "name": "BBC News",
+              "title": "What did Gadi Eisenkot and Donald Trump discuss in first meeting?",
+              "url": "https://www.bbc.co.uk/news/videos/crjee3qwk3kyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
+              "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "top-us",
+      "title": "Top Stories · United States",
+      "bricks": [
+        {
+          "id": "top-us-0",
+          "headline": "Winter storm disrupts holiday travel across the U.S.",
+          "summary": "A powerful winter storm is causing heavy rain, floods, and flight cancellations across the U.S. during the busy holiday season. Millions of travelers face ongoing delays as weather impacts travel from the Midwest to the East Coast.",
+          "whyItMatters": "Severe weather is making it difficult or impossible for millions of people to reach their families for the holidays.",
+          "explainer": "A major winter storm system is moving across the United States, bringing heavy rain and flooding to several regions. This weather is causing significant problems for air travel, with thousands of flights being delayed or cancelled during one of the busiest travel weeks of the year. Airlines and weather officials have warned that these conditions will continue to impact travel as the storm progresses across the country, affecting people in both the North East and North West.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Travelers continue to face widespread flight delays and cancellations as a powerful storm moves across the U.S. during the holidays.",
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T174428Z_1777652184_RC2ODPAY729W_RTRMADP_3_CHRISTMAS-SEASON-USA-TRAVEL-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Winter weather and heavy rain threaten Christmas Eve travels across eastern U.S.",
+              "url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+            },
+            {
+              "name": "BBC News",
+              "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+              "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+              "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
+            },
+            {
+              "name": "BBC News",
+              "title": "Severe weather threatens busy US holiday travel",
+              "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-us-1",
+          "headline": "U.S. and China extend trade truce by six months",
+          "summary": "The U.S. and China have agreed to a six-month extension of their trade truce. The agreement will last until July 2027, following a meeting between President Trump and Chinese leader Xi Jinping.",
+          "whyItMatters": "This extension helps keep trade stable between the world's two largest economies, which affects global markets and consumer prices.",
+          "explainer": "The United States and China have reached an agreement to continue a pause in their trade dispute. This trade truce, which was set to expire, has been extended for six months until July 10, 2027. The decision followed recent discussions between President Trump and Chinese leader Xi Jinping at a summit held in the Miami area. The move aims to prevent an immediate increase in tariffs and trade barriers, though tensions remain regarding the export of advanced technologies.",
+          "keyTerms": [
+            {
+              "term": "Trade truce",
+              "definition": "An agreement between countries to pause new taxes or restrictions on goods traded between them."
+            },
+            {
+              "term": "Tariffs",
+              "definition": "Taxes paid on goods that are brought into a country from another country."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "US-China trade truce extended by six months",
+              "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+              "url": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months"
+            }
+          ]
+        },
+        {
+          "id": "top-us-2",
+          "headline": "President Trump signs five-year farm bill",
+          "summary": "President Trump signed a new five-year law to support farmers and low-income families. The bill expands the use of ethanol in gasoline and delays upcoming changes to food-assistance benefits.",
+          "whyItMatters": "This law affects food prices and the federal support system for millions of families who rely on food aid.",
+          "explainer": "The farm bill is a major piece of federal legislation that sets policy for agriculture, nutrition, and food programs in the United States. This new version will last for five years and focuses on two main goals: helping farmers and maintaining the federal food-assistance system, also known as SNAP. The bill includes provisions to increase the use of ethanol, a fuel made from corn, and prevents immediate changes to how food stamps are distributed, ensuring that those programs continue for now.",
+          "keyTerms": [
+            {
+              "term": "Ethanol",
+              "definition": "A type of fuel made from plants, often used as a supplement to gasoline."
+            },
+            {
+              "term": "SNAP",
+              "definition": "A federal program that helps low-income people buy food."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T213209Z_704682776_RC2XDPA9NS05_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH: Trump signs 5-year farm bill to expand ethanol in gasoline and delay SNAP changes",
+              "url": "https://www.pbs.org/newshour/politics/watch-live-trump-expected-to-sign-farm-bill-at-mar-a-lago"
+            }
+          ]
+        },
+        {
+          "id": "top-us-3",
+          "headline": "Judge pauses plan to deport Somali refugees",
+          "summary": "A federal judge has temporarily blocked the Trump administration's plan to deport thousands of Somali refugees. The stay will remain in place until early January while the court considers a lawsuit from refugee organizations.",
+          "whyItMatters": "The ruling provides legal protection for thousands of people facing deportation, delaying their removal from the country.",
+          "explainer": "A U.S. District Court judge issued an administrative stay regarding a plan to deport a large group of Somali refugees. This order stops the government from moving forward with the deportations until at least January 8. The legal action follows a lawsuit filed by groups that argue the government's plan should be stopped. An administrative stay acts like a pause button, preventing an action from taking place while the court takes more time to review the details of the case.",
+          "keyTerms": [
+            {
+              "term": "Administrative stay",
+              "definition": "A temporary court order that pauses an action until a later legal decision can be made."
+            },
+            {
+              "term": "Deport",
+              "definition": "To force a person to leave a country and return to their home country."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T211627Z_2079793261_RC2LCPAVX2XV_RTRMADP_3_USA-VENEZUELA-GOLD-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
+              "url": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-us",
+      "title": "Politics · United States",
+      "bricks": [
+        {
+          "id": "politics-us-0",
+          "headline": "U.S. and China extend trade truce by six months",
+          "summary": "The United States and China agreed to keep current trade rules in place for six more months. This move maintains lower tariff rates and eases limits on exporting materials like rare earth elements used in high-tech manufacturing.",
+          "whyItMatters": "This deal keeps costs stable for businesses and consumers who rely on electronics, cars, and other goods that use components from China.",
+          "explainer": "The trade truce between the world's two largest economies involves agreements on tariffs, which are taxes on imported goods, and export restrictions. By extending the truce until July 2027, both nations aim to prevent further escalation of trade tensions. These tensions often involve rare earth elements, which are minerals necessary to make advanced technology like electric vehicle batteries, fighter jets, and missiles. Keeping these trade channels open helps stabilize supply chains for manufacturers globally and helps keep prices for finished consumer goods more predictable for the average person.",
+          "keyTerms": [
+            {
+              "term": "Tariff",
+              "definition": "A tax placed by a government on goods coming into the country from another country."
+            },
+            {
+              "term": "Rare earth elements",
+              "definition": "A group of minerals that are vital for making modern electronics and defense technology."
+            }
+          ],
+          "disagreement": null,
+          "update": "The two countries reached an agreement to extend the trade truce until July 10, 2027, following a meeting between leaders.",
+          "importance": 8,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2836x1891+0+0/resize/2836x1891!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F98%2Faf%2Fd9c25c884a909d67c16f85faadcd%2Fap26349852655325.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "U.S. and China agree to extend their trade truce for 6 months",
+              "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+              "url": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-1",
+          "headline": "Trump signs five-year farm bill",
+          "summary": "President Trump signed a new five-year farm law on Wednesday. The bill helps farmers, encourages the use of corn-based fuel, and keeps food-assistance benefits from changing for now.",
+          "whyItMatters": "This law affects food prices, the amount of money low-income families get for groceries, and the cost of gasoline for drivers.",
+          "explainer": "The federal farm bill is a massive piece of legislation that is updated every few years to manage agricultural policy and food security in the U.S. This new version focuses on three main areas. First, it supports farmers by providing financial stability. Second, it increases the use of ethanol, which is a fuel made from corn, in the nation's gasoline supply. Finally, it pauses planned changes to SNAP, which is the government program that helps low-income families buy food. By delaying these changes, the bill ensures that current benefit levels stay the same for families relying on this aid.",
+          "keyTerms": [
+            {
+              "term": "Ethanol",
+              "definition": "A type of alcohol made from plants, like corn, that is often mixed into gasoline to help engines run."
+            },
+            {
+              "term": "SNAP",
+              "definition": "A government program that provides money to low-income people to help them buy food."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T213209Z_704682776_RC2XDPA9NS05_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH: Trump signs 5-year farm bill to expand ethanol in gasoline and delay SNAP changes",
+              "url": "https://www.pbs.org/newshour/politics/watch-live-trump-expected-to-sign-farm-bill-at-mar-a-lago"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-2",
+          "headline": "Judge halts plan to deport Somali refugees",
+          "summary": "A federal judge stopped the Trump administration's plan to deport a group of Somali refugees. The pause will last until January 8 while the court reviews a legal challenge filed by refugee groups.",
+          "whyItMatters": "This ruling impacts the safety and legal status of individuals currently in the United States while the court decides if the deportation plan follows the law.",
+          "explainer": "When a presidential administration announces a new policy regarding the deportation of people from a specific country, it often faces challenges in court. In this case, a federal judge granted an administrative stay, which is a temporary order that keeps things as they are while a case is being reviewed. The refugee organizations argue that the government's plan to deport these individuals is wrong and should be blocked. The judge's decision means that no one covered by this plan will be sent back to Somalia until at least January 8, giving the legal system more time to consider the arguments.",
+          "keyTerms": [
+            {
+              "term": "Administrative stay",
+              "definition": "A temporary pause ordered by a judge to keep things from changing while a legal case is still being studied."
+            },
+            {
+              "term": "Refugee",
+              "definition": "A person who has been forced to leave their home country to escape war, violence, or danger."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T211627Z_2079793261_RC2LCPAVX2XV_RTRMADP_3_USA-VENEZUELA-GOLD-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
+              "url": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-3",
+          "headline": "Questions grow over Red Cross building sale",
+          "summary": "The Trump administration plans to sell the American Red Cross headquarters to a foundation for the president's library. Democrats are raising concerns about the sale price, which is significantly lower than the building's estimated value.",
+          "whyItMatters": "The use of public property for a presidential foundation raises questions about government transparency and the potential use of taxpayer assets for private interests.",
+          "explainer": "The General Services Administration, which manages government buildings, has agreed to sell a valuable property in Washington, D.C., to the Trump Library Foundation. The controversy centers on the price tag: the government plans to sell the building for 25 million dollars, even though critics note it is worth over 100 million dollars. Because presidential library foundations are private groups that do not have to name their donors, Democrats in Congress are planning to use their oversight power to investigate the deal and ensure the public's interests are protected.",
+          "keyTerms": [
+            {
+              "term": "Oversight",
+              "definition": "The act of watching over government agencies and officials to make sure they follow the law and spend money correctly."
+            },
+            {
+              "term": "Foundation",
+              "definition": "An organization created to help with a specific goal, such as preserving historical documents and records."
+            }
+          ],
+          "disagreement": "Democrats are questioning the legality and fairness of the sale, while the administration has proceeded with the plan to sell the building.",
+          "update": "Congressional Democrats are now preparing to use their official oversight powers to demand answers regarding the details of the foundation's deal.",
+          "importance": 5,
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6089965",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight",
+              "url": "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight"
+            },
+            {
+              "name": "NPR",
+              "title": "Groups raise concerns about Trump's plan to sell Red Cross building to his foundation",
+              "url": "https://www.npr.org/2026/12/23/nx-s1-6088918/groups-raise-concerns-about-trumps-plan-to-sell-red-cross-building-to-his-foundation"
+            },
+            {
+              "name": "NPR",
+              "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
+              "url": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-us",
+      "title": "Economy · United States",
+      "bricks": [
+        {
+          "id": "economy-us-0",
+          "headline": "U.S. and China Extend Trade Truce for Six Months",
+          "summary": "The U.S. and China will keep current trade rules in place until July. This agreement keeps tariffs low and limits changes to export rules for important materials like rare earth elements used in many products.",
+          "whyItMatters": "This deal helps keep prices stable for many manufactured goods and supports businesses that rely on international trade.",
+          "explainer": "A trade truce is a temporary agreement where two countries pause or limit new taxes on each other's goods, known as tariffs. By extending this for six months, the U.S. and China hope to avoid sudden trade disruptions that could hurt their economies. The agreement covers rare earth elements, which are vital components in modern technology like electric vehicles, fighter jets, and computers. President Trump is currently considering new laws that might change how these goods are traded, but this extension buys time for both sides to continue negotiations without immediate economic conflict.",
+          "keyTerms": [
+            {
+              "term": "Tariff",
+              "definition": "A tax put on goods coming into a country from another country."
+            },
+            {
+              "term": "Rare earth elements",
+              "definition": "A group of 17 chemical elements used to make many high-tech products."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2836x1891+0+0/resize/2836x1891!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F98%2Faf%2Fd9c25c884a909d67c16f85faadcd%2Fap26349852655325.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "U.S. and China agree to extend their trade truce for 6 months",
+              "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+            },
+            {
+              "name": "CNBC",
+              "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+              "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-1",
+          "headline": "Inflation Remains High as Economy Grows",
+          "summary": "Recent reports show that prices are still rising faster than the Federal Reserve wants. Because of this, the central bank may raise interest rates again next month to slow down inflation.",
+          "whyItMatters": "Higher interest rates make it more expensive to borrow money for things like homes, cars, and business loans.",
+          "explainer": "Inflation is the rate at which the price of goods and services rises over time. When inflation is too high, the Federal Reserve (the U.S. central bank) often raises interest rates to make spending and borrowing more expensive, which can help cool down price increases. While experts say the overall economy is growing at a healthy speed, these new figures show that prices are climbing more than analysts expected, keeping pressure on the Fed to act.",
+          "keyTerms": [
+            {
+              "term": "Federal Reserve",
+              "definition": "The central bank of the United States that manages the nation's money and interest rates."
+            },
+            {
+              "term": "Interest rate",
+              "definition": "The cost of borrowing money, usually shown as a percentage."
+            }
+          ],
+          "disagreement": null,
+          "update": "Inflation remains above the central bank's goals, leading to expectations of another interest rate hike next month.",
+          "importance": 8,
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6089989",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip",
+              "url": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above the central bank's target",
+              "url": "https://www.pbs.org/newshour/economy/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-the-central-banks-target"
+            },
+            {
+              "name": "CNBC",
+              "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+              "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-2",
+          "headline": "Trump Signs New Farm Bill Into Law",
+          "summary": "President Trump signed a new farm bill that supports farmers and beef producers. The law also includes funding for SNAP food assistance programs for low-income families.",
+          "whyItMatters": "This law affects food prices and provides important financial support to families who struggle to pay for groceries.",
+          "explainer": "A farm bill is a major law that sets policy for agriculture, nutrition, and food programs in the U.S. This version provides a safety net for farmers through support for crops like corn for ethanol and beef production. It also ensures that the Supplemental Nutrition Assistance Program (SNAP), which helps millions of Americans buy food, will continue to operate without the cuts that were previously being discussed.",
+          "keyTerms": [
+            {
+              "term": "SNAP",
+              "definition": "A government program that provides money to low-income people to buy food."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+              "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-3",
+          "headline": "Walmart Tests Digital Price Tags",
+          "summary": "Walmart is testing digital price tags in its stores. Some shoppers worry that this technology could be used to change prices quickly based on data about them.",
+          "whyItMatters": "Shoppers are concerned about whether this technology will lead to higher costs for items they buy every day.",
+          "explainer": "Digital price tags are electronic displays on store shelves that can be updated instantly from a central computer instead of by staff changing paper labels. While companies often use them to save time and money, some consumers worry that stores could use data—such as knowing what a customer is searching for on their phone—to raise prices for specific people at certain times.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/price-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Walmart's digital price tags test consumer trust and spark fears of higher costs",
+              "url": "https://www.pbs.org/newshour/show/walmarts-digital-price-tags-test-consumer-trust-and-spark-fears-of-higher-costs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-top",
+      "title": "Sports · Top Headlines",
+      "bricks": [
+        {
+          "id": "sports-top-0",
+          "headline": "Tiger Woods will use career money exemption for 2027 PGA Tour",
+          "summary": "Golf star Tiger Woods plans to play on the 2027 PGA Tour. He chose to use his top-25 career money list exemption before the deadline.",
+          "whyItMatters": "Fans of golf will see more of one of the sport's most famous players on the tour.",
+          "explainer": "Tiger Woods has decided to play on the PGA Tour in 2027 by using a special rule. The PGA Tour allows golfers who are in the top 25 on the all-time career money list to use an exemption to enter tournaments. Woods chose to activate this rule before the deadline passed on Wednesday, meaning he intends to compete against other top golfers in the upcoming season.",
+          "keyTerms": [
+            {
+              "term": "exemption",
+              "definition": "A special rule that lets a player skip normal qualifying steps to enter a sports tournament."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60a6/live/a782a540-ff11-11f1-bf10-d565debcc287.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Woods to use career money exemption to play on 2027 Tour",
+              "url": "https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-1",
+          "headline": "Former UFC fighter Dustin Poirier says he has permanent brain damage",
+          "summary": "Retired mixed martial artist Dustin Poirier stated he is dealing with permanent brain damage. This comes 17 months after he stopped fighting in the UFC.",
+          "whyItMatters": "This highlights the long-term health risks that contact sports like mixed martial arts can pose to athletes.",
+          "explainer": "Dustin Poirier is a well-known former fighter who competed in mixed martial arts and the Ultimate Fighting Championship. Seventeen months after retiring from the sport, Poirier announced publicly that he is dealing with permanent brain damage. Combat sports often involve heavy impacts to the head, which can lead to serious and lasting health issues for athletes long after their careers have ended.",
+          "keyTerms": [
+            {
+              "term": "mixed martial arts",
+              "definition": "A full-contact combat sport that allows a wide variety of fighting techniques from different martial arts."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ef1/live/cf1998d0-ff6f-11f1-a488-855f30e7abab.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Ex-UFC fighter Poirier says he has brain damage",
+              "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/cw8ddm600evno?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nfl",
+      "title": "Sports · NFL",
+      "bricks": [
+        {
+          "id": "sports-nfl-0",
+          "headline": "Eagles place star running back Saquon Barkley on injured reserve",
+          "summary": "The Philadelphia Eagles placed running back Saquon Barkley on injured reserve. This move ends the star player's injury-plagued season early.",
+          "whyItMatters": "Losing a star player like Saquon Barkley weakens the team's offense for the rest of the season.",
+          "explainer": "The Philadelphia Eagles announced that running back Saquon Barkley has been placed on injured reserve, ending his season. Barkley dealt with multiple injuries throughout the year, keeping him off the field for significant stretches. Placing a player on injured reserve means they must miss a mandatory number of games, which effectively rules him out for the remainder of the team's schedule. This is a major blow to the Eagles' offense, as they lose one of their most productive and important playmakers down the stretch of the season.",
+          "keyTerms": [
+            {
+              "term": "injured reserve",
+              "definition": "A roster spot in the NFL that allows a team to replace an injured player while he recovers."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1106/r1742193_2_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
+              "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-1",
+          "headline": "Denver Broncos miss players to illness ahead of Christmas game",
+          "summary": "Five Denver Broncos players missed practice over a two-day period due to an illness. The team is preparing for a Christmas Day game against the Buffalo Bills.",
+          "whyItMatters": "Missing key practice time right before a big game can hurt the team's chances of winning.",
+          "explainer": "As the Denver Broncos prepare for their upcoming Christmas Day matchup against the Buffalo Bills, the team reported that five players missed practice over two days due to an illness. Missing practice time right before a game can disrupt the team's preparations and game plan. Coaches and medical staff will monitor the health of these players closely to see if they will be well enough to play in the holiday showdown.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+              "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-2",
+          "headline": "Los Angeles Rams rule out wide receiver Davante Adams",
+          "summary": "The Los Angeles Rams will not activate star wide receiver Davante Adams from injured reserve. He will miss the team's Christmas game against the Seattle Seahawks.",
+          "whyItMatters": "The Rams will have to play without one of their top offensive weapons in a crucial game.",
+          "explainer": "The Los Angeles Rams announced that star wide receiver Davante Adams will remain on injured reserve and will not play in their upcoming Christmas game against the Seattle Seahawks. Adams was hoping to return to the active roster this week, but the team decided to keep him sidelined to continue his recovery. His absence leaves the Rams without one of their primary passing targets for the high-profile divisional matchup.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1019/r1733109_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Rams rule star WR Davante Adams out for Christmas showdown vs. Seahawks",
+              "url": "https://www.espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-3",
+          "headline": "Former New York Jets tight end Jerome Barkum dies at 76",
+          "summary": "Former New York Jets player Jerome Barkum has died at the age of 76. He played his entire 12-year professional career with the Jets.",
+          "whyItMatters": "Fans and the franchise mourn the loss of a longtime player who scored a famous touchdown in team history.",
+          "explainer": "Jerome Barkum, a former tight end and wide receiver who spent his entire 12-year NFL career with the New York Jets, has died at age 76. Barkum was known for scoring one of the most memorable touchdowns in franchise history, which helped end a Jets playoff drought in 1981. He remains a notable figure in the team's history, and his passing is remembered by fans and the organization.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2024/1214/r1427922_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Jerome Barkum, whose TD ended Jets' playoff drought in 1981, dies at 76",
+              "url": "https://www.espn.com/nfl/story/_/id/50873889/jerome-barkum-td-ended-jets-playoff-drought-dies"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-4",
+          "headline": "Pittsburgh Steelers sign quarterback Cooper Rush to practice squad",
+          "summary": "The Pittsburgh Steelers signed veteran quarterback Cooper Rush to their practice squad. The team also placed defensive lineman Benton on injured reserve.",
+          "whyItMatters": "The team adds veteran depth behind their newly named starting quarterback.",
+          "explainer": "The Pittsburgh Steelers made roster changes by signing veteran quarterback Cooper Rush to the practice squad. This move provides the team with experienced depth behind their new starting quarterback, Will Howard. In a related move, the Steelers placed defensive lineman Benton on injured reserve, requiring roster adjustments to fill the open spot.",
+          "keyTerms": [
+            {
+              "term": "practice squad",
+              "definition": "A group of players who practice with an NFL team but are not on the active game-day roster."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/0913/r1716116_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
+              "url": "https://www.espn.com/nfl/story/_/id/50868826/steelers-sign-veteran-qb-rush-place-dl-benton-ir"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nba",
+      "title": "Sports · NBA",
+      "bricks": [
+        {
+          "id": "sports-nba-0",
+          "headline": "Timberwolves Guard Returns Early From Injury",
+          "summary": "Minnesota guard Donte DiVincenzo is set to return on Christmas Day. He is coming back only eight months after tearing his Achilles tendon.",
+          "whyItMatters": "His quick return gives the Timberwolves a boost for their upcoming games and season.",
+          "explainer": "Minnesota Timberwolves guard Donte DiVincenzo is returning to the team's lineup on Christmas Day against the Oklahoma City Thunder. He is coming back just eight months after suffering a torn Achilles tendon during a game. Medical experts consider this one of the fastest recoveries from this type of severe basketball injury in NBA history. His return gives the Timberwolves a major player back on the court as they try to win games in the Western Conference.",
+          "keyTerms": [
+            {
+              "term": "Achilles tendon",
+              "definition": "The strong band of tissue connecting the calf muscle to the heel bone."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763749_576x324_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Donte DiVincenzo and one of the fastest Achilles recoveries in NBA history",
+              "url": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba"
+            },
+            {
+              "name": "ESPN",
+              "title": "Sources: Timberwolves' Donte DiVincenzo to return on Christmas from torn Achilles",
+              "url": "https://www.espn.com/nba/story/_/id/50872471/wolves-divincenzo-make-season-debut-christmas"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-1",
+          "headline": "Warriors Lose to Clippers Despite Stephen Curry Milestone",
+          "summary": "The Los Angeles Clippers beat the Golden State Warriors 114-109. Stephen Curry returned from an elbow injury for a milestone night in the loss.",
+          "whyItMatters": "The loss adds another defeat to the Warriors' season record as they try to stay competitive.",
+          "explainer": "The Los Angeles Clippers defeated the Golden State Warriors 114-109 on Wednesday. During the game, Aaron Gordon scored 19 points for the Clippers to help secure their sixth victory of the season. Golden State star Stephen Curry returned to the court to play through a shooting elbow injury and reached a career milestone, but it was not enough to prevent the Warriors from losing.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763873_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Stephen Curry plays through elbow injury as Warriors lose to Clippers",
+              "url": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose"
+            },
+            {
+              "name": "ESPN",
+              "title": "Clippers spoil Stephen Curry's milestone night for their 6th victory of the season",
+              "url": "http://www.espn.com/nba/recap?gameId=401910186"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-2",
+          "headline": "Lakers Star Luka Doncic Injures Quad",
+          "summary": "Los Angeles Lakers star Luka Doncic left Wednesday's game early. The team said he suffered a right quad contusion against the Nuggets.",
+          "whyItMatters": "An injury to a star player can hurt the team's chances of winning upcoming games.",
+          "explainer": "Los Angeles Lakers star Luka Doncic had to leave Wednesday night's game early against the Denver Nuggets. The team announced that Doncic sustained a right quad contusion during the matchup, which ended his night on the court prematurely. The Lakers will have to wait to see how long the injury keeps him sidelined as the season continues.",
+          "keyTerms": [
+            {
+              "term": "Contusion",
+              "definition": "Medical term for a bruise caused by a direct blow or impact."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763858_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Lakers' Luka Doncic injures right quad against Nuggets",
+              "url": "https://www.espn.com/nba/story/_/id/50871337/lakers-luka-doncic-injures-right-quad-nuggets"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-wnba",
+      "title": "Sports · WNBA",
+      "bricks": [
+        {
+          "id": "sports-wnba-0",
+          "headline": "Diana Taurasi Named Hall of Fame Candidate",
+          "summary": "WNBA star Diana Taurasi is a first-time candidate for the Basketball Hall of Fame. She is a former league MVP and top draft pick.",
+          "whyItMatters": "Fans can celebrate the potential Hall of Fame induction of one of the league's most famous and accomplished players.",
+          "explainer": "The Basketball Hall of Fame honors players and coaches who have made a huge impact on the sport. Diana Taurasi, a former No. 1 overall draft pick and league MVP, is now on the list of first-time candidates for the prestigious honor. The list also includes former NBA star Derrick Rose. Selection to the Hall of Fame is one of the highest individual achievements in basketball, recognizing a career of excellence and lasting influence on the game both in the United States and around the world.",
+          "keyTerms": [
+            {
+              "term": "Hall of Fame",
+              "definition": "A special group that honors the best players and coaches in basketball history."
+            },
+            {
+              "term": "MVP",
+              "definition": "Most Valuable Player, an award given to the best player in the league."
+            }
+          ],
+          "disagreement": null,
+          "update": "New candidate lists for the Hall of Fame were officially announced, keeping her in contention for the honor.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1221/r1763027_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Diana Taurasi, Derrick Rose among first-time Hall of Fame candidates",
+              "url": "https://www.espn.com/nba/story/_/id/50860920/diana-taurasi-derrick-rose-1st-naismith-hof-candidates"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-1",
+          "headline": "Liberty General Manager Arrested in New York",
+          "summary": "New York Liberty general manager Jonathan Kolb was arrested and charged with grand larceny, petit larceny, and criminal possession of stolen property.",
+          "whyItMatters": "This legal trouble involves a top leader of a major professional sports team, which could affect the franchise's front office operations.",
+          "explainer": "Jonathan Kolb, the general manager of the WNBA team the New York Liberty, was arrested by the New York Police Department. According to authorities, he faces multiple charges including grand larceny and criminal possession of stolen property. A general manager is responsible for building a team's roster, making trades, and handling overall basketball operations. The team has not yet detailed how the arrest might impact its leadership or daily business as the legal process moves forward in the court system.",
+          "keyTerms": [
+            {
+              "term": "Grand Larceny",
+              "definition": "The crime of stealing property that is worth a large amount of money."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763799_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Liberty GM Jonathan Kolb charged in incident with delivery driver",
+              "url": "https://www.espn.com/wnba/story/_/id/50869965/liberty-gm-kolb-charged-incident-delivery-driver"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-2",
+          "headline": "Tom Hovasse Joins Phoenix Mercury Staff",
+          "summary": "Tom Hovasse is joining the Phoenix Mercury as an assistant coach. He previously coached the national basketball teams in Japan.",
+          "whyItMatters": "This coaching change could impact the team's strategy and performance in the upcoming season.",
+          "explainer": "The Phoenix Mercury have added Tom Hovasse to their coaching staff as an assistant. Hovasse brings international experience to the team, having most recently coached both the men's and women's national basketball teams in Japan. Assistant coaches work closely with the head coach to plan practices, develop game strategies, and help individual players improve their skills. The Mercury hope his background will help strengthen the team and improve their chances of winning games in the upcoming season.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1222/r1763254_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Tom Hovasse joins Nate Tibbett's staff as Mercury assistant",
+              "url": "https://www.espn.com/wnba/story/_/id/50858836/sources-hovasse-joins-tibbett-staff-mercury"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-3",
+          "headline": "Liberty Promote Epiphanny Prince to Assistant GM",
+          "summary": "The New York Liberty promoted former player Epiphanny Prince to assistant general manager. She has worked with the team's front office since 2024.",
+          "whyItMatters": "This promotion brings a former player into a key leadership role, affecting how the team builds its roster and manages operations.",
+          "explainer": "The New York Liberty have named former WNBA player Epiphanny Prince as their new assistant general manager. Prince was an All-Star and won a championship during her playing career. She has been working on the organization's staff since 2024. As an assistant general manager, she will help the team's main executive make decisions about player contracts, trades, and overall team management. Former players often move into front office roles because they understand the game and the needs of current athletes.",
+          "keyTerms": [
+            {
+              "term": "General Manager",
+              "definition": "The person in charge of running a sports team, including signing players and making trades."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2024/0423/r1323366_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Liberty promote All-Star, champ Epiphanny Prince to assistant GM",
+              "url": "https://www.espn.com/wnba/story/_/id/50850177/liberty-name-all-star-champ-epiphanny-prince-assistant-gm"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-4",
+          "headline": "Chicago Sky Hire Roneeka Hodges as Coach",
+          "summary": "The Chicago Sky hired former WNBA player Roneeka Hodges as their associate head coach. She previously worked as an assistant with the Connecticut Sun.",
+          "whyItMatters": "This hiring brings new coaching experience to the team, which can influence player development and game plans.",
+          "explainer": "The Chicago Sky announced the hiring of Roneeka Hodges as their new associate head coach. Hodges is a former WNBA player who most recently served as an assistant coach for the Connecticut Sun. An associate head coach is one of the top assistants on a basketball staff, often taking on extra leadership duties and helping design plays. The team hopes her experience as both a player and a coach will help the Sky improve their performance on the court.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2014/0628/espnw_g_hodges01jr_1296x729.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Chicago Sky hire ex-WNBA player, assistant Roneeka Hodges as associate head coach",
+              "url": "https://www.espn.com/wnba/story/_/id/50850529/chicago-sky-hire-roneeka-hodges-associate-head-coach"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mlb",
+      "title": "Sports · MLB",
+      "bricks": [
+        {
+          "id": "sports-mlb-0",
+          "headline": "Angels Narrow Choices for New Baseball Leader",
+          "summary": "The Los Angeles Angels have made their list of choices for a new head of baseball operations much smaller. The team's new owners are leading the search to find the right person for the job.",
+          "whyItMatters": "This choice will shape the team's roster, future games, and ticket sales for fans.",
+          "explainer": "The Los Angeles Angels are looking for a new leader to run their baseball operations. Their new owners have spent time looking at different people for the job. Now, they have made their list of candidates much smaller. This person will make important choices about players and coaches for the team in the future.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The Angels have made their list of candidates much smaller.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2020/0506/r695896_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Angels significantly pare down candidate list for head of baseball ops",
+              "url": "https://www.espn.com/mlb/story/_/id/50838704/sources-angels-pare-candidate-list-head-baseball-ops"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-1",
+          "headline": "MLB Head Says League Lost Money",
+          "summary": "Baseball commissioner Rob Manfred told Congress that Major League Baseball lost money in seven years. He shared this while defending the push for a salary cap.",
+          "whyItMatters": "Financial arguments between teams and players can impact player pay, ticket prices, and whether there are work stoppages that halt the season.",
+          "explainer": "Major League Baseball commissioner Rob Manfred sent a letter to the United States Congress on Wednesday. In the letter, he stated that the league has lost money over the course of seven years. He used this point to defend the league's desire to set a salary cap, which limits how much money teams can spend on players.",
+          "keyTerms": [
+            {
+              "term": "Salary cap",
+              "definition": "A rule that limits the total amount of money a sports team can spend on paying its players."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1103/r1740589_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Manfred, in letter to Congress, says MLB has lost money for seven years",
+              "url": "https://www.espn.com/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-2",
+          "headline": "Former MVP Bobby Shantz Dies at 101",
+          "summary": "Bobby Shantz, who won the American League MVP award in 1952, has passed away at age 101. He was also the last living player from the Philadelphia Athletics.",
+          "whyItMatters": "It marks the passing of a historic figure who played baseball at the highest level decades ago.",
+          "explainer": "Bobby Shantz was a famous baseball player who won the American League Most Valuable Player award back in 1952. He was also selected as an All-Star three times during his career. He passed away at the age of 101, and he was the very last living member of the old Philadelphia Athletics team.",
+          "keyTerms": [
+            {
+              "term": "MVP",
+              "definition": "Most Valuable Player, an award given to the best player in the league for a season."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2015/0522/mlb_a_glove01jr_B_1296x729.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bobby Shantz, 1952 AL MVP and 3-time All-Star, dies at 101",
+              "url": "https://www.espn.com/mlb/story/_/id/50869539/bobby-shantz-1952-al-mvp-3-all-star-dies-101"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nhl",
+      "title": "Sports · NHL",
+      "bricks": [
+        {
+          "id": "sports-nhl-0",
+          "headline": "Islanders' Schaefer Sets Record With Two Quick Goals",
+          "summary": "New York Islanders player Matthew Schaefer scored two goals on his first two shifts. The 19-year-old set new league records for defensemen with his fast start.",
+          "whyItMatters": "The historic achievement highlights the young defenseman's impact for the New York Islanders this season.",
+          "explainer": "New York Islanders rookie player Matthew Schaefer set historic NHL records for a defenseman by scoring two goals on his first two shifts of a game. At just 19 years old, Schaefer became the first defenseman in league history to score two quick goals right at the start of a contest. His achievement set new marks for how fast a defenseman has scored twice in a game. The rare performance gave his team an early boost and drew widespread attention across the hockey world. Schaefer was drafted to help strengthen the team's defense, but his rapid offense showed his ability to impact games in multiple ways.",
+          "keyTerms": [
+            {
+              "term": "Defenseman",
+              "definition": "A player whose main job is to prevent the opposing team from scoring."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763520_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Islanders' Matthew Schaefer sets defenseman marks with 2 goals in 2 shifts",
+              "url": "https://www.espn.com/nhl/story/_/id/50864675/islanders-teen-schaefer-2-goals-2-shifts-sets-records"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-1",
+          "headline": "Connor McDavid and Wife Expecting First Child",
+          "summary": "Edmonton Oilers star Connor McDavid and his wife announced they are expecting their first child. The couple shared the news on social media with an ultrasound picture.",
+          "whyItMatters": "While the announcement does not affect team standings, fans follow off-ice news about one of hockey's biggest stars.",
+          "explainer": "Edmonton Oilers captain Connor McDavid and his wife, Lauren Kyle McDavid, announced that they are expecting their first child together. The couple shared the personal update in a joint social media post that featured a photo of an ultrasound and Lauren's baby bump. McDavid is widely regarded as one of the best players in the National Hockey League, having won multiple league awards and leading his team to deep postseason runs. News about his personal life often attracts attention from hockey fans across the league who follow his career both on and off the ice.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 2,
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763608_2_1296x729_16-9.png",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Connor and Lauren Kyle McDavid announce they're expecting their first child",
+              "url": "https://www.espn.com/nhl/story/_/id/50866845/connor-mcdavid-lauren-kyle-baby"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cfb",
+      "title": "Sports · College Football",
+      "bricks": [
+        {
+          "id": "sports-cfb-0",
+          "headline": "New Mexico Wins Frisco Bowl",
+          "summary": "Number 25 New Mexico beat Liberty 34-20 in the Frisco Bowl. Running back Kiefer Sibley ran for a career-high 162 yards to secure a school-record 12th victory for the team.",
+          "whyItMatters": "This win marks a historic milestone for the New Mexico football program and its fans by completing a record-setting season.",
+          "explainer": "The New Mexico Lobos capped off their college football season with a victory in the Frisco Bowl. Running back Kiefer Sibley led the offense with a standout performance, including a 43-yard touchdown run. The win brought the team's total victories for the year to 12, setting a new record for the school.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401874414.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "No. 25 New Mexico beats Liberty 34-20 in Frisco Bowl for school-record 12th victory",
+              "url": "http://www.espn.com/ncf/recap?gameId=401874414"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cbb",
+      "title": "Sports · College Basketball",
+      "bricks": [
+        {
+          "id": "sports-cbb-0",
+          "headline": "Villanova basketball player arrested after high-speed police chase",
+          "summary": "Villanova forward Devin Royal was arrested in Ohio after a police chase. He faces multiple charges.",
+          "whyItMatters": "This affects the team's roster and player availability for upcoming games.",
+          "explainer": "Villanova forward Devin Royal was arrested in Ohio early Wednesday morning after a high-speed police chase. Police stated the vehicle reached speeds of 143 miles per hour outside of Columbus. Royal now faces multiple criminal charges following the incident. College basketball teams rely heavily on their players staying out of legal trouble to maintain a full roster during the season. Such arrests can lead to team suspensions or legal consequences that keep players off the court for extended periods.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763644_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Villanova's Devin Royal arrested after 143 mph police chase in Ohio",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50867632/villanova-royal-arrested-felony-misdemeanor-charges"
+            }
+          ]
+        },
+        {
+          "id": "sports-cbb-1",
+          "headline": "Texas A&M hires UConn athletic director David Benedict",
+          "summary": "Texas A&M has hired David Benedict to be its new athletic director. He was previously the athletic director at UConn.",
+          "whyItMatters": "This change in leadership could affect sports programs, coaching hires, and budgets at both universities.",
+          "explainer": "Texas A&M is making a major change in its athletic department by hiring David Benedict as its new athletic director. Benedict previously held the same leadership role at the University of Connecticut, where he oversaw athletic programs and sports teams. An athletic director is responsible for managing sports budgets, hiring and firing coaches, and making big-picture decisions for a university's entire sports program. Moving to a new school means Benedict will bring his leadership style and management choices to a different set of college sports teams.",
+          "keyTerms": [
+            {
+              "term": "athletic director",
+              "definition": "The person in charge of all sports programs at a school."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/0518/r1659755_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Texas A&M hiring UConn athletic director David Benedict as new AD",
+              "url": "https://www.espn.com/college-sports/story/_/id/50867692/sources-texas-hiring-uconn-ad-david-benedict"
+            }
+          ]
+        },
+        {
+          "id": "sports-cbb-2",
+          "headline": "UCLA coach criticizes rules on international college players",
+          "summary": "UCLA men's basketball coach Mick Cronin criticized the Protect College Sports Act. He objects to a rule that limits international players to 20 percent of a team.",
+          "whyItMatters": "This law could change how college teams recruit players from other countries.",
+          "explainer": "UCLA men's basketball coach Mick Cronin is speaking out against a proposed piece of legislation known as the Protect College Sports Act. Cronin called the act discriminatory because it places a limit on the number of international players allowed on a college sports roster, capping them at 20 percent. College basketball teams often recruit talented players from around the world to improve their squads. Rules like this could force universities to change how they scout and sign players from outside the United States in the future.",
+          "keyTerms": [
+            {
+              "term": "legislation",
+              "definition": "A law or set of laws made by a government."
+            }
+          ],
+          "disagreement": null,
+          "update": "UCLA coach Mick Cronin spoke out again about the Protect College Sports Act, calling the 20 percent cap on international players discriminatory.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763614_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "UCLA coach Mick Cronin rips 'discriminatory' Protect College Sports Act",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50867017/ucla-coach-rips-discriminatory-protect-college-sports-act"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mls",
+      "title": "Sports · MLS",
+      "bricks": [
+        {
+          "id": "sports-mls-0",
+          "headline": "MLS Season Ends as Teams Begin Offseason Roster Building",
+          "summary": "The 2026 MLS season has ended with the Vancouver Whitecaps winning the MLS Cup. Lionel Messi won his third straight Most Valuable Player award. League teams are now working on player rosters for the offseason.",
+          "whyItMatters": "For fans, offseason roster moves determine how their favorite teams will look and perform next season.",
+          "explainer": "The 2026 Major League Soccer season has officially finished following the Vancouver Whitecaps' victory in the MLS Cup. Star player Lionel Messi earned his third consecutive Most Valuable Player award during this campaign. With the games complete, club front offices are now turning their attention to the offseason. Team managers and executives must make decisions about player contracts, trades, and new signings to prepare for the upcoming year. This roster building period is critical for every team as they try to improve their squads before next season begins.",
+          "keyTerms": [
+            {
+              "term": "offseason",
+              "definition": "The period of the year when no official league games are being played."
+            },
+            {
+              "term": "MVP",
+              "definition": "An award given to the player judged most valuable to their team during the season."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1222/r1763385_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "From Vancouver's glory to Messi's MVP three-peat: 2026 MLS season in review",
+              "url": "https://www.espn.com/soccer/story/_/id/50860188/mls-2026-messi-mvp-vancouver-whitecaps"
+            },
+            {
+              "name": "ESPN",
+              "title": "The MLS season is over. Now what? Inside the first days of the offseason",
+              "url": "https://www.espn.com/soccer/story/_/id/50840544/mls-cup-championship-offseason"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-epl",
+      "title": "Sports · Premier League",
+      "bricks": [
+        {
+          "id": "sports-epl-0",
+          "headline": "Man United targets January transfers to fight relegation",
+          "summary": "Manchester United manager Mauricio Pochettino wants to bring in tough players during the January transfer window. The club is in last place in the Premier League. Players view their next match as crucial to staying in the league.",
+          "whyItMatters": "New player signings could decide whether Manchester United stays in England's top soccer league next season.",
+          "explainer": "Manchester United sits at the bottom of the Premier League table after a series of poor results. To turn their season around, manager Mauricio Pochettino is looking to add tough, competitive players during the upcoming January transfer window. Potential transfer targets mentioned include former Liverpool forward Darwin Núñez and American defender Antonee Robinson. Meanwhile, players such as goalkeeper Senne Lammens say the team must treat their next game against Nottingham Forest as the most important match of their lives. The team hopes new player signings can help them secure victories and avoid relegation from England's top division.",
+          "keyTerms": [
+            {
+              "term": "Transfer window",
+              "definition": "The period during the year when soccer clubs are allowed to buy and sell players."
+            },
+            {
+              "term": "Relegation",
+              "definition": "When a team is moved down to a lower league after finishing near the bottom of the standings."
+            }
+          ],
+          "disagreement": null,
+          "update": "Manager Mauricio Pochettino is targeting new player signings like Darwin Núñez ahead of the January transfer window.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762776_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Mauricio Pochettino demands 'warriors' in Man United January transfer push",
+              "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers"
+            },
+            {
+              "name": "ESPN",
+              "title": "Transfer rumors, news: Pochettino wants Man United to sign Darwin Núñez",
+              "url": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino"
+            },
+            {
+              "name": "ESPN",
+              "title": "Senne Lammens: Man United must view Forest game as 'most important of our lives'",
+              "url": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Transfer rumors, news: Man United revive pursuit of USMNT's Antonee Robinson",
+              "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-1",
+          "headline": "Richarlison completes transfer to Trabzonspor from Tottenham",
+          "summary": "Tottenham Hotspur player Richarlison has completed a transfer to Turkish team Trabzonspor. Tottenham announced that the official deal for the forward is now complete.",
+          "whyItMatters": "Tottenham fans will see changes in the team's attacking lineup after the forward's departure.",
+          "explainer": "Tottenham Hotspur has officially agreed to sell forward Richarlison to Turkish club Trabzonspor. The Premier League team announced that the deal is complete, ending the player's time in London. Soccer transfers allow clubs to reshape their rosters by selling players to teams in other leagues around the world. For Tottenham, moving the forward opens up space in the squad and changes their options in attack. For Trabzonspor, acquiring a Premier League player strengthens their roster for domestic and international competitions. Such moves are common as teams prepare for the second half of the soccer season.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763895_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Richarlison set for Trabzonspor transfer after Tottenham agree deal",
+              "url": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-2",
+          "headline": "Crystal Palace forward Mateta sidelined with hamstring injury",
+          "summary": "Crystal Palace manager Thomas Frank confirmed that forward Jean-Philippe Mateta will miss several weeks of play. Mateta suffered a hamstring injury during a recent draw against Sunderland.",
+          "whyItMatters": "Crystal Palace will be without one of its main attacking players for several upcoming matches.",
+          "explainer": "Crystal Palace forward Jean-Philippe Mateta sustained a hamstring injury during his team's recent draw against Sunderland. Manager Thomas Frank confirmed that the player will be out of action for several weeks while he recovers. Losing a key attacking player is a major setback for Crystal Palace during a busy stretch of the Premier League schedule. Injuries force managers to change their tactical lineups and rely on squad players to step up and replace missing starters until the injured players can return to full fitness.",
+          "keyTerms": [
+            {
+              "term": "Hamstring",
+              "definition": "A group of muscles along the back of the thigh."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763876_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Crystal Palace's Jean-Philippe Mateta out for 'some weeks' with injury - Frank",
+              "url": "https://www.espn.com/soccer/story/_/id/50871890/crystal-palace-jean-philippe-mateta-thomas-frank"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-3",
+          "headline": "Arsenal defender Piero Hincapié signs new long-term contract",
+          "summary": "Arsenal defender Piero Hincapié has signed a new long-term contract with the club. Arsenal confirmed the official agreement on Wednesday.",
+          "whyItMatters": "Securing key players on long contracts helps top Premier League teams maintain squad stability.",
+          "explainer": "Arsenal has officially confirmed that defender Piero Hincapié signed a new long-term contract with the club. Locking down important players with multi-year deals is a common strategy for top Premier League teams looking to build long-term stability and success. By securing Hincapié's future, Arsenal ensures that one of their key defensive options remains committed to the team for years to come. This move comes as Arsenal continues to compete at the top of the Premier League table during the middle of the season.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763572_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Piero Hincapié signs new long-term Arsenal contract",
+              "url": "https://www.espn.com/soccer/story/_/id/50865819/piero-hincapie-arsenal-contract"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-laliga",
+      "title": "Sports · La Liga",
+      "bricks": [
+        {
+          "id": "sports-laliga-0",
+          "headline": "Jude Bellingham Receives Freedom of Dudley",
+          "summary": "Real Madrid star Jude Bellingham received the Freedom of Dudley. He accepted the honor at a ceremony in his home borough. Bellingham said he felt humbled by the award.",
+          "whyItMatters": "The civic award highlights the player's connection to his hometown fans in England.",
+          "explainer": "Real Madrid player Jude Bellingham has received the Freedom of Dudley. Dudley is his home borough in England. The Freedom of the Borough is a special traditional honor. Local government councils in the United Kingdom give this award to recognize people who have made important achievements or contributed to their community. Bellingham attended an emotional ceremony to accept the honor. He said he felt humbled to receive the award from his hometown. Bellingham started his career in England before joining Real Madrid and playing for the England national team.",
+          "keyTerms": [
+            {
+              "term": "Freedom of the Borough",
+              "definition": "A traditional honor given by a local council in the UK."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1222/r1763234_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Emotional Jude Bellingham 'humbled' to receive Freedom of Dudley",
+              "url": "https://www.espn.com/soccer/story/_/id/50858556/jude-bellingham-freedom-dudley-birmingham"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-bundesliga",
+      "title": "Sports · Bundesliga",
+      "bricks": []
+    },
+    {
+      "id": "sports-seriea",
+      "title": "Sports · Serie A",
+      "bricks": []
+    },
+    {
+      "id": "sports-ligue1",
+      "title": "Sports · Ligue 1",
+      "bricks": []
+    },
+    {
+      "id": "sports-ucl",
+      "title": "Sports · Champions League",
+      "bricks": []
+    },
+    {
+      "id": "sports-ligamx",
+      "title": "Sports · Liga MX",
+      "bricks": []
+    },
+    {
+      "id": "sports-f1",
+      "title": "Sports · Formula 1",
+      "bricks": [
+        {
+          "id": "sports-f1-0",
+          "headline": "Ferrari Considers New Boss Candidates",
+          "summary": "Ferrari is looking for a new leader to replace Fred Vasseur. Racing figures are being considered for the top job.",
+          "whyItMatters": "This matters for fans because team leadership changes can impact Ferrari's success and strategy on the track.",
+          "explainer": "Ferrari is one of the most famous teams in Formula 1 racing. The team is currently looking for a new boss to take charge. Racing experts are talking about different people who might get the job, including current racing leaders and former team chiefs. Finding the right person to lead the team is an important choice for the racing group as they plan for future races and try to win championships. A new boss can change how the team builds cars and works together during a busy racing season.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Ferrari is still considering various candidates to replace Fred Vasseur as team boss.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1218/r1761562_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Who will be Ferrari's next F1 boss? Rivola, Horner and the leading candidates",
+              "url": "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner"
+            }
+          ]
+        },
+        {
+          "id": "sports-f1-1",
+          "headline": "Debate Over Formula 1's 2026 Rules",
+          "summary": "People are questioning the impact of Formula 1's 2026 rules. Some critics pointed out problems, while others look for long-term benefits.",
+          "whyItMatters": "This matters because new rules change how cars are built and how exciting the races are for fans.",
+          "explainer": "Formula 1 racing uses a strict set of rules that all teams must follow when building and driving their cars. The rules set for 2026 have drawn a lot of talk from people in the sport. Many critics pointed out flaws in the setup. At the same time, some people think these rules could help shape the future of racing in a good way. Because of these concerns, the rules are only expected to last for a few years before being phased out.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The discussion continues over whether the 2026 rules had major flaws or could help shape the future of the sport.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/0408/r1640382_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Were F1's 2026 rules a disaster? Or could they help shape the sport's future?",
+              "url": "https://www.espn.com/racing/f1/story/_/id/50849535/formula-1-2026-regulations"
+            }
+          ]
+        },
+        {
+          "id": "sports-f1-2",
+          "headline": "Driver Franco Colapinto Plays in Soccer Match",
+          "summary": "Formula 1 driver Franco Colapinto recently played in a soccer match. He thanked Carlos Tevez for the chance to play in the game.",
+          "whyItMatters": "This touches fans by showing a driver enjoying a hobby outside of normal racing duties.",
+          "explainer": "Formula 1 driver Franco Colapinto recently got to step away from the racing track and onto a soccer field. He took part in a special farewell exhibition match. After the game, Colapinto thanked sports star Carlos Tevez for letting him join in. The driver said playing in the match helped him fulfill a personal dream outside of his normal career driving race cars.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Franco Colapinto recently shared his gratitude after playing in a farewell soccer match.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762869_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Colapinto thanks Tevez after 'fulfilling dream' of playing in farewell match",
+              "url": "https://www.espn.com/f1/story/_/id/50849380/franco-colapinto-carlos-tevez-exhibition-dream"
+            }
+          ]
+        },
+        {
+          "id": "sports-f1-3",
+          "headline": "Pope Leo XIV Meets F1 Champion Kimi Antonelli",
+          "summary": "Pope Leo XIV met with Formula 1 champion Kimi Antonelli to congratulate him. The Pope is known for his love of cars.",
+          "whyItMatters": "This matters for fans of the sport as a notable meeting between a world champion and a global leader.",
+          "explainer": "Formula 1 champion Kimi Antonelli recently received special praise at the Vatican. Pope Leo XIV met with the racing driver to congratulate him on his recent success in the sport. The Pope has a known history of liking cars and taking long road trips when he was younger, making the meeting a fun crossover between the worlds of racing and religion.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1129/r1753219_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "F1 world champion Kimi Antonelli congratulated at Vatican by Pope Leo XIV",
+              "url": "https://www.espn.com/f1/story/_/id/50849441/f1-kimi-antonelli-pope-vatican"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-tennis",
+      "title": "Sports · Tennis",
+      "bricks": [
+        {
+          "id": "sports-tennis-0",
+          "headline": "Tennis player banned for seven years",
+          "summary": "Japanese tennis player Akira Santillan was banned from tennis for seven years. He admitted to using a banned drug and giving fake medical papers to officials.",
+          "whyItMatters": "This case shows that athletes who break rules face long bans from playing.",
+          "explainer": "Japanese tennis player Akira Santillan has received a seven-year ban from the sport. Officials stated that he admitted to using a banned substance during his career. In addition to the drug violation, he provided false medical evidence to tennis authorities. A ban of this length stops a player from competing in official tournaments for a long time.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Akira Santillan has officially received a seven-year ban after admitting to using a banned drug and giving fake medical papers to officials.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2024/0905/r1382406_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Akira Santillan banned 7 years for doping, providing false medical evidence",
+              "url": "https://www.espn.com/tennis/story/_/id/50858547/santillan-banned-7-years-doping-false-medical-evidence"
+            }
+          ]
+        },
+        {
+          "id": "sports-tennis-1",
+          "headline": "Olympic gold medalist John Peers to retire",
+          "summary": "Tennis player John Peers plans to retire after the Australian Open. The Olympic doubles gold medalist wants to win one last title before he stops playing.",
+          "whyItMatters": "Fans of tennis will see a top doubles player finish his career at a major tournament.",
+          "explainer": "John Peers, who won a gold medal in Olympic doubles, has announced his plan to retire from professional tennis. He will play his final tournament at the Australian Open. Before he steps away from the sport, Peers hopes to win one more title to add to his four previous Grand Slam doubles championships.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763825_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Paris Olympics doubles gold medalist Peers to retire after Aussie Open",
+              "url": "https://www.espn.com/tennis/story/_/id/50870172/john-peers-paris-olympics-doubles-gold-medalist-retire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-golf",
+      "title": "Sports · Golf",
+      "bricks": [
+        {
+          "id": "sports-golf-0",
+          "headline": "PGA Tour Makes Changes to 2027 Fall Schedule",
+          "summary": "The PGA Tour will hold only six tournaments in the fall of 2027. This change prepares the tour for a new schedule in 2028.",
+          "whyItMatters": "This schedule change affects which golf tournaments fans can watch on TV during that season.",
+          "explainer": "The PGA Tour announced that its fall schedule will be shortened to just six tournaments in the year 2027. This is a step to get ready for a brand new schedule model that will start in the year 2028. Tour officials hope these changes will make the golf season better for both players and fans.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The PGA Tour confirmed today that its fall season will have six tournaments to prepare for the 2028 model.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2024/0520/r1335341_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "PGA Tour trims '27 fall schedule to 6 events ahead of new model in '28",
+              "url": "https://www.espn.com/golf/story/_/id/50849768/pga-tour-trims-fall-schedule-6-events-ahead-new-model"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
