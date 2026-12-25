@@ -1,0 +1,2100 @@
+{
+  "version": 1,
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T16:45:18.936Z",
+  "model": "gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+  "categories": [
+    {
+      "id": "top-world",
+      "title": "Top Stories · World",
+      "bricks": [
+        {
+          "id": "top-world-0",
+          "headline": "Russia and Ukraine Christmas Truce Faces Violations and Extension Calls",
+          "summary": "A 48-hour Christmas truce between Russia and Ukraine is largely holding despite accusations of thousands of violations from both sides. Ukrainian and European leaders are pushing for the pause to be extended, but the Kremlin is resisting a longer break.",
+          "whyItMatters": "The ongoing war directly threatens the lives, safety, and homes of millions of civilians in the conflict zone.",
+          "explainer": "A temporary ceasefire brokered by the United States went into effect for 48 hours over the Christmas holiday. Despite reports of artillery and drone attacks from both Moscow and Kyiv, the truce has mostly held. Ukraine and its European allies want the break extended to two weeks, arguing it would give exhausted civilians a much-needed rest from constant bombardment. However, Russian officials have dismissed these calls and resisted extending the pause, leaving the future of any broader peace talks uncertain.",
+          "keyTerms": [
+            {
+              "term": "ceasefire",
+              "definition": "An agreement between warring sides to temporarily stop fighting."
+            },
+            {
+              "term": "Kremlin",
+              "definition": "The official office and symbol of the Russian government."
+            }
+          ],
+          "disagreement": "Moscow and Kyiv accuse each other of repeatedly violating the terms of the holiday truce with drone and artillery strikes.",
+          "update": "The initial 48-hour pause has largely held despite thousands of reported violations, while Ukraine and European leaders now urge a two-week extension that the Kremlin opposes.",
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/85c261800d41cbc392c2a449ba348b02f0f92672/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=a88420fa7ebf86e66964e4354dc03739",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+              "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+              "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+            },
+            {
+              "name": "BBC News",
+              "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+              "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Russia says ceasefire holding as both sides report thousands of violations",
+              "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-1",
+          "headline": "US Set to Restrict China's Access to Advanced AI Chips",
+          "summary": "President Trump announced he will sign a congressional bill restricting China's access to advanced American AI computing chips. China warned that the new export controls risk creating chaos in international trade and global supply chains.",
+          "whyItMatters": "Trade restrictions between major global powers can raise prices and disrupt the supply of technology and consumer goods worldwide.",
+          "explainer": "The United States Congress passed a sweeping export control bill aimed at limiting China's ability to buy sensitive American artificial intelligence chips and equipment. President Trump stated he will sign the legislation into law, though he retains some presidential discretion over specific sales. Beijing criticized the move, warning that the new barriers will cause chaos in global industrial and economic supply chains. The legislation was largely prompted by tech sector security concerns involving major chip makers.",
+          "keyTerms": [
+            {
+              "term": "export controls",
+              "definition": "Rules set by a government to limit what products can be sold to other countries."
+            },
+            {
+              "term": "computing chips",
+              "definition": "Small silicon pieces that power electronic devices and run artificial intelligence systems."
+            }
+          ],
+          "disagreement": "US lawmakers say the restrictions are necessary for national security, while Beijing argues the rules will trigger global economic chaos and an unfair trade war.",
+          "update": null,
+          "importance": 8,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3532x2355+0+0/resize/3532x2355!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F88%2Fdc4ab83644fc8f3b155ef19e2803%2Fap26358833896783.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+              "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+              "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+              "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+            },
+            {
+              "name": "BBC News",
+              "title": "China warns of global economic chaos over US chip law",
+              "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+              "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-2",
+          "headline": "Winter Storm Disrupts US Holiday Travel and Cuts Power",
+          "summary": "A powerful winter storm brought heavy rain and freezing weather across the central and eastern United States on Christmas Day. The severe conditions left over 200,000 homes without power and delayed more than a thousand flights.",
+          "whyItMatters": "Severe weather ruins holiday travel plans, strands families, and creates dangerous conditions for millions of people.",
+          "explainer": "A potent winter storm swept through the central and eastern parts of the United States, bringing heavy rain and plunging temperatures. On Christmas morning, more than 200,000 homes and businesses in the northeast lost electricity. Airports faced hundreds of flight delays and cancellations during one of the busiest travel weeks of the year. Forecasters warned that bitter cold weather would follow the storm, affecting roughly 170 million Americans.",
+          "keyTerms": [
+            {
+              "term": "power outage",
+              "definition": "A temporary loss of electricity supply to an area."
+            }
+          ],
+          "disagreement": null,
+          "update": "More than 200,000 homes remain without electricity and hundreds of flights are delayed or canceled as the storm moves through the northeast.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+              "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Potent US Christmas storm knocks out power and disrupts travel",
+              "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+              "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-3",
+          "headline": "Pope Leo Laments Wars and AI Risks in Christmas Message",
+          "summary": "Pope Leo XIV delivered his traditional Christmas message, mourning the suffering of children in Ukraine, Gaza, and Sudan. The pontiff also warned humanity about the potential dangers of artificial intelligence.",
+          "whyItMatters": "The leader of the Roman Catholic Church has a global platform to highlight humanitarian crises and moral issues affecting people worldwide.",
+          "explainer": "Speaking to a crowd gathered in St Peter's Square, Pope Leo XIV used his Christmas blessing to focus on the ongoing violence around the globe. He condemned the darkness of wars in Ukraine, Gaza, and Sudan, highlighting the heavy toll taken on innocent children and civilians. Additionally, the pope warned against what he called a thirst for profit and the rising risks associated with artificial intelligence, urging society to protect human dignity.",
+          "keyTerms": [
+            {
+              "term": "pontiff",
+              "definition": "Another name for the Pope, the leader of the Roman Catholic Church."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+              "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+              "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+              "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+              "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-world",
+      "title": "Politics · World",
+      "bricks": [
+        {
+          "id": "politics-world-0",
+          "headline": "Russia and Ukraine hold fragile Christmas truce amid calls for extension",
+          "summary": "A 48-hour Christmas ceasefire between Russia and Ukraine is mostly holding, though both sides report thousands of violations. Ukraine and several European leaders want a two-week extension, but the Kremlin has rejected the request.",
+          "whyItMatters": "This truce offers a brief pause in fighting for soldiers and civilians trapped in the war zones, though its fragility limits any lasting relief.",
+          "explainer": "A fragile 48-hour ceasefire between Russia and Ukraine began for Christmas. Ukrainian President Volodymyr Zelenskyy and various European leaders have asked to extend this pause for two weeks. However, the Kremlin has rejected the request to prolong the truce. Both sides continue to accuse each other of numerous violations while the short holiday pause remains in effect.",
+          "keyTerms": [
+            {
+              "term": "Ceasefire",
+              "definition": "A temporary pause in fighting agreed upon by warring sides."
+            },
+            {
+              "term": "Kremlin",
+              "definition": "The official offices of the Russian government and its leaders."
+            }
+          ],
+          "disagreement": null,
+          "update": "The 48-hour Christmas truce continues to hold despite mutual accusations of violations, while the Kremlin has rejected calls to extend the pause for two weeks.",
+          "importance": 9,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+              "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+              "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+              "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+              "url": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-1",
+          "headline": "US and China head toward new tech export limits",
+          "summary": "The United States is moving forward with a bill to restrict the sale of advanced AI computer chips to China. Beijing warns that these new export controls could cause severe supply chain chaos.",
+          "whyItMatters": "These trade tensions can disrupt the global technology market, affecting the cost and supply of electronics for everyday consumers.",
+          "explainer": "The United States is moving ahead with new rules to restrict the sale of advanced artificial intelligence computer chips to China. The legislation was prompted by a scandal involving the chip company Nvidia and has been approved by Congress. President Donald Trump stated he will sign the bill into law. Meanwhile, Beijing has warned that these export controls risk creating major disruption in international industrial and supply chains.",
+          "keyTerms": [
+            {
+              "term": "Export controls",
+              "definition": "Government rules that limit what products can be sold to buyers in other countries."
+            }
+          ],
+          "disagreement": null,
+          "update": "President Trump confirmed he will sign the chip export control bill into law, while Beijing warned of severe economic chaos.",
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+              "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "China warns of global economic chaos over US chip law",
+              "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+              "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+              "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-world",
+      "title": "Economy · World",
+      "bricks": [
+        {
+          "id": "economy-world-0",
+          "headline": "US and China extend trade truce for six months",
+          "summary": "The US and China agreed to pause new trade disputes for six more months. The deal keeps current tax rates low and eases rules on selling vital materials like rare earth elements.",
+          "whyItMatters": "This trade agreement helps keep prices stable for everyday goods like electronics and cars by preventing a sudden jump in import taxes.",
+          "explainer": "The United States and China have agreed to extend their trade truce by another six months. This decision keeps tariff rates low and eases export restrictions on rare earth elements. These materials are crucial for making many modern products, from electric vehicles to high-tech defense equipment. While the truce brings temporary relief to global markets, tensions remain as leaders discuss potential new restrictions on computer chips.",
+          "keyTerms": [
+            {
+              "term": "tariff",
+              "definition": "A tax put on goods imported from other countries."
+            },
+            {
+              "term": "rare earth elements",
+              "definition": "A group of metals used to make high-tech devices like phones and electric cars."
+            }
+          ],
+          "disagreement": null,
+          "update": "The US and China agreed to extend their trade truce for another six months, though debates continue over upcoming chip restrictions.",
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "US and China agree to extend trade truce by six months",
+              "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "U.S. and China agree to extend their trade truce for 6 months",
+              "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-1",
+          "headline": "Western oil companies face record profits amid high prices",
+          "summary": "Eight major Western oil companies are expected to make more than $200 billion in profits this year. Surging oil and gas prices driven by conflicts have more than doubled their earnings from last year.",
+          "whyItMatters": "High corporate profits in the energy sector mean consumers continue to pay more at the pump and for home heating bills.",
+          "explainer": "Eight of the largest Western oil companies, including Shell and ExxonMobil, are on track to make massive profits totaling over $200 billion this year. This is more than double what they made the previous year. The huge financial gains are driven by soaring oil and gas prices resulting from recent conflicts involving Iran. While the energy giants see record earnings, everyday consumers continue to face high costs for fuel and energy.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Analysts project that eight major Western oil firms will make over $200 billion in profits this year due to high prices.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/ae268c045247b0d1c7040c9df0ee085080baf8aa/909_196_4499_3601/master/4499.jpg?width=140&quality=85&auto=format&fit=max&s=825b8e25ab00675e80e2e5718ee06eee",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+              "url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-2",
+          "headline": "Imperial Brands plans to leave UK stock market",
+          "summary": "Tobacco giant Imperial Brands may leave the UK stock market as part of a major takeover. The owner of Davidoff cigarettes could soon exit the country's top index.",
+          "whyItMatters": "Major corporate takeovers can shift investments and affect retirement funds or pension plans that hold shares in large companies.",
+          "explainer": "Imperial Brands, a major tobacco company that owns brands like Davidoff cigarettes and Blu Vapes, is set to leave the UK stock market following a large takeover. This move would make it the latest massive British company to exit the FTSE 100 index. Such departures can impact stock market stability and the value of investments held by everyday citizens through pensions.",
+          "keyTerms": [
+            {
+              "term": "takeover",
+              "definition": "When one company buys out or takes control of another company."
+            }
+          ],
+          "disagreement": null,
+          "update": "Imperial Brands is set to leave the UK stock market as part of a major takeover deal.",
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+              "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-3",
+          "headline": "Demand for cash rises in Canada after cyber warning",
+          "summary": "Many Canadians are withdrawing more physical cash after government officials warned of possible cyber-attacks. Authorities advised residents to keep some paper money handy in case online banking is disrupted.",
+          "whyItMatters": "If digital banking goes down, people need physical cash to buy groceries and pay for everyday needs.",
+          "explainer": "Demand for physical cash has jumped in Canada following official warnings about potential cyber-attacks. Ottawa advised residents to keep some cash on hand just in case a digital outage disrupts online banking systems. While the warning is precautionary, some citizens have already reported minor difficulties when trying to withdraw money from their accounts.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Demand for cash jumps in Canada after cyber-attack warning",
+              "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-africa",
+      "title": "World · Africa",
+      "bricks": [
+        {
+          "id": "region-africa-0",
+          "headline": "Sudan Army Says It Stopped Fighters Coming From Ethiopia",
+          "summary": "Sudan's army says it fought off rival RSF fighters who crossed the border from Ethiopia. The clash happened in the Gadarif area and raises tensions between the two regions.",
+          "whyItMatters": "Border conflicts can put civilian lives at risk and make it harder for people living near the border to stay safe.",
+          "explainer": "Sudan has been locked in a civil war between its national army and the Rapid Support Forces, known as the RSF. Recently, the Sudanese army reported that RSF fighters crossed over from neighboring Ethiopia to launch attacks in the Gadarif region. The army says it successfully stopped the attack, but the incident adds new tensions to an already violent conflict that has displaced millions of people across Sudan.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Sudan accuses RSF of launching attacks from Ethiopia",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+              "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-1",
+          "headline": "Floods Kill At Least 115 People in DR Congo Capital",
+          "summary": "Heavy floods in the capital city of the Democratic Republic of Congo have left at least 115 people dead. Officials say victims drowned, were electrocuted, or died when buildings fell.",
+          "whyItMatters": "Severe weather events destroy homes and threaten the safety of ordinary families living in urban areas.",
+          "explainer": "Heavy flooding struck Kinshasa, the capital of the Democratic Republic of Congo, causing widespread destruction. Local officials report that at least 115 people died during the disaster. Some victims drowned in the rising waters, while others suffered fatal electrocutions or were crushed when poorly built houses collapsed under the pressure of the floodwaters.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "DR Congo floods kill at least 115 in Kinshasa",
+              "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-2",
+          "headline": "High Costs Make Christmas Hard for Many African Families",
+          "summary": "Even with economic growth in some areas, many families across Africa struggle to afford food and travel. High prices mean celebrating the holiday has become a luxury.",
+          "whyItMatters": "When basic goods and travel costs rise, ordinary families find it harder to enjoy traditions or see loved ones.",
+          "explainer": "While some parts of Africa report economic growth, ordinary families are feeling the pinch of high costs. Reports show that celebrating the holidays has become too expensive for many people. Buying basic food for family meals and paying for travel to reunite with relatives have turned into a luxury that many households simply cannot afford.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Christmas is becoming a luxury for too many Africans",
+              "url": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-asia",
+      "title": "World · Asia & Pacific",
+      "bricks": [
+        {
+          "id": "region-asia-0",
+          "headline": "Data Breach Affects 860,000 Travelers in South Korea",
+          "summary": "Authorities in South Korea are investigating a large data breach. The security failure exposed the names, birth dates, and passport details of travelers.",
+          "whyItMatters": "This security failure puts affected travelers at risk of identity theft and fraud.",
+          "explainer": "A data breach occurs when secure information is stolen or accessed without permission. In this incident, authorities are looking into a suspected AI hack that compromised the personal records of hundreds of thousands of people traveling to South Korea. The exposed data includes sensitive details like passport numbers and birth dates. Officials are working to understand how the breach happened and how to protect those whose information was leaked.",
+          "keyTerms": [
+            {
+              "term": "Data breach",
+              "definition": "An incident where private information is stolen or taken without permission."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+              "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-1",
+          "headline": "China Warns US Over New Export Controls",
+          "summary": "China warns that a new United States export control bill will cause chaos in global supply chains. The US president plans to sign the sweeping law following advanced computer chip scandals.",
+          "whyItMatters": "These trade tensions can raise prices and cause shortages for everyday technology items worldwide.",
+          "explainer": "Governments use export controls to limit what products can be sent to other nations, often to protect national security or keep an edge in technology. The United States is moving forward with a bill to restrict advanced computer chips sent to China, reacting to recent technology controversies. China warns that these limits will disrupt international supply chains, creating problems for industries that rely on global trade to build goods.",
+          "keyTerms": [
+            {
+              "term": "Export controls",
+              "definition": "Government rules that limit what products can be sold and shipped to other countries."
+            }
+          ],
+          "disagreement": null,
+          "update": "China warns the US that a new export control bill will cause international supply chain chaos as the US president prepares to sign the legislation.",
+          "importance": 8,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+              "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+              "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-2",
+          "headline": "Investigation Into Russian Worker Deaths in Bangladesh",
+          "summary": "Police report that 51 Russian workers have died at a nuclear power project in Bangladesh since 2017. Three of these deaths happened this month, prompting questions.",
+          "whyItMatters": "Worker safety at major international infrastructure projects affects the lives and safety of local and foreign laborers alike.",
+          "explainer": "Bangladesh is currently building the Rooppur nuclear power project, a massive thirteen billion dollar effort involving many international workers, including citizens from Russia. Local police have noted that fifty-one Russian workers linked to the project have died over the last several years. With three more deaths occurring recently, officials are examining the circumstances behind these tragic losses.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+              "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-3",
+          "headline": "Bangladesh Beefs Up Security as Ousted Leader Plans Return",
+          "summary": "Bangladesh is reinforcing border security as tensions rise over the possible return of ousted Prime Minister Sheikh Hasina. She faces a death sentence in the country.",
+          "whyItMatters": "Political instability and the return of a former leader can spark protests and civil unrest, impacting public safety.",
+          "explainer": "Sheikh Hasina is the former prime minister of Bangladesh who was previously ousted from power and now faces a death sentence if she returns home. Her public vow to come back has divided the nation, with supporters and opponents holding sharply different views. In response, authorities have increased border security and are on high alert to handle any potential unrest.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b35/live/49e77fc0-feb5-11f1-9254-ef00a0bb8b1e.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+              "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+              "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-4",
+          "headline": "Rare All-White Panda Spotted Surviving in China",
+          "summary": "A giant panda with rare all-white fur has survived into adulthood in China. Scientists estimate the unique animal is about nine years old.",
+          "whyItMatters": "This rare animal sighting offers scientists new insights into wildlife survival and genetics in protected nature parks.",
+          "explainer": "Giant pandas are famous for their distinct black and white patches, which help them blend into their natural environment. However, a unique panda lacking these dark markings was first spotted in 2019 in China's Sichuan province. Scientists estimate this dusky-white animal is now roughly nine years old, marking a rare and surprising survival story for an animal missing its normal camouflage.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=140&quality=85&auto=format&fit=max&s=161b9826169fe7a99a54c9f81e629863",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+              "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-europe",
+      "title": "World · Europe",
+      "bricks": [
+        {
+          "id": "region-europe-0",
+          "headline": "Russia Rejects Calls to Extend Holiday Truce in Ukraine",
+          "summary": "Russia and Ukraine have observed a short holiday ceasefire, though attacks still killed two people. Ukraine and European leaders asked to extend the break, but the Kremlin rejected the idea. Both governments accused each other of breaking the initial agreement.",
+          "whyItMatters": "This touches the safety and daily lives of millions of people living through the war in Ukraine, who face ongoing threats to their homes and safety.",
+          "explainer": "A temporary pause in fighting, called a ceasefire, was arranged for the holiday season between Russia and Ukraine. While the short truce mostly held, it did not stop all violence completely. Ukrainian leaders and their European allies asked for the pause to be extended until Orthodox Christmas in January. However, Russia turned down the request to make the ceasefire longer, meaning normal combat operations are set to resume.",
+          "keyTerms": [
+            {
+              "term": "Ceasefire",
+              "definition": "A temporary stop to fighting agreed upon by both sides in a conflict."
+            },
+            {
+              "term": "Kremlin",
+              "definition": "The official compound of the Russian government in Moscow."
+            }
+          ],
+          "disagreement": "Ukraine and Russia traded blame over who violated the terms of the short ceasefire.",
+          "update": "Russia officially dismissed calls from Ukraine and European leaders to extend the short holiday ceasefire into a two-week break.",
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/88cb9226c11a92b9df759fe2717a21e09d5c4adf/1448_423_1764_1411/master/1764.jpg?width=140&quality=85&auto=format&fit=max&s=5b76ca142e7b577ced88ccce2b602c11",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+              "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+              "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+              "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+            },
+            {
+              "name": "BBC News",
+              "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+              "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+              "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+              "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-latam",
+      "title": "World · Latin America",
+      "bricks": [
+        {
+          "id": "region-latam-0",
+          "headline": "Bolivian miners rescued after two days trapped underground",
+          "summary": "Military divers helped rescue 26 miners who were trapped underground for nearly two days by flash floods in a gold mine. The floods were caused by heavy rains linked to a strong El Niño weather event. One miner died during the incident.",
+          "whyItMatters": "This event highlights the severe risks workers face in remote industrial sites during extreme weather events linked to climate patterns.",
+          "explainer": "Twenty-six miners were rescued from a gold mine in Bolivia after spending nearly two days trapped underground. Heavy rains linked to the El Niño weather phenomenon caused flash floods that blocked the mine exit. Military divers assisted in the rescue efforts at the San Lorenzo de Luriacani mine. Sadly, one miner died during the incident. Such events highlight the dangers that sudden weather changes pose to workers in remote industrial jobs.",
+          "keyTerms": [
+            {
+              "term": "El Nino",
+              "definition": "A climate pattern that warms ocean waters and can cause extreme weather like heavy rains or droughts around the world."
+            }
+          ],
+          "disagreement": null,
+          "update": "Military divers successfully brought the remaining trapped miners to safety after the gold mine was flooded by heavy rains.",
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/dc4e671bdeb5f5711cc9716eef924b246f3f435a/684_0_4159_3327/master/4159.jpg?width=140&quality=85&auto=format&fit=max&s=3cd8bd02086da99a809e1977ff9e7640",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+              "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-1",
+          "headline": "Venezuelan families mark Christmas months after earthquakes",
+          "summary": "Six months after deadly earthquakes, Venezuelan families returned to the ruins to remember loved ones during the holidays. Many people spent Christmas Eve mourning losses from the natural disaster.",
+          "whyItMatters": "Natural disasters leave long-lasting emotional and physical scars on communities, making holidays particularly difficult for survivors trying to rebuild.",
+          "explainer": "Six months after deadly earthquakes struck Venezuela, families returned to the ruins on Christmas Eve. They gathered to remember loved ones lost in the disaster. The holiday season brought grief as survivors continued to face the reality of destroyed homes and communities. Many families are still struggling to recover their normal lives long after the ground stopped shaking.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "A Christmas of grief for Venezuela families six months after earthquake",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-mideast",
+      "title": "World · Middle East",
+      "bricks": [
+        {
+          "id": "region-mideast-0",
+          "headline": "Military Data Shows Israel Held Back Gaza Aid",
+          "summary": "Internal military data shows Israel kept aid shipments to Gaza well below agreed levels. The supplies fall short of a 20-point agreement brokered by US President Donald Trump.",
+          "whyItMatters": "Restricted aid supplies directly threaten the survival and health of ordinary civilians in Gaza who rely on outside help for food and basic needs.",
+          "explainer": "Official military data reveals that humanitarian supplies reaching Gaza have stayed far below agreed minimum thresholds. A 20-point agreement brokered by the US president in October 2025 specified that Israel must allow a minimum of 600 trucks of aid and commercial goods into the territory daily. However, shipments have remained drastically lower, according to the records.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Military records show shipments remained below agreed levels, continuing the ongoing humanitarian crisis.",
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/c1da532ef7528780d67a6727b100da5977757b2a/480_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=6bf68d91323fc03fd664a83e20c0c603",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan",
+              "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-1",
+          "headline": "Sudan Says Army Fought RSF Forces Crossing From Ethiopia",
+          "summary": "Sudan's army says it stopped an attack by RSF fighters near the Ethiopian border. The military reports the rival fighters crossed over from Ethiopian territory to start clashes in Gadarif.",
+          "whyItMatters": "Cross-border fighting threatens the safety of local residents and risks widening an already devastating national conflict into neighboring countries.",
+          "explainer": "Tensions along the border rose as Sudan's military reported clashing with Rapid Support Forces near the frontier with Ethiopia. The army stated that RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif. The incident highlights how the ongoing civil conflict in Sudan continues to spill toward its borders, raising security concerns for the region.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Sudan accuses RSF of launching attacks from Ethiopia",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+              "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-2",
+          "headline": "Alarm Over New US Embassy on Palestinian Land",
+          "summary": "The US is building a new embassy in East Jerusalem on land taken from Palestinian families. Landowners' families fear no policy changes under Israeli leadership.",
+          "whyItMatters": "Property rights and housing security for local Palestinian families are directly affected by land confiscations and major diplomatic building projects.",
+          "explainer": "Washington is moving forward with constructing its embassy in East Jerusalem on land that belonged to prominent Palestinian families. For decades, Israel has appropriated land in a pattern of annexation dating back to 1948. Families who own the land fear that recent approvals for thousands of homes in the occupied West Bank signal no future change in policy.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/a7274c9ab9dac17eb1009b03fd106a7ef8be2bdc/283_0_4104_3285/master/4104.jpg?width=140&quality=85&auto=format&fit=max&s=9f6e38c9564465e4c36513f6612ecf20",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
+              "url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "top-us",
+      "title": "Top Stories · United States",
+      "bricks": [
+        {
+          "id": "top-us-0",
+          "headline": "Winter storms cause travel delays and power outages",
+          "summary": "Heavy winter storms are hitting the U.S. during the holiday season. The weather has caused hundreds of flight cancellations and left thousands of people without electricity. These conditions are expected to continue causing travel trouble.",
+          "whyItMatters": "Severe weather can make holiday travel difficult and dangerous, leading to lost time and unexpected costs for many families.",
+          "explainer": "A major winter weather system is moving across the United States, bringing heavy rain, flooding, and strong winds. The Northeast has been particularly affected by the storm, which has caused hundreds of flight delays and cancellations. Utilities are working to restore power, but many residents remain in the dark this Christmas. Experts note that these types of storms are common in winter but can be especially disruptive during the busy holiday travel window when millions of people are trying to reach their destinations.",
+          "keyTerms": [
+            {
+              "term": "Power outage",
+              "definition": "A loss of electricity that stops lights and machines from working."
+            }
+          ],
+          "disagreement": null,
+          "update": "The storm persists, with flight cancellations and power losses continuing through Christmas Day.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+              "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "Morning news brief",
+              "url": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "News Wrap: Suicide bomber kills 27 at funeral in Pakistan",
+              "url": "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Winter weather and heavy rain threaten Christmas Eve travels across eastern U.S.",
+              "url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+            },
+            {
+              "name": "BBC News",
+              "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+              "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-us-1",
+          "headline": "U.S. and China extend trade truce as chip rules loom",
+          "summary": "The U.S. and China have agreed to a six-month extension of their trade truce. At the same time, President Trump plans to sign a new law limiting China's access to advanced American computer chips.",
+          "whyItMatters": "This trade agreement helps stabilize the global economy, but new restrictions on computer technology could impact businesses that trade with China.",
+          "explainer": "The United States and China have extended their trade agreement for another six months. This deal helps keep trade relations steady between the world's two largest economies. However, President Trump also announced he will sign new legislation that limits the export of advanced computer chips to China. These chips are essential for modern technology and artificial intelligence. The government says these steps are necessary for national security, while some critics argue that such restrictions could cause economic tension between the two countries.",
+          "keyTerms": [
+            {
+              "term": "Trade truce",
+              "definition": "An agreement between two countries to stop or pause conflicts over taxes and rules for buying and selling goods."
+            },
+            {
+              "term": "Export",
+              "definition": "To send goods from one country to another to be sold."
+            }
+          ],
+          "disagreement": null,
+          "update": "President Trump confirmed plans to sign a law restricting computer chip exports alongside the trade truce extension.",
+          "importance": 7,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3532x2355+0+0/resize/3532x2355!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F88%2Fdc4ab83644fc8f3b155ef19e2803%2Fap26358833896783.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+              "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "News Wrap: Suicide bomber kills 27 at funeral in Pakistan",
+              "url": "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+              "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china"
+            },
+            {
+              "name": "BBC News",
+              "title": "US-China trade truce extended by six months",
+              "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-us-2",
+          "headline": "New federal ban hits popular hemp products",
+          "summary": "A new federal ban on many hemp products is now in effect. The law makes items like THC-infused drinks, gummies, and some CBD oils illegal. This could force many businesses selling these products to close.",
+          "whyItMatters": "People who regularly buy these hemp items will no longer find them on store shelves, and many small businesses may lose their income.",
+          "explainer": "A recent change in federal law has banned a wide range of hemp-derived products across the United States. This includes popular items like infused drinks, gummies, and certain vapes that contain THC, a compound found in cannabis plants. Because these products are now illegal under federal rules, businesses that sell them face significant challenges. Many shops may have to shut down or change what they sell to follow the law. The government says the move is intended to increase oversight, but it has caused major concerns for workers in the industry.",
+          "keyTerms": [
+            {
+              "term": "Hemp",
+              "definition": "A plant related to cannabis that is often used to make rope, paper, clothing, and various oils."
+            },
+            {
+              "term": "THC",
+              "definition": "The chemical in cannabis plants that can affect how a person feels or acts."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/hemp-1024x768.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Federal hemp THC ban puts popular products and businesses at risk",
+              "url": "https://www.pbs.org/newshour/show/hemp-banfederal-hemp-thc-ban-puts-popular-products-and-businesses-at-risk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-us",
+      "title": "Politics · United States",
+      "bricks": [
+        {
+          "id": "politics-us-0",
+          "headline": "U.S. and China Extend Trade Truce",
+          "summary": "The United States and China will extend their trade deal for six more months. President Trump also said he will sign a new bill to limit China's access to advanced computer chips.",
+          "whyItMatters": "This deal impacts the cost of goods and the availability of tech parts used in items like electric cars and electronics.",
+          "explainer": "The United States and China, the world's two largest economies, have agreed to continue a truce on trade policies. By keeping tariffs, or taxes on imported goods, at lower rates, both countries aim to keep business moving. Additionally, they are loosening rules on exporting rare earth elements. These materials are vital for building everything from fighter jets to common electronic devices. Meanwhile, President Trump plans to sign a new law passed by Congress that restricts the sale of advanced computer chips to China. These chips are the brains behind modern technology like artificial intelligence and high-speed computing. The president will have the power to decide which specific chips can still be sold to ensure national interests are protected.",
+          "keyTerms": [
+            {
+              "term": "Tariffs",
+              "definition": "Taxes placed on goods that are brought into a country from another country."
+            },
+            {
+              "term": "Rare earth elements",
+              "definition": "A group of minerals used to make high-tech products like smartphones, batteries, and weapons."
+            }
+          ],
+          "disagreement": null,
+          "update": "The trade truce continues for another six months while the president also plans to limit chip exports to China.",
+          "importance": 9,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3532x2355+0+0/resize/3532x2355!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F88%2Fdc4ab83644fc8f3b155ef19e2803%2Fap26358833896783.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+              "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+              "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china"
+            },
+            {
+              "name": "NPR",
+              "title": "U.S. and China agree to extend their trade truce for 6 months",
+              "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-1",
+          "headline": "Military to Aid Immigration Enforcement",
+          "summary": "The U.S. military will help immigration officials with planes and National Guard troops. This follows an earlier agreement to send thousands of troops to help process people at facilities.",
+          "whyItMatters": "This change affects how immigration laws are managed at the border and how government resources are used.",
+          "explainer": "The Department of Defense has agreed to provide more support for immigration enforcement. This includes using military aircraft and deploying National Guard troops to assist Immigration and Customs Enforcement (ICE). This effort builds on a deal from September that authorized up to 5,000 National Guard members to help with administrative and processing tasks at immigration facilities. By providing these extra personnel and transportation assets, the government aims to increase its capacity for managing immigration procedures. The role of these troops is focused on support rather than direct law enforcement, helping to speed up the work performed by federal officers.",
+          "keyTerms": [
+            {
+              "term": "National Guard",
+              "definition": "A branch of the military that can be called upon by state leaders or the federal government for help."
+            },
+            {
+              "term": "Immigration and Customs Enforcement",
+              "definition": "A federal agency responsible for enforcing immigration laws and managing the country's borders."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-27T110007Z_1971608881_RC27VS91XAH3_RTRMADP_3_USA-PENTAGON-AIR-FORCE-CLOUD-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports",
+              "url": "https://www.pbs.org/newshour/nation/u-s-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-ap-reports"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-us",
+      "title": "Economy · United States",
+      "bricks": [
+        {
+          "id": "economy-us-0",
+          "headline": "U.S. and China Extend Trade Agreement",
+          "summary": "The U.S. and China will keep current trade rules for six more months. Both countries agreed to keep tariffs low and limit new rules on exporting important materials.",
+          "whyItMatters": "This agreement helps keep prices stable for many items, including electronics and electric vehicles, by preventing new trade barriers.",
+          "explainer": "The United States and China are the world's two largest economies. They have agreed to extend a 'trade truce' for another half-year. This means they will keep tariffs—which are taxes on imported goods—at their current levels rather than raising them. The deal also avoids making it harder for companies to trade rare earth elements. These special materials are necessary to build many things, such as fighter jets, missiles, and batteries for electric cars. By keeping trade rules steady, both nations hope to avoid economic tension that could make consumer goods more expensive or hurt businesses that rely on parts from overseas.",
+          "keyTerms": [
+            {
+              "term": "Tariffs",
+              "definition": "Taxes added to goods that come into a country from another country."
+            },
+            {
+              "term": "Rare earth elements",
+              "definition": "A group of natural materials that are essential for making high-tech devices like phones and batteries."
+            }
+          ],
+          "disagreement": null,
+          "update": "This is a continuation of the trade agreement story; the agreement has now been officially extended until July.",
+          "importance": 8,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2836x1891+0+0/resize/2836x1891!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F98%2Faf%2Fd9c25c884a909d67c16f85faadcd%2Fap26349852655325.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "U.S. and China agree to extend their trade truce for 6 months",
+              "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-1",
+          "headline": "Diesel Prices Fall Below $5 Per Gallon",
+          "summary": "The price of diesel fuel in the U.S. has dropped under $5 a gallon. Prices had been very high since September due to global conflicts.",
+          "whyItMatters": "Lower diesel costs can help keep shipping and food prices from rising as fast, as trucks use diesel to move goods.",
+          "explainer": "Diesel is the fuel used by most large trucks that move food, clothes, and other items across the country. In September, prices for this fuel reached an all-time high, partly because of international conflicts involving Iran and Ukraine, which disrupted global energy markets. Now, the price has finally fallen below the $5 mark. While fuel prices fluctuate based on global supply and demand, lower diesel prices can help lower the cost of transportation. This is often good news for the economy, as it can reduce the pressure to raise prices on the products sold in stores.",
+          "keyTerms": [
+            {
+              "term": "Diesel",
+              "definition": "A type of fuel used by big trucks, buses, and trains to travel long distances."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2Fa4%2F62a611604e33881a2ccd47e3957d%2Fgettyimages-2294761085.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Diesel falls below $5 a gallon for the first time in months",
+              "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-top",
+      "title": "Sports · Top Headlines",
+      "bricks": [
+        {
+          "id": "sports-top-0",
+          "headline": "Cameron Retains World Boxing Titles in Dubai",
+          "summary": "British boxer Chantelle Cameron kept her unified light-middleweight world titles. She earned the win by outpointing her American rival Mikaela Mayer in a rematch.",
+          "whyItMatters": "This victory keeps Cameron as a top-ranked fighter in her weight class.",
+          "explainer": "Chantelle Cameron successfully defended her world boxing titles after a competitive fight against Mikaela Mayer in Dubai. This was a rematch, meaning the two athletes had fought each other in the past. By winning on points, Cameron continues to hold her position as a unified champion, which means she holds belts from multiple major boxing organizations. This win is significant in the sport because it establishes her continued dominance in the light-middleweight division.",
+          "keyTerms": [
+            {
+              "term": "Unified title",
+              "definition": "A status held by a boxer who owns world championship belts from multiple major boxing organizations."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c4a/live/bc297d80-ffe7-11f1-bbfa-9bd082d2a0da.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Briton Cameron outpoints Mayer in enthralling title rematch",
+              "url": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-1",
+          "headline": "Richarlison Leaves Tottenham for Trabzonspor",
+          "summary": "Brazilian striker Richarlison is moving from Tottenham to the Turkish club Trabzonspor. The transfer deal is worth up to 10 million pounds and begins on January 1.",
+          "whyItMatters": "The move changes the team roster for both clubs as they adjust for the remainder of the season.",
+          "explainer": "After playing for Tottenham for four years, striker Richarlison will depart the English Premier League team to join Trabzonspor in Turkey. A transfer fee, or the cost to buy a player's contract, has been set at up to 10 million pounds. This move is part of the professional football calendar, where teams buy and sell player contracts to adjust their squads for better performance.",
+          "keyTerms": [
+            {
+              "term": "Transfer",
+              "definition": "The process where a player moves from one professional sports team to another."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-2",
+          "headline": "Former UFC Fighter Discusses Brain Injury",
+          "summary": "Retired mixed martial artist Dustin Poirier stated he is living with permanent brain damage. This disclosure comes more than a year after he retired from the sport.",
+          "whyItMatters": "The report highlights long-term health concerns for athletes who participate in combat sports.",
+          "explainer": "Dustin Poirier, a former fighter in the Ultimate Fighting Championship (UFC), has publicly shared that he is experiencing permanent brain damage. He retired from professional fighting 17 months ago. His statement has brought renewed attention to the risks of head injuries in combat sports like mixed martial arts, where athletes frequently strike and get struck in the head during training and competition.",
+          "keyTerms": [
+            {
+              "term": "Mixed Martial Arts",
+              "definition": "A full-contact combat sport that allows a wide variety of fighting techniques from different sports."
+            }
+          ],
+          "disagreement": null,
+          "update": "Poirier is speaking publicly about the long-term impact of his fighting career on his health.",
+          "importance": 3,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ef1/live/cf1998d0-ff6f-11f1-a488-855f30e7abab.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Ex-UFC fighter Poirier says he has brain damage",
+              "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/cw8ddm600evno?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-3",
+          "headline": "Norwich City Appoints Temporary Coach",
+          "summary": "Norwich City has named Jon Dahl Tomasson as head coach. He replaces Philippe Clement, who is currently receiving treatment for cancer.",
+          "whyItMatters": "The change in leadership affects the team's management strategy and daily operations while their main coach is away.",
+          "explainer": "Norwich City has brought in Jon Dahl Tomasson to lead the team as head coach. This decision was made because the current head coach, Philippe Clement, is stepping away from his duties to focus on medical treatment for cancer. The appointment is intended to provide leadership for the club during Clement's absence.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2844/live/9df73ed0-ff7c-11f1-8061-f1fe7bbd3e63.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Norwich name Tomasson head coach in Clement's absence",
+              "url": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nfl",
+      "title": "Sports · NFL",
+      "bricks": [
+        {
+          "id": "sports-nfl-0",
+          "headline": "Texans beat Eagles 17-13 in rainy game",
+          "summary": "The Houston Texans defeated the Philadelphia Eagles 17-13, ending a three-game losing streak. Eagles linebacker Jeremiah Trotter Jr. left the game with a knee injury.",
+          "whyItMatters": "This loss affects the Eagles' standing as they look toward the playoffs.",
+          "explainer": "In a game marked by rain and sloppy conditions, the Houston Texans earned a comeback victory over the Philadelphia Eagles. Texans quarterback C.J. Stroud threw the game-winning touchdown pass to Marvin Harrison Jr. late in the game. During the contest, Eagles linebacker Jeremiah Trotter Jr. suffered a knee injury and was taken off the field. This victory was important for Houston as it snapped a three-game losing streak. For the Eagles, the loss was noted for its impact on their team goals, as the team failed to help veteran tight end Zach Ertz reach a franchise milestone during what may be his final home game with the team.",
+          "keyTerms": [
+            {
+              "term": "Touchdown",
+              "definition": "A score worth six points, earned by carrying the ball into the opponent's end zone or catching it there."
+            },
+            {
+              "term": "Linebacker",
+              "definition": "A defensive player who plays behind the line of scrimmage to stop runs and cover pass plays."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1225/r1764071_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale",
+              "url": "https://www.espn.com/nfl/story/_/id/50877228/zach-ertz-gets-no-targets-stays-one-catch-shy-eagles-mark"
+            },
+            {
+              "name": "ESPN",
+              "title": "Texans snap 3-game skid on Stroud's late TD toss to ex-Buckeyes buddy Harrison",
+              "url": "https://www.espn.com/nfl/story/_/id/50877980/texans-snap-3-game-skid-stroud-late-td-toss-harrison"
+            },
+            {
+              "name": "ESPN",
+              "title": "Stroud connects with Harrison to rally Texans past Eagles 17-13 in rainy Philly",
+              "url": "http://www.espn.com/nfl/recap?gameId=401873140"
+            },
+            {
+              "name": "ESPN",
+              "title": "Texans score late to beat Eagles in sloppy Christmas Eve game",
+              "url": "https://www.espn.com/nfl/story/_/id/50874851/2026-nfl-philadelphia-eagles-houston-texans-christmas-eve"
+            },
+            {
+              "name": "ESPN",
+              "title": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
+              "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
+            },
+            {
+              "name": "ESPN",
+              "title": "Eagles LB Jeremiah Trotter Jr. carted off with knee injury, ruled out vs. Texans",
+              "url": "https://www.espn.com/nfl/story/_/id/50876393/eagles-lb-jeremiah-trotter-carted-knee-injury-vs-texans"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nba",
+      "title": "Sports · NBA",
+      "bricks": [
+        {
+          "id": "sports-nba-0",
+          "headline": "Knicks Extend Karl-Anthony Towns for Four Years",
+          "summary": "The New York Knicks have signed Karl-Anthony Towns to a four-year contract extension. This deal keeps the player with the team through the 2030-31 season.",
+          "whyItMatters": "This move secures a core player for the team's long-term future and impacts their salary cap planning.",
+          "explainer": "A contract extension is a deal between a professional athlete and their team to keep them playing for that team for additional years beyond their current agreement. By signing Karl-Anthony Towns for four more years, the New York Knicks have ensured that one of their top players will remain on their roster for the long term. Towns is considered a cornerstone of the franchise, meaning the team views him as a central piece of their strategy to compete for future championships. This type of financial commitment helps team owners and managers plan their budget and player lineup well into the future.",
+          "keyTerms": [
+            {
+              "term": "Contract extension",
+              "definition": "An agreement to add more years to a player's current contract with a team."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1108/r1742757_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
+              "url": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-1",
+          "headline": "Lakers' Luka Doncic Out for Christmas Day",
+          "summary": "Los Angeles Lakers star Luka Doncic will miss the team's game on Christmas Day. He is recovering from a right quad contusion sustained in a recent loss.",
+          "whyItMatters": "The Lakers will be without one of their best players for a high-profile holiday matchup, which changes the team's chances of winning.",
+          "explainer": "A quad contusion is a medical term for a deep bruise on the large muscle located on the front of the thigh. These injuries happen when a player takes a hard hit during a game. While they are often not long-term injuries, they can cause significant pain and make it difficult for an athlete to run or jump comfortably. Because the Lakers want to ensure the player recovers fully and does not risk further damage, he is being held out of the upcoming game to rest.",
+          "keyTerms": [
+            {
+              "term": "Contusion",
+              "definition": "A bruise caused by a direct hit to the body."
+            }
+          ],
+          "disagreement": null,
+          "update": "Luka Doncic, who left Wednesday's game with a quad injury, has been ruled out for the Christmas Day game against the 76ers.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1201/r1754055_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Lakers' Luka Doncic out with quad injury for Christmas Day clash with Sixers",
+              "url": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-2",
+          "headline": "DeMar DeRozan and Nuggets Discuss Potential Split",
+          "summary": "DeMar DeRozan is not expected to play for the Denver Nuggets soon. The player and the team are exploring a trade or his release due to his limited role.",
+          "whyItMatters": "This could lead to a major roster change for the Nuggets and impacts where a veteran star will continue his career.",
+          "explainer": "In the NBA, a player might ask for a trade or release if they are unhappy with how much they are playing or how they are being used by the coach. DeMar DeRozan is reportedly frustrated with his current role on the Denver Nuggets. When a player and team realize they are no longer a good fit, they may look for a trade to move the player to a new team or negotiate a release to let the player become a free agent.",
+          "keyTerms": [
+            {
+              "term": "Trade",
+              "definition": "The act of swapping players between two different professional sports teams."
+            },
+            {
+              "term": "Free agent",
+              "definition": "A player who is not signed to any team and is free to join one."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1222/r1763363_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: DeMar DeRozan, Nuggets exploring split amid frustration over his role",
+              "url": "https://www.espn.com/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-3",
+          "headline": "Donte DiVincenzo Returns to Timberwolves on Christmas",
+          "summary": "Minnesota Timberwolves guard Donte DiVincenzo is returning to play on Christmas Day. He has been out for eight months after suffering a torn Achilles tendon.",
+          "whyItMatters": "The return of a key player boosts the Timberwolves' depth as they look to improve their performance for the rest of the season.",
+          "explainer": "The Achilles tendon is a strong band of tissue that connects the calf muscle to the heel bone. Tearing it is a serious injury that often requires surgery and a long recovery time. Donte DiVincenzo is returning to the court after eight months of rehabilitation. Returning to play after this injury is a difficult milestone for athletes, and his return will help the team as they continue their regular season schedule.",
+          "keyTerms": [
+            {
+              "term": "Achilles tendon",
+              "definition": "The large tendon at the back of the ankle that helps you walk and run."
+            }
+          ],
+          "disagreement": null,
+          "update": "Donte DiVincenzo is set to return to the Timberwolves' lineup on Christmas Day against the Thunder.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763857_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Timberwolves' Donte DiVincenzo to return on Christmas from torn Achilles",
+              "url": "https://www.espn.com/nba/story/_/id/50872471/wolves-divincenzo-make-season-debut-christmas"
+            },
+            {
+              "name": "ESPN",
+              "title": "Donte DiVincenzo and one of the fastest Achilles recoveries in NBA history",
+              "url": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-wnba",
+      "title": "Sports · WNBA",
+      "bricks": [
+        {
+          "id": "sports-wnba-0",
+          "headline": "Liberty General Manager Facing Criminal Charges",
+          "summary": "New York Liberty General Manager Jonathan Kolb was arrested. He faces charges of grand larceny and other crimes following an incident with a delivery driver.",
+          "whyItMatters": "The leadership of a professional sports team is changing while the front office faces legal issues.",
+          "explainer": "New York Liberty general manager Jonathan Kolb has been arrested and charged by the New York Police Department. The charges include grand larceny, petit larceny, and criminal possession of stolen property. These legal charges stem from an interaction involving a delivery driver. As the general manager, Kolb oversees many of the team's operations, including personnel decisions. The team has not yet commented on how these charges will affect his role within the organization. Legal processes for these types of charges usually involve a series of court appearances to determine if the accused will face further penalties.",
+          "keyTerms": [
+            {
+              "term": "General Manager",
+              "definition": "The person in charge of managing a sports team's personnel, including players and staff."
+            },
+            {
+              "term": "Larceny",
+              "definition": "A legal term for the theft of someone else's property."
+            }
+          ],
+          "disagreement": null,
+          "update": "New details confirm that the criminal charges filed against Jonathan Kolb involve an incident with a delivery driver.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763799_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Liberty GM Jonathan Kolb charged in incident with delivery driver",
+              "url": "https://www.espn.com/wnba/story/_/id/50869965/liberty-gm-kolb-charged-incident-delivery-driver"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-1",
+          "headline": "Diana Taurasi Nominated for Basketball Hall of Fame",
+          "summary": "WNBA star Diana Taurasi is a first-time candidate for the Basketball Hall of Fame. She is a former league MVP and a top draft pick.",
+          "whyItMatters": "This recognizes one of the most successful careers in basketball history, which impacts the legacy of the sport.",
+          "explainer": "The Basketball Hall of Fame honors players who have made a major impact on the game. Diana Taurasi, a veteran WNBA player, has been named as a first-time candidate. She previously won the league's Most Valuable Player award and was a number one overall draft pick. Being a candidate is the first step toward being officially inducted. A committee reviews candidates based on their achievements and influence on the sport of basketball.",
+          "keyTerms": [
+            {
+              "term": "MVP",
+              "definition": "An award given to the player who is considered the most valuable to their team during a season."
+            },
+            {
+              "term": "Hall of Fame",
+              "definition": "A place that honors individuals who have achieved great success and made a lasting impact in their sport."
+            }
+          ],
+          "disagreement": null,
+          "update": "This story continues as the official list of first-time candidates is released.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1221/r1763027_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Diana Taurasi, Derrick Rose among first-time Hall of Fame candidates",
+              "url": "https://www.espn.com/nba/story/_/id/50860920/diana-taurasi-derrick-rose-1st-naismith-hof-candidates"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-2",
+          "headline": "Tom Hovasse Joins Phoenix Mercury Coaching Staff",
+          "summary": "The Phoenix Mercury hired Tom Hovasse as an assistant coach. He is known for coaching national basketball teams in Japan.",
+          "whyItMatters": "The addition of a new coach may change how the team plays and how players develop during the season.",
+          "explainer": "Tom Hovasse is joining the Phoenix Mercury as an assistant coach under head coach Nate Tibbetts. Hovasse previously served as the head coach for national basketball teams in Japan. Assistant coaches work closely with the head coach to create game strategies, help players practice, and scout opponents. The Mercury are looking to improve their performance with this new addition to their coaching staff.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "It is now confirmed that Tom Hovasse will work as an assistant under head coach Nate Tibbetts.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1222/r1763254_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Tom Hovasse joins Nate Tibbett's staff as Mercury assistant",
+              "url": "https://www.espn.com/wnba/story/_/id/50858836/sources-hovasse-joins-tibbett-staff-mercury"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-3",
+          "headline": "Chicago Sky Hire Roneeka Hodges as Coach",
+          "summary": "The Chicago Sky hired Roneeka Hodges as associate head coach. She is a former WNBA player who previously coached for the Connecticut Sun.",
+          "whyItMatters": "Hiring new coaches impacts how a team plans their games and trains their players for the upcoming season.",
+          "explainer": "Roneeka Hodges has been named the new associate head coach for the Chicago Sky. Hodges is a former WNBA player who most recently worked as an assistant coach for the Connecticut Sun. In her new role, she will assist the head coach in managing team strategy and player development. The Chicago Sky announced this hiring to strengthen their coaching staff ahead of future league competition.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "This is an update regarding the Chicago Sky's recent coaching staff changes.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2014/0628/espnw_g_hodges01jr_1296x729.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Chicago Sky hire ex-WNBA player, assistant Roneeka Hodges as associate head coach",
+              "url": "https://www.espn.com/wnba/story/_/id/50850529/chicago-sky-hire-roneeka-hodges-associate-head-coach"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-4",
+          "headline": "Liberty Promote Epiphanny Prince to Assistant GM",
+          "summary": "The New York Liberty promoted Epiphanny Prince to assistant general manager. Prince played in the WNBA before joining the team's office in 2024.",
+          "whyItMatters": "This move changes the front office structure of the team and affects how they manage their roster and future.",
+          "explainer": "The New York Liberty have promoted former WNBA player Epiphanny Prince to the role of assistant general manager. Prince has been working with the Liberty's front office staff since 2024. As an assistant general manager, she will help oversee team operations, trades, and roster planning. This promotion recognizes her transition from being an active athlete on the court to a member of the organization's management team.",
+          "keyTerms": [
+            {
+              "term": "Front Office",
+              "definition": "The group of people who manage the business and personnel side of a sports team."
+            }
+          ],
+          "disagreement": null,
+          "update": "This confirms a change in the team's internal management structure following the promotion of a former player.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2024/0423/r1323366_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Liberty promote All-Star, champ Epiphanny Prince to assistant GM",
+              "url": "https://www.espn.com/wnba/story/_/id/50850177/liberty-name-all-star-champ-epiphanny-prince-assistant-gm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mlb",
+      "title": "Sports · MLB",
+      "bricks": [
+        {
+          "id": "sports-mlb-0",
+          "headline": "MLB Commissioner Claims League Lost Money",
+          "summary": "Baseball commissioner Rob Manfred says Major League Baseball has lost money for seven years. He shared this information with Congress while explaining his support for a salary cap.",
+          "whyItMatters": "A salary cap could change how much money teams spend on players, which might affect ticket prices and team rosters.",
+          "explainer": "A salary cap is a rule that sets a limit on how much total money a team can pay its players. MLB Commissioner Rob Manfred told Congress that league teams have lost money over the last seven years. He used this point to argue that a salary cap is needed to keep teams stable. Opponents of a salary cap often argue it stops players from earning what they are worth in an open market. This debate involves how professional sports leagues manage their finances and share profits with the athletes who play the games.",
+          "keyTerms": [
+            {
+              "term": "Salary cap",
+              "definition": "A rule that limits the amount of money a team can spend on player salaries."
+            },
+            {
+              "term": "Commissioner",
+              "definition": "The person who is in charge of a professional sports league."
+            }
+          ],
+          "disagreement": null,
+          "update": "The commissioner sent a letter to Congress to explain the league's financial situation.",
+          "importance": 7,
+          "image": "https://a.espncdn.com/photo/2026/1103/r1740589_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Manfred, in letter to Congress, says MLB has lost money for seven years",
+              "url": "https://www.espn.com/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-1",
+          "headline": "Former MVP Bobby Shantz Dies at 101",
+          "summary": "Bobby Shantz has died at 101 years old. He was a former American League Most Valuable Player and the last person to play for the Philadelphia Athletics.",
+          "whyItMatters": "His passing marks the end of an era for fans of the historic Philadelphia Athletics franchise.",
+          "explainer": "Bobby Shantz was a famous baseball player who won the Most Valuable Player award in the American League in 1952. He was also a three-time All-Star. Shantz was known for being the last living person to have played for the Philadelphia Athletics, a team that moved to other cities long ago. His death brings a close to a piece of baseball history that connects modern fans to the game as it was played many decades ago.",
+          "keyTerms": [
+            {
+              "term": "MVP",
+              "definition": "An award given to the most valuable player in a league for the season."
+            }
+          ],
+          "disagreement": null,
+          "update": "No new updates.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2015/0522/mlb_a_glove01jr_B_1296x729.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bobby Shantz, 1952 AL MVP and 3-time All-Star, dies at 101",
+              "url": "https://www.espn.com/mlb/story/_/id/50869539/bobby-shantz-1952-al-mvp-3-all-star-dies-101"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nhl",
+      "title": "Sports · NHL",
+      "bricks": [
+        {
+          "id": "sports-nhl-0",
+          "headline": "Stars Forward Jason Robertson Leaves Game With Injury",
+          "summary": "Dallas Stars forward Jason Robertson left a game against the Flames early. He had a lower-body injury. He is the team's leading scorer this season.",
+          "whyItMatters": "Losing a top player can make it harder for the Stars to win games and stay high in the league standings.",
+          "explainer": "Jason Robertson is a key player for the Dallas Stars. As the team's top scorer, his performance is very important to their success. During a game against the Calgary Flames, which the Stars won 5-2, Robertson had to leave in the first period due to an injury in his lower body. Teams often use the term lower-body injury to describe problems with legs, knees, or feet without giving exact medical details. When a star player is hurt, it forces coaches to change their plans and can impact the team's ability to win future games. Fans and the team are waiting for more news on how long he might be out.",
+          "keyTerms": [
+            {
+              "term": "Lower-body injury",
+              "definition": "A general term used by teams to describe an injury to a player's legs, knees, or feet."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763500_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Stars forward Jason Robertson exits win in first period with lower-body injury",
+              "url": "https://www.espn.com/nhl/story/_/id/50863951/stars-forward-robertson-exits-first-period-injury"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-1",
+          "headline": "Sharks Defeat Kraken 5-2",
+          "summary": "The San Jose Sharks beat the Seattle Kraken on Tuesday. Kiefer Sherwood scored two goals for the Sharks. Teammate Macklin Celebrini kept his scoring streak alive for the 13th game in a row.",
+          "whyItMatters": "This result changes the win-loss records for both teams as they continue their season.",
+          "explainer": "The San Jose Sharks earned a win against the Seattle Kraken with a score of 5-2. Kiefer Sherwood was a major part of the victory, scoring two goals. His second goal put the Sharks in the lead during the second period. Another highlight for the Sharks was Macklin Celebrini, who has now scored in 13 games straight. Regular-season games like this help decide which teams will move on to the playoffs later in the year. Every win helps teams improve their ranking within their division.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892992.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sherwood scores two goals as the Sharks beat the Kraken 5-2",
+              "url": "http://www.espn.com/nhl/recap?gameId=401892992"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-2",
+          "headline": "U.S. and Canada to Wear Generic Jerseys at Juniors",
+          "summary": "The U.S. and Canada will wear plain jerseys at the World Junior Championship. This is due to a disagreement with the International Ice Hockey Federation. They are arguing over commercial rights for the event.",
+          "whyItMatters": "The change in look reflects an ongoing business dispute that affects how the tournament is presented to fans.",
+          "explainer": "The World Junior Championship features top hockey players under the age of 20. Before the tournament begins this Friday, the U.S. and Canadian teams announced they will use generic jerseys instead of their usual national team designs. This decision comes from a disagreement with the International Ice Hockey Federation, which runs the event. The dispute involves commercial rights, which are the rules about who can make money from advertisements or logos associated with the event. While the players remain the same, the appearance of the teams will be different than fans expect for this major international competition.",
+          "keyTerms": [
+            {
+              "term": "Commercial rights",
+              "definition": "The legal rules about who can sell products or advertise during a sports event."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1103/r1740775_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "U.S., Canada to wear generic jerseys at world juniors",
+              "url": "https://www.espn.com/olympics/story/_/id/50861583/us-canada-wear-generic-jerseys-world-juniors"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cfb",
+      "title": "Sports · College Football",
+      "bricks": [
+        {
+          "id": "sports-cfb-0",
+          "headline": "Wyoming Wins New Mexico Bowl",
+          "summary": "Wyoming defeated Tulane 34-26 to win the New Mexico Bowl. Quarterback Landon Sims scored three touchdowns in the victory.",
+          "whyItMatters": "This result concludes the season for both college football programs and their fans.",
+          "explainer": "The New Mexico Bowl is one of many postseason games in college football. These games serve as a final celebration for teams that performed well during their regular season. In this matchup, the Wyoming Cowboys beat the Tulane Green Wave. The game featured a strong performance from Wyoming's quarterback, Landon Sims, who scored two passing touchdowns and one rushing touchdown. Defensively, Parker Moore helped secure the win by forcing and recovering a fumble in the end zone. This victory marks a successful end to the year for the Wyoming team.",
+          "keyTerms": [
+            {
+              "term": "Bowl Game",
+              "definition": "A post-season college football game played after the regular season ends."
+            }
+          ],
+          "disagreement": null,
+          "update": "Wyoming won the New Mexico Bowl game on Thursday.",
+          "importance": 5,
+          "image": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401874415.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Landon Sims has 3 total TDs, Wyoming beats New Mexico 34-26, wins New Mexico Bowl",
+              "url": "http://www.espn.com/ncf/recap?gameId=401874415"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-1",
+          "headline": "College Football Players Enter Transfer Portal",
+          "summary": "Several college players have announced plans to transfer schools. This comes as teams prepare for the official opening of the transfer window.",
+          "whyItMatters": "The movement of players affects team rosters and the future competitiveness of college football programs.",
+          "explainer": "The transfer portal is an online system that allows college athletes to let other schools know they are interested in moving to a new team. Recently, players like Alabama's Dijon Lee Jr. and Cal's quarterback Jaron-Keawe Sagapolutele announced their intent to enter the portal. Coaches and athletic departments are currently managing these roster changes. In some cases, like at South Dakota, this process has led to public disagreements between school leaders and their athletes regarding their decisions to move.",
+          "keyTerms": [
+            {
+              "term": "Transfer Portal",
+              "definition": "A database where college athletes can place their names if they want to play for a different school."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1224/r1764027_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: CB Dijon Lee Jr. to enter transfer portal after two seasons at Alabama",
+              "url": "https://www.espn.com/college-football/story/_/id/50875719/cb-dijon-lee-jr-enter-transfer-portal-two-seasons-alabama"
+            },
+            {
+              "name": "ESPN",
+              "title": "Tracking the best available players planning to transfer",
+              "url": "https://www.espn.com/college-football/story/_/id/50820621/transfer-portal-best-available-players"
+            },
+            {
+              "name": "ESPN",
+              "title": "Sources: Cal QB Jaron-Keawe Sagapolutele plans to enter transfer portal",
+              "url": "https://www.espn.com/college-football/story/_/id/50866927/sources-cal-qb-sagapolutele-plans-enter-transfer-portal"
+            },
+            {
+              "name": "ESPN",
+              "title": "Five fits for Cal QB Jaron-Keawe Sagapolutele in transfer portal",
+              "url": "https://www.espn.com/college-football/story/_/id/50867190/jaron-keawe-sagapolutele-cal-bears-five-fits"
+            },
+            {
+              "name": "ESPN",
+              "title": "South Dakota AD apologizes for message blasting football players' transfer plans",
+              "url": "https://www.espn.com/college-football/story/_/id/50864642/south-dakota-ad-jon-schemmel-apologizes-message-criticizing-players-transfer-plans"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cbb",
+      "title": "Sports · College Basketball",
+      "bricks": [
+        {
+          "id": "sports-cbb-0",
+          "headline": "Villanova's Devin Royal arrested after police chase",
+          "summary": "Villanova basketball player Devin Royal was arrested in Ohio. Police say he led them on a chase at 143 mph. He is now facing multiple charges.",
+          "whyItMatters": "This incident affects the player's status on his team and potentially his future as a student-athlete.",
+          "explainer": "Devin Royal, a forward for the Villanova men's basketball team, was arrested by police near Columbus, Ohio. Authorities reported that he was involved in a high-speed vehicle pursuit, reaching speeds of up to 143 miles per hour. As a result of the event, Royal is facing several criminal charges. Villanova University has not yet issued a final decision regarding his standing with the team, but legal issues of this nature often lead to team suspensions or other disciplinary actions under athletic department policies.",
+          "keyTerms": [
+            {
+              "term": "Forward",
+              "definition": "A basketball player whose job is often to score near the basket and help with rebounds."
+            }
+          ],
+          "disagreement": null,
+          "update": "The player was arrested in Ohio after a high-speed chase and now faces multiple charges.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763644_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Villanova's Devin Royal arrested after 143 mph police chase in Ohio",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50867632/villanova-royal-arrested-felony-misdemeanor-charges"
+            }
+          ]
+        },
+        {
+          "id": "sports-cbb-1",
+          "headline": "Texas A&M hires David Benedict as athletic director",
+          "summary": "Texas A&M has chosen David Benedict to lead its athletic department. Benedict previously served as the athletic director for UConn.",
+          "whyItMatters": "An athletic director manages the sports budget, coaching hires, and facilities, which impacts the success of all teams at a university.",
+          "explainer": "Texas A&M University has officially hired David Benedict as its new athletic director. Benedict comes to the school after holding the same role at the University of Connecticut (UConn). An athletic director is responsible for the overall management of a university's sports programs, including hiring coaches, overseeing budgets, and ensuring that student-athletes follow university and league rules. This change in leadership can often lead to shifts in the direction and priorities of a university's athletic department.",
+          "keyTerms": [
+            {
+              "term": "Athletic Director",
+              "definition": "The person in charge of all sports programs at a university."
+            }
+          ],
+          "disagreement": null,
+          "update": "Texas A&M has hired the former UConn athletic director.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/0518/r1659755_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Texas A&M hiring UConn athletic director David Benedict as new AD",
+              "url": "https://www.espn.com/college-sports/story/_/id/50867692/sources-texas-hiring-uconn-ad-david-benedict"
+            }
+          ]
+        },
+        {
+          "id": "sports-cbb-2",
+          "headline": "UCLA coach criticizes international player limit",
+          "summary": "UCLA basketball coach Mick Cronin is speaking out against a new law. He believes the limit on international players is unfair.",
+          "whyItMatters": "Rules about student-athlete eligibility can change which players are allowed on teams, impacting recruitment and game strategies.",
+          "explainer": "UCLA men's basketball coach Mick Cronin has publicly criticized the Protect College Sports Act. This legislation includes a rule that limits international players to 20 percent of a college team's roster. Cronin described the law as discriminatory, arguing that it unfairly restricts the ability of programs to recruit talent from around the world. The debate over this act highlights broader conversations about how college sports programs are allowed to build their rosters and compete fairly in an increasingly global market for basketball talent.",
+          "keyTerms": [
+            {
+              "term": "Roster",
+              "definition": "A list of all the players on a team."
+            }
+          ],
+          "disagreement": null,
+          "update": "Coach Cronin continues to object to the law that limits the number of international players on college teams.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763614_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "UCLA coach Mick Cronin rips 'discriminatory' Protect College Sports Act",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50867017/ucla-coach-rips-discriminatory-protect-college-sports-act"
+            }
+          ]
+        },
+        {
+          "id": "sports-cbb-3",
+          "headline": "Injuries sideline college basketball players",
+          "summary": "Two college basketball players, Silas Demary Jr. and Nigel James Jr., are out with hand injuries. Demary will need surgery and will miss at least four to six weeks.",
+          "whyItMatters": "Player injuries affect the team's chances of winning games and may require other players to step into new roles.",
+          "explainer": "Several college basketball players have been sidelined due to hand injuries recently. UConn guard Silas Demary Jr. will undergo surgery for a left hand injury, which will keep him away from play for at least four to six weeks. Additionally, Marquette point guard Nigel James Jr. is currently out with a right hand injury. These absences impact team performance during the season, forcing coaches to adjust their lineups and strategies while waiting for their athletes to recover.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763589_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "UConn's Silas Demary Jr. set for hand surgery, out at least 4-6 weeks",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50866480/uconn-silas-demary-jr-suffers-hand-injury-practice"
+            },
+            {
+              "name": "ESPN",
+              "title": "Marquette's Nigel James out with right hand injury",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50868721/marquette-nigel-james-right-hand-injury"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mls",
+      "title": "Sports · MLS",
+      "bricks": [
+        {
+          "id": "sports-mls-0",
+          "headline": "Record Audience Watched Vancouver Win MLS Cup",
+          "summary": "Nearly 1.3 million people watched the Vancouver Whitecaps win the MLS Cup against the New England Revolution. This was the largest television audience for the championship game in four years.",
+          "whyItMatters": "The high number of viewers shows that more people are interested in watching Major League Soccer games on television.",
+          "explainer": "The 2026 Major League Soccer season has concluded with the Vancouver Whitecaps winning the championship trophy, known as the MLS Cup. The final match against the New England Revolution attracted a large television audience of nearly 1.3 million viewers. This is the highest viewership count for the league's final game in four years. The season also saw Lionel Messi earn his third consecutive Most Valuable Player award. With the tournament over, all teams have now shifted their focus to the offseason, where they will make decisions about which players to sign, trade, or release from their rosters to prepare for the next season.",
+          "keyTerms": [
+            {
+              "term": "MLS Cup",
+              "definition": "The championship trophy awarded to the winner of the Major League Soccer playoffs."
+            },
+            {
+              "term": "Offseason",
+              "definition": "The period of time between professional sports seasons when teams are not playing games."
+            }
+          ],
+          "disagreement": null,
+          "update": "New data shows the final championship game drew the largest television audience for the league in four years.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1222/r1763385_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "From Vancouver's glory to Messi's MVP three-peat: 2026 MLS season in review",
+              "url": "https://www.espn.com/soccer/story/_/id/50860188/mls-2026-messi-mvp-vancouver-whitecaps"
+            },
+            {
+              "name": "ESPN",
+              "title": "Whitecaps win in MLS Cup nears 1.3M viewers, biggest audience in 4 years",
+              "url": "https://www.espn.com/soccer/story/_/id/50862984/whitecaps-mls-cup-biggest-audience"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-epl",
+      "title": "Sports · Premier League",
+      "bricks": [
+        {
+          "id": "sports-epl-0",
+          "headline": "Manchester United fights to avoid relegation",
+          "summary": "Manchester United sits in last place and is looking for new players in January to help the team stay in the league. Players describe their next match against Nottingham Forest as a vital game for the club’s future.",
+          "whyItMatters": "The team’s struggle in the standings puts its future in the top league at risk, which impacts jobs and the club's financial stability.",
+          "explainer": "Manchester United is currently in last place in the Premier League. Manager Mauricio Pochettino has stated he wants to sign tough, aggressive players, sometimes called warriors, during the January transfer window to improve the team. Other experts and former players have suggested specific transfers to help, while the team’s current players recognize that winning upcoming games is essential to avoid being relegated. Relegation means a team is moved down to a lower league, which usually results in significantly less income for the club. The team has faced various challenges, including a recent loss to Crystal Palace where experts later ruled they were denied a penalty.",
+          "keyTerms": [
+            {
+              "term": "Relegation",
+              "definition": "The process where a team is moved down to a lower league because it finished at the bottom of the standings."
+            },
+            {
+              "term": "Transfer Window",
+              "definition": "A specific period during the year when soccer clubs can buy or trade players."
+            }
+          ],
+          "disagreement": null,
+          "update": "Players and management are emphasizing the extreme importance of their upcoming game to help turn their season around.",
+          "importance": 9,
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762776_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Mauricio Pochettino demands 'warriors' in Man United January transfer push",
+              "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers"
+            },
+            {
+              "name": "ESPN",
+              "title": "Senne Lammens: Man United must view Forest game as 'most important of our lives'",
+              "url": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Sam Allardyce hits back at Jamie Carragher: 'I would keep Man United up'",
+              "url": "https://www.espn.com/soccer/story/_/id/50865777/sam-allardyce-jamie-carragher-man-united"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man United's Bryan Mbeumo, Leny Yoro fail to beat YouTuber in free-kick challenge",
+              "url": "https://www.espn.com/soccer/story/_/id/50865936/man-united-bryan-mbeumo-leny-yoro"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man United should have had penalty in Crystal Palace defeat - KMI panel",
+              "url": "https://www.espn.com/soccer/story/_/id/50865886/manchester-united-crystal-palace-penalty-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man United should sign Robert Lewandowski to avoid relegation - Paul Scholes",
+              "url": "https://www.espn.com/soccer/story/_/id/50865573/man-united-robert-lewandowski-relegation-paul-scholes"
+            },
+            {
+              "name": "ESPN",
+              "title": "Transfer rumors, news: Man United revive pursuit of USMNT's Antonee Robinson",
+              "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-1",
+          "headline": "Richarlison leaves Tottenham for Trabzonspor",
+          "summary": "Forward Richarlison has officially completed his transfer from Tottenham Hotspur to the Turkish club Trabzonspor. The Premier League team confirmed that the deal is finished.",
+          "whyItMatters": "The departure of a forward changes the Tottenham roster and how the team will look for goals during the busy season.",
+          "explainer": "Richarlison, a professional forward who played for Tottenham Hotspur in the Premier League, has moved to a new team. He will now play for Trabzonspor in Turkey. Tottenham announced that the official paperwork is complete, ending his time with the London-based club. This is a common part of professional sports where players switch teams to seek different opportunities or to help their current club adjust its lineup and budget.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The deal is now officially complete.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763895_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Richarlison set for Trabzonspor transfer after Tottenham agree deal",
+              "url": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-2",
+          "headline": "Crystal Palace’s Mateta out with injury",
+          "summary": "Crystal Palace forward Jean-Philippe Mateta will miss time after suffering a hamstring injury. Manager Thomas Frank said the player will be sidelined for several weeks.",
+          "whyItMatters": "Losing a key attacking player for multiple games can make it harder for Crystal Palace to score and win in a competitive league.",
+          "explainer": "A hamstring injury is a common issue for athletes that involves a pull or tear in the muscles at the back of the thigh. Because these muscles are vital for sprinting and sudden movements, players often need several weeks of rest and physical therapy to recover fully. Jean-Philippe Mateta sustained this injury during a game against Sunderland. The manager confirmed he will not be available for the team's upcoming matches while he heals.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The manager has officially confirmed the timeline for his return as several weeks.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763876_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Crystal Palace's Jean-Philippe Mateta out for 'some weeks' with injury - Frank",
+              "url": "https://www.espn.com/soccer/story/_/id/50871890/crystal-palace-jean-philippe-mateta-thomas-frank"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-3",
+          "headline": "Piero Hincapié signs long-term Arsenal deal",
+          "summary": "Arsenal defender Piero Hincapié has signed a new long-term contract with the club. The team officially confirmed the agreement on Wednesday.",
+          "whyItMatters": "This contract keeps a core defender with the team for years to come, providing stability to the roster.",
+          "explainer": "When a professional athlete signs a long-term contract, it means they have legally agreed to play for that specific club for several years. This gives the club security in knowing they have a set team, and it gives the player a guaranteed salary and role for that time. Arsenal announced that defender Piero Hincapié will remain part of their organization for the foreseeable future.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The contract was officially confirmed by the club this week.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763572_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Piero Hincapié signs new long-term Arsenal contract",
+              "url": "https://www.espn.com/soccer/story/_/id/50865819/piero-hincapie-arsenal-contract"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-laliga",
+      "title": "Sports · La Liga",
+      "bricks": [
+        {
+          "id": "sports-laliga-0",
+          "headline": "La Liga Midseason Awards Name Top Players and Managers",
+          "summary": "The Spanish soccer league reached its winter break. Barcelona sits in first place, Real Madrid is second, and Atletico Madrid is third. Managers and players like Jose Mourinho and Lamine Yamal won midseason awards.",
+          "whyItMatters": "This shows which teams and players are leading the season as the league reaches its halfway point.",
+          "explainer": "The Spanish soccer league, known as La Liga, has reached its winter break. At this halfway point of the season, Barcelona is leading the standings in first place. Real Madrid is right behind them in second place, and Atletico Madrid is in third place. Awards were handed out for the first half of the season, recognizing top performers such as manager Jose Mourinho and player Lamine Yamal. These standings and awards give fans an idea of how the rest of the soccer season might unfold for these top teams.",
+          "keyTerms": [
+            {
+              "term": "La Liga",
+              "definition": "The top professional soccer division in Spain."
+            },
+            {
+              "term": "winter break",
+              "definition": "A scheduled pause in the middle of the sports season."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1026/r1736644_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "LaLiga 2026-27 midseason awards: José Mourinho, Lamine Yamal among winners",
+              "url": "https://www.espn.com/soccer/story/_/id/50820474/laliga-awards-mourinho-yamal-real-madrid-barcelona"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-bundesliga",
+      "title": "Sports · Bundesliga",
+      "bricks": [
+        {
+          "id": "sports-bundesliga-0",
+          "headline": "Arsenal Plans Record Deal for Antonio Nusa",
+          "summary": "Arsenal is ready to pay a very high fee to get Antonio Nusa from RB Leipzig. The player could cost one hundred million euros.",
+          "whyItMatters": "This potential trade shows how much money top soccer teams are willing to spend to improve their squads.",
+          "explainer": "Soccer teams often buy players from other teams during transfer windows to make their squads stronger. Arsenal is reportedly getting ready to spend a record amount of money to bring Antonio Nusa over from RB Leipzig. A transfer fee is the money one team pays another to let a player change clubs. This kind of big-money move can change how a team performs for the rest of the season and affects the club's budget.",
+          "keyTerms": [
+            {
+              "term": "Transfer",
+              "definition": "When a sports player moves from one team to another."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762950_2_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Transfer rumors, news: Arsenal prepared to sign Antonio Nusa in club-record deal",
+              "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-seriea",
+      "title": "Sports · Serie A",
+      "bricks": []
+    },
+    {
+      "id": "sports-ligue1",
+      "title": "Sports · Ligue 1",
+      "bricks": []
+    },
+    {
+      "id": "sports-ucl",
+      "title": "Sports · Champions League",
+      "bricks": []
+    },
+    {
+      "id": "sports-ligamx",
+      "title": "Sports · Liga MX",
+      "bricks": [
+        {
+          "id": "sports-ligamx-0",
+          "headline": "Liga MX Federation Bans Ten Players for Betting",
+          "summary": "The Mexican Football Federation suspended ten players from second and third division teams. The players were banned for being involved in sports betting and match-fixing.",
+          "whyItMatters": "This move aims to protect the honesty and fairness of professional soccer games for fans and players.",
+          "explainer": "The Mexican Football Federation has issued major penalties to ten players participating in lower-tier professional leagues. These players have been suspended for a total of 100 years. The punishment comes after an investigation found that the players were involved in match-fixing and prohibited sports betting activities. Match-fixing occurs when players or officials intentionally alter the outcome of a game, often for financial gain or to benefit gamblers. By taking this step, the league is attempting to uphold the integrity of the sport and ensure that matches remain competitive and fair for everyone involved. Sports organizations around the world maintain strict rules against betting to prevent corruption and maintain the trust of fans who watch the games.",
+          "keyTerms": [
+            {
+              "term": "Match-fixing",
+              "definition": "The act of dishonestly deciding the result of a sports game before it is played."
+            },
+            {
+              "term": "Mexican Football Federation",
+              "definition": "The organization that runs and oversees professional soccer leagues in Mexico."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2023/0727/r1202966_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Mexico federation suspends 10 players over match-fixing",
+              "url": "https://www.espn.com/soccer/story/_/id/50856838/mexico-federation-suspends-10-players-match-fixing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-f1",
+      "title": "Sports · Formula 1",
+      "bricks": [
+        {
+          "id": "sports-f1-0",
+          "headline": "Ferrari Looks for New Team Boss",
+          "summary": "Ferrari is searching for a new leader to replace Fred Vasseur. Several racing leaders are being looked at for the top job.",
+          "whyItMatters": "The team principal's leadership style and strategy can significantly impact a racing team's performance and race results.",
+          "explainer": "In Formula 1, the team principal is the person in charge of managing the racing team. They make big decisions about strategy, hiring staff, and guiding the drivers. Ferrari is one of the most famous and successful teams in racing history. Because they are currently looking for a replacement for their current boss, Fred Vasseur, many experts are guessing who might take the spot. People being mentioned as possible candidates come from different areas of racing, including other major racing series like MotoGP and other Formula 1 teams. The choice will be important for Ferrari's future success on the track.",
+          "keyTerms": [
+            {
+              "term": "Team Principal",
+              "definition": "The person responsible for managing and leading a Formula 1 racing team."
+            }
+          ],
+          "disagreement": null,
+          "update": "There is no new information today, as the team continues to look at different candidates for the job.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1218/r1761562_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Who will be Ferrari's next F1 boss? Rivola, Horner and the leading candidates",
+              "url": "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner"
+            }
+          ]
+        },
+        {
+          "id": "sports-f1-1",
+          "headline": "Debate Continues Over Future F1 Rules",
+          "summary": "Fans and experts are still talking about the 2026 Formula 1 rules. Some people worry about the changes, while others see long-term benefits for the sport.",
+          "whyItMatters": "The rules decide how cars are built and how races are run, which changes the excitement of the sport for fans.",
+          "explainer": "Formula 1 updates its technical rules every few years to change how cars perform and to make racing safer or more competitive. The rules planned for 2026 have caused a lot of discussion. Some people criticized the rules, saying they might not work well or could hurt the sport. Others believe the changes will help Formula 1 grow and stay exciting in the future. Because the sport changes its rules often, experts are looking closely at whether these specific changes will really help the drivers and teams improve their performance on the track.",
+          "keyTerms": [],
+          "disagreement": "Some critics argue the rules will be a disaster, while others believe they provide benefits for the sport's future.",
+          "update": "The discussion remains ongoing regarding the effectiveness of the upcoming rule changes.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/0408/r1640382_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Were F1's 2026 rules a disaster? Or could they help shape the sport's future?",
+              "url": "https://www.espn.com/racing/f1/story/_/id/50849535/formula-1-2026-regulations"
+            }
+          ]
+        },
+        {
+          "id": "sports-f1-2",
+          "headline": "F1 Champion Antonelli Meets Pope Leo XIV",
+          "summary": "Formula 1 champion Kimi Antonelli met with Pope Leo XIV on Monday. The Pope congratulated the driver on his recent racing success.",
+          "whyItMatters": "This meeting highlights the cultural influence of Formula 1 drivers and their status as global sports figures.",
+          "explainer": "Kimi Antonelli is a professional Formula 1 driver who recently won a championship. Pope Leo XIV, who has a well-known interest in cars, met with Antonelli at the Vatican. The two discussed his racing career, and the Pope offered his congratulations for the driver's hard work and recent victory. Meetings between world-famous athletes and public figures like the Pope are rare and show the high profile of modern racing drivers.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1129/r1753219_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "F1 world champion Kimi Antonelli congratulated at Vatican by Pope Leo XIV",
+              "url": "https://www.espn.com/f1/story/_/id/50849441/f1-kimi-antonelli-pope-vatican"
+            }
+          ]
+        },
+        {
+          "id": "sports-f1-3",
+          "headline": "Driver Franco Colapinto Plays in Soccer Match",
+          "summary": "Formula 1 driver Franco Colapinto played in a soccer match with Carlos Tevez. He called the experience a dream come true.",
+          "whyItMatters": "Seeing how athletes enjoy other sports outside of their main racing schedule gives fans a look at their personal interests.",
+          "explainer": "Franco Colapinto is a Formula 1 driver who recently took part in a special exhibition soccer game. This game was organized to celebrate the farewell of soccer star Carlos Tevez. Colapinto shared that playing in the match was a dream for him, and he thanked Tevez for the chance to be on the field. Such events show the crossover between different professional sports and the lives of athletes when they are not racing their cars.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762869_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Colapinto thanks Tevez after 'fulfilling dream' of playing in farewell match",
+              "url": "https://www.espn.com/f1/story/_/id/50849380/franco-colapinto-carlos-tevez-exhibition-dream"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-tennis",
+      "title": "Sports · Tennis",
+      "bricks": []
+    },
+    {
+      "id": "sports-golf",
+      "title": "Sports · Golf",
+      "bricks": [
+        {
+          "id": "sports-golf-0",
+          "headline": "Tiger Woods to Play More in 2027",
+          "summary": "Tiger Woods will use a special exemption to keep his PGA Tour status for 2027. This decision lets him play in more tournaments next year if he wants to.",
+          "whyItMatters": "Golf fans will have more chances to see Tiger Woods compete in professional tournaments throughout the upcoming season.",
+          "explainer": "Tiger Woods is using a career money exemption for the 2027 PGA Tour season. In professional golf, an exemption allows a player to keep their tour status and compete in events even if they do not meet the standard requirements based on recent performance. By using this, Woods ensures he remains eligible to enter tournaments throughout the year. This move allows him to decide on his own schedule and play more often if he chooses, rather than being limited by his ranking from the previous year. This is a common way for long-time successful golfers to continue their careers despite injuries or limited playing time.",
+          "keyTerms": [
+            {
+              "term": "Exemption",
+              "definition": "A special rule that lets a player enter a tournament or keep their tour status."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754450_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Tiger Woods to use exemption in '27, opening the door for more tournament play",
+              "url": "https://www.espn.com/golf/story/_/id/50868735/tiger-use-exemption-27-possibly-play-more-tournaments"
+            }
+          ]
+        },
+        {
+          "id": "sports-golf-1",
+          "headline": "PGA Tour Cuts Fall Schedule to Six Events",
+          "summary": "The PGA Tour will hold only six tournaments in the fall of 2027. This change helps the league get ready for a new schedule starting in 2028.",
+          "whyItMatters": "Fewer tournaments in the fall could change which events players choose to enter and how they prepare for the following year.",
+          "explainer": "The PGA Tour has announced it will reduce the number of tournaments played during the autumn months of 2027 to just six events. This adjustment is part of a larger strategy to prepare for a new format that will launch in 2028. By limiting the fall schedule, the organization is looking to streamline its calendar and adjust the flow of the season for players and fans. The fall schedule usually serves as a time for players to earn points for the next season, so changing the number of events can affect how players plan their travel and competition schedule for the year.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The PGA Tour will hold only six tournaments in the fall of 2027 to prepare for a new schedule in 2028.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2024/0520/r1335341_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "PGA Tour trims '27 fall schedule to 6 events ahead of new model in '28",
+              "url": "https://www.espn.com/golf/story/_/id/50849768/pga-tour-trims-fall-schedule-6-events-ahead-new-model"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
