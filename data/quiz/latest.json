@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-25T16:45:22.361Z",
-  "weekEnding": "2026-12-25",
+  "generatedAt": "2026-12-26T15:49:33.128Z",
+  "weekEnding": "2026-12-26",
   "questions": [
     {
       "storyId": "politics-world-0",
-      "question": "What did the Kremlin do when Ukraine and European leaders asked to extend the Christmas ceasefire?",
+      "question": "How long was the Christmas truce between Russia and Ukraine?",
       "options": [
-        "They agreed to one week",
-        "They rejected the request",
-        "They ignored the request",
-        "They asked for more time"
+        "24 hours",
+        "48 hours",
+        "One week",
+        "Two weeks"
       ],
       "answer": 1,
-      "explanation": "Russian officials turned down the request to extend the 48-hour pause."
+      "explanation": "The ceasefire was planned to last for a 48-hour period over the Christmas holiday."
     },
     {
       "storyId": "politics-us-0",
-      "question": "How much longer will the trade truce between the United States and China last?",
+      "question": "What is the main goal of the new law that President Trump plans to sign regarding China?",
       "options": [
-        "One month",
-        "Three months",
-        "Six months",
-        "One year"
+        "To increase taxes on all Chinese clothes",
+        "To restrict the sale of advanced computer chips",
+        "To stop all trade between the two countries",
+        "To build more factories in the United States"
       ],
-      "answer": 2,
-      "explanation": "The two countries agreed to extend their trade deal for an additional six months."
-    },
-    {
-      "storyId": "region-mideast-0",
-      "question": "What specific item is in short supply for newborns in Gaza hospitals?",
-      "options": [
-        "Milk",
-        "Medicine",
-        "Incubators",
-        "Blankets"
-      ],
-      "answer": 2,
-      "explanation": "The story notes that hospitals in Gaza lack basic life-saving equipment like incubators for newborns."
+      "answer": 1,
+      "explanation": "The new law is designed to limit China's access to advanced computer chips."
     },
     {
       "storyId": "top-world-1",
-      "question": "What happened to global oil prices after President Trump said there were no plans to strike Iran?",
+      "question": "What happened to global oil prices after President Trump met with Israel's new leader?",
       "options": [
-        "They went up",
         "They stayed the same",
+        "They went up slightly",
         "They dropped",
-        "They were banned"
+        "They reached an all-time high"
       ],
       "answer": 2,
-      "explanation": "President Trump's statement calmed energy markets, which caused oil prices to fall."
+      "explanation": "Global oil prices fell after President Trump said there were no immediate plans for military action against Iran."
+    },
+    {
+      "storyId": "top-world-0",
+      "question": "How many Chadian soldiers were killed in the recent attack by Boko Haram?",
+      "options": [
+        "200",
+        "145",
+        "56",
+        "10"
+      ],
+      "answer": 2,
+      "explanation": "The army reported that 56 Chadian soldiers were killed during the clash with Boko Haram militants."
     },
     {
       "storyId": "region-europe-0",
-      "question": "Why did Russia stop train travel on the Kerch bridge?",
+      "question": "Which bridge did Ukraine attack to stop Russian rail travel?",
       "options": [
-        "For annual maintenance",
-        "Because of heavy snow",
-        "To check for damage after a Ukrainian attack",
-        "Due to a shortage of trains"
+        "The London Bridge",
+        "The Kerch Bridge",
+        "The Peace Bridge",
+        "The Steel Bridge"
       ],
-      "answer": 2,
-      "explanation": "Ukraine targeted the bridge with drones and rockets, causing officials to stop rail traffic to inspect the structure for safety."
+      "answer": 1,
+      "explanation": "Ukraine struck the Kerch bridge, which is a major link used by Russia to move supplies into Crimea."
     }
   ]
 }

@@ -1,0 +1,1863 @@
+{
+  "version": 1,
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T15:49:31.382Z",
+  "model": "gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+  "categories": [
+    {
+      "id": "top-world",
+      "title": "Top Stories · World",
+      "bricks": [
+        {
+          "id": "top-world-0",
+          "headline": "Boko Haram Attack Kills 56 Chadian Soldiers",
+          "summary": "An attack by Boko Haram militants on a military patrol in the Lake Chad region killed 56 Chadian soldiers. The army stated that it also killed more than 200 of the group's fighters during the clash.",
+          "whyItMatters": "This violent attack highlights the ongoing security threat that extremist groups pose to military forces and communities across West Africa.",
+          "explainer": "An attack by Boko Haram militants on a Chadian military patrol in the Lake Chad region has left 56 soldiers dead and 145 wounded. The country's army said the heavy toll came during a clash in the marshy expanse shared by Nigeria, Cameroon, Niger, and Chad. Officials added that more than 200 fighters from the jihadist group were also killed in the battle. The incident underscores a recent resurgence of extremist violence affecting several nations in the region.",
+          "keyTerms": [
+            {
+              "term": "Boko Haram",
+              "definition": "An extremist armed group that carries out violent attacks in West Africa."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+              "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "Boko Haram attack kills dozens of Chadian soldiers",
+              "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+              "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+            }
+          ]
+        },
+        {
+          "id": "top-world-1",
+          "headline": "Russia Resumes Deadly Strikes Across Ukraine After Ceasefire",
+          "summary": "Russia launched missile strikes across Ukraine shortly after a holiday ceasefire ended. The attacks killed one person, injured at least 12, and cut off the water supply in large parts of Kyiv.",
+          "whyItMatters": "The return to fighting directly threatens the safety and daily lives of ordinary families in major Ukrainian cities.",
+          "explainer": "Hostilities resumed between Russia and Ukraine after the first of three planned holiday pauses in fighting ended. Russian missile strikes hit Kyiv, killing one person and injuring at least 12 others, while additional attacks were reported in Zaporizhzhia and Odesa. The mayor of Kyiv and local reports noted that the strikes knocked out the water supply in large parts of the city. Moscow ignored international calls to extend the holiday truce, leading to an immediate return to armed conflict.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Fighting resumed after a holiday truce ended, with new missile strikes hitting Kyiv and knocking out local water supplies.",
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/9c78eedaac6a6fb14c9eec84c8a6a6d4807141f1/0_0_3751_3001/master/3751.jpg?width=140&quality=85&auto=format&fit=max&s=67285a722fe2078324ba3ac12af48c65",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+              "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+            },
+            {
+              "name": "BBC News",
+              "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+              "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+              "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+            }
+          ]
+        },
+        {
+          "id": "top-world-2",
+          "headline": "Sudan Accuses Ethiopia of Aggression Near Border",
+          "summary": "Sudan's army accused paramilitary forces of attacking from Ethiopian territory, calling the incident a declaration of war. Ethiopia denied the claims and urged a ceasefire to stop the border clashes.",
+          "whyItMatters": "Escalating tensions between neighboring nations can lead to wider regional conflict and endanger civilians living near the border.",
+          "explainer": "Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of launching an attack from Ethiopian territory near the border. Sudanese officials labeled the event an act of aggression and a declaration of war after artillery fire hit nearby areas and injured civilians. Meanwhile, Ethiopia rejected the claims of involvement and called for a ceasefire to ease the growing tensions between the two countries.",
+          "keyTerms": [
+            {
+              "term": "Paramilitary",
+              "definition": "An unofficial military force that operates outside the regular national army."
+            }
+          ],
+          "disagreement": "Sudan accuses Ethiopia of launching an attack through paramilitary groups, while Ethiopia denies any involvement in the fighting.",
+          "update": null,
+          "importance": 8,
+          "image": null,
+          "sources": [
+            {
+              "name": "DW",
+              "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+              "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-rdf"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "What’s happening along the Sudan-Ethiopia border?",
+              "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
+              "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-3",
+          "headline": "Deadly Landslides Strike Peru and Ecuador",
+          "summary": "Heavy rains and severe weather triggered deadly landslides in Ecuador and Peru. The extreme conditions are tied to a powerful El Niño climate pattern.",
+          "whyItMatters": "Severe weather disasters destroy homes and threaten the lives of families living in vulnerable areas across South America.",
+          "explainer": "At least 17 people died in Ecuador due to landslides triggered by heavy rains, while the death toll from a mudslide in Peru climbed past 70. Experts attribute the disasters to a severe El Niño event, which warms the eastern Pacific Ocean and brings extreme weather to Latin America. This year's phenomenon is one of the strongest recorded in decades, causing severe floods and storms in the region.",
+          "keyTerms": [
+            {
+              "term": "El Niño",
+              "definition": "A natural climate pattern that warms the ocean and causes extreme weather around the world."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/43a5ddd4cc6bebe3b66fe78f2965d2b57f3755ef/160_0_5012_4009/master/5012.jpg?width=140&quality=85&auto=format&fit=max&s=aa700615d0eca8eee876ea7cc14f6b75",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+              "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
+            }
+          ]
+        },
+        {
+          "id": "top-world-4",
+          "headline": "Pakistan Bans Al Jazeera Bureau Following Separatist Attack Coverage",
+          "summary": "The Pakistani government shut down Al Jazeera's bureau in Islamabad. The network stated the ban was triggered by its coverage of a separatist attack and severely undermines press freedom.",
+          "whyItMatters": "Closing news bureaus limits the flow of independent information to the public about important security events.",
+          "explainer": "The Pakistani government closed down the Islamabad bureau of the Qatari-owned news network Al Jazeera. Authorities took action following the broadcaster's coverage of a recent separatist attack on a mining project that left eight people dead. Al Jazeera published security footage showing officers entering its office to enforce the shutdown and stated that the government's move undermines press freedom.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/2f5e81fa11dcca25d74843fe33dc58f1768158b3/332_0_1666_1333/master/1666.jpg?width=140&quality=85&auto=format&fit=max&s=a1ace5de71a05b29e91910fa6e36a5e3",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+              "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage"
+            },
+            {
+              "name": "BBC News",
+              "title": "Al Jazeera network banned from operating in Pakistan",
+              "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-world",
+      "title": "Politics · World",
+      "bricks": [
+        {
+          "id": "politics-world-0",
+          "headline": "Russian Missile Strikes Hit Kyiv as Holiday Truce Ends",
+          "summary": "Fighting resumed between Russia and Ukraine after a 48-hour holiday ceasefire ended. Russian strikes killed one person and injured 13 in Kyiv, with more attacks reported in other cities.",
+          "whyItMatters": "This ongoing war directly threatens the safety and daily survival of millions of people living through relentless military strikes.",
+          "explainer": "The 48-hour Christmas truce between Russia and Ukraine has come to an end, leading to a quick return of hostilities. Kyiv and other Ukrainian cities faced new missile attacks shortly after the pause expired. While Ukraine and European allies had pushed for a longer break in the fighting, Moscow rejected the idea. The conflict continues to cause heavy damage and human loss across the region.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Russia resumed air strikes across Ukraine, killing one person in Kyiv and injuring others, after rejecting calls to extend the holiday truce.",
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/9c78eedaac6a6fb14c9eec84c8a6a6d4807141f1/0_0_3751_3001/master/3751.jpg?width=140&quality=85&auto=format&fit=max&s=67285a722fe2078324ba3ac12af48c65",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+              "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+            },
+            {
+              "name": "BBC News",
+              "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+              "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-1",
+          "headline": "Boko Haram Kills 56 Soldiers in Lake Chad Region",
+          "summary": "An attack by Boko Haram militants on a military patrol in the Lake Chad region killed 56 Chadian soldiers. The army stated that it also killed more than 200 of the attackers during the fierce clash.",
+          "whyItMatters": "Violence from armed groups threatens the safety and stability of local communities across West Africa.",
+          "explainer": "Boko Haram militants launched a deadly attack against a Chadian army patrol in the marshy Lake Chad area. The country's military reported that 56 soldiers lost their lives and 145 were wounded in the fighting. The army also claimed to have killed over 200 fighters from the jihadist group. This event highlights a growing wave of violence affecting nations near the border regions of West Africa.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+              "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Chad says 56 soldiers killed in Boko Haram attack",
+              "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+              "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-2",
+          "headline": "Sudan Accuses Ethiopia of War After Border Clashes",
+          "summary": "Sudan's army accused paramilitary forces backed by Ethiopia of attacking across the border, calling it a declaration of war. Ethiopia denied the claims and urged a ceasefire to stop the violence.",
+          "whyItMatters": "Border conflicts between nations can displace families, damage local towns, and escalate into larger regional wars.",
+          "explainer": "Tensions surged between Sudan and Ethiopia as fighting broke out near their shared border. The Sudanese army stated that the Rapid Support Forces paramilitaries attacked from Ethiopian territory, labeling the action an act of war. Heavy artillery fire also crossed into Ethiopian towns, injuring dozens of civilians. Ethiopia rejected any involvement in the attacks and called for calm and a ceasefire.",
+          "keyTerms": [],
+          "disagreement": "Sudan says Ethiopia is behind the border attacks, while Ethiopia denies any involvement and calls for peace.",
+          "update": null,
+          "importance": 8,
+          "image": null,
+          "sources": [
+            {
+              "name": "DW",
+              "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+              "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-rdf"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "What’s happening along the Sudan-Ethiopia border?",
+              "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
+              "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-3",
+          "headline": "Pakistan Bans Al Jazeera After Militant Attack Coverage",
+          "summary": "The Pakistani government shut down Al Jazeera's Islamabad bureau. The network stated the ban was driven by its reporting on a recent separatist attack and undermines press freedom.",
+          "whyItMatters": "Restrictions on media outlets affect the public's right to access independent news and information about local events.",
+          "explainer": "Authorities in Pakistan closed down the Islamabad office of the international news network Al Jazeera. The government took issue with how the broadcaster covered a recent separatist attack on a mining project that left eight people dead. Al Jazeera released security footage showing security officers entering the office to enforce the shutdown, stating that the move hurts press freedom.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/2f5e81fa11dcca25d74843fe33dc58f1768158b3/332_0_1666_1333/master/1666.jpg?width=140&quality=85&auto=format&fit=max&s=a1ace5de71a05b29e91910fa6e36a5e3",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+              "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage"
+            },
+            {
+              "name": "BBC News",
+              "title": "Al Jazeera network banned from operating in Pakistan",
+              "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-4",
+          "headline": "Protests Erupt in Bangladesh as Ousted PM Plans Return",
+          "summary": "Supporters of ousted Prime Minister Sheikh Hasina held rallies and clashed with security forces in Bangladesh. Cars were set on fire as people reacted to her anticipated return from India.",
+          "whyItMatters": "Civil unrest and political protests can disrupt daily life, block major roads, and create safety risks for local residents.",
+          "explainer": "Demonstrations broke out in Bangladesh as thousands of supporters rallied ahead of the expected return of ousted Prime Minister Sheikh Hasina from India. Protesters blocked highways and threw Molotov cocktails, while cars were torched in the streets. Police reported large crowds turning out for the rallies, reflecting deep political divisions in the country.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
+              "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-world",
+      "title": "Economy · World",
+      "bricks": [
+        {
+          "id": "economy-world-0",
+          "headline": "China warns US chip law could cause global trade war",
+          "summary": "China warns that a new US chip law could lead to major global economic trouble. The US leader admits the rule might start a large trade war.",
+          "whyItMatters": "Trade wars can raise the price of everyday electronics, cars, and other goods for shoppers around the world.",
+          "explainer": "Governments use laws to control who can buy and sell important technology like computer chips. China says a new law passed in the United States will hurt global trade. The American leader has noted that these rules could cause a large-scale trade war and other problems. Trade disputes between big countries can make goods more expensive for everyone.",
+          "keyTerms": [
+            {
+              "term": "chip",
+              "definition": "A tiny piece of computer hardware that powers modern electronics."
+            },
+            {
+              "term": "trade war",
+              "definition": "A situation where countries put taxes on each other's goods to hurt trade."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "China warns of global economic chaos over US chip law",
+              "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-africa",
+      "title": "World · Africa",
+      "bricks": [
+        {
+          "id": "region-africa-0",
+          "headline": "Boko Haram Kills 56 Chadian Soldiers in Lake Region",
+          "summary": "Militants from Boko Haram attacked a military patrol in the Lake Chad region. The Chadian army says 56 soldiers died and more than 200 fighters were also killed.",
+          "whyItMatters": "This violence threatens the safety of military families and communities living near the border.",
+          "explainer": "A military patrol in the Lake Chad area was attacked by Boko Haram, a group known for armed violence in parts of West Africa. The Chadian army stated that 56 of its soldiers were killed in the fighting, and 145 others were wounded. The army also reported that more than 200 of the attacking fighters died during the clash. This event highlights a rise in security threats across the marshy basin shared by several West African countries.",
+          "keyTerms": [
+            {
+              "term": "Boko Haram",
+              "definition": "An armed militant group that carries out attacks in parts of West Africa."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+              "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Chad says 56 soldiers killed in Boko Haram attack",
+              "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+              "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-1",
+          "headline": "Sudan Accuses Ethiopia of Aggression as Border Tensions Rise",
+          "summary": "Sudan's government says Ethiopia is attacking its territory through rival armed groups. Ethiopia denies the claims and asks for a ceasefire.",
+          "whyItMatters": "Escalating tensions between neighboring nations can lead to wider conflict, threatening the safety and stability of the entire region.",
+          "explainer": "Tensions have grown along the border between Sudan and Ethiopia. Sudan's government stated that Ethiopia is backing rival RSF fighters to target Sudanese territory, calling it a declaration of war. Fighting has taken place near a border crossing in eastern Sudan. Addis Ababa, the capital of Ethiopia, completely rejected the claims of involvement and called for a peaceful ceasefire to stop the fighting.",
+          "keyTerms": [
+            {
+              "term": "RSF",
+              "definition": "A rival military force involved in the ongoing conflict in Sudan."
+            }
+          ],
+          "disagreement": "Sudan accuses Ethiopia of attacking its territory through proxy fighters, while Ethiopia denies any involvement in the conflict.",
+          "update": "Sudan has labeled the alleged border aggression by Ethiopia a declaration of war.",
+          "importance": 7,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "What’s happening along the Sudan-Ethiopia border?",
+              "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
+              "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-2",
+          "headline": "South African Fitness Star Sbahle Mpisane Found Dead",
+          "summary": "South African fitness influencer and reality TV star Sbahle Mpisane was found stabbed to death in Johannesburg. Police are investigating her death.",
+          "whyItMatters": "This tragic crime highlights concerns about violent crime and personal safety in South Africa.",
+          "explainer": "Sbahle Mpisane, a well-known South African fitness influencer and reality television personality often called 'FitnessBunnie', was found dead in Johannesburg. Local police reported that she had been stabbed. Authorities are currently investigating the circumstances surrounding the death of the 33-year-old star, which has shocked her fans and followers across the country.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+              "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-3",
+          "headline": "Nigeria Faces Economic Hardship as President Seeks Re-election",
+          "summary": "Nigerian voters are dealing with a high cost of living, power cuts, and security issues. President Bola Tinubu faces these frustrations as he seeks re-election.",
+          "whyItMatters": "Economic struggles and high prices make it hard for ordinary families to afford daily necessities.",
+          "explainer": "People living in Nigeria are facing severe economic hardship under the administration of President Bola Tinubu, who is seeking re-election. Voters have expressed deep frustration over rising costs, regular power cuts, and worsening security conditions across the country. Daily life has become harder for citizens trying to afford food and basic needs while managing these nationwide challenges.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=52e4c83fd22e4c4d2f7c216a7e1c1855",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+              "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-4",
+          "headline": "South African Reality Show Renews Debate Over Bride Prices",
+          "summary": "A reality television show in South Africa has sparked a public debate about the traditional practice of paying lobola, or bride prices.",
+          "whyItMatters": "Cultural traditions involving money can directly impact family finances and how women are viewed in relationships.",
+          "explainer": "A television program called Love Is Blind South Africa has brought renewed attention to lobola, a traditional custom where a groom's family pays a bride price to the bride's family. While many supporters view the practice as an important cultural tradition, critics argue that paying a price for a bride can leave women feeling like property. This ongoing debate touches on modern views of marriage, money, and gender roles.",
+          "keyTerms": [
+            {
+              "term": "Lobola",
+              "definition": "A traditional custom in parts of Africa where a bride price is paid by the groom's family."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2883/live/b458ef40-ffca-11f1-857b-116d6e26972c.png",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+              "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-asia",
+      "title": "World · Asia & Pacific",
+      "bricks": [
+        {
+          "id": "region-asia-0",
+          "headline": "Bangladesh Protests Erupt as Ousted Leader Plans Return",
+          "summary": "Supporters of ousted Prime Minister Sheikh Hasina held rallies and blocked highways ahead of her expected return. Police report that 15,000 supporters turned out, with some throwing petrol bombs.",
+          "whyItMatters": "Civil unrest and violent clashes directly threaten the safety and daily lives of ordinary people living in the area.",
+          "explainer": "Bangladesh is experiencing high political tension following the ouster of former Prime Minister Sheikh Hasina, who faces a death sentence in the country. Ahead of her anticipated return from India, thousands of her supporters rallied, leading to clashes with police, blocked highways, and torched vehicles. Officials have reinforced border security and deployed police to manage the growing crowds and prevent widespread violence.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Police report that 15,000 supporters have now rallied, with some throwing petrol bombs and blocking highways as tensions rise over the planned return.",
+          "importance": 7,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
+              "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-1",
+          "headline": "China Boosts Childcare Support Amid Low Birthrate Crisis",
+          "summary": "China is opening new childcare centers to help families and tackle a severe demographic crisis. The country's birthrate has fallen to a record low, threatening future economic and political plans.",
+          "whyItMatters": "A shrinking population can lead to labor shortages and economic slowdowns that affect workers and families across the country.",
+          "explainer": "China is facing a severe demographic challenge as its birthrate drops to a record low, putting its future economy and workforce at risk. To encourage more people to have children, the government is supporting new childcare facilities, such as daycare centers operated by maternity hospitals. These programs aim to make parenting easier and more affordable for young couples.",
+          "keyTerms": [
+            {
+              "term": "Demographic crisis",
+              "definition": "A major change in the size or makeup of a country's population, such as a sharp drop in births."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/09cab49fdf5b95c2531dc7d2c2e664d54e248a54/126_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=779522d704e7c3cd46008fbb1811f40c",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "China hopes boosting childcare will address looming demographic crisis",
+              "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-2",
+          "headline": "Japan Defense Minister Admits Failures in Soldier's Death",
+          "summary": "Japan's defense minister has admitted to failures following the death of a young soldier. The soldier was allegedly beaten to death during a military training session.",
+          "whyItMatters": "This case raises safety and accountability concerns for families of military service members.",
+          "explainer": "Japan's defense leadership has publicly acknowledged institutional failures after a young soldier was allegedly beaten to death during a training session. The shocking incident has drawn intense public scrutiny and raised questions about safety, discipline, and oversight within the nation's military ranks.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5af8/live/7bf06a30-010e-11f2-854d-b36a61839c45.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Japan's defence minister admits failures over soldier's death",
+              "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-europe",
+      "title": "World · Europe",
+      "bricks": [
+        {
+          "id": "region-europe-0",
+          "headline": "Russia Resumes Strikes on Ukraine as Truce Ends",
+          "summary": "Russia launched new missile strikes across Ukraine, killing one person and injuring over a dozen after a holiday ceasefire ended. Nato announced plans to strengthen its eastern defenses after Finland reported a suspected Russian missile in its airspace.",
+          "whyItMatters": "The return to fighting threatens the safety and daily lives of millions of people living in Ukraine and neighboring European nations.",
+          "explainer": "Russia and Ukraine observed a short holiday ceasefire, but Moscow rejected calls from European and Ukrainian leaders to extend the break. Immediately after the truce expired, Russian missile strikes hit cities including Kyiv, Zaporizhzhia, and Odesa, causing casualties and property damage. Meanwhile, Nato stated it will bolster security along its eastern flank following a separate incident where Finland reported a suspected Russian cruise missile entered its airspace.",
+          "keyTerms": [
+            {
+              "term": "Ceasefire",
+              "definition": "An agreement between warring sides to stop fighting for a certain period of time."
+            },
+            {
+              "term": "Nato",
+              "definition": "An alliance of North American and European countries that agree to defend each other against attacks."
+            }
+          ],
+          "disagreement": null,
+          "update": "Fighting has resumed with new missile strikes across Ukraine after Russia rejected requests to extend the holiday truce.",
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/9c78eedaac6a6fb14c9eec84c8a6a6d4807141f1/0_0_3751_3001/master/3751.jpg?width=140&quality=85&auto=format&fit=max&s=67285a722fe2078324ba3ac12af48c65",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+              "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+            },
+            {
+              "name": "BBC News",
+              "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+              "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Ukraine war briefing: Finland reports new suspected Russian violation of its airspace",
+              "url": "https://www.theguardian.com/world/2026/dec/26/ukraine-war-briefing-finland-reports-new-suspected-airspace-russian-violation"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+              "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+              "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-latam",
+      "title": "World · Latin America",
+      "bricks": [
+        {
+          "id": "region-latam-0",
+          "headline": "Retirement Home Fire Kills 14 in Southern Brazil",
+          "summary": "A fire at a nursing home in southern Brazil killed at least 14 people on Christmas Day. Eight other people were hurt and taken to nearby hospitals. Local officials are investigating what caused the blaze.",
+          "whyItMatters": "This tragic fire touches the safety and lives of vulnerable elderly residents and their families.",
+          "explainer": "A fire broke out at a retirement home in the municipality of Porto Belo, located in the Brazilian state of Santa Catarina, on Christmas Day. At least 14 people died, and eight others suffered injuries serious enough to require hospital treatment. Local authorities and the military fire department quickly responded to bring the flames under control. An official investigation is now underway to determine what caused the deadly blaze at the facility.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38d2/live/b5e692a0-0113-11f2-a6a4-ffccd7c10ff2.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+              "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "At least 14 people killed in retirement home fire in southern Brazil",
+              "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "At least 14 die in retirement home fire in Brazil",
+              "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-1",
+          "headline": "Deadly Landslides Strike Ecuador and Peru",
+          "summary": "Heavy rains and mudslides have killed at least 17 people in Ecuador. Meanwhile, the death toll from related mudslides in Peru has climbed past 70. The severe weather is linked to a powerful El Nino climate event.",
+          "whyItMatters": "These natural disasters destroy homes, threaten local safety, and disrupt communities in Latin America.",
+          "explainer": "Severe weather brought by a strong El Nino climate pattern has caused destruction across parts of South America. Torrential rains triggered deadly landslides in Ecuador's Esmeraldas province, leaving at least 17 people dead. At the same time, the death toll from similar mudslides in neighboring Peru has risen above 70. El Nino is a natural weather phenomenon involving a warming of the eastern Pacific Ocean, which can lead to extreme rainfall and floods in some regions.",
+          "keyTerms": [
+            {
+              "term": "El Nino",
+              "definition": "A natural weather event where the eastern Pacific Ocean warms up, causing heavy rains and droughts around the world."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/43a5ddd4cc6bebe3b66fe78f2965d2b57f3755ef/160_0_5012_4009/master/5012.jpg?width=140&quality=85&auto=format&fit=max&s=aa700615d0eca8eee876ea7cc14f6b75",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+              "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
+            },
+            {
+              "name": "BBC News",
+              "title": "Rescuers search for survivors after deadly Ecuador landslides",
+              "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-mideast",
+      "title": "World · Middle East",
+      "bricks": [
+        {
+          "id": "region-mideast-0",
+          "headline": "Israeli Attacks in Gaza Kill More Palestinians",
+          "summary": "Recent Israeli attacks across Gaza killed at least four people and wounded a young girl. The total number of deaths since last year's ceasefire has now passed 1,830.",
+          "whyItMatters": "This ongoing violence directly threatens the safety and survival of ordinary families living in Gaza.",
+          "explainer": "The conflict in Gaza continues to cause daily dangers for civilians. Even after past agreements to stop the fighting, military actions persist. These operations have led to thousands of casualties and widespread destruction, leaving residents with little safety, scarce medical care, and constant fear for their lives.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+              "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-1",
+          "headline": "Iraq Tightens Security in Baghdad After Threats to US Embassy",
+          "summary": "Iraq's interior minister ordered security units to deploy across Baghdad. The move comes after an Iran-backed group threatened the United States embassy.",
+          "whyItMatters": "Increased security tensions and potential attacks can disrupt daily life and safety for people living and working in the capital.",
+          "explainer": "Tensions often rise in Iraq due to actions by armed groups linked to Iran. When these groups issue threats against foreign diplomatic buildings like the U.S. embassy, local authorities must respond quickly. The government increases patrols and checkpoints to prevent violence and keep the capital stable.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+              "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-2",
+          "headline": "Hezbollah Supporters Clash With Security Forces in Beirut",
+          "summary": "Supporters of Hezbollah clashed with Lebanese security forces near government headquarters in Beirut. The incident happened following the Christmas holiday.",
+          "whyItMatters": "Street clashes in major cities can endanger local residents and add to the country's ongoing economic and political troubles.",
+          "explainer": "Lebanon often experiences political protests and civil unrest involving various political and military factions. When large groups gather near government buildings and tensions flare with security forces, it can lead to street fights. These events highlight the fragile security situation in the country.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Hezbollah supporters clash with security forces in Beirut after Christmas",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "top-us",
+      "title": "Top Stories · United States",
+      "bricks": [
+        {
+          "id": "top-us-0",
+          "headline": "Winter storms continue to disrupt holiday travel",
+          "summary": "Heavy winter storms are still causing flight delays and cancellations across the U.S. northeast. Many travelers remain stranded during the holiday weekend. Thousands of people are also dealing with power outages caused by the bad weather.",
+          "whyItMatters": "Severe weather can force changes to travel plans, cause safety risks, and interrupt access to electricity and heating for many households.",
+          "explainer": "A major winter storm system has moved across parts of the United States, bringing heavy snow and dangerous conditions. This weather has impacted airports, leading to widespread flight delays and cancellations. For people trying to travel for the holidays, these disruptions have been significant. Additionally, the storm has damaged power lines, leaving thousands of homes and businesses without electricity. Local crews are working to restore services, but icy roads and continued bad weather have made repairs difficult. Travelers are encouraged to check their flight status and prepare for potentially hazardous driving conditions.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Winter storms are continuing to cause travel problems and power outages as the holiday weekend begins.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "US storm continues to disrupt holiday travel",
+              "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+              "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Storms disrupt Christmas travel, forcing flight cancellations and leaving many without power",
+              "url": "https://www.pbs.org/newshour/nation/storms-disrupt-christmas-travel-forcing-flight-cancellations-and-leaving-many-without-power"
+            }
+          ]
+        },
+        {
+          "id": "top-us-1",
+          "headline": "U.S. updates rules for protecting endangered species",
+          "summary": "Federal officials have finalized changes to the Endangered Species Act. The new rules may make it easier for companies to build on protected land. Some wildlife officials say they were not properly included in these decisions.",
+          "whyItMatters": "Changes to these laws affect how land is used and could impact the survival of plants and animals that are at risk of disappearing.",
+          "explainer": "The Endangered Species Act is a 1973 law designed to protect plants and animals that are in danger of going extinct. The U.S. government has finalized new changes to how this law is enforced. These updates could benefit land developers and energy companies by changing how they must protect habitats. Critics, including some government wildlife experts, suggest the changes were made without enough input from the scientists who work to preserve these species. The rules could alter the landscape in many parts of the country by allowing more development on land that was previously strictly protected.",
+          "keyTerms": [
+            {
+              "term": "Endangered Species Act",
+              "definition": "A U.S. law passed in 1973 that protects plants and animals at risk of dying out."
+            },
+            {
+              "term": "Habitat",
+              "definition": "The natural home or environment where a plant or animal lives."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2025/10/2023-06-06T110229Z_1703860331_RC2L20ATFHJR_RTRMADP_3_USA-ENVIRONMENT-WHALES-BIOFUELS-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "U.S. wildlife officials were left in the dark when Trump upended the Endangered Species Act",
+              "url": "https://www.pbs.org/newshour/nation/u-s-wildlife-officials-were-left-in-the-dark-when-trump-upended-the-endangered-species-act"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-us",
+      "title": "Politics · United States",
+      "bricks": [
+        {
+          "id": "politics-us-0",
+          "headline": "Congress Passes Law Limiting China's Chip Access",
+          "summary": "Congress passed a bill to restrict China from buying advanced U.S. computer chips. President Trump said he will sign the law but will use his own power to decide which specific chips can still be sold.",
+          "whyItMatters": "This law changes trade rules for tech companies and may affect the availability of electronics for consumers.",
+          "explainer": "Computer chips are small parts inside almost all modern electronics, from phones to cars. Advanced chips are important for new technology like artificial intelligence. The new law makes it harder for companies in China to buy these high-tech chips from the U.S. This is intended to keep important technology from being used by foreign governments. While the bill sets these new rules, it also gives the president the power to make exceptions. This means the president can still choose to allow certain sales if he thinks it is right for the country or the economy.",
+          "keyTerms": [
+            {
+              "term": "Computer chips",
+              "definition": "Small parts inside electronic devices that process information and help them work."
+            }
+          ],
+          "disagreement": null,
+          "update": "President Trump confirmed he will sign the bill into law.",
+          "importance": 8,
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6088738",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
+              "url": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire"
+            },
+            {
+              "name": "NPR",
+              "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+              "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-1",
+          "headline": "Trump Finalizes Changes to Endangered Species Act",
+          "summary": "The Trump administration finished changes to the Endangered Species Act. These rules could make it easier for companies to build on protected land by changing how laws are enforced.",
+          "whyItMatters": "These changes could allow more industrial development on land that was previously set aside to protect rare plants and animals.",
+          "explainer": "The Endangered Species Act is a law from 1973 created to protect animals and plants that are at risk of dying out. By protecting their homes, the law keeps these species safe from being harmed by construction or pollution. The new changes make the rules for enforcing this law different. Supporters of the change say it will help businesses grow, while critics worry it will hurt the environment. Officials who work in wildlife protection say they were not fully included in the decision-making process for these new rules.",
+          "keyTerms": [
+            {
+              "term": "Endangered Species Act",
+              "definition": "A law that protects animals and plants that are at risk of going extinct."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2025/10/2023-06-06T110229Z_1703860331_RC2L20ATFHJR_RTRMADP_3_USA-ENVIRONMENT-WHALES-BIOFUELS-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "U.S. wildlife officials were left in the dark when Trump upended the Endangered Species Act",
+              "url": "https://www.pbs.org/newshour/nation/u-s-wildlife-officials-were-left-in-the-dark-when-trump-upended-the-endangered-species-act"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-us",
+      "title": "Economy · United States",
+      "bricks": [
+        {
+          "id": "economy-us-0",
+          "headline": "Report: AI Companies May Use Tax Loopholes",
+          "summary": "A new report suggests AI companies might use special tax rules to pay less in U.S. taxes. The paper explains nine ways these companies could avoid paying their full share.",
+          "whyItMatters": "If large companies pay less in taxes, it could affect the amount of money available for government services that communities rely on.",
+          "explainer": "The artificial intelligence industry is growing rapidly and generating large amounts of money. A new report claims that these companies have found ways to use the existing tax system to lower the amount of taxes they owe to the United States government. The report highlights nine different methods, such as shifting profits to other countries or using specific tax credits designed for technology investment. Tax policy experts are debating whether these methods represent a fair use of the law or if the tax rules need to be changed so that all businesses pay a similar share to support public programs and infrastructure.",
+          "keyTerms": [
+            {
+              "term": "Tax Loophole",
+              "definition": "A flaw in tax law that allows individuals or businesses to pay less money than they otherwise might."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "How AI companies can avoid paying their fair share",
+              "url": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-1",
+          "headline": "Louisiana Road Crashes Rise Near New Meta Project",
+          "summary": "Traffic accidents near a construction site for a large Meta data center in Louisiana have risen by 3,000 percent. The increase happened over the two years since the project began.",
+          "whyItMatters": "The rise in accidents creates safety risks for local drivers and changes daily travel conditions in the area.",
+          "explainer": "Construction projects often bring more workers and heavy trucks to an area, which can change how roads are used. In northern Louisiana, officials and local groups have noticed a sharp increase in the number of vehicle crashes since Meta began building a new data center. While the project is a major investment for the company, the change in traffic patterns appears to have made the nearby roads more dangerous for local residents. It is common for large industrial projects to require new traffic plans, and this increase in accidents highlights the impact that major construction can have on the safety of nearby communities.",
+          "keyTerms": [
+            {
+              "term": "Data Center",
+              "definition": "A large building used to house computer systems and data storage for internet services."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6080333",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
+              "url": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-top",
+      "title": "Sports · Top Headlines",
+      "bricks": [
+        {
+          "id": "sports-top-0",
+          "headline": "Chicago Bears Reach NFL Play-Offs",
+          "summary": "The Chicago Bears have earned a spot in the upcoming NFL play-offs. Meanwhile, the Buffalo Bills are moving closer to securing the top seed in the AFC following their recent win on Christmas Day.",
+          "whyItMatters": "This result determines which teams will compete for the championship in the final stages of the NFL season.",
+          "explainer": "The National Football League (NFL) uses a play-off system to decide its champion each year. Teams earn spots in these games based on their total wins during the regular season. The Chicago Bears have now clinched their spot, meaning they are guaranteed a chance to compete for the title. The Buffalo Bills, another team in the league, won their most recent game on Christmas Day, helping them reach a top position in their conference. Achieving the top seed is an advantage because it often gives a team extra rest and home-field games in the tournament.",
+          "keyTerms": [
+            {
+              "term": "Play-offs",
+              "definition": "A series of games held after the regular season to determine the final tournament champion."
+            },
+            {
+              "term": "Seed",
+              "definition": "A ranking given to a team that decides their schedule and opponents in a tournament."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2aea/live/0b10bc10-010f-11f2-854d-b36a61839c45.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Bears seal play-off spot as Bills close in on AFC top seed",
+              "url": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-1",
+          "headline": "LeBron and Bronny James Make NBA History",
+          "summary": "LeBron and Bronny James became the first father-son duo to play against each other in an NBA game. The two players shared the court during a professional match, marking a unique moment in basketball history.",
+          "whyItMatters": "This rare event is a significant milestone for a famous sports family and their fans.",
+          "explainer": "LeBron James is a professional basketball player who has played in the NBA for many years. His son, Bronny James, also joined the league as a player recently. During a recent game, they played on opposing teams. This is the first time in NBA history that a father and his son have played against one another in a professional match. Fans and sports experts have noted this as a historic day for the sport, as it is rare for two generations of the same family to play at the highest professional level at the same time.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa63/live/a4b5dc00-0106-11f2-83aa-1be806eb3ef7.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "'It felt like the backyard' - LeBron and Bronny make father-son history",
+              "url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-2",
+          "headline": "UK to Ban Unlicensed Gambling Sponsors in Sports",
+          "summary": "The UK government plans to stop sports teams from using gambling companies that are not licensed in the country as sponsors. This change affects clubs in the Premier League and other sports organizations.",
+          "whyItMatters": "This could change how sports teams earn money and impact which brands are allowed to advertise at games.",
+          "explainer": "Many professional sports teams display logos of companies on their uniforms and around their stadiums to earn money. The UK government has decided that from now on, these sponsors must hold a valid UK license to operate legally. Gambling companies that do not meet these specific local rules will no longer be allowed to pay for sponsorship deals with sports teams. This measure is intended to regulate advertising standards and protect sports fans from potentially untrustworthy betting brands that operate without local government oversight.",
+          "keyTerms": [
+            {
+              "term": "Sponsor",
+              "definition": "A company that pays money to a team or event in exchange for showing their name or logo."
+            },
+            {
+              "term": "License",
+              "definition": "An official document or permit that allows a person or business to do something legally."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a6a/live/612004c0-ff9e-11f1-ac92-95e673322aa2.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Unlicensed betting sponsors to be banned from Premier League",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nfl",
+      "title": "Sports · NFL",
+      "bricks": [
+        {
+          "id": "sports-nfl-0",
+          "headline": "Bears Clinch Playoff Spot After Win Over Packers",
+          "summary": "The Chicago Bears secured a playoff spot following a win against the Green Bay Packers. The game included controversy after a play resulted in a knee injury to a Packers player, which some labeled as dirty.",
+          "whyItMatters": "This win changes the postseason outlook for both teams as the NFL playoff picture takes shape.",
+          "explainer": "The Chicago Bears successfully clinched a spot in the NFL playoffs after their victory over the Green Bay Packers. The game ended with a narrow score, and players and fans expressed frustration over the outcome and certain officiating calls. A particular play involving Packers running back Kyle Monangai and Bears linebacker Zaire Franklin drew significant attention after Monangai suffered a knee injury. While some Packers players and critics characterized the action as a dirty play, Franklin stated that he did not intentionally try to harm his opponent.",
+          "keyTerms": [
+            {
+              "term": "Playoffs",
+              "definition": "A series of games held after the regular season to determine the league champion."
+            },
+            {
+              "term": "Clinch",
+              "definition": "To secure a spot in the postseason so that it cannot be taken away by other results."
+            }
+          ],
+          "disagreement": "Packers players and critics argue that a tackle by Zaire Franklin was dirty, while Franklin denies trying to injure his opponent.",
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1225/r1764148_2_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bears clinch playoff berth with wild win over Packers",
+              "url": "https://www.espn.com/nfl/story/_/id/50878714/bears-caleb-williams-packers-jordan-love"
+            },
+            {
+              "name": "ESPN",
+              "title": "Packers not happy with calls, mistakes after loss to Bears",
+              "url": "https://www.espn.com/nfl/story/_/id/50880864/packers-bears-referees-calls-xavier-mckinney"
+            },
+            {
+              "name": "ESPN",
+              "title": "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
+              "url": "https://www.espn.com/nfl/story/_/id/50880467/packers-franklin-adamant-did-not-try-injure-monangai"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-1",
+          "headline": "Seahawks Defeat Rams in Christmas Football Game",
+          "summary": "The Seattle Seahawks beat the Los Angeles Rams 20-13 on Friday. Rams coach Sean McVay took the blame for a failed fourth-down play that helped the Seahawks gain a winning lead.",
+          "whyItMatters": "This loss lowers the Rams' chances of reaching the playoffs while boosting Seattle's position.",
+          "explainer": "The Seattle Seahawks earned a win over the Los Angeles Rams in a recent game. A turning point occurred when the Rams failed to convert on a fourth-down quarterback sneak. The Seahawks defense stopped the play, leading directly to a go-ahead touchdown pass to receiver Jaxon Smith-Njigba. Rams head coach Sean McVay took responsibility for the risky decision to go for it on fourth down. Following the game, the Seahawks continued the rivalry by mocking the Rams' performance.",
+          "keyTerms": [
+            {
+              "term": "Fourth-down",
+              "definition": "The final opportunity for an offensive team to gain enough yards to keep possession of the ball."
+            },
+            {
+              "term": "Quarterback sneak",
+              "definition": "A play where the quarterback takes the snap and immediately runs forward to gain a short amount of yardage."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764257_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall",
+              "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss"
+            },
+            {
+              "name": "ESPN",
+              "title": "Seahawks capitalize on Rams' costly fourth-down gamble to strengthen playoff position",
+              "url": "http://www.espn.com/nfl/recap?gameId=401873143"
+            },
+            {
+              "name": "ESPN",
+              "title": "Seahawks gift coal to Rams, troll rivals multiple times after Christmas win",
+              "url": "https://www.espn.com/nfl/story/_/id/50882069/seahawks-troll-rams-christmas"
+            },
+            {
+              "name": "ESPN",
+              "title": "JSN's performance helps lift Seahawks to win, hurting Rams' playoff hopes",
+              "url": "https://www.espn.com/nfl/story/_/id/50882023/rams-seahawks-christmas-playoffs-darnold-jsn-stafford"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-2",
+          "headline": "Bills Beat Broncos to Lead Playoff Race",
+          "summary": "The Buffalo Bills defeated the Denver Broncos, putting them in position to secure the top seed for the playoffs. The game ended after a late fumble by Broncos receiver Pat Bryant.",
+          "whyItMatters": "Securing the top seed gives the Bills an advantage in the playoffs, such as playing fewer games to reach the Super Bowl.",
+          "explainer": "The Buffalo Bills won against the Denver Broncos, keeping them in a strong position to lock in the number one playoff seed. They only need one more win or a Broncos loss in their final two games to secure this spot. The game featured a dramatic finish where a late fumble by Broncos player Pat Bryant stopped a potential comeback. Broncos quarterback Bo Nix defended his teammate after the loss, stating he would trust Bryant in future high-pressure moments.",
+          "keyTerms": [
+            {
+              "term": "Top seed",
+              "definition": "The highest-ranked team in a tournament bracket, which often grants home-field advantage."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764200_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bills clear path to No. 1 seed with thrilling win over Broncos",
+              "url": "https://www.espn.com/nfl/story/_/id/50880329/broncos-bills-christmas-day-afc-top-seed"
+            },
+            {
+              "name": "ESPN",
+              "title": "Broncos' Pat Bryant owns late fumble, Bo Nix expresses faith in WR",
+              "url": "https://www.espn.com/nfl/story/_/id/50881598/broncos-bryant-owns-late-fumble-nix-expresses-faith-wr"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-3",
+          "headline": "Seahawks WR Jaxon Smith-Njigba Chasing Receiving Record",
+          "summary": "Seahawks receiver Jaxon Smith-Njigba is close to breaking the NFL single-season receiving record. He recently had 121 yards in a single game to keep pace with the record holder.",
+          "whyItMatters": "Smith-Njigba's performance is a major individual accomplishment that reflects his role as a top offensive player.",
+          "explainer": "Jaxon Smith-Njigba of the Seattle Seahawks is currently performing at a level that puts him in reach of the NFL record for most receiving yards in a single season. The record is held by Calvin Johnson. With 1,734 yards through 15 games, Smith-Njigba is tracking toward the historic mark. In a recent game, he recorded 121 yards, which proved vital in helping his team secure a win.",
+          "keyTerms": [
+            {
+              "term": "Receiving yards",
+              "definition": "The total distance a player runs with the ball after catching a pass."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764262_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+              "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
+            },
+            {
+              "name": "ESPN",
+              "title": "Jaxon Smith-Njigba's pace to break NFL receiving record: First WR to 2,000 yards?",
+              "url": "https://www.espn.com/nfl/story/_/id/50646627/receiving-record-jaxon-smith-njigba-calvin-johnson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nba",
+      "title": "Sports · NBA",
+      "bricks": [
+        {
+          "id": "sports-nba-0",
+          "headline": "Celtics Extend Winning Streak to 11 Games",
+          "summary": "The Boston Celtics beat the Miami Heat to win their 11th game in a row. Jayson Tatum led the team with 30 points and nine assists.",
+          "whyItMatters": "The Celtics continue to solidify their position as a top team in the league standings.",
+          "explainer": "A winning streak occurs when a sports team wins multiple games in a row without losing. In the NBA, these streaks are significant because they show which teams are playing well and help them climb the standings to secure a better spot for the postseason playoffs. Jayson Tatum is one of the team's star players who helps them win by scoring points and passing to teammates who are in good positions to score, which is tracked as assists.",
+          "keyTerms": [
+            {
+              "term": "Assists",
+              "definition": "A pass to a teammate that leads directly to a basket."
+            },
+            {
+              "term": "Winning streak",
+              "definition": "A series of games won consecutively by a team."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1225/r1764146_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Celtics run win streak to 11 with blowout victory over Heat",
+              "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-1",
+          "headline": "Jokic Leads Nuggets Past Warriors on Christmas",
+          "summary": "Nikola Jokic recorded a triple-double to help the Denver Nuggets defeat the Golden State Warriors. The final score was 116-108.",
+          "whyItMatters": "This victory affects the Nuggets' standing in the Western Conference.",
+          "explainer": "A triple-double is a rare and impressive statistic where a player reaches double digits in three different categories, such as points, rebounds, and assists. Nikola Jokic is a star player for the Denver Nuggets who is known for his ability to contribute in all areas of the game. By performing well in these categories, players like Jokic give their teams a much better chance to win against other high-level teams like the Golden State Warriors.",
+          "keyTerms": [
+            {
+              "term": "Triple-double",
+              "definition": "A performance where a player reaches double digits in three statistical categories."
+            },
+            {
+              "term": "Rebounds",
+              "definition": "Securing the ball after a missed shot."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909101.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Jokic has triple-double, leads Nuggets past Curry, Warriors 116-108 in Christmas finale",
+              "url": "http://www.espn.com/nba/recap?gameId=401909101"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-2",
+          "headline": "Wembanyama Scores 41 Points in Spurs Win",
+          "summary": "Victor Wembanyama scored 41 points to help the San Antonio Spurs beat the New York Knicks. He powered through the Knicks' physical defense to secure the win.",
+          "whyItMatters": "This high-scoring performance helps the Spurs improve their position in the league.",
+          "explainer": "In basketball, physical defense happens when players use their bodies to bump or block opponents to make it harder for them to score or move. Scoring 41 points in a single game is considered a very strong performance for any player. Victor Wembanyama, who plays for the Spurs, is known for his skill and ability to help his team win even when the opposing defense plays very aggressively against him.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1225/r1764182_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Wembanyama battles through physical Knicks defense for clutch win at MSG",
+              "url": "https://www.espn.com/nba/story/_/id/50880361/wemby-battles-physical-knicks-defense-clutch-win"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-3",
+          "headline": "Gary Trent Jr. to Join Portland Trail Blazers",
+          "summary": "Gary Trent Jr. intends to sign with the Portland Trail Blazers. The Milwaukee Bucks released him on Friday.",
+          "whyItMatters": "This player move changes the roster and depth for both the Trail Blazers and the Bucks.",
+          "explainer": "When a team releases a player, that player is no longer under contract and is free to sign with a different team. Gary Trent Jr. will now play for the Portland Trail Blazers after leaving the Milwaukee Bucks. NBA teams often make these changes to balance their payroll or to find players who fit their current needs better as they try to win games throughout the season.",
+          "keyTerms": [
+            {
+              "term": "Roster",
+              "definition": "The list of players who are on a team."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1218/r1761651_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Trent to sign with Blazers after release from Bucks",
+              "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-wnba",
+      "title": "Sports · WNBA",
+      "bricks": [
+        {
+          "id": "sports-wnba-0",
+          "headline": "New York Liberty GM Faces Criminal Charges",
+          "summary": "Jonathan Kolb, the general manager for the New York Liberty, was arrested Wednesday. He faces charges including grand larceny after a disagreement with a delivery driver.",
+          "whyItMatters": "This affects the leadership and management of a professional sports team.",
+          "explainer": "Jonathan Kolb, who manages the New York Liberty, was arrested by police in New York City. He is charged with grand larceny, petit larceny, and criminal possession of stolen property. These charges follow an incident involving a delivery driver. Grand larceny is a legal term for stealing property of significant value. The team has not released further details on how this will affect the day-to-day operations of the front office.",
+          "keyTerms": [
+            {
+              "term": "Grand larceny",
+              "definition": "A crime involving the theft of property or money that is worth a large amount."
+            },
+            {
+              "term": "General manager",
+              "definition": "The person responsible for making major decisions for a sports team, like hiring coaches and trading players."
+            }
+          ],
+          "disagreement": null,
+          "update": "No new developments were reported today regarding the charges against the general manager.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763799_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Liberty GM Jonathan Kolb charged in incident with delivery driver",
+              "url": "https://www.espn.com/wnba/story/_/id/50869965/liberty-gm-kolb-charged-incident-delivery-driver"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-1",
+          "headline": "Diana Taurasi Nominated for Hall of Fame",
+          "summary": "WNBA star Diana Taurasi is a first-time candidate for the Basketball Hall of Fame. She is a former league MVP and a top draft pick.",
+          "whyItMatters": "Recognition in the Hall of Fame honors a player's impact on the history of the sport.",
+          "explainer": "The Basketball Hall of Fame honors individuals who have made major contributions to the sport. Diana Taurasi has been named as a first-time candidate for this honor. Taurasi has a long career in the WNBA, including being a former league Most Valuable Player and a top overall draft pick. Candidates must meet specific requirements to be considered for inclusion in the Hall of Fame, which is based in Massachusetts.",
+          "keyTerms": [
+            {
+              "term": "Hall of Fame",
+              "definition": "A place that honors people who have been highly successful and influential in a specific field."
+            },
+            {
+              "term": "Most Valuable Player",
+              "definition": "An award given to the player judged to be the best and most important during a season."
+            }
+          ],
+          "disagreement": null,
+          "update": "There is no new information today regarding this nomination.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1221/r1763027_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Diana Taurasi, Derrick Rose among first-time Hall of Fame candidates",
+              "url": "https://www.espn.com/nba/story/_/id/50860920/diana-taurasi-derrick-rose-1st-naismith-hof-candidates"
+            }
+          ]
+        },
+        {
+          "id": "sports-wnba-2",
+          "headline": "Phoenix Mercury Hire Tom Hovasse as Coach",
+          "summary": "The Phoenix Mercury hired Tom Hovasse as an assistant coach. He previously led national basketball teams in Japan.",
+          "whyItMatters": "New coaching staff changes can influence the team's strategy and performance in the upcoming season.",
+          "explainer": "The Phoenix Mercury have added Tom Hovasse to their coaching staff as an assistant. Hovasse is known for his previous experience coaching basketball at the international level, including leading the men's and women's national teams in Japan. In his new role, he will work under head coach Nate Tibbetts to help prepare the team for future games.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "There are no new details today following yesterday's news of this hire.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1222/r1763254_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Tom Hovasse joins Nate Tibbett's staff as Mercury assistant",
+              "url": "https://www.espn.com/wnba/story/_/id/50858836/sources-hovasse-joins-tibbett-staff-mercury"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mlb",
+      "title": "Sports · MLB",
+      "bricks": [
+        {
+          "id": "sports-mlb-0",
+          "headline": "Former MLB MVP Bobby Shantz Dies at 101",
+          "summary": "Bobby Shantz has passed away at the age of 101. He won the Most Valuable Player award in 1952 and was an All-Star three times.",
+          "whyItMatters": "This marks the passing of a historic baseball figure who was the last living player from the old Philadelphia Athletics team.",
+          "explainer": "Bobby Shantz was a famous baseball player who won the American League Most Valuable Player award in 1952. He was also selected as an All-Star three times during his long career. Shantz was known as the last living person who used to play for the Philadelphia Athletics before the team moved. He passed away at the age of 101, leaving behind a long legacy in the sport.",
+          "keyTerms": [
+            {
+              "term": "MVP",
+              "definition": "Most Valuable Player, an award given to the best player in the league."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2015/0522/mlb_a_glove01jr_B_1296x729.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bobby Shantz, 1952 AL MVP and 3-time All-Star, dies at 101",
+              "url": "https://www.espn.com/mlb/story/_/id/50869539/bobby-shantz-1952-al-mvp-3-all-star-dies-101"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-1",
+          "headline": "MLB Says It Lost Money for Seven Years",
+          "summary": "Baseball commissioner Rob Manfred told Congress that Major League Baseball lost money for seven years. He shared this while supporting a salary cap.",
+          "whyItMatters": "League financial claims and proposed salary caps can affect how much teams spend on players and ticket prices for fans.",
+          "explainer": "Baseball commissioner Rob Manfred wrote a letter to members of the United States Congress. In the letter, he stated that Major League Baseball has lost money for seven years. Manfred used this point to defend the league's desire for a salary cap, which limits the total amount of money teams can spend on player salaries.",
+          "keyTerms": [
+            {
+              "term": "salary cap",
+              "definition": "A rule that limits the total amount of money a sports team can spend on player pay."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1103/r1740589_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Manfred, in letter to Congress, says MLB has lost money for seven years",
+              "url": "https://www.espn.com/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nhl",
+      "title": "Sports · NHL",
+      "bricks": [
+        {
+          "id": "sports-nhl-0",
+          "headline": "Stars Forward Jason Robertson Leaves Game With Injury",
+          "summary": "Dallas Stars forward Jason Robertson left a game against the Flames early. He had a lower-body injury. He is the team's leading scorer.",
+          "whyItMatters": "Losing a top scorer can hurt the team's chances to win games.",
+          "explainer": "Dallas Stars forward Jason Robertson had to leave a game against the Calgary Flames early in the first period. He suffered a lower-body injury during the match. Robertson is an important player for the Stars, leading the team with 19 goals and 45 points this season. The team won the game 5-2, but fans will have to wait for more news on how long he might be out.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "There is no new update today on how long Jason Robertson will be out with his lower-body injury.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763500_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Stars forward Jason Robertson exits win in first period with lower-body injury",
+              "url": "https://www.espn.com/nhl/story/_/id/50863951/stars-forward-robertson-exits-first-period-injury"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-1",
+          "headline": "Sharks Defeat Kraken 5-2",
+          "summary": "The San Jose Sharks beat the Seattle Kraken on Tuesday. Kiefer Sherwood scored two goals for the Sharks. Teammate Macklin Celebrini kept his scoring streak alive.",
+          "whyItMatters": "Fans can track how player streaks and game wins shape the team's season standings.",
+          "explainer": "The San Jose Sharks earned a 5-2 win against the Seattle Kraken on Tuesday night. Kiefer Sherwood helped lead the team by scoring two goals, including the go-ahead score late in the second period. Meanwhile, his teammate Macklin Celebrini managed to keep his personal scoring streak going for the 13th game in a row.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "This is a recap of Tuesday's game that was previously reported.",
+          "importance": 3,
+          "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892992.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sherwood scores two goals as the Sharks beat the Kraken 5-2",
+              "url": "http://www.espn.com/nhl/recap?gameId=401892992"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cfb",
+      "title": "Sports · College Football",
+      "bricks": [
+        {
+          "id": "sports-cfb-0",
+          "headline": "College Players Plan to Enter Transfer Portal",
+          "summary": "More college football players are sharing plans to switch schools. Athletes like Alabama cornerback Dijon Lee Jr. and Cal quarterback Jaron-Keawe Sagapolutele plan to enter the transfer portal.",
+          "whyItMatters": "Player transfers can change team strengths and roster depth for the upcoming season.",
+          "explainer": "The transfer portal is a database that college athletes use to put their names in when they want to switch to a different school. Players often enter the portal to find more playing time or better opportunities. As the official opening of the transfer window gets closer, several top players have announced their intentions to leave their current teams. This movement of athletes directly impacts how competitive schools will be next season.",
+          "keyTerms": [
+            {
+              "term": "Transfer portal",
+              "definition": "An online system that college athletes use to officially ask to change schools."
+            }
+          ],
+          "disagreement": null,
+          "update": "More prominent players, including Cal quarterback Jaron-Keawe Sagapolutele, have announced plans to enter the transfer portal.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1224/r1764027_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: CB Dijon Lee Jr. to enter transfer portal after two seasons at Alabama",
+              "url": "https://www.espn.com/college-football/story/_/id/50875719/cb-dijon-lee-jr-enter-transfer-portal-two-seasons-alabama"
+            },
+            {
+              "name": "ESPN",
+              "title": "Tracking the best available players planning to transfer",
+              "url": "https://www.espn.com/college-football/story/_/id/50820621/transfer-portal-best-available-players"
+            },
+            {
+              "name": "ESPN",
+              "title": "Sources: Cal QB Jaron-Keawe Sagapolutele plans to enter transfer portal",
+              "url": "https://www.espn.com/college-football/story/_/id/50866927/sources-cal-qb-sagapolutele-plans-enter-transfer-portal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cbb",
+      "title": "Sports · College Basketball",
+      "bricks": [
+        {
+          "id": "sports-cbb-0",
+          "headline": "Villanova basketball player faces charges after police chase",
+          "summary": "Villanova forward Devin Royal was arrested in Ohio after a high-speed police chase. He now faces multiple criminal charges.",
+          "whyItMatters": "This affects the team's season and roster depth while the player deals with serious legal trouble.",
+          "explainer": "Villanova basketball player Devin Royal was arrested in Ohio early Wednesday morning. Police stated that he led officers on a high-speed chase reaching 143 miles per hour outside of Columbus. Following the incident, Royal faces multiple charges related to the pursuit. The arrest impacts Villanova as they prepare for the rest of their college basketball season without him.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Devin Royal is now facing multiple charges in Ohio following his arrest after a high-speed police chase.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763644_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Villanova's Devin Royal arrested after 143 mph police chase in Ohio",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50867632/villanova-royal-arrested-felony-misdemeanor-charges"
+            }
+          ]
+        },
+        {
+          "id": "sports-cbb-1",
+          "headline": "Texas A&M hires new athletic director David Benedict",
+          "summary": "Texas A&M hired David Benedict to lead its athletic department. He previously worked as the athletic director for UConn.",
+          "whyItMatters": "This change affects the leadership and future direction of sports programs at the university.",
+          "explainer": "Texas A&M has chosen a new leader for its sports department. David Benedict is moving to Texas A&M after previously serving as the athletic director for UConn. Athletic directors manage sports programs, budgets, and coaching staff at universities.",
+          "keyTerms": [
+            {
+              "term": "athletic director",
+              "definition": "A person who is in charge of all sports programs at a school."
+            }
+          ],
+          "disagreement": null,
+          "update": "Texas A&M has officially hired David Benedict from UConn to lead its athletic department.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/0518/r1659755_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Texas A&M hiring UConn athletic director David Benedict as new AD",
+              "url": "https://www.espn.com/college-sports/story/_/id/50867692/sources-texas-hiring-uconn-ad-david-benedict"
+            }
+          ]
+        },
+        {
+          "id": "sports-cbb-2",
+          "headline": "UCLA basketball coach criticizes international player limit law",
+          "summary": "UCLA men's basketball coach Mick Cronin is speaking out against a new law. He believes the limit on international players is unfair.",
+          "whyItMatters": "This debate could change how college sports teams recruit players from around the world.",
+          "explainer": "UCLA men's basketball coach Mick Cronin is publicly criticizing the Protect College Sports Act. He calls the law discriminatory because it limits college sports rosters to twenty percent international players. The law affects how coaches build their teams and recruit players from outside the United States.",
+          "keyTerms": [
+            {
+              "term": "roster",
+              "definition": "The list of players who make up a sports team."
+            }
+          ],
+          "disagreement": null,
+          "update": "UCLA coach Mick Cronin publicly criticized the Protect College Sports Act for capping international players.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763614_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "UCLA coach Mick Cronin rips 'discriminatory' Protect College Sports Act",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50867017/ucla-coach-rips-discriminatory-protect-college-sports-act"
+            }
+          ]
+        },
+        {
+          "id": "sports-cbb-3",
+          "headline": "College basketball players sidelined with hand injuries",
+          "summary": "Two college basketball players are out with hand injuries. Silas Demary Jr. needs surgery and will miss at least four to six weeks.",
+          "whyItMatters": "Injuries to key players can hurt their teams' chances to win games during the season.",
+          "explainer": "College basketball teams are dealing with injuries to key guards. UConn guard Silas Demary Jr. hurt his left hand in practice and needs surgery, keeping him out for at least four to six weeks. Meanwhile, Marquette point guard Nigel James Jr. is also out of the lineup with a right hand injury.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Silas Demary Jr. is confirmed to need hand surgery that will sideline him for at least four to six weeks.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763730_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Marquette's Nigel James out with right hand injury",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50868721/marquette-nigel-james-right-hand-injury"
+            },
+            {
+              "name": "ESPN",
+              "title": "UConn's Silas Demary Jr. set for hand surgery, out at least 4-6 weeks",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50866480/uconn-silas-demary-jr-suffers-hand-injury-practice"
+            }
+          ]
+        },
+        {
+          "id": "sports-cbb-4",
+          "headline": "St. John's defeats Seton Hall behind strong performance",
+          "summary": "Keyshawn Hall scored 39 points and grabbed 10 rebounds. His performance helped No. 14 St. John's beat Seton Hall 75-68.",
+          "whyItMatters": "This conference win helps St. John's keep a strong standing in the national rankings.",
+          "explainer": "No. 14 St. John's won a close basketball game against Seton Hall with a final score of 75-68 at the Prudential Center. Player Keyshawn Hall led the team with an impressive 39 points and 10 rebounds to hold off their opponents and secure the victory.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920577.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Keyshawn Hall has 39 points and 10 rebounds to help No. 14 St. John’s beat Seton Hall",
+              "url": "http://www.espn.com/ncb/recap?gameId=401920577"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mls",
+      "title": "Sports · MLS",
+      "bricks": [
+        {
+          "id": "sports-mls-0",
+          "headline": "2026 MLS Season Ends With Vancouver Cup Win",
+          "summary": "The Vancouver Whitecaps won the MLS Cup to end the 2026 season. Nearly 1.3 million people watched the game on television, which is the biggest audience in four years.",
+          "whyItMatters": "This shows growing fan interest in soccer and the league's championship game.",
+          "explainer": "The 2026 Major League Soccer season has officially wrapped up. The Vancouver Whitecaps finished the year on top by winning the MLS Cup against the New England Revolution. Broadcasters reported that nearly 1.3 million people tuned in to watch the match on television. This made it the most-watched championship game for the league in four years. The season also featured other notable moments, such as player awards, but the Whitecaps' victory and strong TV numbers marked the biggest highlights at the end of the year.",
+          "keyTerms": [
+            {
+              "term": "MLS Cup",
+              "definition": "The championship game of Major League Soccer."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1222/r1763385_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "From Vancouver's glory to Messi's MVP three-peat: 2026 MLS season in review",
+              "url": "https://www.espn.com/soccer/story/_/id/50860188/mls-2026-messi-mvp-vancouver-whitecaps"
+            },
+            {
+              "name": "ESPN",
+              "title": "Whitecaps win in MLS Cup nears 1.3M viewers, biggest audience in 4 years",
+              "url": "https://www.espn.com/soccer/story/_/id/50862984/whitecaps-mls-cup-biggest-audience"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-epl",
+      "title": "Sports · Premier League",
+      "bricks": [
+        {
+          "id": "sports-epl-0",
+          "headline": "Manchester United Faces Crucial Period to Avoid Relegation",
+          "summary": "Manchester United remains in last place and considers new signings for January. Manager Mauricio Pochettino says he only wants players who will fight for the team. Players describe their upcoming match against Nottingham Forest as vital for their future.",
+          "whyItMatters": "The club's performance affects the jobs of staff and the mood of thousands of fans who fear their team could be demoted to a lower league.",
+          "explainer": "Manchester United is currently at the bottom of the Premier League standings. In professional soccer, teams that finish at the bottom of the league at the end of the season are moved to a lower division, a process known as relegation. To prevent this, the club is looking to recruit new players during the January transfer window to improve their performance. Management has emphasized the need for players with strong determination to help the team win matches immediately and stay in the top league.",
+          "keyTerms": [
+            {
+              "term": "Relegation",
+              "definition": "The process of moving a team to a lower league because they finished at the bottom of their current one."
+            },
+            {
+              "term": "Transfer window",
+              "definition": "A specific time of year when soccer teams are allowed to buy or trade players."
+            }
+          ],
+          "disagreement": null,
+          "update": "Manager Mauricio Pochettino is specifically calling for \"warriors\" to join the team in January to help turn the season around.",
+          "importance": 9,
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764306_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Mauricio Pochettino: Any Man United arrivals in January must 'perform' right away",
+              "url": "https://www.espn.com/soccer/story/_/id/50884162/man-united-january-transfer-window-pochettino-signings"
+            },
+            {
+              "name": "ESPN",
+              "title": "Mauricio Pochettino demands 'warriors' in Man United January transfer push",
+              "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers"
+            },
+            {
+              "name": "ESPN",
+              "title": "Senne Lammens: Man United must view Forest game as 'most important of our lives'",
+              "url": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man United should sign Robert Lewandowski to avoid relegation - Paul Scholes",
+              "url": "https://www.espn.com/soccer/story/_/id/50865573/man-united-robert-lewandowski-relegation-paul-scholes"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-1",
+          "headline": "Premier League Bans Unlicensed Betting Sponsorships",
+          "summary": "Starting next season, Premier League clubs must stop working with betting companies that do not have a license. The government announced this rule to change how teams handle gambling partnerships.",
+          "whyItMatters": "This change affects how clubs make money and reduces how often fans see advertisements for betting during games.",
+          "explainer": "The Premier League is introducing new rules for its teams regarding sponsorship deals. Clubs will no longer be allowed to promote or partner with gambling firms that lack the proper legal licenses. This decision aims to regulate the influence of the betting industry within sports. While these deals have provided significant income for clubs in the past, the new policy mandates that these agreements must end by the start of the next season.",
+          "keyTerms": [
+            {
+              "term": "Sponsorship",
+              "definition": "An arrangement where a company pays a team to advertise its brand, usually on uniforms or in stadiums."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764285_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Premier League to end sponsorship deals with unlicensed betting firms",
+              "url": "https://www.espn.com/soccer/story/_/id/50883751/premier-league-unlicensed-betting-firms-sponsors"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-2",
+          "headline": "Aston Villa Extends Unbeaten Run After Beating Leeds",
+          "summary": "Aston Villa beat Leeds 2-0 on Saturday. An own goal by Leeds player Ilia Gruev helped Aston Villa extend their unbeaten streak to 13 games.",
+          "whyItMatters": "This win keeps Aston Villa high in the standings, which makes their fans happy and helps the team compete for a top spot.",
+          "explainer": "In soccer, an own goal happens when a player accidentally kicks or heads the ball into their own team's net, which counts as a goal for the opponent. With this victory, Aston Villa has now gone 13 consecutive league games without a loss. This consistent performance keeps them near the top of the Premier League rankings as the season continues through the busy holiday period.",
+          "keyTerms": [
+            {
+              "term": "Own goal",
+              "definition": "A goal scored when a player accidentally puts the ball into their own team's goal."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764304_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Aston Villa beat Leeds as Ilia Gruev own goal extends unbeaten run to 13 games",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401878737"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-laliga",
+      "title": "Sports · La Liga",
+      "bricks": [
+        {
+          "id": "sports-laliga-0",
+          "headline": "Liverpool shows interest in Barcelona's Alejandro Balde",
+          "summary": "English club Liverpool is looking to sign Barcelona left back Alejandro Balde. This move is intended to strengthen their defensive lineup.",
+          "whyItMatters": "Transfers can change a team's performance and impact how fans follow their favorite players as they move to new leagues.",
+          "explainer": "In professional soccer, a transfer occurs when a player moves from one club to another. During these periods, clubs often scout for players to improve specific areas of their team, such as defense. Alejandro Balde currently plays for Barcelona in Spain's top league. Reports indicate that Liverpool, a major team in the English Premier League, is interested in bringing him on board to improve their defensive options. These discussions are part of the broader transfer market process where clubs negotiate contracts and fees to secure the services of professional athletes.",
+          "keyTerms": [
+            {
+              "term": "Transfer",
+              "definition": "The process where a soccer player moves from one club to another."
+            },
+            {
+              "term": "Defensive lineup",
+              "definition": "The group of players on a team responsible for stopping the other team from scoring."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/0826/r1707044_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
+              "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-bundesliga",
+      "title": "Sports · Bundesliga",
+      "bricks": []
+    },
+    {
+      "id": "sports-seriea",
+      "title": "Sports · Serie A",
+      "bricks": []
+    },
+    {
+      "id": "sports-ligue1",
+      "title": "Sports · Ligue 1",
+      "bricks": []
+    },
+    {
+      "id": "sports-ucl",
+      "title": "Sports · Champions League",
+      "bricks": []
+    },
+    {
+      "id": "sports-f1",
+      "title": "Sports · Formula 1",
+      "bricks": [
+        {
+          "id": "sports-f1-0",
+          "headline": "Candidates for New Ferrari Team Boss",
+          "summary": "Ferrari is currently looking for a new leader to replace Fred Vasseur. People like Massimo Rivola and Christian Horner are mentioned as possible choices for the job.",
+          "whyItMatters": "The team principal guides the team's strategy and car development, which directly impacts Ferrari's performance in races.",
+          "explainer": "A Formula 1 team principal is the highest-ranking official in the team. They manage everything from the racing strategy and car engineering to choosing drivers and handling media duties. Ferrari is one of the most famous and successful teams in racing history. Replacing a team principal is a major decision because the leader's vision sets the tone for the entire organization's success or failure. Because the team is so iconic, the search for a new leader is being closely followed by fans and industry experts alike.",
+          "keyTerms": [
+            {
+              "term": "Team Principal",
+              "definition": "The person in charge of a Formula 1 team who makes big decisions for the group."
+            }
+          ],
+          "disagreement": null,
+          "update": "The team is still actively evaluating potential replacements for the role.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1218/r1761562_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Who will be Ferrari's next F1 boss? Rivola, Horner and the leading candidates",
+              "url": "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner"
+            }
+          ]
+        },
+        {
+          "id": "sports-f1-1",
+          "headline": "Discussion on Future Formula 1 Rules",
+          "summary": "People are still debating the 2026 racing rules. While some critics disliked the changes, others think they could help the sport long-term.",
+          "whyItMatters": "New rules change how cars are built and raced, which can affect which teams win and how exciting the sport is for viewers.",
+          "explainer": "Formula 1 uses a complex set of rules to decide how cars are designed and how races are run. These rules cover things like engine power, car weight, and safety features. Every few years, these rules change to make racing safer, more competitive, or more environmentally friendly. The upcoming 2026 rule changes have caused a lot of talk among fans and team leaders. Some believe the changes will make racing better, while others think they could be a problem for teams to manage.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The discussion remains active as experts continue to weigh the pros and cons of the upcoming changes.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/0408/r1640382_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Were F1's 2026 rules a disaster? Or could they help shape the sport's future?",
+              "url": "https://www.espn.com/racing/f1/story/_/id/50849535/formula-1-2026-regulations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-tennis",
+      "title": "Sports · Tennis",
+      "bricks": [
+        {
+          "id": "sports-tennis-0",
+          "headline": "Tennis player Akira Santillan banned for seven years",
+          "summary": "Professional tennis player Akira Santillan received a seven-year ban from the sport. He admitted to using a banned substance and giving officials false medical records.",
+          "whyItMatters": "This case shows how tennis officials work to keep the sport fair and free from performance-enhancing drugs.",
+          "explainer": "Tennis players must follow strict rules regarding what substances they can put in their bodies to ensure fair competition. Akira Santillan was investigated and eventually banned for seven years after admitting to two serious rule violations. First, he used a substance that is not allowed in professional play. Second, he provided fake medical documents to try to hide his actions. Because of these rules, he will not be allowed to participate in or attend any sanctioned tennis events until his long suspension ends. These rules exist to make sure that no athlete gains an unfair advantage over others during matches.",
+          "keyTerms": [
+            {
+              "term": "Banned substance",
+              "definition": "A drug or chemical that athletes are not allowed to use because it might unfairly improve their performance."
+            },
+            {
+              "term": "Suspension",
+              "definition": "A period of time during which a person is not allowed to take part in their job or a sport."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2024/0905/r1382406_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Akira Santillan banned 7 years for doping, providing false medical evidence",
+              "url": "https://www.espn.com/tennis/story/_/id/50858547/santillan-banned-7-years-doping-false-medical-evidence"
+            }
+          ]
+        },
+        {
+          "id": "sports-tennis-1",
+          "headline": "Tennis player John Peers plans to retire",
+          "summary": "Olympic doubles gold medalist John Peers says he will retire after the Australian Open. The tennis star aims to win one last title before leaving the sport.",
+          "whyItMatters": "Fans of professional tennis may want to follow this tournament to see the final matches of an accomplished player.",
+          "explainer": "John Peers is a professional tennis player known for his success in doubles, a version of the game where two people play on each side of the net. During his career, he won an Olympic gold medal and earned four Grand Slam titles. A Grand Slam is one of the four most important annual tennis tournaments in the world. After many years on the professional tour, Peers has decided to end his career following the Australian Open, which is one of these major events. He hopes to finish his time as a professional athlete by winning one final championship trophy.",
+          "keyTerms": [
+            {
+              "term": "Grand Slam",
+              "definition": "One of the four biggest and most prestigious tennis tournaments held every year."
+            },
+            {
+              "term": "Doubles",
+              "definition": "A game of tennis played by two teams of two players."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763825_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Paris Olympics doubles gold medalist Peers to retire after Aussie Open",
+              "url": "https://www.espn.com/tennis/story/_/id/50870172/john-peers-paris-olympics-doubles-gold-medalist-retire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-golf",
+      "title": "Sports · Golf",
+      "bricks": []
+    }
+  ]
+}
