@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-26T15:49:33.128Z",
-  "weekEnding": "2026-12-26",
+  "generatedAt": "2026-12-27T16:23:22.175Z",
+  "weekEnding": "2026-12-27",
   "questions": [
     {
       "storyId": "politics-world-0",
-      "question": "How long was the Christmas truce between Russia and Ukraine?",
+      "question": "What did the Kremlin decide about the proposed two-week extension for the Christmas ceasefire with Ukraine?",
       "options": [
-        "24 hours",
-        "48 hours",
-        "One week",
-        "Two weeks"
+        "It accepted the plan",
+        "It rejected the request",
+        "It wanted a longer break",
+        "It did not respond"
       ],
       "answer": 1,
-      "explanation": "The ceasefire was planned to last for a 48-hour period over the Christmas holiday."
+      "explanation": "Russian officials dismissed the calls from Ukraine and European leaders to extend the holiday truce."
+    },
+    {
+      "storyId": "region-africa-1",
+      "question": "How many soldiers from Chad were killed in the fight against Boko Haram militants?",
+      "options": [
+        "200",
+        "56",
+        "100",
+        "12"
+      ],
+      "answer": 1,
+      "explanation": "The Chadian military reported that 56 of their soldiers were killed during the attack."
+    },
+    {
+      "storyId": "region-latam-0",
+      "question": "Where did the United States send hundreds of troops recently?",
+      "options": [
+        "Guantanamo Bay",
+        "Venezuela",
+        "Panama",
+        "Mexico"
+      ],
+      "answer": 0,
+      "explanation": "The United States deployed hundreds of troops to its military base at Guantanamo Bay, Cuba."
     },
     {
       "storyId": "politics-us-0",
-      "question": "What is the main goal of the new law that President Trump plans to sign regarding China?",
+      "question": "What kind of new bill does President Trump plan to sign regarding China?",
       "options": [
-        "To increase taxes on all Chinese clothes",
-        "To restrict the sale of advanced computer chips",
-        "To stop all trade between the two countries",
-        "To build more factories in the United States"
+        "A deal to build more houses",
+        "A limit on computer chip sales",
+        "A plan to start a new war",
+        "A new tax on all food"
       ],
       "answer": 1,
-      "explanation": "The new law is designed to limit China's access to advanced computer chips."
+      "explanation": "The president plans to sign a law that restricts the sale of advanced computer chips to China."
     },
     {
-      "storyId": "top-world-1",
-      "question": "What happened to global oil prices after President Trump met with Israel's new leader?",
+      "storyId": "region-mideast-0",
+      "question": "What was the result of the meeting between President Trump and Israel's new leader?",
       "options": [
-        "They stayed the same",
-        "They went up slightly",
-        "They dropped",
-        "They reached an all-time high"
+        "They decided to attack Iran",
+        "Oil prices went up",
+        "Oil prices dropped",
+        "They ended all military aid"
       ],
       "answer": 2,
-      "explanation": "Global oil prices fell after President Trump said there were no immediate plans for military action against Iran."
-    },
-    {
-      "storyId": "top-world-0",
-      "question": "How many Chadian soldiers were killed in the recent attack by Boko Haram?",
-      "options": [
-        "200",
-        "145",
-        "56",
-        "10"
-      ],
-      "answer": 2,
-      "explanation": "The army reported that 56 Chadian soldiers were killed during the clash with Boko Haram militants."
-    },
-    {
-      "storyId": "region-europe-0",
-      "question": "Which bridge did Ukraine attack to stop Russian rail travel?",
-      "options": [
-        "The London Bridge",
-        "The Kerch Bridge",
-        "The Peace Bridge",
-        "The Steel Bridge"
-      ],
-      "answer": 1,
-      "explanation": "Ukraine struck the Kerch bridge, which is a major link used by Russia to move supplies into Crimea."
+      "explanation": "Global oil prices dropped after President Trump said there were no immediate plans for military action against Iran."
     }
   ]
 }

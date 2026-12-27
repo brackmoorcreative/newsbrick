@@ -1,0 +1,2171 @@
+{
+  "version": 1,
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T16:23:20.231Z",
+  "model": "gemini-3.5-flash, gemini-3.1-flash-lite",
+  "categories": [
+    {
+      "id": "top-world",
+      "title": "Top Stories · World",
+      "bricks": [
+        {
+          "id": "top-world-0",
+          "headline": "Israeli Airstrike Kills Senior Hezbollah Commander in Lebanon",
+          "summary": "An Israeli airstrike near Beirut killed a top Hezbollah military commander. It was the closest strike to the Lebanese capital in months. Israel followed the attack with more airstrikes in eastern Lebanon.",
+          "whyItMatters": "Increased violence between Israel and Hezbollah can lead to wider war, risking lives and displacing families across the region.",
+          "explainer": "Israel launched an airstrike in the Mount Lebanon area south of Beirut on Saturday, killing Hezbollah commander Hajj Abu Issa. This was the closest Israeli attack to Beirut since a ceasefire was agreed upon in June. Following the strike, Israel ordered evacuations and launched additional airstrikes targeting Lebanon's eastern Bekaa Valley. Lebanese officials condemned the military action as a violation of their country's sovereignty. The strike occurred under Israel's new prime minister, Gadi Eisenkot, marking a major escalation in regional fighting and sparking fears of renewed large-scale conflict between Israel and the armed Lebanese group Hezbollah.",
+          "keyTerms": [
+            {
+              "term": "Hezbollah",
+              "definition": "An armed political and military group based in Lebanon."
+            },
+            {
+              "term": "Airstrike",
+              "definition": "An attack by military aircraft or missiles against targets on the ground."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F97%2F04%2F69984d3848a69d342b854ba83f6b%2Fap26360749655859.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+              "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
+              "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+              "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+              "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss"
+            },
+            {
+              "name": "DW",
+              "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+              "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+              "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+              "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+            }
+          ]
+        },
+        {
+          "id": "top-world-1",
+          "headline": "Pro-Netanyahu Demonstrators Clash With Police in Israel",
+          "summary": "Protesters supporting former Prime Minister Benjamin Netanyahu clashed with police in Tel Aviv. Demonstrators threw barricades while police used water cannons and stun grenades. Netanyahu called for rallies to continue until the new government is ousted.",
+          "whyItMatters": "Violent political protests can destabilize a country's government and threaten public safety in major cities.",
+          "explainer": "Demonstrators supporting former Israeli Prime Minister Benjamin Netanyahu gathered in Tel Aviv to protest against the new government led by Prime Minister Gadi Eisenkot. Netanyahu lost power after an election in October and has urged his followers to keep protesting until the current administration is removed. The rallies turned violent when crowds lit fireworks, threw metal barricades, and broke onto a main highway. Police responded with riot gear, mounted officers, stun grenades, and water cannons to push back demonstrators. Several officers were injured during the clashes, prompting emergency leadership meetings to address the growing political unrest.",
+          "keyTerms": [
+            {
+              "term": "Stun grenade",
+              "definition": "A non-lethal explosive device used by police to disorient crowds with loud noise and bright light."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/da6429711ead8ac290ec47746ce2c5f0665c7bb9/190_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=dc58f6deda1924d82bdb13785a4e3c96",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Israeli minister to hold emergency meeting with PM after latest night of violent protests",
+              "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+            },
+            {
+              "name": "BBC News",
+              "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+              "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "DW",
+              "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+              "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf"
+            },
+            {
+              "name": "BBC News",
+              "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
+              "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-2",
+          "headline": "Serbia Holds Presidential Election Following Government Collapse",
+          "summary": "Voters in Serbia cast ballots in a presidential election. The vote follows widespread student protests that brought down the previous government after 14 years in power. Student movement figure Radomir Saicic is seen as a frontrunner.",
+          "whyItMatters": "National elections determine who leads a country and can change laws affecting citizens' daily lives and rights.",
+          "explainer": "Citizens in Serbia went to the polls to elect a new president following significant political changes in the country. The presidential election came after massive student-led protests succeeded in bringing down the government of former strongman leader Aleksandar Vucic, whose party had held power for 14 years. The unrest was sparked by deadly factory explosions that fueled public anger over safety and corruption. Radomir Saicic, a prominent leader within the student movement, emerged as a leading candidate in the race. The election represents a crucial moment as Serbia transitions to new leadership after years of single-party dominance.",
+          "keyTerms": [
+            {
+              "term": "Presidential election",
+              "definition": "A vote in which citizens choose the political leader of their country."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7638x5092+0+0/resize/7638x5092!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F50%2F4a%2F97f7ac994bd5bb3b320b3d03fe0f%2Fap26358647747288.jpg",
+          "sources": [
+            {
+              "name": "DW",
+              "title": "Serbia votes for president in shadow of factory blasts",
+              "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-world-4025-rdf"
+            },
+            {
+              "name": "NPR",
+              "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+              "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+            }
+          ]
+        },
+        {
+          "id": "top-world-3",
+          "headline": "Deadly Crowd Crush Kills Concertgoers in Cameroon",
+          "summary": "A severe crowd crush killed audience members before a concert in Cameroon. People pushed to enter the venue, causing fans to fall and get trampled. Local authorities are investigating what went wrong at the entrance.",
+          "whyItMatters": "Stampedes at public events highlight safety risks for crowds and can lead to stricter safety rules for entertainment venues.",
+          "explainer": "A tragic crowd crush occurred outside a stadium venue in Cameroon just before a performance by French rapper Tiakola. According to witnesses, a large crowd began pushing near the venue entrance as people tried to get inside. The sudden movement caused several individuals to lose their balance, fall down, and get trampled by the surging crowd. Local authorities immediately launched an official investigation into the incident. The tragedy occurred just one week after crowd disturbances forced another show by the same artist to be cut short in Ivory Coast, raising concerns over event management and safety protocols at large public gatherings.",
+          "keyTerms": [
+            {
+              "term": "Crowd crush",
+              "definition": "A dangerous situation where a dense crowd pushes together, making it hard for people to move or breathe."
+            }
+          ],
+          "disagreement": "News outlets reported conflicting death tolls, with estimates ranging from at least nine to more than 20 people killed.",
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+              "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+              "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-4",
+          "headline": "Ousted Bangladesh Leader Hasina Faces Arrest Upon Return",
+          "summary": "Prosecutors in Bangladesh warned that ousted Prime Minister Sheikh Hasina will be arrested if she returns on Monday. Hasina fled to India in 2024 after mass protests. She faces charges for crimes against humanity.",
+          "whyItMatters": "The potential arrest of a former leader can trigger political instability and alter a country's future leadership.",
+          "explainer": "Prosecutors in Bangladesh announced that former Prime Minister Sheikh Hasina will face immediate arrest if she attempts to enter the country from India. Hasina fled Bangladesh in 2024 following a popular mass uprising that ended her rule. She currently faces a death sentence related to charges of crimes against humanity. Her political party, the Awami League, announced that Hasina plans to cross back into Bangladesh through the Benapole land border. The chief prosecutor's warning sets up a high-stakes confrontation between the former leader and the country's current authorities, creating widespread tension ahead of her announced return.",
+          "keyTerms": [
+            {
+              "term": "Crimes against humanity",
+              "definition": "Widespread or systematic acts of violence committed against civilian populations."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/99f1653edf3b97b1bed4d2f8ae16617707ada48f/708_986_2005_1605/master/2005.jpg?width=140&quality=85&auto=format&fit=max&s=3bc29c99e4ad22f28675e8fd6de71e6d",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+              "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-world",
+      "title": "Politics · World",
+      "bricks": [
+        {
+          "id": "politics-world-0",
+          "headline": "Israel Kills Hezbollah Commander in Lebanon",
+          "summary": "Israel killed a senior Hezbollah commander in an airstrike near Beirut. Following the attack, Israel hit sites in Lebanon’s Bekaa Valley. The strike has led to protests and uncertainty in Lebanon.",
+          "whyItMatters": "This increase in fighting creates immediate risks to the safety of civilians in Lebanon and Israel and could lead to a wider regional war.",
+          "explainer": "Hezbollah is a powerful political and military group based in Lebanon that is supported by Iran. Israel and Hezbollah have fought for many years. The recent killing of a top military commander is a major event because it is the first such strike under Israel's new government. It has triggered large protests in Lebanon and led to retaliatory Israeli airstrikes in other parts of the country. This violence increases fears that the conflict could grow, putting more people at risk and threatening the stability of the entire region.",
+          "keyTerms": [
+            {
+              "term": "Hezbollah",
+              "definition": "A militant group and political party in Lebanon that has its own army."
+            },
+            {
+              "term": "Airstrike",
+              "definition": "An attack carried out by military aircraft dropping bombs or firing missiles."
+            }
+          ],
+          "disagreement": null,
+          "update": "This is a continuation of the conflict; today reports confirm the killing of the commander and subsequent Israeli strikes in the Bekaa Valley.",
+          "importance": 9,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
+              "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+              "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+              "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss"
+            },
+            {
+              "name": "DW",
+              "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+              "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+              "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+              "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-1",
+          "headline": "Protests Against Israel’s Government Turn Violent",
+          "summary": "Supporters of former Prime Minister Benjamin Netanyahu clashed with police in Tel Aviv. Protesters threw barricades at police, who used stun grenades to control the crowds. Netanyahu called for continued rallies to oust the new government.",
+          "whyItMatters": "Violent political protests disrupt daily life in Tel Aviv and show deep divisions within the country's leadership.",
+          "explainer": "Benjamin Netanyahu, the former leader of Israel, lost power after an election in October. His supporters are now holding regular, often angry, protests against the new prime minister, Gadi Eisenkot. These demonstrations turned violent this weekend when crowds tried to break through police lines on a major highway. Police responded with stun grenades and water cannons to stop the protesters. Netanyahu says these protests will continue until he returns to power. The situation reflects a very tense time for Israeli politics.",
+          "keyTerms": [
+            {
+              "term": "Stun grenade",
+              "definition": "A loud device used by police to temporarily blind and deafen people to stop a crowd."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/da6429711ead8ac290ec47746ce2c5f0665c7bb9/190_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=dc58f6deda1924d82bdb13785a4e3c96",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Israeli minister to hold emergency meeting with PM after latest night of violent protests",
+              "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+            },
+            {
+              "name": "BBC News",
+              "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+              "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "DW",
+              "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+              "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf"
+            },
+            {
+              "name": "BBC News",
+              "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
+              "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-2",
+          "headline": "Bangladesh Threatens Arrest of Ex-Prime Minister",
+          "summary": "Ousted Bangladesh leader Sheikh Hasina faces arrest if she returns to the country on Monday. Hasina has been living in exile in India since she was removed from power during a mass uprising in 2024.",
+          "whyItMatters": "Her return could lead to more public protests and political instability in Bangladesh.",
+          "explainer": "Sheikh Hasina served as the prime minister of Bangladesh for many years before a major protest movement forced her to flee the country in 2024. She is currently living in India, but her political party says she plans to return home. Government prosecutors have warned that she will be arrested immediately upon arrival, as she faces a death sentence for alleged crimes committed while she was in power. Her potential return has caused tension between her supporters and the current government.",
+          "keyTerms": [
+            {
+              "term": "Exile",
+              "definition": "Being forced to live away from one's own country, usually for political reasons."
+            }
+          ],
+          "disagreement": null,
+          "update": "Today's reports clarify that the government has issued an official warning of arrest for her arrival tomorrow.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/99f1653edf3b97b1bed4d2f8ae16617707ada48f/708_986_2005_1605/master/2005.jpg?width=140&quality=85&auto=format&fit=max&s=3bc29c99e4ad22f28675e8fd6de71e6d",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+              "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-3",
+          "headline": "Serbia Holds Presidential Election",
+          "summary": "Serbia is holding a presidential election today. Radomir Saicic, a chemistry academic representing a student protest group, is considered the main challenger to the current power structure.",
+          "whyItMatters": "The result will decide the future leadership and political direction of the country.",
+          "explainer": "Serbia is a country in Europe. In this election, voters are choosing a new president. The front-runner is Radomir Saicic, a college teacher who became famous through student protests against the way the government is run. Many people are watching this vote to see if the public wants to keep the current political leaders in charge or choose a new path proposed by protesters. This election is seen as a sign of how much citizens want to change their government.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-27T132642Z_18750694_RC28GPA7BMDT_RTRMADP_3_SERBIA-ELECTION-PRESIDENT-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Serbia votes in presidential election as students remove parts of Vucic's power structure",
+              "url": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure"
+            },
+            {
+              "name": "DW",
+              "title": "Serbia votes for president in shadow of factory blasts",
+              "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-world-4025-rdf"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-4",
+          "headline": "UK Plans to Give Frozen Russian Assets to Ukraine",
+          "summary": "Prime Minister Andy Burnham aims to send billions of pounds in frozen Russian funds to Ukraine. He believes these assets could help end the war by next year.",
+          "whyItMatters": "If successful, this would be a major shift in how international money is used to support Ukraine in its war against Russia.",
+          "explainer": "After Russia began its war against Ukraine, many countries froze money and assets owned by the Russian government that were held in foreign banks. British Prime Minister Andy Burnham wants to take these billions of pounds and give them to Ukraine to help them fight the war. He says this move could be very helpful for Ukraine's efforts. The plan involves working with other world leaders to see if they can legally transfer this money to aid in the war's conclusion.",
+          "keyTerms": [
+            {
+              "term": "Sovereign funds",
+              "definition": "Money and assets owned by a national government."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/77bba463057f15d31c548acefdba8ed93b11d5fc/951_0_4733_3789/master/4733.jpg?width=140&quality=85&auto=format&fit=max&s=12f1c9112e99ca394706001337ae861c",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+              "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-world",
+      "title": "Economy · World",
+      "bricks": [
+        {
+          "id": "economy-world-0",
+          "headline": "Experts identify five global economic threats for 2027",
+          "summary": "The global economy stayed strong in 2026 thanks to investments in artificial intelligence. However, experts warn that new challenges could hurt the world economy in 2027.",
+          "whyItMatters": "These economic threats could affect jobs, the cost of goods, and personal savings for people around the world.",
+          "explainer": "After a year of unexpected stability, the global economy faces new potential hurdles as we enter 2027. While a surge in investment and growth in artificial intelligence helped the economy succeed in 2026, economists are now looking ahead to see if that growth will last. They are monitoring five specific, unnamed risks that could disrupt trade, production, and stability. Because the global economy is deeply connected, a downturn or issue in one region or industry often spreads to others, potentially impacting the prices of food and energy, as well as the job market for everyday workers everywhere.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/e304922b1742f8abb9512b6c85d484878c2dd647/667_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=2339eb3c98a3c9050f34e633cd9e39bc",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+              "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-1",
+          "headline": "Boxing Day store visits drop 11 percent",
+          "summary": "Fewer people went shopping in stores on Boxing Day this year compared to last year. Data shows a drop of 11 percent in visits to retail shops.",
+          "whyItMatters": "Lower store traffic can change how businesses operate and may lead to more online-only shopping trends in the future.",
+          "explainer": "Boxing Day, the day after Christmas, has historically been a major shopping day in the United Kingdom, often featuring large sales and busy shopping streets. Data from MRI Software shows that this year, the number of people visiting shops was 11 percent lower than at the same time last year. Business reporters note that a variety of factors might be influencing this decline, as shopping habits continue to shift toward online platforms. This change affects not just the retailers themselves, but also the workers and delivery services that support the holiday shopping season.",
+          "keyTerms": [
+            {
+              "term": "Boxing Day",
+              "definition": "A public holiday celebrated on December 26 in many countries, often associated with major retail sales."
+            },
+            {
+              "term": "Footfall",
+              "definition": "The number of people entering a retail space or area."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Boxing Day sales footfall down 11% year on year",
+              "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+              "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-africa",
+      "title": "World · Africa",
+      "bricks": [
+        {
+          "id": "region-africa-0",
+          "headline": "Crowd crush at concert in Cameroon kills at least 21",
+          "summary": "A crowd crush occurred outside a stadium in Cameroon before a concert. At least 21 people died after people pushed to enter the venue. Officials are currently investigating the cause of the tragedy.",
+          "whyItMatters": "This tragedy highlights the risks of overcrowding at public events, potentially leading to stricter safety regulations for concert venues.",
+          "explainer": "A crowd crush occurs when a large group of people becomes so packed together that they can no longer move. This can cause people to fall or be unable to breathe. In this incident, a crowd gathered in Cameroon for a concert by a popular rapper. Authorities are looking into what caused the panic and how safety measures failed. This comes shortly after similar crowd issues at another show in the Ivory Coast. These events are a reminder of the dangers of uncontrolled gatherings, leading officials to review security and entry procedures to prevent future losses of life.",
+          "keyTerms": [
+            {
+              "term": "Crowd crush",
+              "definition": "A dangerous situation where a packed crowd pushes or falls, making it hard for people to move or breathe."
+            }
+          ],
+          "disagreement": "Reports differ on the exact death toll, with some sources citing 21 deaths while another mentions at least nine.",
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+              "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+              "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-1",
+          "headline": "Boko Haram kills 56 Chadian soldiers near Niger border",
+          "summary": "Militants from the group Boko Haram attacked a Chadian military patrol in the Lake Chad region. The army reports that 56 soldiers were killed in the fight. The military claims they killed over 200 of the attackers.",
+          "whyItMatters": "This increase in violence threatens the safety of people living in the Lake Chad area and highlights regional instability.",
+          "explainer": "Boko Haram is an armed group that has been active for years in countries around Lake Chad, including Nigeria, Cameroon, Niger, and Chad. The region is a marshy area where borders meet. Recently, there has been a new rise in violence by these groups. The Chadian army fought the militants after they targeted a patrol. This clash resulted in many deaths on both sides. Governments in the region are struggling to stop these attacks, which disrupt daily life and force many people to flee their homes to stay safe.",
+          "keyTerms": [
+            {
+              "term": "Boko Haram",
+              "definition": "An armed militant group that carries out attacks in countries near Lake Chad."
+            },
+            {
+              "term": "Militant",
+              "definition": "A person or group that uses violent or aggressive methods to reach a political or religious goal."
+            }
+          ],
+          "disagreement": null,
+          "update": "This story continues yesterday's report, confirming that the attack took place in the Lake Chad basin and resulted in a high number of casualties for both the army and the militants.",
+          "importance": 9,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+              "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+              "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-2",
+          "headline": "Nigerians face economic hardship as elections approach",
+          "summary": "Voters in Nigeria are struggling with high costs for food and basic needs. President Bola Tinubu is facing low popularity as he tries to win re-election. Many citizens are finding it hard to afford holiday celebrations this year.",
+          "whyItMatters": "The high cost of living affects the daily ability of families to buy food, fuel, and supplies, shaping voter frustration ahead of the upcoming election.",
+          "explainer": "Nigeria is currently dealing with a difficult economy, often referred to by citizens as 'Detty December' when people struggle to pay for end-of-year parties and gifts. President Bola Tinubu, whose nickname among critics is 'T-Pain,' is seeking another term in office. Voters point to rising prices, frequent power cuts, and security problems as major issues. While some try to celebrate, many are choosing to save money instead. The economic situation remains a central topic as the country moves closer to the next election cycle.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "This continues the coverage of Nigerian economic struggles, noting that despite the pressures, citizens are still finding ways to manage their holiday season.",
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=52e4c83fd22e4c4d2f7c216a7e1c1855",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+              "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu"
+            },
+            {
+              "name": "BBC News",
+              "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+              "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-3",
+          "headline": "Clinic attacked in DR Congo amid Ebola outbreak",
+          "summary": "A nurse narrowly escaped an attack on a medical clinic in the Democratic Republic of Congo. The incident happened as health workers try to stop a growing Ebola outbreak. The clinic was targeted by an armed group.",
+          "whyItMatters": "Violence against health workers makes it much harder to stop the spread of dangerous diseases like Ebola, which puts more people at risk of infection.",
+          "explainer": "The Democratic Republic of Congo (DRC) has faced many challenges, including outbreaks of the Ebola virus. Ebola is a serious disease that spreads through contact with infected people and is often fatal. When medical workers are attacked, they cannot provide vaccines or care to sick people. This makes it harder for the medical system to contain the virus. The attack on the clinic shows how local violence can interfere with health efforts, creating a dangerous situation for doctors, nurses, and the communities they serve.",
+          "keyTerms": [
+            {
+              "term": "Ebola",
+              "definition": "A rare but very serious disease that causes bleeding and can spread quickly among people."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Nurse survives DR Congo clinic attack as Ebola cases soar",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-asia",
+      "title": "World · Asia & Pacific",
+      "bricks": [
+        {
+          "id": "region-asia-0",
+          "headline": "Tensions rise in Bangladesh ahead of ex-leader's return",
+          "summary": "Activists are setting up barriers in a Bangladesh border town. They are preparing for the planned return of the country's former prime minister. Security forces have increased their presence to manage the situation.",
+          "whyItMatters": "The protests and security measures can disrupt daily travel, work, and local business for people living in the area.",
+          "explainer": "Bangladesh is currently experiencing political tension following the ousting of its former prime minister, Sheikh Hasina. Her supporters have been organizing rallies and creating roadblocks to prepare for her expected return to the country. In response, local authorities have boosted security measures to prevent unrest. These types of political gatherings often lead to significant traffic delays and public safety concerns for residents in the affected regions. A border town has become a focal point for these activities, as followers of the former leader assert their influence in the area while police work to maintain order and prevent potential clashes between different political groups.",
+          "keyTerms": [
+            {
+              "term": "Prime Minister",
+              "definition": "The head of government in many countries who leads the executive branch."
+            }
+          ],
+          "disagreement": null,
+          "update": "Activists are now building barricades in a border town as police increase security for the leader's arrival.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bff6/live/8eaca4c0-01c9-11f2-a4e0-91bc7e36df38.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+              "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-1",
+          "headline": "China opens more childcare to boost low birthrate",
+          "summary": "China is opening new daycare centers to help families with young children. The government hopes this will encourage more people to have kids. The nation currently faces a record low number of births.",
+          "whyItMatters": "Changing birth trends can affect how the country manages its economy and jobs for future generations.",
+          "explainer": "China has seen a significant decline in the number of babies being born, with the birthrate falling to a record low. To address this, the government is investing in new childcare facilities, such as centers in cities like Shenzhen. These programs are designed to make it easier for parents to balance their jobs and family life. Officials believe that providing better support for parents is necessary to stabilize the population, as a shrinking workforce could create long-term economic and political challenges for the country's future growth and stability.",
+          "keyTerms": [
+            {
+              "term": "Birthrate",
+              "definition": "The number of babies born in a population over a certain period of time."
+            }
+          ],
+          "disagreement": null,
+          "update": "The government is now using new daycare centers in cities like Shenzhen to try and address the declining number of births.",
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/09cab49fdf5b95c2531dc7d2c2e664d54e248a54/126_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=779522d704e7c3cd46008fbb1811f40c",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "China hopes boosting childcare will address looming demographic crisis",
+              "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-2",
+          "headline": "Japan admits failures in case of soldier's death",
+          "summary": "Japan's defense minister said the military failed to prevent a tragedy. A young soldier reportedly died after being beaten during a training exercise. This case has caused concern across the country.",
+          "whyItMatters": "This case raises questions about the safety and treatment of young people serving in the nation's military.",
+          "explainer": "The Japanese military is under scrutiny following the death of a young recruit. The defense minister acknowledged that there were serious failures within the organization regarding this incident. Reports state the soldier was beaten to death during a military training session. This news has shocked the public, as it highlights issues regarding the treatment of soldiers and the culture inside military training programs. The government's admission marks a step toward investigating how such a violent event could happen during routine training and what changes are needed to protect military personnel in the future.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The defense minister has officially acknowledged institutional failures after a soldier was beaten to death during training.",
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5af8/live/7bf06a30-010e-11f2-854d-b36a61839c45.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Japan's defence minister admits failures over soldier's death",
+              "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-3",
+          "headline": "Landslide strikes Indonesia on Christmas Day",
+          "summary": "A large landslide hit the West Sumatra province in Indonesia on Christmas Day. The event caused damage to roads and vehicles and led to power outages. No casualties were reported in the incident.",
+          "whyItMatters": "The damage to local roads and power lines can interrupt electricity and travel for residents in the region.",
+          "explainer": "Indonesia, a country made up of many islands, often faces heavy rain that can lead to landslides. On December 25, a hillside in the Mandeh area of West Sumatra collapsed, covering roads and damaging parked vehicles. Video evidence captured the landslide as it crashed down, causing the local power grid to fail. Disaster management teams confirmed the event, which was also linked to local flooding. These natural events are frequent in the area during the rainy season, forcing residents to deal with sudden infrastructure repairs and travel delays.",
+          "keyTerms": [
+            {
+              "term": "Landslide",
+              "definition": "A large mass of earth and rock that slides down the side of a mountain or hill."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/7e85ca1b006b7b328d9aeb5355debdd751fa06a7/961_165_958_766/master/958.jpg?width=140&quality=85&auto=format&fit=max&s=5bf45b306a105bdbd158d71466a2088b",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Landslide in Indonesia causes hillside to collapse on Christmas Day – video",
+              "url": "https://www.theguardian.com/world/video/2026/dec/27/landslide-indonesia-hillside-collapse-christmas-day-video"
+            },
+            {
+              "name": "BBC News",
+              "title": "Watch: Landslide captured on CCTV in Indonesia",
+              "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-4",
+          "headline": "Indian cricket star asks fans for privacy",
+          "summary": "Indian cricket star Virat Kohli shared that he faced a frightening situation with fans. He said people swarmed his car and banged on the windows while his family was inside. He is asking fans to respect his privacy.",
+          "whyItMatters": "This highlights the challenges famous athletes face regarding personal safety and the boundaries of public behavior.",
+          "explainer": "Virat Kohli, a well-known Indian cricket player, reported a dangerous incident where fans surrounded his vehicle. The fans allegedly hit the windows and grabbed onto the car, causing distress to Kohli and his family who were inside. As a major sports figure, Kohli has a large following, but he has spoken out to emphasize that such behavior is unacceptable and puts people in danger. He is calling for more respect for the personal space and safety of his family, noting that such intense attention can become a safety hazard for those involved.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Indian cricket star Kohli slams ‘frightening’ fans and calls for privacy",
+              "url": "https://www.aljazeera.com/sports/2026/12/27/indian-cricket-star-kohli-slams-frightening-fans-and-calls-for-privacy?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-europe",
+      "title": "World · Europe",
+      "bricks": [
+        {
+          "id": "region-europe-0",
+          "headline": "Ukraine Warns of Further Massive Russian Attacks",
+          "summary": "President Zelenskyy warns Russia is planning more large attacks following recent strikes on Kyiv. The latest missile fire damaged heating systems in thousands of homes during cold winter weather. Ukraine says some missiles used by Russia recently were provided by North Korea.",
+          "whyItMatters": "These attacks threaten the safety and basic living conditions of civilians in Ukraine during the harsh winter months.",
+          "explainer": "Ukraine has faced increased military pressure as a recent temporary ceasefire ended. Russian forces launched missile and drone strikes across major Ukrainian cities, including the capital, Kyiv. President Zelenskyy stated that intelligence suggests Russia may conduct further heavy strikes soon. These attacks have targeted city infrastructure, leaving thousands of people without heat in freezing temperatures. Additionally, the Ukrainian government claims that some of the weaponry used by Russia was supplied by North Korea, which has drawn international concern over deepening military ties between those two nations. The situation remains dangerous for civilians trying to stay warm and safe while the conflict continues.",
+          "keyTerms": [
+            {
+              "term": "Ceasefire",
+              "definition": "A temporary pause in fighting agreed upon by opposing sides."
+            },
+            {
+              "term": "Ballistic missile",
+              "definition": "A weapon that follows a high arc through the air to hit a specific target."
+            }
+          ],
+          "disagreement": null,
+          "update": "Russia has resumed large-scale missile attacks across multiple Ukrainian cities immediately following the end of a short holiday ceasefire.",
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/77bba463057f15d31c548acefdba8ed93b11d5fc/951_0_4733_3789/master/4733.jpg?width=140&quality=85&auto=format&fit=max&s=12f1c9112e99ca394706001337ae861c",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+              "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before next ceasefire",
+              "url": "https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks"
+            },
+            {
+              "name": "BBC News",
+              "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+              "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-1",
+          "headline": "Finland Investigates New Potential Russian Airspace Breach",
+          "summary": "Finland is investigating a possible new violation of its airspace by Russia. This follows a recent incident where Finland shot down a suspected Russian missile. Officials say they are taking this new event very seriously.",
+          "whyItMatters": "Increased military activity near borders raises safety concerns for neighboring countries and creates regional tension.",
+          "explainer": "Finland shares a long border with Russia and has expressed concern about its neighbor's military actions. Recently, Finnish authorities reported that they shot down a suspected Russian missile that entered their territory. Now, officials are looking into another potential breach of Finnish airspace. While the specific details of the second incident are still under investigation, these events are significant because Finland is a member of NATO, a military alliance that pledges to protect its member states. Such incidents test diplomatic relations and regional security in Northern Europe.",
+          "keyTerms": [
+            {
+              "term": "Airspace",
+              "definition": "The sky above a specific country that is controlled by that nation's government."
+            },
+            {
+              "term": "NATO",
+              "definition": "A group of countries that agree to protect each other if one of them is attacked."
+            }
+          ],
+          "disagreement": null,
+          "update": "Finland is now looking into a fresh report of a suspected airspace violation just days after downing a suspected Russian missile.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+              "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-2",
+          "headline": "EU Plans to Phase Out Pig Cages",
+          "summary": "The European Union will introduce new laws to stop keeping mother pigs in small crates. Officials say this follows public concern about animal welfare. Rules against keeping hens in cages are also expected.",
+          "whyItMatters": "This change will alter how farming is regulated across Europe and impacts the cost and method of food production.",
+          "explainer": "The European Commission, the part of the EU that proposes new laws, has decided to address how farm animals are kept. Currently, many pigs are kept in 'farrowing crates,' which are small pens that limit movement. Animal rights groups and many members of the public have argued that these cages are cruel and harm the health of the animals. The new legislation will move farmers toward larger, more open pen systems. These changes are part of a broader effort to improve animal welfare standards within the EU, which may lead to changes in how other farm animals, like chickens, are raised as well.",
+          "keyTerms": [
+            {
+              "term": "Legislation",
+              "definition": "A law or set of laws that have been created by a government."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/e23cc3017669985fd6ed8947a4928dfd731e4da6/0_0_4700_3760/master/4700.jpg?width=140&quality=85&auto=format&fit=max&s=078a83551992851b57a3b4ef55d70213",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
+              "url": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-latam",
+      "title": "World · Latin America",
+      "bricks": [
+        {
+          "id": "region-latam-0",
+          "headline": "Tensions rise as US increases military presence near Cuba",
+          "summary": "The US has deployed troops to Guantanamo Bay as President Trump threatens potential military action against Cuba. Lawmakers from both major parties warn that any attack without Congress's approval would be illegal.",
+          "whyItMatters": "Increased military tensions can disrupt regional stability, threaten safety, and impact travel or trade relations for citizens in both nations.",
+          "explainer": "Tensions between the United States and Cuba have reached a new high following threats from President Trump regarding potential military intervention. In late December, the US deployed hundreds of troops to its military base at Guantanamo Bay, Cuba. While the Pentagon maintains these movements are routine, members of Congress have expressed strong concern, arguing that any act of war must first be approved by the legislative branch. Meanwhile, the Cuban health system remains under pressure from US economic sanctions, even as the country recently approved a new drug to treat Alzheimer's disease.",
+          "keyTerms": [
+            {
+              "term": "Sanctions",
+              "definition": "Official penalties or restrictions placed on a country to force it to change its behavior."
+            },
+            {
+              "term": "Guantanamo Bay",
+              "definition": "A US military base located on the southeastern coast of Cuba."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/7d4bb749a36c3eadee8981e4f3fef19c58a7968e/610_0_3052_2441/master/3052.jpg?width=140&quality=85&auto=format&fit=max&s=41f5e6e0e89552312b14468b0bdf9a51",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+              "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers"
+            },
+            {
+              "name": "BBC News",
+              "title": "Why are tensions high between the US and Cuba right now?",
+              "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Tracking the US warship spotted off Cuba",
+              "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Why have US lawmakers warned Trump over attacking Cuba?",
+              "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+              "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-1",
+          "headline": "El Nino storms cause deaths and flooding across region",
+          "summary": "Severe weather linked to the El Nino climate pattern has caused landslides and floods in Peru, Ecuador, Paraguay, and Brazil. At least 90 people have died in Peru and Ecuador, and many families have been forced to leave their homes.",
+          "whyItMatters": "These weather disasters destroy homes and threaten public safety, often requiring expensive rebuilding and emergency aid for those who lose everything.",
+          "explainer": "Large parts of South America are experiencing extreme weather caused by El Nino, a natural climate pattern that warms the eastern Pacific Ocean. This year's event is one of the strongest in decades. In Peru, the death toll from mudslides has risen above 70, while at least 17 people have died from similar slides in Ecuador. The heavy rains have also caused severe flooding in Paraguay and Brazil, leading to the displacement of numerous families who are now being forced to evacuate their flooded towns.",
+          "keyTerms": [
+            {
+              "term": "El Nino",
+              "definition": "A climate pattern involving the warming of ocean waters that often causes extreme weather globally."
+            },
+            {
+              "term": "Landslide",
+              "definition": "A large amount of dirt, rock, and mud that slides down a mountain or cliff, usually after heavy rain."
+            }
+          ],
+          "disagreement": null,
+          "update": "The death toll from mudslides in Peru has climbed to over 70 people since yesterday's report.",
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/43a5ddd4cc6bebe3b66fe78f2965d2b57f3755ef/160_0_5012_4009/master/5012.jpg?width=140&quality=85&auto=format&fit=max&s=aa700615d0eca8eee876ea7cc14f6b75",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+              "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-2",
+          "headline": "Fire at Brazilian retirement home kills 14",
+          "summary": "A fire at a nursing home in southern Brazil occurred on Christmas Day. The blaze killed at least 14 residents and left eight others injured.",
+          "whyItMatters": "This tragedy highlights the need for safety standards and fire prevention measures in facilities that care for the elderly.",
+          "explainer": "On Christmas Day, a fatal fire broke out at a retirement home in the municipality of Porto Belo, located in Brazil's Santa Catarina state. Local firefighters arrived at the facility in the evening to battle the blaze. While authorities have brought the fire under control, 14 elderly residents died and eight others required hospital treatment. Officials are currently investigating the cause of the fire.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "This is the same event reported yesterday; officials are continuing their investigation into the cause.",
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38d2/live/b5e692a0-0113-11f2-a6a4-ffccd7c10ff2.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+              "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "At least 14 die in retirement home fire in Brazil",
+              "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-mideast",
+      "title": "World · Middle East",
+      "bricks": [
+        {
+          "id": "region-mideast-0",
+          "headline": "Israel Kills Top Hezbollah Commander Near Beirut",
+          "summary": "Israel killed a senior Hezbollah military commander in a strike near Beirut. The attack is the most significant since Israel’s new leadership took office. Lebanon has condemned the strike as a major violation of its borders.",
+          "whyItMatters": "This strike marks a major escalation in regional tensions, raising concerns about the possibility of a wider conflict in Lebanon.",
+          "explainer": "A senior Hezbollah military commander named Hajj Abu Issa was killed in an Israeli strike in the Mount Lebanon area, very close to the capital city of Beirut. This event is significant because it is the most prominent killing of a Hezbollah leader since Israel's new government, led by Prime Minister Gadi Eisenkot, took power earlier this month. It is also the closest an Israeli strike has reached the Lebanese capital since a ceasefire was agreed upon in June. The Lebanese government has officially condemned the action, calling it a dangerous escalation and a breach of the country's sovereignty. The situation has caused widespread uncertainty in Lebanon, leading to the temporary suspension of protests and disruptions to local travel and flights.",
+          "keyTerms": [
+            {
+              "term": "Hezbollah",
+              "definition": "A political party and militant group based in Lebanon that is backed by Iran."
+            },
+            {
+              "term": "Sovereignty",
+              "definition": "The authority of a country to govern itself without outside interference."
+            }
+          ],
+          "disagreement": null,
+          "update": "Following yesterday's news of protests, the situation has escalated significantly with the targeted killing of a high-ranking Hezbollah commander near the Lebanese capital.",
+          "importance": 9,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
+              "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+              "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+              "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+              "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+              "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-1",
+          "headline": "Attacks Escalate in Strait of Hormuz and Yemen",
+          "summary": "Violence is rising in the Middle East as attacks hit ships in the Strait of Hormuz and a school in Yemen. A Houthi drone strike in Taiz reportedly killed seven civilians, including children. Meanwhile, vessels in the Strait of Hormuz are facing repeated attacks.",
+          "whyItMatters": "These conflicts threaten civilian safety and regional trade routes, potentially impacting global fuel and goods shipments.",
+          "explainer": "Security is deteriorating in two critical areas of the Middle East. In Yemen, government officials report that a Houthi drone strike hit a school housing displaced families in the city of Taiz, killing seven people and wounding dozens more. Simultaneously, the Strait of Hormuz—a vital passage for global oil shipments—has become a site of intense danger as various vessels have been attacked, leading to loss of life and oil spills. These events point to a growing instability in regional maritime and land security that impacts both humanitarian conditions for civilians and the safety of international shipping lanes.",
+          "keyTerms": [
+            {
+              "term": "Strait of Hormuz",
+              "definition": "A narrow, strategically important waterway between Iran and Oman that is a key route for oil tankers."
+            },
+            {
+              "term": "Houthi",
+              "definition": "A militant group in Yemen that controls parts of the country and is currently fighting against the Yemeni government."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/9891ce70e9f80f65074ded66062c735a7f2fd3b8/331_0_3308_2647/master/3308.jpg?width=140&quality=85&auto=format&fit=max&s=ee249fcca8a24de6e2ceade0bf910137",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+              "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-2",
+          "headline": "Israeli Shelling Damages Syrian Water Station",
+          "summary": "Israeli forces shelled parts of southern Syria, damaging a water pumping station. The destruction of the facility has left 15,000 people without a reliable water supply.",
+          "whyItMatters": "The loss of this infrastructure creates a severe humanitarian issue for residents, limiting access to clean water for thousands of families.",
+          "explainer": "Israeli military forces launched a series of bombardments in southern Syria. One of the strikes hit a critical water pumping station that served approximately 15,000 residents in the area. By knocking this facility out of service, the attack has created an urgent need for water, as the affected population now lacks a functional supply system. Military strikes that target local infrastructure often have lasting consequences for the civilian population, who rely on these utilities for daily survival, sanitation, and hygiene.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Israeli forces bombard several areas of southern Syria",
+              "url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "top-us",
+      "title": "Top Stories · United States",
+      "bricks": [
+        {
+          "id": "top-us-0",
+          "headline": "New storms expected to disrupt travel after holiday break",
+          "summary": "Recent storms caused widespread flight delays and cancellations across the U.S. during the holidays. Forecasters expect new weather systems to hit both coasts, potentially causing more travel problems as people return home this week.",
+          "whyItMatters": "Severe weather can cause significant delays, safety concerns, and added costs for travelers and families.",
+          "explainer": "After a week of intense winter weather that brought heavy rain, blizzard conditions, and freezing temperatures, many parts of the United States are preparing for more storms. While the holiday weekend provided a brief break from the worst of the weather, experts say that new storm systems are moving in. These conditions are expected to impact both the East and West coasts. Travelers are advised to check their flight status and road conditions frequently, as the weather may disrupt air travel and public transportation throughout the start of the new work week.",
+          "keyTerms": [
+            {
+              "term": "Nor'easter",
+              "definition": "A strong storm that moves along the East Coast of the United States."
+            }
+          ],
+          "disagreement": null,
+          "update": "After a brief weekend pause, new storms are expected to cause further travel disruptions across the U.S. early this week.",
+          "importance": 7,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8453x5635+0+0/resize/8453x5635!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2Ff2%2F9a34a77141c9a1cc89679d05159e%2Fap26358752116764.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+              "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Storms pause as skies reload for early week impact on East and West coasts",
+              "url": "https://www.pbs.org/newshour/nation/storms-pause-as-skies-reload-for-early-week-impact-on-east-and-west-coasts"
+            },
+            {
+              "name": "BBC News",
+              "title": "US storm continues to disrupt holiday travel",
+              "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-us-1",
+          "headline": "Federal data shows surge in migrant women and children",
+          "summary": "Data shows that women and children make up the majority of migrants released into the U.S. from late 2018 through 2025. This reflects a major shift in the demographics of people crossing the border.",
+          "whyItMatters": "This shift in migration patterns influences how the government handles border policy, immigration services, and humanitarian support.",
+          "explainer": "Exclusive data analyzed by the Associated Press indicates that nearly six out of every 10 migrants processed and released into the United States between October 2018 and July 2025 were women and children. This finding highlights a significant change from historical trends, where the migrant population was largely composed of single men. Understanding these shifts is a central part of the ongoing debate over immigration policy, as it affects the types of resources and support systems required at the border. Federal agencies manage the processing of these individuals as they enter the country to await their legal proceedings.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26351795303814-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "In recent immigration surge, AP data shows dramatic shift of more women and kids",
+              "url": "https://www.pbs.org/newshour/nation/in-recent-immigration-surge-ap-data-shows-dramatic-shift-of-more-women-and-kids"
+            }
+          ]
+        },
+        {
+          "id": "top-us-2",
+          "headline": "President to gain power over Copyright Office leadership",
+          "summary": "The U.S. president will now choose who leads the Copyright Office. Some fear this change may introduce politics into a role that historically remains neutral, especially as officials navigate new legal challenges involving artificial intelligence.",
+          "whyItMatters": "Changes to how copyright laws are managed can affect how artists, writers, and tech companies protect their work and use new tools like AI.",
+          "explainer": "The Copyright Office is the federal agency responsible for managing copyright laws, which protect intellectual property like books, music, and software. Previously, the leadership of this office was typically handled in a way that aimed to keep it removed from partisan political influence. With the president now responsible for appointing the office's head, some critics worry that decisions regarding copyright law could be influenced by political agendas. This transition comes at a time when the office is facing complex questions about whether content created by AI qualifies for copyright protection, making the office's neutrality a point of significant public interest.",
+          "keyTerms": [
+            {
+              "term": "Copyright",
+              "definition": "A legal right that gives the owner the ability to control how their creative work is used."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4245x2830+0+0/resize/4245x2830!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fef%2F04abe640484e9e5e2af1eeb2a7ee%2Fap24318749787861.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "The president is now in charge of picking the head of the Copyright Office",
+              "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-us",
+      "title": "Politics · United States",
+      "bricks": [
+        {
+          "id": "politics-us-0",
+          "headline": "Congress Ends Session With Major Chip Bill",
+          "summary": "The 119th Congress passed a law limiting computer chip exports. This session also marked the retirement of long-time leaders Nancy Pelosi and Mitch McConnell.",
+          "whyItMatters": "This law affects global trade and technology competition, while the retirement of two long-serving leaders marks a significant shift in American political history.",
+          "explainer": "The 119th Congress concluded its work by passing a bill to restrict the sale of advanced computer chips to certain foreign entities. This move is part of an ongoing national strategy to manage technological competition. The legislative session also served as the final chapter for two of the most influential figures in modern American politics: Representative Nancy Pelosi, a former Speaker of the House, and Senator Mitch McConnell, a long-time party leader in the Senate. Their departures signal a major transition in leadership for both major political parties as the government prepares for the next congressional session.",
+          "keyTerms": [
+            {
+              "term": "Export",
+              "definition": "Sending goods or services to another country for sale."
+            },
+            {
+              "term": "Legislative session",
+              "definition": "The period of time during which a law-making body conducts its official business."
+            }
+          ],
+          "disagreement": null,
+          "update": "This is a continuation of yesterday's report regarding the chip export bill now that the 119th Congress has officially finished its term.",
+          "importance": 7,
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6088738",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
+              "url": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-1",
+          "headline": "President To Choose Copyright Office Leader",
+          "summary": "The President will now pick the head of the Copyright Office. Some experts worry this could make the office more focused on politics.",
+          "whyItMatters": "This change could influence how laws regarding artificial intelligence and creative rights are enforced, affecting creators and tech companies alike.",
+          "explainer": "The U.S. Copyright Office is responsible for managing intellectual property rights, including registration and record-keeping for creative works. Previously, the process for selecting its leader was handled differently, but a new rule now gives the President the power to choose the head of the agency. Critics of this change express concern that it could lead to the politicization of the office. This is particularly relevant now because the office is currently dealing with complex legal questions regarding how copyright laws should apply to artificial intelligence technologies and new digital tools.",
+          "keyTerms": [
+            {
+              "term": "Copyright",
+              "definition": "The legal right of the owner of a creative work to control who can copy or use it."
+            },
+            {
+              "term": "Politicize",
+              "definition": "To cause an organization or issue to become involved in partisan politics."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4245x2830+0+0/resize/4245x2830!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fef%2F04abe640484e9e5e2af1eeb2a7ee%2Fap24318749787861.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "The president is now in charge of picking the head of the Copyright Office",
+              "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-us",
+      "title": "Economy · United States",
+      "bricks": [
+        {
+          "id": "economy-us-0",
+          "headline": "Electric Bills Rose Across the U.S.",
+          "summary": "The cost of home electricity rose about 11 percent from 2024 to 2026. This increase happened across the entire country.",
+          "whyItMatters": "Higher electricity prices mean families have less money left over for other expenses like food and housing.",
+          "explainer": "Electricity prices are determined by several factors, including the cost of the fuel used to create power, such as natural gas or coal. Costs also increase when power companies need to pay for building new, cleaner energy projects or updating old equipment like power lines. Demand for electricity has also gone up as more people use power for things like charging electric cars and running home air conditioners. When demand for power grows, power plants sometimes have to use more expensive ways to generate that energy, which leads to higher bills for customers at home.",
+          "keyTerms": [
+            {
+              "term": "Residential",
+              "definition": "Relating to homes where people live."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2025-08-07T144958Z_1489364320_RC2D2GA91A31_RTRMADP_3_USA-ENERGY-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Why your electric bills have gone up so much in recent years",
+              "url": "https://www.pbs.org/newshour/economy/why-your-electric-bills-have-gone-up-so-much-in-recent-years"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-1",
+          "headline": "Budget Expert Optimistic on U.S. Debt",
+          "summary": "The leader of the Congressional Budget Office says the U.S. will solve its budget problems. He is leaving his job soon after seven years of service.",
+          "whyItMatters": "Government budget decisions affect the health of the economy, including interest rates and the value of the dollar.",
+          "explainer": "The Congressional Budget Office, or CBO, is a non-partisan agency that provides Congress with information about the economy and the federal budget. The outgoing director, Phillip Swagel, noted that while the U.S. currently faces difficult financial decisions, history shows that lawmakers eventually reach agreements to manage the national debt. Budget impasses occur when Congress struggles to agree on how much money to spend or how much to tax. Solving these issues is important for the country's long-term financial stability.",
+          "keyTerms": [
+            {
+              "term": "Fiscal impasse",
+              "definition": "A situation where leaders cannot agree on how to manage government money or debt."
+            },
+            {
+              "term": "Non-partisan",
+              "definition": "Not supporting or favoring one political party over another."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26351003355407-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Congress' outgoing budget scorekeeper expects U.S. will solve fiscal impasse. It's just unclear when",
+              "url": "https://www.pbs.org/newshour/economy/congress-outgoing-budget-scorekeeper-expects-u-s-will-solve-fiscal-impasse-its-just-unclear-when"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-top",
+      "title": "Sports · Top Headlines",
+      "bricks": [
+        {
+          "id": "sports-top-0",
+          "headline": "NFL teams chase play-off spots",
+          "summary": "The Washington Commanders kept their play-off chances alive with a win. The Cincinnati Bengals also won and are closer to securing their spot in the post-season.",
+          "whyItMatters": "These wins help the teams move closer to the league championship play-offs.",
+          "explainer": "The NFL play-offs are a series of elimination games held after the regular season to decide which teams compete in the Super Bowl. Teams must win a certain number of games throughout the season to qualify for these matches. Because only a limited number of teams can enter, each victory in late-season games is crucial for teams trying to secure their place. The Commanders and the Bengals are currently fighting to earn their spots among the top teams to continue their season past the regular schedule.",
+          "keyTerms": [
+            {
+              "term": "Play-offs",
+              "definition": "A series of games played after the regular season to determine the final champion."
+            }
+          ],
+          "disagreement": null,
+          "update": "The Commanders remain in the hunt for a play-off spot following their recent victory.",
+          "importance": 4,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/70e9/live/c6d5c9d0-01d8-11f2-b488-ff1f5519e1dd.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Commanders keep play-off hopes alive as Bengals win",
+              "url": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-1",
+          "headline": "Manchester City manager considers goalkeeper change",
+          "summary": "Manchester City boss Enzo Maresca is thinking about resting goalkeeper Gianluigi Donnarumma. Donnarumma made a mistake that led to a goal during a recent win against Newcastle United.",
+          "whyItMatters": "A team's performance can change if they decide to switch their starting goalkeeper.",
+          "explainer": "In professional football, the goalkeeper is the only player allowed to touch the ball with their hands inside a specific area. If a goalkeeper makes repeated errors, it can lead to the opposing team scoring goals. Manchester City won their game 2-1, but the manager is now publicly discussing the need for a change or a break for the player to help him recover his form and prevent future costly mistakes.",
+          "keyTerms": [
+            {
+              "term": "Goalkeeper",
+              "definition": "The player responsible for protecting the team's goal from the opposing team."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e535/live/1e04b5d0-0185-11f2-b462-6bbda1ac84cb.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Donnarumma needs to be taken out of Man City team - Rooney",
+              "url": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+              "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "'You have to think to change something' - Maresca on Donnarumma error",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-2",
+          "headline": "Liverpool angry after contentious draw",
+          "summary": "Liverpool players and staff were unhappy after a 1-1 draw with Hull City. The equalizing goal occurred while Liverpool was forced to defend with only ten players because Joe Gomez was made to leave the pitch for injury treatment.",
+          "whyItMatters": "The outcome of this game impacts Liverpool's position in the league standings.",
+          "explainer": "In soccer, if a player is injured and the referee stops play, the team must sometimes wait for the referee's permission to return if they were required to leave the field for medical care. Liverpool’s manager believes the referee made multiple errors that allowed Hull City to score while Liverpool had fewer players on the field. The club is questioning why the defender was forced to leave the game in that situation.",
+          "keyTerms": [
+            {
+              "term": "Equalizer",
+              "definition": "A goal that makes the scores of both teams level."
+            }
+          ],
+          "disagreement": "The manager of Liverpool claims the referee made several mistakes, while the situation regarding the rules for injured players remains a point of contention.",
+          "update": null,
+          "importance": 4,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fc1/live/fa23fb90-016a-11f2-857b-116d6e26972c.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Contentious Hull equaliser earns draw with Liverpool",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "The referee 'panicked' - Iraola critical over Hull equaliser",
+              "url": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Gomez unsure why he was asked to leave pitch",
+              "url": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-3",
+          "headline": "Young horse wins King George VI Chase",
+          "summary": "A five-year-old horse named Lulamba won the King George VI Chase. This victory makes Lulamba the youngest horse to win the race in 76 years.",
+          "whyItMatters": "This is a historic result for a major horse racing event.",
+          "explainer": "The King George VI Chase is a high-profile horse racing event in the United Kingdom. Horses usually reach their peak physical performance for these types of races at an older age, which is why a win by a five-year-old horse is considered a rare and notable athletic achievement in the sport.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b3/live/d87ee1d0-0142-11f2-a84a-8b8cbb0ee789.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Lulamba becomes joint-youngest King George winner",
+              "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c94ggjdzrngvo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nfl",
+      "title": "Sports · NFL",
+      "bricks": [
+        {
+          "id": "sports-nfl-0",
+          "headline": "Commanders Beat Vikings, Keep Playoff Hopes Alive",
+          "summary": "The Washington Commanders beat the Minnesota Vikings 17-10. The win keeps Washington in the race for a playoff spot and prevented the Vikings from clinching their own spot.",
+          "whyItMatters": "This result keeps Washington's season hopes alive and forces the Vikings to keep fighting for their place in the playoffs.",
+          "explainer": "The Washington Commanders defeated the Minnesota Vikings 17-10 on Saturday, improving their record to 7-7-1. Washington's defense played a key role in the victory by securing two takeaways and making a crucial late-game stop. This win is significant for Washington because it keeps their hopes of reaching the postseason alive in a competitive division. Conversely, the loss prevented the Vikings from securing a playoff berth, meaning their path to the postseason remains undecided with only a few games left in the regular season.",
+          "keyTerms": [
+            {
+              "term": "Takeaway",
+              "definition": "When a team's defense forces the opposing team to lose the ball through a fumble or an interception."
+            },
+            {
+              "term": "Playoff berth",
+              "definition": "A spot in the post-season tournament where teams compete for the Super Bowl."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1227/r1764531_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sonny Styles sparks another victory, as Commanders stay alive in NFC East",
+              "url": "https://www.espn.com/nfl/story/_/id/50889784/commanders-laud-sonny-styles-fueling-upset-vikings"
+            },
+            {
+              "name": "ESPN",
+              "title": "Commanders get late stop in 17-10 win to keep Vikings from clinching",
+              "url": "http://www.espn.com/nfl/recap?gameId=401873147"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-1",
+          "headline": "Bengals Beat Colts Behind Perine's Career Day",
+          "summary": "The Cincinnati Bengals defeated the Indianapolis Colts 41-23. Running back Samaje Perine had a career-high 137 rushing yards, while Colts quarterback Anthony Richardson committed five turnovers.",
+          "whyItMatters": "The game was a significant blow to the Colts' momentum as they try to manage turnovers, while the Bengals successfully relied on a strong individual rushing performance.",
+          "explainer": "Cincinnati's 41-23 win over Indianapolis was defined by Samaje Perine's big game and the Colts' inability to hold onto the ball. Perine set a personal record with 137 rushing yards and two touchdowns. On the other side, Colts quarterback Anthony Richardson struggled, throwing and losing the ball for a total of five turnovers. The Bengals also suffered defensive setbacks during the game, as defensive end Shemar Stewart left with a knee injury and cornerback Dax Hill left with a concussion.",
+          "keyTerms": [
+            {
+              "term": "Turnover",
+              "definition": "An error where a player loses the ball to the other team, such as an interception or a fumble."
+            },
+            {
+              "term": "Rushing yards",
+              "definition": "The total number of yards gained by a player carrying the ball on the ground."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1227/r1764516_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Anthony Richardson's progress stalls in Colts' turnover-filled loss to Bengals",
+              "url": "https://www.espn.com/nfl/story/_/id/50888793/colts-qb-richardson-keep-trying-turnover-laced-loss"
+            },
+            {
+              "name": "ESPN",
+              "title": "Samaje Perine sparks Bengals' win with career performance",
+              "url": "https://www.espn.com/nfl/story/_/id/50888491/samaje-perine-sparks-bengals-win-career-performance"
+            },
+            {
+              "name": "ESPN",
+              "title": "Bengals lose Shemar Stewart, Dax Hill to injuries in Saturday's game vs. Colt",
+              "url": "https://www.espn.com/nfl/story/_/id/50887446/bengals-shemar-stewart-exits-colts-left-knee-injury"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-2",
+          "headline": "Photo Shows Broncos' Knee Down Before Fumble",
+          "summary": "A photo shows that Broncos player Pat Bryant's knee was touching the ground during a late play against the Bills. This suggests he may have been down before a fumble occurred in the Bills' 24-20 win.",
+          "whyItMatters": "This reveals a potentially incorrect call that may have changed the outcome of a close game between two teams fighting for playoff position.",
+          "explainer": "During the recent game between the Buffalo Bills and the Denver Broncos, a critical play resulted in a fumble by Broncos receiver Pat Bryant. The Bills went on to win the game 24-20. However, new photographic evidence suggests that Bryant's knee was already on the ground before he lost control of the ball. If the officials had seen this on the field, the play should have been whistled dead, meaning the Broncos would have kept possession instead of turning the ball over to the Bills.",
+          "keyTerms": [
+            {
+              "term": "Fumble",
+              "definition": "When a player drops the ball before the play is over, allowing either team to try to recover it."
+            },
+            {
+              "term": "Down by contact",
+              "definition": "A rule stating that a play ends when a player with the ball is touched by an opponent while any part of their body other than their hands or feet is on the ground."
+            }
+          ],
+          "disagreement": null,
+          "update": "Yesterday's report noted the fumble happened late; today's reports suggest photographic evidence shows the player was down before the fumble occurred.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764449_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Photo appears to show Bryant's left knee down in critical play of Broncos' loss",
+              "url": "https://www.espn.com/nfl/story/_/id/50887067/photo-shows-bryant-knee-fumble-broncos-loss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nba",
+      "title": "Sports · NBA",
+      "bricks": [
+        {
+          "id": "sports-nba-0",
+          "headline": "Pistons Suffer New Injuries to Key Players",
+          "summary": "The Detroit Pistons lost forward John Collins to an ankle injury on Saturday. Star player Cade Cunningham will also miss at least two more weeks with a knee injury.",
+          "whyItMatters": "The team must play without several of its best players, which makes it harder for them to win games.",
+          "explainer": "The Detroit Pistons are dealing with a difficult stretch as several players are currently unable to play. Cade Cunningham, a star player for the team, will be out for at least two weeks due to knee tendinopathy, a condition that causes pain and inflammation in the tissue connecting muscle to bone. Additionally, John Collins left a game early on Saturday after hurting his left ankle. These injuries put pressure on the rest of the team to step up and perform while their teammates recover.",
+          "keyTerms": [
+            {
+              "term": "Tendinopathy",
+              "definition": "A condition involving pain or swelling in the tissues that connect muscles to bones."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1227/r1764490_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Pistons' John Collins exits with ankle injury, adding to team's injury woes",
+              "url": "https://www.espn.com/nba/story/_/id/50888189/pistons-john-collins-exits-adding-team-injury-woes"
+            },
+            {
+              "name": "ESPN",
+              "title": "Pistons' Cunningham (knee) to miss at least two more weeks",
+              "url": "https://www.espn.com/nba/story/_/id/50886862/pistons-star-cade-cunningham-miss-least-two-more-weeks"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-1",
+          "headline": "Grizzlies Defeat Clippers 122-100",
+          "summary": "The Memphis Grizzlies beat the Los Angeles Clippers on Saturday. Cam Spencer scored 20 points and Taylor Hendricks scored a career-high 23 points for Memphis.",
+          "whyItMatters": "This win helps the Memphis Grizzlies improve their standing in the league while the Clippers continue to struggle.",
+          "explainer": "The Memphis Grizzlies secured a comfortable win against the Los Angeles Clippers on Saturday night with a final score of 122-100. The game highlighted strong performances from bench players, specifically Taylor Hendricks, who reached a career-high point total, and Cam Spencer, who contributed both points and assists. The Grizzlies continue to show they can win consistently even when playing in opposing arenas.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910194.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Grizzlies remain comfortable on road, cruise past Clippers 122-100",
+              "url": "http://www.espn.com/nba/recap?gameId=401910194"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-2",
+          "headline": "Gary Trent Jr. Scores Zero in Blazers Debut",
+          "summary": "Gary Trent Jr. did not score in his first game with the Portland Trail Blazers on Saturday. He recently joined the team after being released by the Milwaukee Bucks.",
+          "whyItMatters": "This is a new start for the player, though he struggled to make an impact in his first game for his new team.",
+          "explainer": "Gary Trent Jr. played his first game for the Portland Trail Blazers on Saturday following his recent release from the Milwaukee Bucks. The transition was difficult for the player, who was held scoreless during the game. Such adjustments are common for professional athletes who move to new teams mid-season with little time to prepare or travel.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Gary Trent Jr. played his first game for the Portland Trail Blazers on Saturday but did not score any points.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2017/0802/r239027_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Travel-weary Trent held scoreless in debut with Blazers",
+              "url": "https://www.espn.com/nba/story/_/id/50885757/trent-makes-blazers-debut-being-released-bucks"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-3",
+          "headline": "Bulls Rookie Caleb Wilson Returns From Injury",
+          "summary": "Chicago Bulls rookie Caleb Wilson played on Saturday after recovering from a broken hand. He scored eight points while coming off the bench.",
+          "whyItMatters": "His return gives the Bulls an extra player to help with their rotation as they continue their season.",
+          "explainer": "Caleb Wilson, a rookie for the Chicago Bulls, returned to the court on Saturday after missing time due to a broken hand. Wilson noted that he had to adjust to a new role coming off the bench, which he stated was a position he had not played since he was in middle school. The return of injured players is a major part of the NBA season, as it changes how coaches manage their lineups.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1227/r1764523_2_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bulls' Caleb Wilson shakes off rust, adjusts to bench role in return from injury",
+              "url": "https://www.espn.com/nba/story/_/id/50889353/bulls-caleb-wilson-adjusts-bench-role-return-injury"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-wnba",
+      "title": "Sports · WNBA",
+      "bricks": [
+        {
+          "id": "sports-wnba-0",
+          "headline": "New York Liberty GM Charged With Crimes",
+          "summary": "Jonathan Kolb, the general manager for the New York Liberty, was arrested. He faces charges including grand larceny following an incident with a delivery driver.",
+          "whyItMatters": "This news concerns the leadership of a professional sports team and may impact team operations.",
+          "explainer": "Jonathan Kolb, the general manager of the WNBA team New York Liberty, has been arrested by police in New York City. According to officials, he faces several criminal charges, including grand larceny, petit larceny, and criminal possession of stolen property. These charges relate to an argument with a delivery driver. A general manager is responsible for making major decisions for a team, including hiring coaches and managing players. The team has not yet announced how this will change their daily business or leadership structure.",
+          "keyTerms": [
+            {
+              "term": "General Manager",
+              "definition": "The person who manages the daily operations and player decisions for a sports team."
+            },
+            {
+              "term": "Grand Larceny",
+              "definition": "A crime involving the theft of property worth a significant amount of money."
+            }
+          ],
+          "disagreement": null,
+          "update": "This report provides further details regarding the specific charges against Jonathan Kolb.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1224/r1763799_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Liberty GM Jonathan Kolb charged in incident with delivery driver",
+              "url": "https://www.espn.com/wnba/story/_/id/50869965/liberty-gm-kolb-charged-incident-delivery-driver"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mlb",
+      "title": "Sports · MLB",
+      "bricks": [
+        {
+          "id": "sports-mlb-0",
+          "headline": "MLB Claims Financial Losses in Letter to Congress",
+          "summary": "Baseball Commissioner Rob Manfred told Congress that MLB lost money for seven years. He shared this information to support his push for a salary cap.",
+          "whyItMatters": "A salary cap could change how much teams pay players and affect the future cost of tickets or team spending.",
+          "explainer": "Major League Baseball is currently discussing its financial future with government officials. Commissioner Rob Manfred sent a letter to members of Congress stating that the league has not made a profit over the last seven years. He used these financial figures to support the idea of a salary cap, which is a rule that limits the total amount of money teams can spend on player salaries. Supporters of a cap say it keeps teams competitive, while critics argue it restricts player pay. This ongoing discussion could influence how baseball is managed and how much teams spend on their rosters in the coming years.",
+          "keyTerms": [
+            {
+              "term": "Salary cap",
+              "definition": "A rule that limits the total amount of money a team can pay its players."
+            }
+          ],
+          "disagreement": null,
+          "update": "Commissioner Rob Manfred confirmed the league's past financial losses in a letter to Congress today.",
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1103/r1740589_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Manfred, in letter to Congress, says MLB has lost money for seven years",
+              "url": "https://www.espn.com/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-1",
+          "headline": "Former MLB MVP Bobby Shantz Dies at 101",
+          "summary": "Bobby Shantz has passed away at the age of 101. He was a three-time All-Star and won the American League Most Valuable Player award in 1952.",
+          "whyItMatters": "This marks the loss of a historic figure who was the last surviving member of the Philadelphia Athletics team.",
+          "explainer": "Bobby Shantz was a professional baseball player who gained fame for his performance on the mound. In 1952, he earned the American League's Most Valuable Player (MVP) award for his outstanding contributions to his team. Throughout his career, he was named an All-Star three times, an honor given to the best players in the league. Beyond his personal achievements, Shantz was the last living player to have played for the Philadelphia Athletics before the team moved to a different city. His passing at 101 years old is a significant moment for baseball historians and fans of the sport's history.",
+          "keyTerms": [
+            {
+              "term": "MVP",
+              "definition": "Short for Most Valuable Player, this is an award given to the top player in a league each year."
+            },
+            {
+              "term": "All-Star",
+              "definition": "A player selected to represent their league in a special game featuring the best talent in baseball."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2015/0522/mlb_a_glove01jr_B_1296x729.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bobby Shantz, 1952 AL MVP and 3-time All-Star, dies at 101",
+              "url": "https://www.espn.com/mlb/story/_/id/50869539/bobby-shantz-1952-al-mvp-3-all-star-dies-101"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nhl",
+      "title": "Sports · NHL",
+      "bricks": [
+        {
+          "id": "sports-nhl-0",
+          "headline": "Alex Tuch Scores Hat Trick for Washington Capitals",
+          "summary": "Forward Alex Tuch scored three goals in a 6-4 win against the Columbus Blue Jackets. It was his fifth game with multiple goals this season.",
+          "whyItMatters": "This performance helps the Capitals secure a win in the standings.",
+          "explainer": "A hat trick occurs in hockey when a single player scores three goals in one game. Alex Tuch, a veteran forward, achieved this feat during the Capitals' victory over the Columbus Blue Jackets. Since joining the team in the offseason, Tuch has been a consistent scorer, marking his fifth multi-goal game. These individual efforts are important for the team's overall success as they work to gain points in their division and qualify for the playoffs. The win adds to the Capitals' record during the competitive regular season.",
+          "keyTerms": [
+            {
+              "term": "Hat trick",
+              "definition": "When a single player scores three goals in one game."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1227/r1764532_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "'Lucky to have him': Tuch posts hat trick as Capitals outlast Blue Jackets",
+              "url": "https://www.espn.com/nhl/story/_/id/50889697/alex-tuch-authors-fifth-multi-goal-game-capitals-victory"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-1",
+          "headline": "Calgary Flames Defeat Vancouver Canucks 2-1",
+          "summary": "Simon Nemec recorded a goal and an assist to lead the Calgary Flames past the Vancouver Canucks. Goaltender Dustin Wolf stopped 23 shots to help secure the win.",
+          "whyItMatters": "This result changes the standings for both teams in the Pacific Division.",
+          "explainer": "The Calgary Flames earned a victory against the Vancouver Canucks with a final score of 2-1. Simon Nemec played a key role by contributing to both of his team's goals, while goalie Dustin Wolf defended the net by saving 23 shots. Wins like these are important for teams looking to improve their position in the NHL standings. Consistent play from key players like Nemec and reliable goaltending are essential for teams attempting to make a deep run into the post-season.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401893002.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Simon Nemec has a goal and an assist, Flames beat the Canucks 2-1",
+              "url": "http://www.espn.com/nhl/recap?gameId=401893002"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cfb",
+      "title": "Sports · College Football",
+      "bricks": [
+        {
+          "id": "sports-cfb-0",
+          "headline": "College teams win final bowl games",
+          "summary": "Several college football teams finished their seasons with bowl game victories. Illinois defeated North Carolina, Northwestern beat Virginia, and UCF ended Minnesota's long winning streak in bowl games.",
+          "whyItMatters": "These results help define the success of each team's season and the reputation of their programs for fans and recruits.",
+          "explainer": "Bowl games are postseason matchups in college football that take place after the regular season concludes. They serve as a reward for teams that meet certain win requirements. Some bowls have long histories or specific traditions, like the Duke's Mayo Bowl, where the winning coach receives a celebratory dousing of mayonnaise. These games provide an opportunity for seniors to play their final collegiate matches and for younger players to gain experience before the next season begins. Wins and losses in these games contribute to a team's final record and national ranking, helping set the stage for the following year.",
+          "keyTerms": [
+            {
+              "term": "Bowl game",
+              "definition": "A postseason game played by college football teams to conclude their season."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764458_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Illinois tops North Carolina in Duke's Bowl as Bielema, family get mayo bath",
+              "url": "https://www.espn.com/college-football/story/_/id/50887552/illinois-tops-unc-duke-bowl-bielema-family-get-mayo-bath"
+            },
+            {
+              "name": "ESPN",
+              "title": "Northwestern's defense stops Virginia in Pinstripe Bowl win",
+              "url": "https://www.espn.com/college-football/story/_/id/50886318/northwestern-stout-defense-stop-virginia-pinstripe-bowl"
+            },
+            {
+              "name": "ESPN",
+              "title": "Marriott gets his points, UCF ends Minnesota's 9-game bowl winning streak at Cactus Bowl",
+              "url": "http://www.espn.com/ncf/recap?gameId=401874422"
+            },
+            {
+              "name": "ESPN",
+              "title": "Minnesota sees nine-game bowl win streak snapped in Cactus Bowl",
+              "url": "https://www.espn.com/college-football/story/_/id/50874666/minnesota-bowl-win-streak-cactus-bowl"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-1",
+          "headline": "More players plan to enter transfer portal",
+          "summary": "Additional college football players, including Maryland quarterback Malik Washington and Alabama cornerback Dijon Lee Jr., announced plans to enter the transfer portal. The portal allows athletes to move to different schools to continue their playing careers.",
+          "whyItMatters": "The movement of players affects team rosters, future game strategies, and how schools build their lineups for the upcoming season.",
+          "explainer": "The transfer portal is a digital system where college athletes put their names to signal they are looking to move to a different university. Once a player enters the portal, other schools are allowed to contact them to discuss recruitment. This process has become common in college sports, allowing players to seek better playing time, academic opportunities, or different coaching environments. It significantly changes how teams manage their rosters from year to year, as coaches must constantly adjust their plans to replace departing players while scouting those who are looking for a new program.",
+          "keyTerms": [
+            {
+              "term": "Transfer portal",
+              "definition": "A digital tool that allows college athletes to officially declare their intent to change schools."
+            }
+          ],
+          "disagreement": null,
+          "update": "More players are joining the list of those planning to transfer, including quarterback Malik Washington and cornerback Dijon Lee Jr.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2025/1214/r1589052_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: QB Malik Washington set to enter portal, tells Terps he's transferring",
+              "url": "https://www.espn.com/college-football/story/_/id/50891673/sources-maryland-qb-malik-washington-set-transfer-portal"
+            },
+            {
+              "name": "ESPN",
+              "title": "Sources: CB Dijon Lee Jr. to enter transfer portal after two seasons at Alabama",
+              "url": "https://www.espn.com/college-football/story/_/id/50875719/cb-dijon-lee-jr-enter-transfer-portal-two-seasons-alabama"
+            },
+            {
+              "name": "ESPN",
+              "title": "Tracking the best available players planning to transfer",
+              "url": "https://www.espn.com/college-football/story/_/id/50820621/transfer-portal-best-available-players"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-2",
+          "headline": "Key players decide on 2027 season",
+          "summary": "Several college football players announced their plans for the 2027 season. Indiana wide receiver Nick Marsh declared for the NFL draft, while Wisconsin quarterback Colton Joseph and Iowa players Kade Pieper and Zach Lutmer decided to return to their teams.",
+          "whyItMatters": "Team strength for next year changes significantly based on whether top athletes decide to turn professional or keep playing in college.",
+          "explainer": "After a season ends, college players must choose whether to stay with their current team or enter the NFL draft to try and play professionally. If a player enters the draft and is selected, they can no longer play college football. Some choose to return for another year to improve their skills or finish their education. These decisions are major factors for coaches and fans, as they determine which leaders and top talents will be on the field when the new season starts.",
+          "keyTerms": [
+            {
+              "term": "NFL Draft",
+              "definition": "An annual event where professional football teams select eligible players from college teams to join their squads."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1227/r1764479_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "All-Big Ten wide receiver Nick Marsh leaves Indiana, declares for NFL draft",
+              "url": "https://www.espn.com/college-football/story/_/id/50887926/indiana-nick-marsh-leaves-hoosiers-declares-nfl-draft"
+            },
+            {
+              "name": "ESPN",
+              "title": "Sources: Wisconsin, Colton Joseph reach deal for '27 season",
+              "url": "https://www.espn.com/college-football/story/_/id/50884502/sources-wisconsin-colton-joseph-reach-deal-27-season"
+            },
+            {
+              "name": "ESPN",
+              "title": "Iowa OL Pieper, DB Lutmer announce returns for 2027 season",
+              "url": "https://www.espn.com/nfl/story/_/id/50879376/iowa-ol-pieper-db-lutmer-announce-returns-2027-season"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cbb",
+      "title": "Sports · College Basketball",
+      "bricks": [
+        {
+          "id": "sports-cbb-0",
+          "headline": "Villanova basketball player arrested after high-speed chase",
+          "summary": "Villanova basketball player Devin Royal was arrested in Ohio. Police say he drove at speeds up to 143 mph. He faces several criminal charges after the event.",
+          "whyItMatters": "This incident affects the Villanova basketball team's roster availability and student-athlete conduct standards.",
+          "explainer": "Devin Royal, a forward for the Villanova University men's basketball team, was arrested in Ohio following a police chase. According to reports, the pursuit involved speeds reaching 143 mph. Royal currently faces multiple criminal charges as a result of the incident. In college sports, such legal issues often lead to internal school investigations or disciplinary actions that determine whether a player can continue to practice or compete with their team. The university has not yet released specific details on how this will impact Royal's future with the basketball program.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "He faces charges following a 143 mph police chase in Ohio.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763644_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Villanova's Devin Royal arrested after 143 mph police chase in Ohio",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50867632/villanova-royal-arrested-felony-misdemeanor-charges"
+            }
+          ]
+        },
+        {
+          "id": "sports-cbb-1",
+          "headline": "Texas A&M hires new athletic director David Benedict",
+          "summary": "Texas A&M University is hiring David Benedict to be its next athletic director. Benedict moves to the school after working as the athletic director for UConn.",
+          "whyItMatters": "The athletic director makes key decisions for a university's sports teams, including hiring coaches and managing budgets.",
+          "explainer": "Texas A&M has appointed David Benedict as its new athletic director. Benedict previously held the same position at the University of Connecticut (UConn), where he oversaw the athletic department's operations. An athletic director is responsible for leading all sports programs at a university, handling coaching staff decisions, overseeing facility upgrades, and managing athletic department finances. This move is significant for Texas A&M as it looks to shape the future of its competitive programs within its athletic conference.",
+          "keyTerms": [
+            {
+              "term": "Athletic Director",
+              "definition": "The person in charge of all sports programs at a college or university."
+            }
+          ],
+          "disagreement": null,
+          "update": "Texas A&M officially hired David Benedict to lead its athletic department.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/0518/r1659755_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Texas A&M hiring UConn athletic director David Benedict as new AD",
+              "url": "https://www.espn.com/college-sports/story/_/id/50867692/sources-texas-hiring-uconn-ad-david-benedict"
+            }
+          ]
+        },
+        {
+          "id": "sports-cbb-2",
+          "headline": "UCLA coach criticizes new international player law",
+          "summary": "UCLA coach Mick Cronin spoke out against the Protect College Sports Act. He believes the law is unfair because it limits how many international players can be on a team.",
+          "whyItMatters": "This law could change how college teams recruit players from other countries, potentially impacting team diversity and talent levels.",
+          "explainer": "UCLA men's basketball coach Mick Cronin has publicly criticized the Protect College Sports Act. This legislation proposes a 20% limit on the number of international student-athletes allowed on college rosters. Cronin stated that he believes this rule is discriminatory. The debate over this act centers on how colleges should balance domestic and international recruitment, and whether government limits on roster composition affect the competitiveness and fairness of college athletics.",
+          "keyTerms": [
+            {
+              "term": "Protect College Sports Act",
+              "definition": "Proposed legislation that includes rules about how many international players can join a college sports team."
+            }
+          ],
+          "disagreement": null,
+          "update": "Coach Mick Cronin is voicing his opposition to the proposed law that would cap international players on rosters.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763614_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "UCLA coach Mick Cronin rips 'discriminatory' Protect College Sports Act",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50867017/ucla-coach-rips-discriminatory-protect-college-sports-act"
+            }
+          ]
+        },
+        {
+          "id": "sports-cbb-3",
+          "headline": "College basketball players out with hand injuries",
+          "summary": "Two college basketball players are sidelined due to hand injuries. UConn guard Silas Demary Jr. needs surgery, and Marquette guard Nigel James Jr. is out through the holidays.",
+          "whyItMatters": "Injuries to key players can change a team's strategy and chances of winning games during the season.",
+          "explainer": "Two major college basketball programs are dealing with injuries to their backcourt players. Silas Demary Jr. from UConn will undergo surgery on his left hand and is expected to miss at least four to six weeks. Marquette’s point guard Nigel James Jr. is also sidelined with a right hand injury. These absences force coaches to rely on bench players and change their rotations until the injured athletes have recovered and been cleared by medical staff to return to the court.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Silas Demary Jr. is scheduled for surgery and will be out for several weeks.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1223/r1763589_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "UConn's Silas Demary Jr. set for hand surgery, out at least 4-6 weeks",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50866480/uconn-silas-demary-jr-suffers-hand-injury-practice"
+            },
+            {
+              "name": "ESPN",
+              "title": "Marquette's Nigel James out with right hand injury",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50868721/marquette-nigel-james-right-hand-injury"
+            }
+          ]
+        },
+        {
+          "id": "sports-cbb-4",
+          "headline": "Keyshawn Hall leads St. John's past Seton Hall",
+          "summary": "Keyshawn Hall scored 39 points and had 10 rebounds to help No. 14 St. John's beat Seton Hall. The final score of the game was 75-68.",
+          "whyItMatters": "This win keeps St. John's competitive in the national rankings as the season moves toward conference play.",
+          "explainer": "In a recent college basketball game, No. 14 St. John's defeated Seton Hall with a score of 75-68. The standout performance came from Keyshawn Hall, who recorded a double-double with 39 points and 10 rebounds. A double-double occurs when a player reaches double digits in two statistical categories, such as points and rebounds, in a single game. This win is important for St. John's as they maintain their position in the rankings.",
+          "keyTerms": [
+            {
+              "term": "Double-double",
+              "definition": "When a player gets 10 or more in two statistics like points and rebounds in one game."
+            }
+          ],
+          "disagreement": null,
+          "update": "St. John's secured a 75-68 victory over Seton Hall.",
+          "importance": 3,
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920577.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Keyshawn Hall has 39 points and 10 rebounds to help No. 14 St. John’s beat Seton Hall",
+              "url": "http://www.espn.com/ncb/recap?gameId=401920577"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-epl",
+      "title": "Sports · Premier League",
+      "bricks": [
+        {
+          "id": "sports-epl-0",
+          "headline": "Manchester United Hopes for Change in January",
+          "summary": "Manchester United remains at the bottom of the table as they prepare for a new match. Manager Mauricio Pochettino said any players signed in January must make an immediate impact to help the struggling team.",
+          "whyItMatters": "The team's performance affects the morale of its fanbase and its future standing in the league.",
+          "explainer": "Manchester United is currently in last place in the Premier League. This is a difficult position that puts pressure on the club's leadership and players. During the January transfer window, teams have a chance to buy or trade for new players to improve their squads. Manager Mauricio Pochettino has made it clear that he is only looking for players who can perform well right away. The team is also dealing with rumors about star forward Marcus Rashford potentially moving to another club, adding to the uncertainty surrounding the roster during this important part of the season.",
+          "keyTerms": [
+            {
+              "term": "Transfer window",
+              "definition": "A set period of time when soccer teams can buy or trade players from other teams."
+            },
+            {
+              "term": "Table",
+              "definition": "The list showing the ranking of teams based on how many games they have won or lost."
+            }
+          ],
+          "disagreement": null,
+          "update": "Manchester United is preparing to play Nottingham Forest while facing continued pressure to improve their position.",
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1227/r1764577_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Premier League live updates: Struggling Man United host Forest after Chelsea win",
+              "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal"
+            },
+            {
+              "name": "ESPN",
+              "title": "Transfer rumors, news: Man United's Marcus Rashford to join Harry Kane at Bayern?",
+              "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius"
+            },
+            {
+              "name": "ESPN",
+              "title": "Mauricio Pochettino: Any Man United arrivals in January must 'perform' right away",
+              "url": "https://www.espn.com/soccer/story/_/id/50884162/man-united-january-transfer-window-pochettino-signings"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-1",
+          "headline": "Liverpool Draws with Hull City on Boxing Day",
+          "summary": "Liverpool tied 1-1 against Hull City after a referee decision caused frustration. Manager Andoni Iraola said the call was a mistake, while player Joe Gomez expressed confusion about the rules.",
+          "whyItMatters": "This draw impacts Liverpool's place in the league standings and how points are distributed.",
+          "explainer": "During a game on Boxing Day, Liverpool was held to a 1-1 draw by Hull City. A key moment occurred when Liverpool player Joe Gomez was kept waiting on the sidelines by the referee before being allowed to return to the field. During that time, Hull City scored the goal that led to the tie. Liverpool's manager, Andoni Iraola, called this a mistake by the officials, and Gomez said he was unclear about how those rules are being applied. This result is significant because it halted Liverpool's progress in the standings.",
+          "keyTerms": [
+            {
+              "term": "Boxing Day",
+              "definition": "A day after Christmas that is traditionally a busy day for professional soccer games in England."
+            }
+          ],
+          "disagreement": "There is a disagreement between the team's perspective that the referee made an error and the official game result which stands as a draw.",
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764434_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Liverpool boss Andoni Iraola blasts referee 'mistake' leading to Hull equaliser",
+              "url": "https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city"
+            },
+            {
+              "name": "ESPN",
+              "title": "Liverpool's Joe Gomez on controversial Hull goal: 'Don't know the rules at this point'",
+              "url": "https://www.espn.com/soccer/story/_/id/50886428/joe-gomez-liverpool-hull"
+            },
+            {
+              "name": "ESPN",
+              "title": "Hull maintain unbeaten home record, hold Liverpool to 1-1 draw",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401878733"
+            },
+            {
+              "name": "ESPN",
+              "title": "Premier League recap: Liverpool settle for draw at Hull; Spurs best Bournemouth",
+              "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-2",
+          "headline": "Man City Wins Despite Goalkeeper Error",
+          "summary": "Manchester City beat Newcastle 2-1, but manager Enzo Maresca is considering replacing goalkeeper Gianluigi Donnarumma. Donnarumma made a mistake that allowed Newcastle to tie the game before City eventually won.",
+          "whyItMatters": "The team's ability to compete for trophies depends on consistency from key players like the goalkeeper.",
+          "explainer": "Manchester City won their recent game against Newcastle 2-1 with a late goal. However, the victory was complicated by an error from their goalkeeper, Gianluigi Donnarumma, which resulted in a goal for the opponent. Manager Enzo Maresca has said he might drop the goalkeeper for future games because the team needs to be more consistent to compete for league titles. The manager noted that the team has not been performing as well as they did at the start of the season.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764443_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Enzo Maresca says he will consider dropping Gianluigi Donnarumma after Newcastle error",
+              "url": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man City overcome Newcastle United despite latest Gianluigi Donnarumma error",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401878732"
+            },
+            {
+              "name": "ESPN",
+              "title": "Enzo Maresca: Man City need to recover early-season form to challenge for trophies",
+              "url": "https://www.espn.com/soccer/story/_/id/50875022/enzo-maresca-man-city-recover-form-challenge-arsenal"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-3",
+          "headline": "Everton Faces Pressure After Home Defeat",
+          "summary": "Everton lost 2-0 to Sunderland, extending their winless streak to seven games. Manager David Moyes said he is used to hearing fans chant for him to be fired.",
+          "whyItMatters": "The poor performance puts the manager's job security at risk and increases the chance of the club falling lower in the league.",
+          "explainer": "Everton is currently struggling, having gone seven games without a victory. Their latest defeat was a 2-0 loss at home to Sunderland. Some fans at the stadium chanted for the manager, David Moyes, to be sacked. Moyes stated that he is accustomed to this type of reaction from supporters during difficult times for the team. The club is currently under pressure to find a way to win and move away from the bottom of the league standings.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764347_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "David Moyes brushes off sacking chants from Everton fans: 'Used to it'",
+              "url": "https://www.espn.com/soccer/story/_/id/50885552/david-moyes-everton-premier-league-sack"
+            },
+            {
+              "name": "ESPN",
+              "title": "Everton's woes continue after 2-0 home defeat to Sunderland",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401879197"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-4",
+          "headline": "Premier League to Stop Unlicensed Betting Sponsorships",
+          "summary": "The Premier League will end all sponsorship deals with betting companies that do not have a license. This rule takes effect at the start of the next season.",
+          "whyItMatters": "This change affects how clubs earn money and aims to change how gambling is presented in sports.",
+          "explainer": "The British government and the Premier League have decided to limit gambling advertisements in sports. Starting next season, teams will no longer be allowed to have sponsorship deals with betting companies that lack a proper license. This is a policy change meant to address concerns about the impact of gambling on society. Clubs will have to find new partners for their sponsorships to replace the money that came from these unlicensed betting firms.",
+          "keyTerms": [
+            {
+              "term": "Sponsorship",
+              "definition": "An agreement where a company pays a team to display its name or logo in exchange for advertising."
+            }
+          ],
+          "disagreement": null,
+          "update": "This follows an earlier announcement regarding the league's plan to phase out betting partnerships.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1226/r1764285_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Premier League to end sponsorship deals with unlicensed betting firms",
+              "url": "https://www.espn.com/soccer/story/_/id/50883751/premier-league-unlicensed-betting-firms-sponsors"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-laliga",
+      "title": "Sports · La Liga",
+      "bricks": []
+    },
+    {
+      "id": "sports-bundesliga",
+      "title": "Sports · Bundesliga",
+      "bricks": [
+        {
+          "id": "sports-bundesliga-0",
+          "headline": "Bayern Munich Eyes Marcus Rashford",
+          "summary": "Bayern Munich is reportedly interested in Manchester United player Marcus Rashford. The club is considering a possible move for the forward in January.",
+          "whyItMatters": "A player move like this could change how the team performs during the second half of the Bundesliga season.",
+          "explainer": "In soccer, teams often try to sign new players during a specific time called a transfer window. This happens in January and again in the summer. Bayern Munich, one of the top clubs in the German Bundesliga, is looking at adding new talent to their roster. By watching Marcus Rashford, who currently plays in England, Bayern is hoping to improve their attack on the field. If a deal happens, it would mean Rashford leaves his current club to play for Bayern in Germany for the rest of the season and beyond.",
+          "keyTerms": [
+            {
+              "term": "Transfer window",
+              "definition": "A set period of time when soccer clubs can buy or trade players from other teams."
+            },
+            {
+              "term": "Forward",
+              "definition": "A player whose main job is to try and score goals for their team."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1220/r1762353_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Transfer rumors, news: Man United's Marcus Rashford to join Harry Kane at Bayern?",
+              "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-seriea",
+      "title": "Sports · Serie A",
+      "bricks": []
+    },
+    {
+      "id": "sports-ligue1",
+      "title": "Sports · Ligue 1",
+      "bricks": []
+    },
+    {
+      "id": "sports-f1",
+      "title": "Sports · Formula 1",
+      "bricks": []
+    },
+    {
+      "id": "sports-tennis",
+      "title": "Sports · Tennis",
+      "bricks": []
+    },
+    {
+      "id": "sports-golf",
+      "title": "Sports · Golf",
+      "bricks": [
+        {
+          "id": "sports-golf-0",
+          "headline": "Tiger Woods Plans 2027 PGA Tour Season",
+          "summary": "Tiger Woods plans to use a special career exemption to play in the 2027 PGA Tour. This choice allows him to keep his spot and compete in more tournaments.",
+          "whyItMatters": "Golf fans will have more opportunities to watch one of the sport's most famous players compete in major tournaments.",
+          "explainer": "Tiger Woods has decided to use a career money exemption for the 2027 golf season. A career money exemption is a rule that allows players who have won a large amount of money over their careers to keep their PGA Tour status, even if their recent performance rankings are low. This rule helps veteran players who may have dealt with injuries or missed time stay on the tour. By using this status, Woods ensures he remains eligible to enter future tournaments. This move indicates that Woods intends to keep playing competitively despite recent health struggles, giving fans more chances to see him on the course.",
+          "keyTerms": [
+            {
+              "term": "Exemption",
+              "definition": "A special permission that allows a player to join a tournament without meeting all standard requirements."
+            },
+            {
+              "term": "PGA Tour",
+              "definition": "The main organization that runs professional golf tournaments for men in North America."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1202/r1754450_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Tiger Woods to use exemption in '27, opening the door for more tournament play",
+              "url": "https://www.espn.com/golf/story/_/id/50868735/tiger-use-exemption-27-possibly-play-more-tournaments"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
