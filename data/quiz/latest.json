@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-27T16:23:22.175Z",
-  "weekEnding": "2026-12-27",
+  "generatedAt": "2026-12-28T20:10:55.725Z",
+  "weekEnding": "2026-12-28",
   "questions": [
     {
+      "storyId": "top-world-0",
+      "question": "What Cuban facility did President Trump say the U.S. military targeted in a precision strike?",
+      "options": [
+        "A nuclear research center",
+        "A naval shipyard and drone facility",
+        "An army training camp",
+        "An international airport"
+      ],
+      "answer": 1,
+      "explanation": "President Trump stated that the U.S. military carried out a precision strike on a Cuban naval shipyard and drone facility."
+    },
+    {
       "storyId": "politics-world-0",
-      "question": "What did the Kremlin decide about the proposed two-week extension for the Christmas ceasefire with Ukraine?",
+      "question": "How long was the Christmas truce agreed upon between Ukraine and Russia?",
       "options": [
-        "It accepted the plan",
-        "It rejected the request",
-        "It wanted a longer break",
-        "It did not respond"
+        "24 hours",
+        "48 hours",
+        "One week",
+        "Two weeks"
       ],
       "answer": 1,
-      "explanation": "Russian officials dismissed the calls from Ukraine and European leaders to extend the holiday truce."
-    },
-    {
-      "storyId": "region-africa-1",
-      "question": "How many soldiers from Chad were killed in the fight against Boko Haram militants?",
-      "options": [
-        "200",
-        "56",
-        "100",
-        "12"
-      ],
-      "answer": 1,
-      "explanation": "The Chadian military reported that 56 of their soldiers were killed during the attack."
-    },
-    {
-      "storyId": "region-latam-0",
-      "question": "Where did the United States send hundreds of troops recently?",
-      "options": [
-        "Guantanamo Bay",
-        "Venezuela",
-        "Panama",
-        "Mexico"
-      ],
-      "answer": 0,
-      "explanation": "The United States deployed hundreds of troops to its military base at Guantanamo Bay, Cuba."
-    },
-    {
-      "storyId": "politics-us-0",
-      "question": "What kind of new bill does President Trump plan to sign regarding China?",
-      "options": [
-        "A deal to build more houses",
-        "A limit on computer chip sales",
-        "A plan to start a new war",
-        "A new tax on all food"
-      ],
-      "answer": 1,
-      "explanation": "The president plans to sign a law that restricts the sale of advanced computer chips to China."
+      "explanation": "A 48-hour ceasefire between Ukraine and Russia began for Christmas."
     },
     {
       "storyId": "region-mideast-0",
-      "question": "What was the result of the meeting between President Trump and Israel's new leader?",
+      "question": "Who is the newly appointed Prime Minister of Israel mentioned in recent leadership news?",
       "options": [
-        "They decided to attack Iran",
-        "Oil prices went up",
-        "Oil prices dropped",
-        "They ended all military aid"
+        "Gadi Eisenkot",
+        "Benjamin Netanyahu",
+        "Yair Lapid",
+        "Naftali Bennett"
       ],
-      "answer": 2,
-      "explanation": "Global oil prices dropped after President Trump said there were no immediate plans for military action against Iran."
+      "answer": 0,
+      "explanation": "Israel's new government is led by Prime Minister Gadi Eisenkot."
+    },
+    {
+      "storyId": "region-africa-1",
+      "question": "Which militant group attacked a Chadian military patrol near the Niger border, resulting in many deaths?",
+      "options": [
+        "Al-Shabaab",
+        "Boko Haram",
+        "ISIS",
+        "M23"
+      ],
+      "answer": 1,
+      "explanation": "Militants from the group Boko Haram attacked a Chadian military patrol in the Lake Chad region."
+    },
+    {
+      "storyId": "politics-us-0",
+      "question": "For how many more months did the United States and China agree to extend their trade deal truce?",
+      "options": [
+        "Three months",
+        "Six months",
+        "One year",
+        "Two years"
+      ],
+      "answer": 1,
+      "explanation": "The United States and China agreed to extend their trade deal for six more months."
     }
   ]
 }
