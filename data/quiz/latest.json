@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-28T20:10:55.725Z",
-  "weekEnding": "2026-12-28",
+  "generatedAt": "2026-12-29T17:30:26.813Z",
+  "weekEnding": "2026-12-29",
   "questions": [
     {
       "storyId": "top-world-0",
-      "question": "What Cuban facility did President Trump say the U.S. military targeted in a precision strike?",
+      "question": "What did the United States military strike in Cuba?",
       "options": [
-        "A nuclear research center",
         "A naval shipyard and drone facility",
-        "An army training camp",
-        "An international airport"
+        "A large public park in Havana",
+        "A government office building",
+        "A private farm near the coast"
       ],
-      "answer": 1,
-      "explanation": "President Trump stated that the U.S. military carried out a precision strike on a Cuban naval shipyard and drone facility."
+      "answer": 0,
+      "explanation": "The U.S. military launched airstrikes against a naval shipyard and drone facility in Havana, Cuba."
     },
     {
       "storyId": "politics-world-0",
-      "question": "How long was the Christmas truce agreed upon between Ukraine and Russia?",
+      "question": "Which group's leader was killed by an Israeli strike in Lebanon?",
       "options": [
-        "24 hours",
-        "48 hours",
-        "One week",
-        "Two weeks"
+        "The United Nations",
+        "Hezbollah",
+        "A peaceful protest group",
+        "A local school board"
       ],
       "answer": 1,
-      "explanation": "A 48-hour ceasefire between Ukraine and Russia began for Christmas."
-    },
-    {
-      "storyId": "region-mideast-0",
-      "question": "Who is the newly appointed Prime Minister of Israel mentioned in recent leadership news?",
-      "options": [
-        "Gadi Eisenkot",
-        "Benjamin Netanyahu",
-        "Yair Lapid",
-        "Naftali Bennett"
-      ],
-      "answer": 0,
-      "explanation": "Israel's new government is led by Prime Minister Gadi Eisenkot."
+      "explanation": "Israel killed a senior Hezbollah military commander in a strike near Beirut."
     },
     {
       "storyId": "region-africa-1",
-      "question": "Which militant group attacked a Chadian military patrol near the Niger border, resulting in many deaths?",
+      "question": "How many Chadian soldiers were reported killed in the fight with Boko Haram?",
       "options": [
-        "Al-Shabaab",
-        "Boko Haram",
-        "ISIS",
-        "M23"
+        "5",
+        "20",
+        "56",
+        "200"
       ],
-      "answer": 1,
-      "explanation": "Militants from the group Boko Haram attacked a Chadian military patrol in the Lake Chad region."
+      "answer": 2,
+      "explanation": "The army reported that 56 Chadian soldiers were killed during the fight with militants."
     },
     {
-      "storyId": "politics-us-0",
-      "question": "For how many more months did the United States and China agree to extend their trade deal truce?",
+      "storyId": "economy-world-0",
+      "question": "What website is being investigated for suspicious betting on the Cuba strikes?",
       "options": [
-        "Three months",
-        "Six months",
-        "One year",
-        "Two years"
+        "Polymarket",
+        "Google",
+        "Amazon",
+        "Wikipedia"
+      ],
+      "answer": 0,
+      "explanation": "Investigators are looking into suspicious betting activity on a platform called Polymarket."
+    },
+    {
+      "storyId": "politics-world-0",
+      "question": "How long was the ceasefire between Russia and Ukraine supposed to last?",
+      "options": [
+        "One week",
+        "48 hours",
+        "One month",
+        "One year"
       ],
       "answer": 1,
-      "explanation": "The United States and China agreed to extend their trade deal for six more months."
+      "explanation": "The ceasefire between Russia and Ukraine was intended to last for 48 hours."
     }
   ]
 }

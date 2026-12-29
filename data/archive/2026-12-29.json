@@ -1,0 +1,1885 @@
+{
+  "version": 1,
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T17:30:24.975Z",
+  "model": "gemini-3.1-flash-lite, gemini-3.5-flash-lite",
+  "categories": [
+    {
+      "id": "top-world",
+      "title": "Top Stories · World",
+      "bricks": [
+        {
+          "id": "top-world-0",
+          "headline": "US Strikes Cuba, Global Leaders Call for Diplomacy",
+          "summary": "Following U.S. airstrikes on a Cuban naval facility, the UN Security Council is holding an emergency meeting. President Trump claims the strikes protect the U.S., while global leaders and officials warn against further escalation.",
+          "whyItMatters": "This military action significantly raises regional tensions and carries risks for global diplomatic stability and potential market instability.",
+          "explainer": "The U.S. launched military strikes against a naval shipyard and drone facility in Havana, Cuba, citing a growing military threat to the American homeland. President Donald Trump described the operation as a success, though his administration has not clarified its long-term goals or next steps. The move has faced widespread international criticism, with the United Nations calling for an emergency session to address the violation of international law. Meanwhile, misinformation, including AI-generated videos of the attack, has spread online. In the U.S., reactions are split, particularly within the Cuban American community, while observers question unusual financial activity related to the strikes on betting markets.",
+          "keyTerms": [
+            {
+              "term": "Airstrike",
+              "definition": "An attack carried out by military aircraft using missiles or bombs."
+            },
+            {
+              "term": "Diplomacy",
+              "definition": "The profession or activity of managing international relations through discussions and negotiations."
+            },
+            {
+              "term": "UN Security Council",
+              "definition": "A major part of the United Nations responsible for maintaining international peace and security."
+            }
+          ],
+          "disagreement": "The U.S. claims the strikes were necessary for national security, while the Cuban government and international observers argue the attack violates international law.",
+          "update": "The UN Security Council is meeting today, while social media platforms struggle with AI-generated misinformation about the event.",
+          "importance": 10,
+          "image": "https://i.guim.co.uk/img/media/6a21e5a51ddb990e1e58e55c0ba5b2e359e80aca/566_130_4613_3690/master/4613.jpg?width=140&quality=85&auto=format&fit=max&s=054229a673cf148a2f04729b59214a0b",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live",
+              "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Why is Trump doubling down on the Monroe Doctrine now?",
+              "url": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Protests erupt across US against attack on Cuba",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "How the rivalry between the US and Cuba began",
+              "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Burnham stops short of saying US breached international law with strikes on Cuba",
+              "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband"
+            },
+            {
+              "name": "BBC News",
+              "title": "US strike on Havana in maps and images",
+              "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
+              "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
+              "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
+              "url": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "What ties does Cuba have to Russia and China, and could they act?",
+              "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+              "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code"
+            },
+            {
+              "name": "DW",
+              "title": "Fact check: Old videos falsely linked to US attack on Cuba",
+              "url": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-world-4025-rdf"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "In Miami, US strikes on Cuba draw mixed emotions",
+              "url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+              "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+            },
+            {
+              "name": "The Guardian",
+              "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
+              "url": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks"
+            },
+            {
+              "name": "NPR",
+              "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+              "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
+            },
+            {
+              "name": "NPR",
+              "title": "Morning news brief",
+              "url": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief"
+            }
+          ]
+        },
+        {
+          "id": "top-world-1",
+          "headline": "Violence and Storms Threaten Families in Gaza",
+          "summary": "At least 85 people have died in Gaza since Israel's new leadership took power. Heavy winter storms are now flooding tents, leaving thousands of families in danger.",
+          "whyItMatters": "The combination of ongoing conflict and extreme weather creates a critical safety and humanitarian crisis for civilians living in Gaza.",
+          "explainer": "The conflict in Gaza continues as the death toll rises following military operations under the new Israeli leadership. Beyond the violence, winter storms have begun to hit the region, flooding temporary tent camps where thousands of displaced families seek shelter. Local emergency committees have warned that these conditions pose an extreme danger to the safety and health of the population as they struggle to survive in damaged or inadequate housing.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/3ac05992266094b0bfba72bcf7d0f70607a9051b/480_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=3e75ba2b629aae60e6b1509fa2a96fce",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Death toll keeps rising in Gaza despite Israel’s change of leadership",
+              "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Gaza photographer: Wedding photos become reminders of life cut short",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Gaza tents flood as officials warn storm poses ‘extreme danger’",
+              "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-2",
+          "headline": "Severe Storms and Fires Affect US Regions",
+          "summary": "Powerful storms have caused power outages and flooding across the eastern United States. Meanwhile, residents in Hawaii are under mandatory evacuation orders due to a fast-moving brush fire.",
+          "whyItMatters": "These disasters pose an immediate threat to the safety, electricity, and homes of thousands of people in the affected areas.",
+          "explainer": "A series of winter storms has moved across the U.S. East Coast, leading to widespread power outages and road flooding after earlier severe weather. At the same time, Hawaii's Big Island is facing an out-of-control brush fire that has grown to 400 acres. The flames reached areas near residences, forcing authorities to issue mandatory evacuations to ensure the safety of those living in the fire's path.",
+          "keyTerms": [
+            {
+              "term": "Brush fire",
+              "definition": "A fire that burns through dry grass, shrubs, and bushes, often spreading quickly in windy conditions."
+            }
+          ],
+          "disagreement": null,
+          "update": "The East Coast continues to struggle with the aftermath of severe storms while Hawaii faces a new emergency with an out-of-control fire.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2e2/live/d4828c10-03a1-11f2-9391-51c9875fea60.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+              "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Brush fire on Hawaii’s Big Island threatens homes and forces evacuations",
+              "url": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation"
+            }
+          ]
+        },
+        {
+          "id": "top-world-3",
+          "headline": "Tensions Rise as Russia Attacks Ukraine and Finland",
+          "summary": "Russian attacks in Ukraine have resulted in multiple deaths, while Finland is increasing its air defense measures. This follows an incident where a Russian missile entered Finnish airspace.",
+          "whyItMatters": "These events mark ongoing security concerns in Europe and show how quickly regional conflicts can affect neighboring countries.",
+          "explainer": "Russia recently conducted attacks in Ukraine’s Zaporizhzhia region, killing several people. Simultaneously, Finland is strengthening its military defenses after a Russian missile briefly entered its airspace. Although the Russian president issued a rare apology for the incident—citing a technical malfunction—Finland has purchased new radar equipment to improve its ability to detect and intercept drones or missiles that may cross its borders.",
+          "keyTerms": [
+            {
+              "term": "Airspace",
+              "definition": "The portion of the atmosphere above a country that it controls and regulates."
+            },
+            {
+              "term": "NATO",
+              "definition": "An alliance of countries from Europe and North America committed to mutual defense."
+            }
+          ],
+          "disagreement": null,
+          "update": "Following the apology from Russia regarding a missile incident, Finland is officially boosting its air defenses to better protect its borders.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec6b/live/bec1b310-03a1-11f2-857b-116d6e26972c.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Russian attack on Ukraine kills three people",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+              "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Finland boosts air defences after shooting down Russian missile",
+              "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
+              "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+              "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
+            }
+          ]
+        },
+        {
+          "id": "top-world-4",
+          "headline": "UK Retailer Poundstretcher Faces Possible Administration",
+          "summary": "The discount retailer Poundstretcher is preparing to appoint administrators after failing to find a buyer. This process puts 3,000 jobs across the UK at risk.",
+          "whyItMatters": "This affects the financial security of thousands of employees and may lead to the closure of local stores in many communities.",
+          "explainer": "Poundstretcher, a budget retail chain owned by a private equity firm, has filed notice that it intends to enter administration. Administration is a legal process where a company that cannot pay its debts is managed by experts to try and save the business or sell off its parts. With this step, the jobs of approximately 3,000 workers on high streets across the United Kingdom are now uncertain.",
+          "keyTerms": [
+            {
+              "term": "Administration",
+              "definition": "A legal process where a company is placed under the control of an expert to deal with unpaid debts."
+            }
+          ],
+          "disagreement": null,
+          "update": "The company has now officially filed a notice of its intention to appoint administrators.",
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/79a5b436a11dd9349f79121c1edb154a53f7779d/57_321_3868_3094/master/3868.jpg?width=140&quality=85&auto=format&fit=max&s=49de215ef2dae1a54ab054cfa5a354c3",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+              "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-world",
+      "title": "Economy · World",
+      "bricks": [
+        {
+          "id": "economy-world-0",
+          "headline": "Cuba faces deep economic crisis after US airstrikes",
+          "summary": "Cuba faces a growing economic crisis following US airstrikes. Experts say fuel shortages and money problems are getting worse. New reports also suggest some people may have made bets on the attacks before they happened.",
+          "whyItMatters": "The crisis in Cuba is causing severe fuel and supply shortages that threaten the daily safety and survival of people living there.",
+          "explainer": "Cuba's economy is struggling due to a combination of long-standing US sanctions, recent fuel shortages, and now the impact of US military airstrikes. These events have damaged local infrastructure and made it difficult for citizens to access basic goods like food and energy. Meanwhile, investigators are looking into suspicious betting activity on a platform called Polymarket. Reports indicate that some accounts placed large bets on a US attack against Cuba just hours before the missiles struck, raising questions about whether people had illegal inside information about the government's plans. This situation has drawn criticism from international leaders who worry about the humanitarian cost for the Cuban people.",
+          "keyTerms": [
+            {
+              "term": "Sanctions",
+              "definition": "Official rules that stop a country from trading with others to change its behavior."
+            },
+            {
+              "term": "Insider trading",
+              "definition": "The illegal practice of using private information to make money in the stock market or betting."
+            }
+          ],
+          "disagreement": null,
+          "update": "Reports of suspicious betting on the attacks have emerged alongside news of the deepening humanitarian crisis.",
+          "importance": 9,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3768x2524+0+0/resize/3768x2524!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fb8%2F8d%2F8a0e17294694872f89a1cda2bdcd%2Fgettyimages-2267141542-1.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+              "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
+            },
+            {
+              "name": "DW",
+              "title": "Why Cuba's economy is collapsing",
+              "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-bus-2091-rdf"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-1",
+          "headline": "Trump will not sign AI chip export bill",
+          "summary": "Donald Trump says he will not sign a new bill to limit AI chip exports. He believes the rules would harm relations with China. The bill will still go forward without his signature.",
+          "whyItMatters": "This decision affects global technology trade and could change which countries are able to buy powerful computer chips for AI.",
+          "explainer": "AI chips are specialized computer parts used to run advanced artificial intelligence software. The government proposed a bill to restrict the sale of these powerful chips to other nations, specifically to prevent competitors from building advanced technology. President Trump has decided not to sign this bill because he believes it will hurt the business relationship between the United States and China. Under the law, the bill can still become effective even without the president's direct signature. This move highlights a conflict between protecting national security and maintaining global trade ties.",
+          "keyTerms": [
+            {
+              "term": "AI chip",
+              "definition": "A powerful computer part designed to help machines learn and perform complex tasks."
+            },
+            {
+              "term": "Export",
+              "definition": "Sending goods or services to another country to be sold."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+              "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-africa",
+      "title": "World · Africa",
+      "bricks": [
+        {
+          "id": "region-africa-0",
+          "headline": "Sudan Accuses Ethiopia of Helping Rebel Fighters",
+          "summary": "Sudan claims Ethiopia supports the paramilitary Rapid Support Forces (RSF) in their civil war. The UN reports rising conflict and people fleeing near the border between the two countries.",
+          "whyItMatters": "The tension puts many civilians at risk of violence and forces families to leave their homes.",
+          "explainer": "Sudan is currently in a civil war between its national army and a paramilitary group called the Rapid Support Forces, or RSF. The Sudanese government now claims that neighboring Ethiopia is helping the RSF by allowing them to gather fighters and weapons along their shared border. Ethiopia says it wants a peaceful end to the conflict and denies the accusations. Meanwhile, the United Nations has expressed deep concern about the situation, noting that many people are escaping the area due to the fighting. This conflict threatens regional stability and causes major humanitarian crises for those caught in the middle.",
+          "keyTerms": [
+            {
+              "term": "Paramilitary",
+              "definition": "An organized force that operates like a military but is not part of a country's official armed forces."
+            },
+            {
+              "term": "Civil war",
+              "definition": "A war fought between groups of people who live in the same country."
+            }
+          ],
+          "disagreement": "Sudan claims Ethiopia is supporting the RSF, while Ethiopia says it is committed to peace and denies supporting the rebels.",
+          "update": "New reports from the UN confirm that the fighting is worsening and causing more people to flee their homes along the border.",
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57cc/live/e36e0c40-036f-11f2-b462-6bbda1ac84cb.png",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Sudan’s army should choose dialogue over confrontation with Ethiopia",
+              "url": "https://www.aljazeera.com/opinions/2026/12/29/sudans-army-should-choose-dialogue-over-confrontation-with-ethiopia?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+              "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+              "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Sudan accuses Ethiopia of backing paramilitary RSF fighters in civil war",
+              "url": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-1",
+          "headline": "Plane Crashes Near Airport in Nigeria",
+          "summary": "A plane crashed near a Nigerian airport on Monday. Authorities confirm four people died, including a Ukrainian pilot, though one person survived the wreck.",
+          "whyItMatters": "This tragic accident raises questions about flight safety and local emergency response capabilities near major transit hubs.",
+          "explainer": "A plane went down on Monday in the area surrounding an airport in Nigeria. Officials have confirmed that four people were killed in the incident. Among those who lost their lives was a pilot from Ukraine. Emergency crews were able to rescue one survivor from the wreckage. While investigations into the cause of the crash are likely to follow, local authorities have released these initial details about the victims and the status of the site.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9172/live/409a7130-035a-11f2-b101-2b2b0c7800fe.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+              "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-asia",
+      "title": "World · Asia & Pacific",
+      "bricks": [
+        {
+          "id": "region-asia-0",
+          "headline": "Deadly Avalanches Strike Kashmir Amid Heavy Winter Snow",
+          "summary": "An avalanche in the Kupwara district killed four Indian soldiers on operational duty. The region is experiencing its heaviest snowfall in ten years, causing severe disruptions and at least nine total deaths from avalanches and rockfalls. Snowfall totals have exceeded any winter over the past decade due to a storm system sweeping in from the Mediterranean.",
+          "whyItMatters": "Severe winter weather threatens local safety, blocks roads, and disrupts daily life for residents in the Kashmir region.",
+          "explainer": "Heavy winter weather has hit the Kashmir region, bringing up to two meters of snow in some places. The extreme snowfall was caused by a storm system called a western disturbance, which brings rain and snow from the Mediterranean Sea into the Indian subcontinent. The snow has triggered dangerous avalanches and rockfalls, blocking roads and making daily life difficult. The Indian army reported that four of its soldiers died while on duty in the Kupwara district due to an avalanche, adding to the region's mounting weather-related death toll.",
+          "keyTerms": [
+            {
+              "term": "Avalanche",
+              "definition": "A sudden and rapid flow of a large mass of snow down a mountain."
+            },
+            {
+              "term": "Western disturbance",
+              "definition": "A storm system originating in the Mediterranean region that brings rain and snow to parts of South Asia."
+            }
+          ],
+          "disagreement": null,
+          "update": "An avalanche killed four additional soldiers in the Kupwara district, bringing more casualties to a region already struggling with record-breaking snowfall.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3778/live/f7066630-028e-11f2-857b-116d6e26972c.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Avalanche kills four soldiers in Indian-administered Kashmir",
+              "url": "https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Indian-administered Kashmir sees heaviest snowfall in a decade",
+              "url": "https://www.bbc.co.uk/news/videos/cqj9914kk88ko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Extreme snowfall kills at least nine in Kashmir region",
+              "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-1",
+          "headline": "Ousted Bangladesh Leader Vows Return Despite Death Sentence Risk",
+          "summary": "Former Bangladesh Prime Minister Sheikh Hasina vowed to try to return to the country again after an aborted homecoming attempt. The 79-year-old ousted leader currently faces a death sentence. Her failed return has raised questions about political tensions and deepened a diplomatic rift with Delhi.",
+          "whyItMatters": "Political instability and high-profile leadership struggles can impact national security, governance, and diplomatic relations between neighboring countries.",
+          "explainer": "Sheikh Hasina, the 79-year-old former prime minister of Bangladesh, made an unsuccessful attempt to return home from exile. She currently faces a death sentence in her home country following her ouster. Her aborted homecoming has sparked intense debate inside Bangladesh and raised questions about her political strategy. Analysts note that the situation has also strained diplomatic relations between Bangladesh and neighboring India, where questions are being raised about the broader geopolitical fallout.",
+          "keyTerms": [
+            {
+              "term": "Exile",
+              "definition": "The state of being barred from one's native country, typically for political reasons."
+            },
+            {
+              "term": "Prime minister",
+              "definition": "The head of government in a country with a parliamentary system."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b35/live/49e77fc0-feb5-11f1-9254-ef00a0bb8b1e.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+              "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Why Sheikh Hasina's attempt to return is dividing Bangladesh",
+              "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+              "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-europe",
+      "title": "World · Europe",
+      "bricks": [
+        {
+          "id": "region-europe-0",
+          "headline": "Putin Apologizes to Finland After Russian Missile Enters Airspace",
+          "summary": "Russian President Vladimir Putin called Finnish President Alexander Stubb to express regret after a Russian cruise missile entered Finnish airspace. Putin blamed the incident on a technical mistake. Finnish fighter jets shot down the missile over a forest.",
+          "whyItMatters": "Accidents involving military weapons near borders can quickly raise safety fears and tensions for people living in the region.",
+          "explainer": "Russian President Vladimir Putin spoke with Finnish President Alexander Stubb about a Russian cruise missile that crossed into Finland. Putin called the incident unintentional and blamed a technical error. Finnish fighter jets shot the missile down over a forested area. Finnish President Alexander Stubb noted that it is very rare for Putin to issue an apology of this kind.",
+          "keyTerms": [
+            {
+              "term": "Airspace",
+              "definition": "The section of the sky above a country that belongs to that nation."
+            },
+            {
+              "term": "Cruise missile",
+              "definition": "A guided flying weapon that carries explosives to a target."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec6b/live/bec1b310-03a1-11f2-857b-116d6e26972c.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+              "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+              "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Ukraine war briefing: Putin admits Russian missile entered Finland in ‘unintentional incident’",
+              "url": "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland"
+            },
+            {
+              "name": "BBC News",
+              "title": "Putin admits Russian cruise missile entered Finnish airspace",
+              "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-latam",
+      "title": "World · Latin America",
+      "bricks": [
+        {
+          "id": "region-latam-0",
+          "headline": "Global Outcry Follows US Airstrikes on Cuba",
+          "summary": "President Trump threatened further action after the US attacked a Cuban naval site, claiming it had dangerous weapons. Cuba’s government vows to resist, while world leaders and protesters worldwide criticize the attack as potentially illegal.",
+          "whyItMatters": "This military action creates major uncertainty and security risks for people in the region and could lead to a wider conflict.",
+          "explainer": "The United States launched missile strikes against a military shipyard in Havana, Cuba, on Monday. President Donald Trump justified the attack by claiming Cuba was building drones and missiles that threatened the US. However, many international leaders and legal experts are questioning if there is evidence to support the claims or if the attack violates international law. Cuba’s president, Miguel Díaz-Canel, has vowed that his country will not surrender to US pressure. Meanwhile, the incident has caused global protests and diplomatic tension, with countries like Russia and China calling for an emergency meeting at the United Nations to discuss the situation.",
+          "keyTerms": [
+            {
+              "term": "Airstrike",
+              "definition": "An attack where military aircraft drop bombs or fire missiles at a target."
+            },
+            {
+              "term": "International law",
+              "definition": "A set of rules and agreements that countries follow to govern how they interact with each other."
+            }
+          ],
+          "disagreement": "The US claims the attack was necessary to stop a weapon threat, while Cuba and many international observers describe it as an unprovoked and illegal act of aggression.",
+          "update": "President Trump suggested the US might push to topple the Cuban government, while the UN Security Council prepares to meet.",
+          "importance": 10,
+          "image": "https://i.guim.co.uk/img/media/ce270d27341cd4286aaad1c26af16e1b99eaf892/307_0_3154_2524/master/3154.jpg?width=140&quality=85&auto=format&fit=max&s=62de77bf146d00a5e3689d1f13f6b2ba",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
+              "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Why is Trump doubling down on the Monroe Doctrine now?",
+              "url": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "'It's bombs, not thunder': Cubans at home and abroad react to US attack",
+              "url": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Protests erupt across US against attack on Cuba",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "'Huge disappointment' or 'very hopeful': How Americans feel about Cuba strikes",
+              "url": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "How the rivalry between the US and Cuba began",
+              "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Burnham stops short of saying US breached international law with strikes on Cuba",
+              "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+              "url": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "US strike on Havana in maps and images",
+              "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
+              "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
+              "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
+              "url": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "What ties does Cuba have to Russia and China, and could they act?",
+              "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "How is China reacting to US strikes on Cuba?",
+              "url": "https://www.bbc.co.uk/news/videos/c61kkj8rkx1zo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "In Miami, US strikes on Cuba draw mixed emotions",
+              "url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
+              "url": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks"
+            },
+            {
+              "name": "The Guardian",
+              "title": "UK hasn't seen evidence to justify US strikes on Cuba, says Ed Miliband – video",
+              "url": "https://www.theguardian.com/world/video/2026/dec/29/uk-hasnt-seen-evidence-to-justify-us-strikes-on-cuba-says-ed-miliband-video"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want",
+              "url": "https://www.theguardian.com/us-news/2026/dec/29/cuba-trump-war"
+            },
+            {
+              "name": "The Guardian",
+              "title": "CCTV captures moment of US strikes on Cuban shipyard – video",
+              "url": "https://www.theguardian.com/world/video/2026/dec/29/cctv-captures-moment-of-us-strike-on-cuban-shipyard-video"
+            },
+            {
+              "name": "BBC News",
+              "title": "Watch: People elated and dancing in Miami's Little Havana",
+              "url": "https://www.bbc.co.uk/news/videos/ck5yy00gl0r1o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
+              "url": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next"
+            },
+            {
+              "name": "The Guardian",
+              "title": "'I am lost for words': The world reacts to Cuba strikes – video",
+              "url": "https://www.theguardian.com/world/video/2026/dec/29/the-world-reacts-to-us-strikes-on-cuba-video"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
+              "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes"
+            },
+            {
+              "name": "BBC News",
+              "title": "Why has the US struck Cuba and what do we know so far?",
+              "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "What next for Cuba’s government and could Trump’s attack backfire? What you need to know",
+              "url": "https://www.theguardian.com/world/2026/dec/29/what-next-cuba-government-usa-trump-miguel-diaz-canel"
+            },
+            {
+              "name": "The Guardian",
+              "title": "US strikes on Cuba are yet another test for Australia’s relations with an apparently indispensable ally | Donald Rothwell",
+              "url": "https://www.theguardian.com/commentisfree/2026/dec/29/trump-cuba-attack-test-australia-united-states-relations"
+            },
+            {
+              "name": "BBC News",
+              "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+              "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+              "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+              "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+              "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+            },
+            {
+              "name": "The Guardian",
+              "title": "US launches ‘unprovoked’ attack on Cuba: what happens next? – Full Story podcast",
+              "url": "https://www.theguardian.com/australia-news/audio/2026/dec/29/us-launches-unprovoked-attack-on-cuba-what-happens-next-full-story-podcast"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Cuban president says country won’t be intimidated into talks with US - video",
+              "url": "https://www.theguardian.com/world/video/2026/dec/29/cuban-president-says-country-wont-be-intimidated-into-talks-with-us-video"
+            },
+            {
+              "name": "BBC News",
+              "title": "Protests against US strikes on Cuba spread across the world",
+              "url": "https://www.bbc.co.uk/news/videos/c6x220lg52nqo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
+              "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says"
+            },
+            {
+              "name": "BBC News",
+              "title": "How we got here: 7 moments that explain US-Cuba relations",
+              "url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Cuba hopes international pressure will prevent further US attacks",
+              "url": "https://www.bbc.co.uk/news/articles/c6vggm2gk4edo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-1",
+          "headline": "Chile Orders Mine Work Stoppage Over Spill",
+          "summary": "Chile's government ordered the Los Bronces mine to stop working until January 15. The mine must also clear up residue from a recent spill.",
+          "whyItMatters": "The order affects the mine's production and the local environment, which may impact the workers and the area's economy.",
+          "explainer": "Chile's environment officials have told the company Anglo American to stop all operations at its Los Bronces mine. This follows reports of a spill at the site. The company is now required to remove all waste from the spill before it can reopen. The government says the work must remain paused until at least January 15, which stops the company from mining during that time.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Chile orders Anglo American to clear spill residue at Los Bronces mine",
+              "url": "https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-mideast",
+      "title": "World · Middle East",
+      "bricks": [
+        {
+          "id": "region-mideast-0",
+          "headline": "Death Toll Rises in Gaza Despite New Israeli Leadership",
+          "summary": "About 85 people have died in Gaza from airstrikes and gunfire since Israel's new leader took power. The latest victim was a 10-year-old girl killed in the northern area.",
+          "whyItMatters": "This ongoing violence directly threatens the lives, safety, and homes of ordinary families struggling to survive daily life in Gaza.",
+          "explainer": "The military conflict in Gaza continues to cause widespread death and destruction. Health officials report that about 85 people have been killed by airstrikes, bombardments, and shootings since the new Israeli prime minister, Gadi Eisenkot, took office. More than 75,000 Palestinians have died since the conflict began in 2023. The recent victims include a 10-year-old girl shot in northern Gaza. Meanwhile, severe weather and damaged infrastructure continue to worsen daily survival for hundreds of thousands of displaced families in the area.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The death toll continues to climb under the new prime minister as winter storms add to the danger for families.",
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/3ac05992266094b0bfba72bcf7d0f70607a9051b/480_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=3e75ba2b629aae60e6b1509fa2a96fce",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Death toll keeps rising in Gaza despite Israel’s change of leadership",
+              "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "top-us",
+      "title": "Top Stories · United States",
+      "bricks": [
+        {
+          "id": "top-us-0",
+          "headline": "U.S. Strikes Cuba Naval Base",
+          "summary": "President Trump ordered sudden airstrikes on a Cuban naval shipyard. Trump claims Cuba posed a direct threat with drones, but critics question his proof and the U.N. held an emergency meeting.",
+          "whyItMatters": "This military attack raises fears of a new international conflict and causes major flight cancellations across the Americas.",
+          "explainer": "President Donald Trump ordered a military strike on a naval shipyard in Cuba, stating the island nation built a secret drone and missile threat against the U.S. The United Nations held an emergency meeting to address the attack, while U.S. lawmakers and international leaders raised concerns. President Trump warned Cuba not to strike back. Meanwhile, the action caused widespread flight disruptions and split public opinion, with some Cuban Americans celebrating the news in Miami while others worried about safety.",
+          "keyTerms": [
+            {
+              "term": "Airstrike",
+              "definition": "An attack carried out by military aircraft dropping bombs or firing missiles."
+            },
+            {
+              "term": "Naval Shipyard",
+              "definition": "A place where ships and boats are built and repaired."
+            }
+          ],
+          "disagreement": "President Trump says Cuba built a direct drone threat to the U.S., but critics and analysts say the administration has provided little evidence.",
+          "update": "The U.N. held an emergency security meeting as the U.S. and Cuba traded warnings following the airstrikes.",
+          "importance": 10,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T152554Z_1359496330_RC2RHPAIJOS3_RTRMADP_3_CUBA-CRISIS-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "The latest on U.S. strikes on Cuba",
+              "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Drones and Monroe Doctrine among reasons Trump and officials give to justify Cuban airstrikes",
+              "url": "https://www.pbs.org/newshour/politics/drones-and-monroe-doctrine-among-reasons-trump-and-officials-give-to-justify-cuban-airstrikes"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH LIVE: United Nations Security Council holds emergency meeting on U.S. strike in Cuba",
+              "url": "https://www.pbs.org/newshour/world/watch-live-united-nations-security-council-holds-emergency-meeting-on-u-s-strike-in-cuba"
+            },
+            {
+              "name": "BBC News",
+              "title": "'Huge disappointment' or 'very hopeful': How Americans feel about Cuba strikes",
+              "url": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+              "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code"
+            },
+            {
+              "name": "NPR",
+              "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+              "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+            },
+            {
+              "name": "NPR",
+              "title": "Morning news brief",
+              "url": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief"
+            },
+            {
+              "name": "BBC News",
+              "title": "Watch: People elated and dancing in Miami's Little Havana",
+              "url": "https://www.bbc.co.uk/news/videos/ck5yy00gl0r1o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+              "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+              "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+              "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+              "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump defends Cuba strikes, but critics question evidence of weapons threat",
+              "url": "https://www.pbs.org/newshour/show/trump-defends-cuba-strikes-but-critics-question-evidence-of-weapons-threat"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Cuba experts weigh in on U.S. strikes and island's future",
+              "url": "https://www.pbs.org/newshour/show/cuba-experts-weigh-in-on-u-s-strikes-and-islands-future"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Tamara Keith and Amy Walter on Cuba strikes and Trump's foreign policy focus",
+              "url": "https://www.pbs.org/newshour/show/tamara-keith-and-amy-walter-on-cuba-strikes-and-trumps-foreign-policy-focus"
+            },
+            {
+              "name": "BBC News",
+              "title": "Do the US strikes on Cuba violate international law?",
+              "url": "https://www.bbc.co.uk/news/videos/c6x22xm7ngzzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH: After U.S. strikes on Cuba, Trump tells regime it would be 'foolish' to retaliate",
+              "url": "https://www.pbs.org/newshour/politics/watch-after-u-s-strikes-on-cuba-trump-tells-regime-it-would-be-foolish-to-retaliate"
+            },
+            {
+              "name": "BBC News",
+              "title": "How we got here: 7 moments that explain US-Cuba relations",
+              "url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Democrats vow to restrain Trump on Cuba once they take power in Congress",
+              "url": "https://www.pbs.org/newshour/politics/democrats-vow-to-restrain-trump-on-cuba-once-they-take-power-in-congress"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Flight disruptions ripple across Americas after U.S. attack on Cuba",
+              "url": "https://www.pbs.org/newshour/world/flight-disruptions-ripple-across-americas-after-u-s-attack-on-cuba"
+            },
+            {
+              "name": "BBC News",
+              "title": "What questions are still unanswered after US strike on Cuba?",
+              "url": "https://www.bbc.co.uk/news/videos/cw988y75y2qqo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+              "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-us-1",
+          "headline": "Suspicious Trades Follow Cuba Strike",
+          "summary": "New betting accounts placed large wagers on a U.S. attack against Cuba just hours before missiles hit. Analysts say the well-timed trades raise strong suspicions of insider trading.",
+          "whyItMatters": "Insider trading of political events can rig financial markets and let insiders profit illegally from sudden wars or crises.",
+          "explainer": "Financial analysts are raising questions about online betting accounts that placed winning wagers on a U.S. military strike against Cuba shortly before the attack happened. These accounts quickly cashed out their profits after the missiles hit. Observers say the precise timing points to possible insider trading, where people with secret advance knowledge of government plans used that information to make money.",
+          "keyTerms": [
+            {
+              "term": "Insider Trading",
+              "definition": "Trading stock or financial assets using private, non-public information."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3768x2524+0+0/resize/3768x2524!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fb8%2F8d%2F8a0e17294694872f89a1cda2bdcd%2Fgettyimages-2267141542-1.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+              "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-us",
+      "title": "Politics · United States",
+      "bricks": [
+        {
+          "id": "politics-us-0",
+          "headline": "U.S. Military Attacks Cuba; Administration Cites Security Threats",
+          "summary": "The U.S. military launched airstrikes on a Cuban shipyard, which officials claim held weapons threatening the U.S. homeland. Incoming Democratic leaders have vowed to challenge the action, while the United Nations prepares to meet regarding the incident.",
+          "whyItMatters": "This military action marks a major shift in international relations that could lead to broader regional instability and impact national safety.",
+          "explainer": "President Donald Trump ordered airstrikes against a naval shipyard in Cuba, stating that the nation was building drones and missiles that posed an immediate threat to the United States. Administration officials have provided these justifications, though they have not shared public evidence. The move has caused sharp division in Washington. Some lawmakers support the action, while incoming Democratic leaders, who will soon take control of Congress, have promised to investigate and potentially restrain the president's authority. The United Nations is set to hold an emergency meeting, and international observers are concerned about the future of U.S.-Cuba relations. Meanwhile, some people in the Cuban-American community have expressed support for the strikes, while others worry about the potential for further conflict.",
+          "keyTerms": [
+            {
+              "term": "Airstrikes",
+              "definition": "An attack carried out by military aircraft, usually by dropping bombs or firing missiles."
+            },
+            {
+              "term": "Administration",
+              "definition": "The group of people who lead the government under a specific president."
+            }
+          ],
+          "disagreement": "President Trump claims Cuba had weapons that threatened the U.S., while some lawmakers argue that this claim is not supported by evidence.",
+          "update": "Today, President Trump defended the strikes in a press conference and warned Cuba against retaliating, while Democrats continued to vow they will push back once they take control of Congress.",
+          "importance": 10,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T162616Z_1852382882_RC23HPA1N3TY_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Drones and Monroe Doctrine among reasons Trump and officials give to justify Cuban airstrikes",
+              "url": "https://www.pbs.org/newshour/politics/drones-and-monroe-doctrine-among-reasons-trump-and-officials-give-to-justify-cuban-airstrikes"
+            },
+            {
+              "name": "NPR",
+              "title": "Rep. Nicole Malliotakis, R-N.Y, discusses her support of the U.S. strikes on Cuba",
+              "url": "https://www.npr.org/2026/12/29/nx-s1-6094079/rep-nicole-malliotakis-r-n-y-discusses-her-support-of-the-u-s-strikes-on-cuba"
+            },
+            {
+              "name": "NPR",
+              "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+              "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+            },
+            {
+              "name": "Politico",
+              "title": "What’s next after the Cuba strikes",
+              "url": "https://www.politico.com/video/2026/12/29/whats-next-after-the-cuba-strikes-2262478"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Tamara Keith and Amy Walter on Cuba strikes and Trump's foreign policy focus",
+              "url": "https://www.pbs.org/newshour/show/tamara-keith-and-amy-walter-on-cuba-strikes-and-trumps-foreign-policy-focus"
+            },
+            {
+              "name": "NPR",
+              "title": "Cubans in Florida rejoice, see glimmer of hope in U.S. strike",
+              "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike"
+            },
+            {
+              "name": "NPR",
+              "title": "Trump made his case for Cuba strikes in press conference",
+              "url": "https://www.npr.org/2026/12/28/nx-s1-6094076/trump-made-his-case-for-cuba-strikes-in-press-conference"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH: After U.S. strikes on Cuba, Trump tells regime it would be 'foolish' to retaliate",
+              "url": "https://www.pbs.org/newshour/politics/watch-after-u-s-strikes-on-cuba-trump-tells-regime-it-would-be-foolish-to-retaliate"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Democrats vow to restrain Trump on Cuba once they take power in Congress",
+              "url": "https://www.pbs.org/newshour/politics/democrats-vow-to-restrain-trump-on-cuba-once-they-take-power-in-congress"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "What we know about the U.S. military strike on Cuba",
+              "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH: Trump holds news conference after U.S. military strike on Cuba",
+              "url": "https://www.pbs.org/newshour/nation/watch-live-trump-holds-news-conference-after-u-s-military-strike-on-cuba"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "A timeline of U.S.-Cuba tensions from revolution to Trump's energy blockade",
+              "url": "https://www.pbs.org/newshour/politics/a-timeline-of-u-s-cuba-tensions-from-revolution-to-trumps-energy-blockade"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump says U.S. has launched strikes on Cuba after months of rising tensions",
+              "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-1",
+          "headline": "Scrutiny Grows Over Trump Foundation Donations",
+          "summary": "President Trump’s presidential library foundation received over $130 million from lobbyists and company officials last year. Lawmakers and ethics watchdogs are now investigating if those donors received special favors in exchange for their money.",
+          "whyItMatters": "Concerns about money flowing to presidential foundations can influence whether voters believe their government leaders are being fair or favoring wealthy donors.",
+          "explainer": "A presidential foundation is a nonprofit group that works to store records and build a library to honor a former president's time in office. Recently, records showed that Donald Trump’s foundation received millions of dollars from lobbyists, private companies, and people he appointed to government jobs. Ethics experts and members of Congress are now looking into these donations. They want to know if the people who gave the money expected something in return from the government. The investigation focuses on whether these payments created a conflict of interest for the president.",
+          "keyTerms": [
+            {
+              "term": "Lobbyists",
+              "definition": "People hired to influence politicians to vote for or against certain laws."
+            },
+            {
+              "term": "Conflict of interest",
+              "definition": "A situation where a person in power might make choices that help themselves instead of the public."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2668+0+0/resize/4000x2668!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F35%2F44%2F4ed70f9f4134a055942d498dafb4%2Fgettyimages-2310910368.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+              "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-us",
+      "title": "Economy · United States",
+      "bricks": [
+        {
+          "id": "economy-us-0",
+          "headline": "U.S. Housing Market Struggles as Prices Keep Rising",
+          "summary": "Home sales are dropping and mortgage rates are rising in the U.S. Yet, home prices continue to go up despite weaker demand.",
+          "whyItMatters": "It makes buying a home much harder and more expensive for ordinary people.",
+          "explainer": "The American housing market is seeing fewer home sales and weaker demand for mortgages while rates on loans go up. Normally, when fewer people want to buy houses, prices drop. However, home prices have continued to rise, leaving many everyday buyers stuck on the sidelines as affordability drops.",
+          "keyTerms": [
+            {
+              "term": "mortgage",
+              "definition": "A loan used to buy a house or property."
+            }
+          ],
+          "disagreement": null,
+          "update": "Mortgage rates and home sales continue to drop while prices stubbornly stay high.",
+          "importance": 7,
+          "image": null,
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "The housing market is still struggling, but prices keep rising. Here's why",
+              "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-top",
+      "title": "Sports · Top Headlines",
+      "bricks": [
+        {
+          "id": "sports-top-0",
+          "headline": "England Loses Cricket Test to South Africa",
+          "summary": "England lost the second Test cricket match to South Africa by 191 runs at Centurion Park. South Africa's strong bowling left England's top order struggling and set up a series decider.",
+          "whyItMatters": "The heavy defeat means England faces immense pressure to bounce back in the final match of the series.",
+          "explainer": "England suffered a crushing defeat in the second Test match against South Africa after their top-order batting collapsed. South Africa's bowlers dominated the game, leading to a massive 191-run victory at Centurion Park. Following the match, team leaders reflected on their batting strategies and player performances as they prepare for the upcoming series decider in the new year.",
+          "keyTerms": [
+            {
+              "term": "Test match",
+              "definition": "The longest and most traditional form of international cricket, lasting up to five days."
+            }
+          ],
+          "disagreement": null,
+          "update": "England suffered a 191-run defeat to South Africa in the second Test after struggling against their opponents' bowling attack.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f90/live/8c2313f0-039b-11f2-b297-174bb711ea3b.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Fleming 'learning a lot' from 'different' Brook",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "England crumble to huge defeat in second Test",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "A collective top-order disappointment - SA-England player ratings",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxxk2y4gx7o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-1",
+          "headline": "AFL Star Jarman Impey Dies in Boat Accident",
+          "summary": "Australian Rules football star Jarman Impey died at the age of 31. He lost his life following a boating accident in northern Victoria.",
+          "whyItMatters": "The sudden loss of a well-known professional athlete deeply impacts his family, fans, and the sports community.",
+          "explainer": "Jarman Impey, a prominent player in the Australian Football League, has passed away at age 31. Authorities reported that he died following a boating accident in northern Victoria. The tragic news shocked fans and fellow players across the sports world, bringing an outpouring of tributes for the late athlete.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a57/live/f3cb76b0-0363-11f2-aad7-afc42b7c34d6.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Australian rules player Impey dies in boat accident",
+              "url": "https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-2",
+          "headline": "South Africa Cricket Player Fined for Thrown Bat",
+          "summary": "South African cricket player Aiden Markram was fined 20 percent of his match fee. He threw his bat, which bounced and hit an England fan.",
+          "whyItMatters": "Player conduct rules protect fans and staff in the stadium from accidental injury during matches.",
+          "explainer": "South Africa opening batsman Aiden Markram faced disciplinary action after an incident during a match against England. He threw his bat in frustration, but it unfortunately rebounded and struck an England supporter in the crowd. Cricket officials fined him 20 percent of his match fee for the action.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8cc/live/6d5379f0-0216-11f2-bd56-651598cca0c5.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "South Africa's Markram fined after bat hits fan",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nfl",
+      "title": "Sports · NFL",
+      "bricks": [
+        {
+          "id": "sports-nfl-0",
+          "headline": "Giants Quarterback J.J. McCarthy Injures Right Thumb",
+          "summary": "New York Giants quarterback J.J. McCarthy hurt his right throwing thumb in a game against the Detroit Lions. Sources say he has a fractured thumb and might need surgery.",
+          "whyItMatters": "An injury to the starting quarterback can change how well the team performs for the rest of the season.",
+          "explainer": "The New York Giants face a tough roster challenge after quarterback J.J. McCarthy suffered a right thumb injury during their loss to the Detroit Lions. Team sources report that the injury is a fracture and could require surgery. The quarterback position is vital to any football team's offense, and losing a starter often forces a team to rely on backup players who may have less experience. This injury comes at a critical time as the regular season draws to a close, impacting the team's game plans and future outlook.",
+          "keyTerms": [
+            {
+              "term": "Quarterback",
+              "definition": "The player on a football team who calls plays and throws or hands off the ball on most offensive plays."
+            },
+            {
+              "term": "Fracture",
+              "definition": "A crack or break in a bone."
+            }
+          ],
+          "disagreement": null,
+          "update": "New York Giants quarterback J.J. McCarthy suffered a fractured right throwing thumb during Monday's game and may need surgery.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1229/r1765185_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Giants QB J.J. McCarthy has fractured thumb, could require surgery",
+              "url": "https://www.espn.com/nfl/story/_/id/50910489/sources-giants-qb-jj-mccarthy-fractured-thumb"
+            },
+            {
+              "name": "ESPN",
+              "title": "Giants' J.J. McCarthy injures right thumb in loss to Lions, will know more Tue.",
+              "url": "https://www.espn.com/nfl/story/_/id/50907648/giants-qb-jj-mccarthy-injures-right-thumb-loss-lions"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-1",
+          "headline": "Star Players Enter NFL Draft and Hall of Fame Finalist List",
+          "summary": "Tennessee defensive tackle Xavier Gilliam will enter the NFL draft. Meanwhile, several former stars became finalists for the Hall of Fame.",
+          "whyItMatters": "College players entering the draft can quickly change which professional teams get stronger next season.",
+          "explainer": "College football standout Xavier Gilliam announced he will enter the upcoming NFL draft. As a top interior defensive lineman from Tennessee, he is projected as a high pick. At the professional level, the Pro Football Hall of Fame released its list of finalists for the 2027 class. This group includes several first-time eligible former players such as Ben Roethlisberger, Adrian Peterson, Rob Gronkowski, and Richard Sherman. These announcements mark major milestones for players moving into the professional league or being honored for past careers.",
+          "keyTerms": [
+            {
+              "term": "NFL Draft",
+              "definition": "An annual event where professional football teams pick new players from college football teams."
+            },
+            {
+              "term": "Hall of Fame",
+              "definition": "A museum and honorary group that celebrates the greatest players in a sport's history."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2017/0815/r244484_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Roethlisberger, Gronkowski, Adrian Peterson, Richard Sherman among HOF finalists",
+              "url": "https://www.espn.com/nfl/story/_/id/50910655/roethlisberger-gronkowski-hall-fame-finalists"
+            },
+            {
+              "name": "ESPN",
+              "title": "Tennessee DT Xavier Gilliam, a projected 1st-round pick, to declare for NFL draft",
+              "url": "https://www.espn.com/college-football/story/_/id/50910559/vols-gilliam-espn-top-ranked-dt-declare-nfl-draft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nba",
+      "title": "Sports · NBA",
+      "bricks": [
+        {
+          "id": "sports-nba-0",
+          "headline": "Timberwolves' Jonathan Kuminga out with shoulder injury",
+          "summary": "Minnesota Timberwolves player Jonathan Kuminga will miss three to four weeks. He has a sprain in his right shoulder.",
+          "whyItMatters": "The injury reduces the team's depth and options during a busy part of the NBA season.",
+          "explainer": "The Minnesota Timberwolves have announced that forward Jonathan Kuminga sustained an AC joint sprain in his right shoulder during a recent game. This type of injury affects the joint where the collarbone meets the shoulder blade. Kuminga is expected to be sidelined for three to four weeks while he recovers. This absence impacts the team's rotation, forcing coaches to adjust their lineups during a critical stretch of the regular season. The team is currently monitoring his progress to ensure he heals properly before returning to professional play.",
+          "keyTerms": [
+            {
+              "term": "AC joint sprain",
+              "definition": "A common injury where the ligaments that connect the collarbone to the shoulder blade are stretched or torn."
+            }
+          ],
+          "disagreement": null,
+          "update": "He will be out for three to four weeks due to a shoulder sprain.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1026/r1736543_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Wolves expect Kuminga to miss 3 to 4 weeks with shoulder sprain",
+              "url": "https://www.espn.com/soccer/story/_/id/50903491/timberwolves-kuminga-weeks-shoulder-sprain"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-1",
+          "headline": "Warriors' Stephen Curry day-to-day with knee injury",
+          "summary": "Stephen Curry has a bone bruise on his right knee. The Warriors say he is day-to-day after tests showed no major damage.",
+          "whyItMatters": "Curry is a key player, and his health determines the Warriors' performance and playoff chances.",
+          "explainer": "Golden State Warriors star Stephen Curry underwent an MRI scan on Monday to examine his right knee after a recent game. The medical results revealed a bone bruise but confirmed there is no structural damage to the joint. As a result, the team has listed him as day-to-day, meaning he could return to the court as soon as his pain subsides. This is a positive development for the team, as initial concerns about a long-term injury have been avoided.",
+          "keyTerms": [
+            {
+              "term": "Bone bruise",
+              "definition": "A minor injury to the surface of a bone that causes pain and swelling."
+            },
+            {
+              "term": "Structural damage",
+              "definition": "A serious injury to parts like ligaments or tendons that usually require a long time to heal."
+            }
+          ],
+          "disagreement": null,
+          "update": "Medical tests confirmed a bone bruise with no structural damage, and he is listed as day-to-day.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1229/r1765131_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Warriors' Stephen Curry day-to-day with right knee bone bruise",
+              "url": "https://www.espn.com/nba/story/_/id/50905088/warriors-stephen-curry-day-day-right-knee-bone-bruise"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-2",
+          "headline": "Nuggets release veteran DeMar DeRozan",
+          "summary": "The Denver Nuggets have officially released veteran player DeMar DeRozan. This decision ends his time with the team.",
+          "whyItMatters": "This move changes the team's roster and allows the veteran player to look for a new team.",
+          "explainer": "The Denver Nuggets and DeMar DeRozan have parted ways after the team granted the veteran wing his release on Monday. DeRozan spent less than a full season with the organization before the mutual decision to end their partnership. By being released, DeRozan can now pursue opportunities with other NBA teams. The Nuggets must now adjust their team roster for the remainder of the season without him.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The team officially granted his release on Monday, ending his time in Denver.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1222/r1763363_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Nuggets grant veteran DeMar DeRozan his release",
+              "url": "https://www.espn.com/nba/story/_/id/50902680/sources-nuggets-granting-veteran-demar-derozan-release"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-wnba",
+      "title": "Sports · WNBA",
+      "bricks": [
+        {
+          "id": "sports-wnba-0",
+          "headline": "New Girls' Basketball Facility Opens in Nigeria",
+          "summary": "Former WNBA star Chiney Ogwumike helped open a new basketball center in Nigeria. It is the first facility in the country made only for girls.",
+          "whyItMatters": "This gives young girls in Nigeria a place to practice basketball and learn skills that could lead to future sports opportunities.",
+          "explainer": "A new basketball facility has opened in Nigeria to support young female athletes. The project was led by Chiney Ogwumike, who played in the WNBA. This building is the first of its kind in Nigeria designed specifically for girls to practice and play the sport. By creating a space just for girls, the goal is to encourage more young people to get involved in basketball and develop their talents in a supportive environment. The facility is part of an effort to grow the game for women in the region and provide them with the same tools and courts that male players often have access to.",
+          "keyTerms": [
+            {
+              "term": "WNBA",
+              "definition": "The professional basketball league for women in the United States."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1229/r1765186_968x545_16-9.png",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "WNBA legend Chiney Ogwumike helps open Nigeria's first girls' basketball facility",
+              "url": "https://www.espn.com/espn/story/_/id/50907322/wnba-legend-chiney-ogwumike-helps-open-nigeria-first-girls-basketball-facility"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mlb",
+      "title": "Sports · MLB",
+      "bricks": [
+        {
+          "id": "sports-mlb-0",
+          "headline": "Former MLB MVP Bobby Shantz Dies at 101",
+          "summary": "Bobby Shantz has passed away at the age of 101. He was a three-time All-Star and won the American League Most Valuable Player award in 1952.",
+          "whyItMatters": "This marks the loss of a historic figure in baseball and the last living member of the Philadelphia Athletics.",
+          "explainer": "Bobby Shantz was a professional baseball player known for his skill as a pitcher. In 1952, he played for the Philadelphia Athletics and earned the American League Most Valuable Player award, which is given to the best player in the league for that season. He was selected as an All-Star player three times during his career. Shantz lived to be 101 years old and was noted for being the last surviving player from the Philadelphia Athletics team.",
+          "keyTerms": [
+            {
+              "term": "Most Valuable Player",
+              "definition": "An award given to the best performing player in a league for a season."
+            },
+            {
+              "term": "All-Star",
+              "definition": "A player selected to be one of the best at their position in the league."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2015/0522/mlb_a_glove01jr_B_1296x729.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bobby Shantz, 1952 AL MVP and 3-time All-Star, dies at 101",
+              "url": "https://www.espn.com/mlb/story/_/id/50869539/bobby-shantz-1952-al-mvp-3-all-star-dies-101"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-1",
+          "headline": "Pirates Pitcher Paul Skenes Announces Engagement",
+          "summary": "Pittsburgh Pirates pitcher Paul Skenes and gymnast Livvy Dunne announced their engagement. The couple shared photos of the proposal on social media.",
+          "whyItMatters": "This is a personal life update for a prominent professional athlete.",
+          "explainer": "Paul Skenes is a starting pitcher for the Pittsburgh Pirates, a team in Major League Baseball. He and Livvy Dunne, a well-known gymnast who competed for LSU, shared the news of their engagement through a post on the social media platform Instagram. The post included pictures taken during the proposal, which took place last week.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 2,
+          "image": "https://a.espncdn.com/photo/2025/0415/r1479028_608x342_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Pirates ace Paul Skenes, Livvy Dunne announce engagement with joint Instagram post",
+              "url": "https://www.espn.com/mlb/story/_/id/50892569/paul-skenes-livvy-dunne-engagement"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nhl",
+      "title": "Sports · NHL",
+      "bricks": [
+        {
+          "id": "sports-nhl-0",
+          "headline": "Maple Leafs GM Defends New Interim Coach Choice",
+          "summary": "Maple Leafs general manager John Chayka says Gerard Gallant is the right person to lead the team. Toronto remains hopeful for the rest of the season despite recent struggles.",
+          "whyItMatters": "The change in coaching leadership affects the team's performance and the experience of its fans for the remainder of the season.",
+          "explainer": "An interim coach is a person hired to lead a team temporarily until a permanent replacement is found. After the Toronto Maple Leafs fired their previous coach, they hired Gerard Gallant to take over the role. The team's management believes Gallant can help the players improve their performance. With more than half of the season still to play, the organization hopes this move will help the team compete better in future games.",
+          "keyTerms": [
+            {
+              "term": "Interim coach",
+              "definition": "A temporary leader for a sports team who holds the position until a permanent coach is hired."
+            }
+          ],
+          "disagreement": null,
+          "update": "The Toronto Maple Leafs general manager addressed the hiring of Gerard Gallant to lead the team for the rest of the season.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1229/r1765133_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Chayka adamant Gallant is 'right guy at the right time' to rescue Maple Leafs",
+              "url": "https://www.espn.com/nhl/story/_/id/50905241/with-long-way-go-chayka-maple-leafs-turn-gallant"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-1",
+          "headline": "Injuries Hit Sabres and Lightning Forwards",
+          "summary": "Buffalo forward Josh Norris will miss at least one month due to a lower-body injury. Meanwhile, Tampa Bay's Jake Guentzel left his recent game after being hit by a puck.",
+          "whyItMatters": "Injuries to key players like Guentzel, the Lightning's leading scorer, can significantly hurt a team's chances of winning upcoming games.",
+          "explainer": "In professional hockey, players often sustain injuries that force them to miss games. A lower-body injury refers to damage to parts of the body like the legs or feet. When a team loses a top player, they must often change their strategy or call up players from lower leagues to fill the empty spot. This can change how a team performs on the ice and affects their position in the league standings.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1229/r1765154_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Forward Jake Guentzel exits Lightning's 6-2 loss to Hurricanes with injury",
+              "url": "https://www.espn.com/nhl/story/_/id/50905830/tampa-bay-lightning-forward-jake-guentzel-exits-injury"
+            },
+            {
+              "name": "ESPN",
+              "title": "Sabres' Josh Norris out at least a month with lower-body injury",
+              "url": "https://www.espn.com/nhl/story/_/id/50906592/sabres-forward-josh-norris-miss-least-month-due-injury-coach-lindy-ruff-says"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-2",
+          "headline": "Alex Ovechkin Reaches 1,700 Career Points",
+          "summary": "Washington Capitals forward Alex Ovechkin earned his 1,700th career point during a victory against the Edmonton Oilers. This happened in his final regular-season game against Connor McDavid.",
+          "whyItMatters": "Reaching 1,700 career points is a rare milestone that reflects a player's long-term impact and success in the sport.",
+          "explainer": "In the NHL, players earn points for goals and assists. Accumulating 1,700 points over a career is a major statistical accomplishment that shows a player's skill and longevity in the league. Alex Ovechkin reached this number while playing for the Washington Capitals. Points are a primary way to measure an offensive player's contribution to their team's success throughout their career.",
+          "keyTerms": [
+            {
+              "term": "Career points",
+              "definition": "A combined total of goals and assists a player has recorded during all the games they have played in the league."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1229/r1765174_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "In final scheduled game vs. McDavid, Ovechkin gets 1,700th point as Capitals win",
+              "url": "https://www.espn.com/nhl/story/_/id/50906780/alex-ovechkin-reaches-1700th-points-capitals-top-oilers"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-3",
+          "headline": "Kings Defeat Canucks 3-2 in Comeback Win",
+          "summary": "The Los Angeles Kings beat the Vancouver Canucks 3-2 on Monday. Drew Doughty and Adrian Kempe scored late goals to secure the victory.",
+          "whyItMatters": "The result affects the standings for both teams as they compete for spots in the playoffs later this year.",
+          "explainer": "An NHL game consists of three periods. When a team scores more goals than the opponent by the end of the third period, they win the game. The Los Angeles Kings were losing but scored two goals in the final period to come back and win against the Vancouver Canucks. This game counts toward the team's total points in the standings, which determine which teams make the end-of-season tournament.",
+          "keyTerms": [
+            {
+              "term": "Standings",
+              "definition": "The list that shows how well each team is doing based on the number of games they have won or lost."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401893018.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Doughty, Kempe score as Kings rally to defeat Canucks 3-2",
+              "url": "http://www.espn.com/nhl/recap?gameId=401893018"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cfb",
+      "title": "Sports · College Football",
+      "bricks": [
+        {
+          "id": "sports-cfb-0",
+          "headline": "Storms threaten Rose Bowl game safety",
+          "summary": "Heavy rain is expected for Friday's College Football Playoff quarterfinal game. Organizers are watching the weather to keep players and fans safe.",
+          "whyItMatters": "Weather conditions can impact the safety of the game and change how the teams play.",
+          "explainer": "The Rose Bowl is a major college football game hosted in Pasadena, California. In the College Football Playoff (CFP), the best teams compete in a tournament to decide a national champion. Organizers are currently monitoring severe weather forecasts for the area. Heavy rain often makes the field slippery, which can increase the risk of injury for players and change how the teams move the ball. Because of the bad weather forecast, the betting line for the game has already changed significantly as experts adjust their predictions for how the teams will perform in the rain.",
+          "keyTerms": [
+            {
+              "term": "CFP",
+              "definition": "The College Football Playoff is a tournament used to determine the national champion in college football."
+            },
+            {
+              "term": "Betting line",
+              "definition": "A number set by experts to predict the margin of victory or total points in a game."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2025/0101/r1433804_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Rose Bowl organizers say safety top of mind with heavy rain expected for game",
+              "url": "https://www.espn.com/college-football/story/_/id/50905536/rose-bowl-organizers-monitoring-weather-forecasts-confident-preparations-heavy-rainfall-expected"
+            },
+            {
+              "name": "ESPN",
+              "title": "Rose Bowl weather forecast worsens, impacting betting line",
+              "url": "https://www.espn.com/college-football/story/_/id/50903044/rose-bowl-weather-forecast-worsens-impacting-betting-line"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-1",
+          "headline": "Top college players prepare for NFL draft or transfer",
+          "summary": "Several star players announced they are leaving their current teams. Some players are heading to the NFL draft, while others plan to transfer to new schools.",
+          "whyItMatters": "Teams lose key talent, which changes their strength for future seasons and affects fans' expectations.",
+          "explainer": "In college football, players often decide to leave their teams at the end of the season. Some senior players declare for the NFL draft to try to play professionally. Other players enter the transfer portal, which allows them to move to a different university and play for a new team. When top-ranked players or starting quarterbacks leave a school, it forces the team's coaching staff to find replacements quickly to stay competitive. This process is a normal part of the college sports cycle as student-athletes plan their careers.",
+          "keyTerms": [
+            {
+              "term": "NFL draft",
+              "definition": "An annual event where professional football teams select eligible college players to join their rosters."
+            },
+            {
+              "term": "Transfer portal",
+              "definition": "A database where college athletes enter their names to announce they are looking to change schools."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1229/r1765262_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Tennessee DT Xavier Gilliam, a projected 1st-round pick, to declare for NFL draft",
+              "url": "https://www.espn.com/college-football/story/_/id/50910559/vols-gilliam-espn-top-ranked-dt-declare-nfl-draft"
+            },
+            {
+              "name": "ESPN",
+              "title": "Sources: USC freshman DE Wafle not with team at Las Vegas Bowl",
+              "url": "https://www.espn.com/college-football/story/_/id/50902046/sources-usc-freshman-de-wafle-not-team-las-vegas-bowl"
+            },
+            {
+              "name": "ESPN",
+              "title": "Sources: QB Malik Washington set to enter portal, tells Terps he's transferring",
+              "url": "https://www.espn.com/college-football/story/_/id/50891673/sources-maryland-qb-malik-washington-set-transfer-portal"
+            },
+            {
+              "name": "ESPN",
+              "title": "North Texas RB Jahiem White to enter transfer portal, weighing NFL draft",
+              "url": "https://www.espn.com/college-football/story/_/id/50903607/north-texas-jahiem-white-transfer-portal-nfl-draft"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-2",
+          "headline": "Coaching changes across college football programs",
+          "summary": "Multiple universities are announcing new defensive coordinators. These staff changes happen as teams adjust their leadership for next season.",
+          "whyItMatters": "New coaches bring different strategies that change how a team plays defense and affects the overall team success.",
+          "explainer": "College football teams frequently hire and replace assistant coaches like defensive coordinators. These coaches are responsible for training the defensive players and calling plays during games to stop the opposing team. When a coordinator leaves for a new job or is replaced, the head coach must find someone new to lead the defense. This is part of the off-season coaching carousel where staff move between universities to find better roles or follow head coaches they trust. These moves are critical for teams hoping to improve their performance for the next season.",
+          "keyTerms": [
+            {
+              "term": "Defensive coordinator",
+              "definition": "An assistant coach who creates and manages the team's defensive strategy."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2025/1201/r1583137_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Mark Stoops to take over as Missouri DC as Batoon leaves for Stanford",
+              "url": "https://www.espn.com/college-football/story/_/id/50893297/mark-stoops-missouri-dc-corey-batoon-stanford"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cbb",
+      "title": "Sports · College Basketball",
+      "bricks": []
+    },
+    {
+      "id": "sports-epl",
+      "title": "Sports · Premier League",
+      "bricks": [
+        {
+          "id": "sports-epl-0",
+          "headline": "Manchester United Moves Out of Relegation Zone",
+          "summary": "Manchester United beat Nottingham Forest 2-0 to move out of the relegation zone. Manager Mauricio Pochettino asked his team to stay calm after the win. Fans also protested against the club ownership during the match.",
+          "whyItMatters": "The win helps the team's chances of remaining in the Premier League next season.",
+          "explainer": "Manchester United recently secured a 2-0 victory over Nottingham Forest, a result that moved them out of the bottom three positions in the league standings. Relegation refers to the system where teams finishing at the bottom of the league are moved down to a lower division. Manager Mauricio Pochettino said the team needs to remain calm despite the difficult season. During the match, fans also used green and gold colors inside the stadium to protest against the club's current ownership. The team's performance has been inconsistent, and this result provides a small boost in their effort to avoid relegation.",
+          "keyTerms": [
+            {
+              "term": "Relegation",
+              "definition": "The process where teams finishing at the bottom of the league are moved down to a lower division."
+            }
+          ],
+          "disagreement": null,
+          "update": "The team moved out of the relegation zone following their weekend victory.",
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1228/r1764900_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Mauricio Pochettino: Man United must 'stay calm' after win over Nottingham Forest",
+              "url": "https://www.espn.com/soccer/story/_/id/50899140/man-united-nottingham-forest-win-mauricio-pochettino"
+            },
+            {
+              "name": "ESPN",
+              "title": "Relegation fears remain, but Man United's big win bodes well for survival",
+              "url": "https://www.espn.com/soccer/story/_/id/50891838/man-united-premier-league-survival-relegation"
+            },
+            {
+              "name": "ESPN",
+              "title": "Premier League recap: Arsenal draw Palace, Man United beat Forest",
+              "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man United move out of relegation zone with 2-0 win over Nottingham Forest",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401879195"
+            },
+            {
+              "name": "ESPN",
+              "title": "Man United fans turn Old Trafford green and gold in latest protest against ownership",
+              "url": "https://www.espn.com/soccer/story/_/id/50892088/man-united-protests-glazers-ownership-green-gold"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-1",
+          "headline": "Arsenal Ties with Crystal Palace",
+          "summary": "Arsenal tied 1-1 with Crystal Palace after a late goal from the opponent. The draw means Arsenal's lead at the top of the league table is now four points. Crystal Palace's manager argued that a controversial Arsenal goal should not have counted.",
+          "whyItMatters": "The result reduces Arsenal's lead in the race for the Premier League title.",
+          "explainer": "Arsenal failed to win their match against Crystal Palace, which ended in a 1-1 draw. This result limits Arsenal's lead at the top of the Premier League table to four points. A goal scored by Arsenal's Kai Havertz was allowed after a video review, which led to frustration from Crystal Palace manager Thomas Frank. He suggested the league needs more cameras to improve the accuracy of these decisions. Arsenal players have been told to move on quickly from this result as they prepare for a busy schedule of upcoming matches.",
+          "keyTerms": [
+            {
+              "term": "VAR",
+              "definition": "A system where video footage is reviewed to help referees make correct calls during a game."
+            },
+            {
+              "term": "Title",
+              "definition": "The award given to the team that finishes the season in first place."
+            }
+          ],
+          "disagreement": "Crystal Palace's manager believes an Arsenal goal was unfair, while the game officials allowed it to stand after a video review.",
+          "update": "Arsenal dropped points on Sunday, closing the gap with other title contenders.",
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1228/r1764914_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "VAR review: Why Havertz goal vs. Palace was hard to rule out",
+              "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology"
+            },
+            {
+              "name": "ESPN",
+              "title": "Mikel Merino: Arsenal need to move on from Crystal Palace disappointment quickly",
+              "url": "https://www.espn.com/soccer/story/_/id/50899599/mikel-merino-arsenal-crystal-palace"
+            },
+            {
+              "name": "ESPN",
+              "title": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
+              "url": "https://www.espn.com/soccer/story/_/id/50895035/frank-miffed-var-arsenal-goal-havertz-advantage"
+            },
+            {
+              "name": "ESPN",
+              "title": "Arsenal drop points as late Palace goal leaves gap to Man City at 4",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401878735"
+            },
+            {
+              "name": "ESPN",
+              "title": "Premier League recap: Arsenal draw Palace, Man United beat Forest",
+              "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-2",
+          "headline": "Sunderland FA Cup Winner Bobby Kerr Dies at 79",
+          "summary": "Bobby Kerr, the former captain who led Sunderland to victory in the 1973 FA Cup, has died at age 79. He is remembered as a legendary figure in the club's history.",
+          "whyItMatters": "His death is a significant loss for the club's fans and history.",
+          "explainer": "Bobby Kerr, a well-known former player for Sunderland, has passed away at 79. He is most famous for serving as the team's captain when they won the FA Cup in 1973. The FA Cup is one of the oldest and most important knockout tournaments in English football. Kerr's leadership during that win remains a celebrated part of Sunderland's heritage. Fans and the club are mourning his death as he was a highly respected figure in their history.",
+          "keyTerms": [
+            {
+              "term": "FA Cup",
+              "definition": "A historic, season-long knockout tournament for English football clubs."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1228/r1764969_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bobby Kerr, Sunderland's 1973 FA Cup-winning captain, dies aged 79",
+              "url": "https://www.espn.com/soccer/story/_/id/50901393/bobby-kerr-sunderland-1973-fa-cup-win-dies-79"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-3",
+          "headline": "Sone Aluko Manages First Match for Ipswich Town",
+          "summary": "Former player Sone Aluko became the first Nigerian to manage a Premier League team. He led Ipswich Town to a 0-0 draw against Brentford in his first match.",
+          "whyItMatters": "This marks a major milestone for African managers in the English top league.",
+          "explainer": "Sone Aluko made history by managing Ipswich Town in their recent game against Brentford. By taking charge of the match, he became the first Nigerian to manage a team in the Premier League. The game ended in a 0-0 draw, giving his team one point in the league standings. This represents a significant achievement for both Aluko and African representation in top-tier English football coaching.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Aluko officially took the lead role for the team in their latest match.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1228/r1764891_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Nigeria's Sone Aluko taken by surprise by Ipswich top job",
+              "url": "https://www.espn.com/espn/story/_/id/50898740/nigeria-sone-aluko-taken-surprise-ipswich-top-job"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-laliga",
+      "title": "Sports · La Liga",
+      "bricks": [
+        {
+          "id": "sports-laliga-0",
+          "headline": "Agent Says Yamal Will Stay at Barcelona",
+          "summary": "Lamine Yamal's agent says the player will spend his whole career at Barcelona. He claims the club will not let the young star leave.",
+          "whyItMatters": "The long-term plans for a top player impact the team's strategy and future success for fans.",
+          "explainer": "Lamine Yamal is a young soccer player currently playing for FC Barcelona, a major team in Spain's top league, La Liga. His agent, Jorge Mendes, believes that Yamal will remain with the club for his entire professional career. An agent is a person who helps manage a player's career, such as signing contracts and handling deals with clubs. This statement suggests that Barcelona views Yamal as a core part of their future plans and will resist any attempts by other teams to sign him. In professional soccer, long-term commitments are significant for both the team's stability and their fans' expectations.",
+          "keyTerms": [
+            {
+              "term": "Agent",
+              "definition": "A person who represents a professional athlete to help them sign contracts and manage their career."
+            },
+            {
+              "term": "La Liga",
+              "definition": "The top professional soccer league in Spain."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1229/r1765214_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Lamine Yamal will spend entire career at Barcelona - agent Jorge Mendes",
+              "url": "https://www.espn.com/soccer/story/_/id/50908728/lamine-yamal-barcelona-jorge-mendes"
+            }
+          ]
+        },
+        {
+          "id": "sports-laliga-1",
+          "headline": "Clubs Interested in Ben White",
+          "summary": "Major clubs in Spain, England, and Germany are watching Arsenal defender Ben White. He is being monitored for a potential future transfer.",
+          "whyItMatters": "Major team moves affect the strength of clubs and the competition for league titles.",
+          "explainer": "Ben White is a defender who currently plays for Arsenal, a top soccer team in England. Recent reports indicate that several big clubs from across Europe, including teams in Spain, are watching his performance. In soccer, monitoring a player means scouting them to see if they might be a good fit for the club in the future. If a team decides to sign a player, it usually involves a large payment and a new contract. For fans, these rumors are part of the process of how teams decide which players to add to their roster to improve their chances of winning.",
+          "keyTerms": [
+            {
+              "term": "Defender",
+              "definition": "A soccer player whose main job is to stop the other team from scoring."
+            },
+            {
+              "term": "Transfer",
+              "definition": "When a player officially changes from one professional team to another."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1106/r1741947_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Transfer rumors, news: Liverpool, Man Utd, Barça monitoring Arsenal's Ben White",
+              "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-bundesliga",
+      "title": "Sports · Bundesliga",
+      "bricks": [
+        {
+          "id": "sports-bundesliga-0",
+          "headline": "Bayern Munich Considers Signing Marcus Rashford",
+          "summary": "Bayern Munich is reportedly watching Manchester United player Marcus Rashford. The club is looking into a potential move for the forward in January.",
+          "whyItMatters": "This potential change could affect the team's offensive strength and strategy for the rest of the season.",
+          "explainer": "Bayern Munich is a professional football club that plays in the Bundesliga, the top league in Germany. Marcus Rashford currently plays for Manchester United in the English Premier League. In professional sports, teams often look at players on other teams to see if they want to add them to their roster. This is called a transfer. Teams may pay a large sum of money to the original club to bring a player to their team. Bayern Munich is considering this move as they look for ways to improve their squad during the winter transfer window in January.",
+          "keyTerms": [
+            {
+              "term": "Bundesliga",
+              "definition": "The top professional football league in Germany."
+            },
+            {
+              "term": "Transfer",
+              "definition": "The process where a player moves from one professional sports team to another."
+            }
+          ],
+          "disagreement": null,
+          "update": "There is no new information since yesterday, as the club continues to monitor the player.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1220/r1762353_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Transfer rumors, news: Man United's Marcus Rashford to join Harry Kane at Bayern?",
+              "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-seriea",
+      "title": "Sports · Serie A",
+      "bricks": []
+    },
+    {
+      "id": "sports-ligue1",
+      "title": "Sports · Ligue 1",
+      "bricks": []
+    },
+    {
+      "id": "sports-f1",
+      "title": "Sports · Formula 1",
+      "bricks": []
+    }
+  ]
+}
