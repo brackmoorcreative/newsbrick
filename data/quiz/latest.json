@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-29T17:30:26.813Z",
-  "weekEnding": "2026-12-29",
+  "generatedAt": "2026-12-30T20:06:54.091Z",
+  "weekEnding": "2026-12-30",
   "questions": [
     {
-      "storyId": "top-world-0",
-      "question": "What did the United States military strike in Cuba?",
+      "storyId": "region-latam-0",
+      "question": "What did the US military target in Havana, Cuba?",
       "options": [
-        "A naval shipyard and drone facility",
-        "A large public park in Havana",
-        "A government office building",
-        "A private farm near the coast"
+        "A naval shipyard",
+        "A power plant",
+        "A government office",
+        "A school building"
       ],
       "answer": 0,
-      "explanation": "The U.S. military launched airstrikes against a naval shipyard and drone facility in Havana, Cuba."
+      "explanation": "The U.S. military carried out airstrikes on a naval shipyard in Havana."
     },
     {
-      "storyId": "politics-world-0",
-      "question": "Which group's leader was killed by an Israeli strike in Lebanon?",
+      "storyId": "region-mideast-0",
+      "question": "Who became the new prime minister of Israel on December 10?",
       "options": [
-        "The United Nations",
-        "Hezbollah",
-        "A peaceful protest group",
-        "A local school board"
+        "A Hezbollah leader",
+        "Gadi Eisenkot",
+        "Volodymyr Zelenskyy",
+        "Miguel Díaz-Canel"
       ],
       "answer": 1,
-      "explanation": "Israel killed a senior Hezbollah military commander in a strike near Beirut."
+      "explanation": "Gadi Eisenkot took office as the prime minister of Israel on December 10."
     },
     {
       "storyId": "region-africa-1",
-      "question": "How many Chadian soldiers were reported killed in the fight with Boko Haram?",
+      "question": "How many Chadian soldiers were killed in the fight against Boko Haram?",
       "options": [
-        "5",
-        "20",
+        "200",
+        "85",
         "56",
-        "200"
+        "10"
       ],
       "answer": 2,
-      "explanation": "The army reported that 56 Chadian soldiers were killed during the fight with militants."
+      "explanation": "The army reported that 56 soldiers died during the clash with Boko Haram."
     },
     {
       "storyId": "economy-world-0",
-      "question": "What website is being investigated for suspicious betting on the Cuba strikes?",
+      "question": "What is the name of the website being investigated for suspicious betting on the Cuba attack?",
       "options": [
+        "GlobalBet",
         "Polymarket",
-        "Google",
-        "Amazon",
-        "Wikipedia"
-      ],
-      "answer": 0,
-      "explanation": "Investigators are looking into suspicious betting activity on a platform called Polymarket."
-    },
-    {
-      "storyId": "politics-world-0",
-      "question": "How long was the ceasefire between Russia and Ukraine supposed to last?",
-      "options": [
-        "One week",
-        "48 hours",
-        "One month",
-        "One year"
+        "CubaTrade",
+        "MarketWatch"
       ],
       "answer": 1,
-      "explanation": "The ceasefire between Russia and Ukraine was intended to last for 48 hours."
+      "explanation": "Investigators are looking into reports of suspicious betting activity on the platform Polymarket."
+    },
+    {
+      "storyId": "region-europe-0",
+      "question": "What country does Ukraine claim provided some of the missiles Russia used in recent attacks?",
+      "options": [
+        "North Korea",
+        "China",
+        "Germany",
+        "France"
+      ],
+      "answer": 0,
+      "explanation": "The Ukrainian government claims that some of the missiles used by Russia were supplied by North Korea."
     }
   ]
 }

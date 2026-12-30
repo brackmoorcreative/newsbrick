@@ -1,0 +1,2375 @@
+{
+  "version": 1,
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T20:06:52.460Z",
+  "model": "gemini-3.5-flash-lite, gemini-3.1-flash-lite",
+  "categories": [
+    {
+      "id": "top-world",
+      "title": "Top Stories · World",
+      "bricks": [
+        {
+          "id": "top-world-0",
+          "headline": "Cuba Vows Resistance as U.S. Demands Talks",
+          "summary": "Cuban President Miguel Díaz-Canel said his country will never surrender after U.S. airstrikes hit a Havana naval facility. President Trump stated that U.S. officials are holding daily talks with Cuba, while global leaders and countries like Germany question the legality of the attacks.",
+          "whyItMatters": "This sudden military conflict raises fears of broader regional instability, economic fallout, and safety risks for people living in the Caribbean and beyond.",
+          "explainer": "Following U.S. airstrikes on a naval facility in Havana, tensions between the United States and Cuba have escalated sharply. Cuban President Miguel Díaz-Canel rejected the attacks, calling them a ridiculous act against a nation that poses no security threat. Meanwhile, President Trump stated that U.S. Secretary of State Marco Rubio is holding daily talks with Cuban officials, though he warned that U.S. patience is limited. The military action has drawn international criticism, with Germany and other nations questioning its legality under international law, and Switzerland offering to mediate the growing diplomatic crisis.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "President Trump stated that U.S. officials are holding daily talks with Cuban officials, while the Cuban president vowed never to surrender and global leaders continued to question the legality of the strikes.",
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=a20e8b6c8d522b82daf84adf895b1b29",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
+              "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+              "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+              "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
+              "url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+              "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
+              "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+              "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
+              "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
+              "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks"
+            },
+            {
+              "name": "BBC News",
+              "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+              "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Germany questions legality of US strikes on Cuba",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Which countries support US aggression towards Cuba, and why?",
+              "url": "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
+              "url": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-1",
+          "headline": "Russia and Ukraine Trade Strikes Before Ceasefire",
+          "summary": "Russia launched a massive missile and drone attack on Ukraine, damaging homes and a kindergarten. The deadly strikes occurred just as both nations prepared for a brief holiday ceasefire and a large prisoner exchange.",
+          "whyItMatters": "The ongoing war continues to threaten the lives, safety, and homes of ordinary civilians caught in the conflict zones.",
+          "explainer": "Heavy fighting continued between Russia and Ukraine as Moscow launched a massive wave of missile and drone strikes. The attacks damaged residential buildings and a kindergarten in Kyiv, resulting in multiple deaths. These strikes took place right before a planned two-day holiday ceasefire and a large prisoner exchange between the two warring countries. Meanwhile, U.S. President Donald Trump announced that a recent phone call with Russian President Vladimir Putin left him with the impression that Moscow wants to end the war.",
+          "keyTerms": [
+            {
+              "term": "Ceasefire",
+              "definition": "A temporary stop in fighting agreed to by both sides in a conflict."
+            }
+          ],
+          "disagreement": null,
+          "update": "Russia launched a massive new wave of missile and drone strikes across Ukraine just as a short-term holiday ceasefire and a prisoner exchange were set to begin.",
+          "importance": 9,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c41f/live/62ff1740-047b-11f2-857b-116d6e26972c.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Ukrainians hope for respite ahead of new year ceasefire",
+              "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
+              "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-2",
+          "headline": "Severe Winter Storms Bring Floods to California",
+          "summary": "A powerful winter storm brought flash flooding to the San Francisco Bay Area and forced the closure of Yosemite National Park. Southern California is also on flood watch as heavy rains and strong winds threaten New Year's plans.",
+          "whyItMatters": "Severe weather can destroy property, disrupt travel plans, and put residents in immediate physical danger.",
+          "explainer": "A massive winter storm slammed California, bringing heavy rains, powerful winds, and flash flooding to counties around the San Francisco Bay Area. Yosemite National Park announced a temporary closure due to dangerous conditions, while parts of the state face blizzard threats in the mountains. Southern California is also under flood watch as the severe weather system continues to dump excessive water, disrupting travel and holiday events.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/c7c8901f82cce8fc861192c27f2f725b34bd5f07/650_0_6504_5206/master/6504.jpg?width=140&quality=85&auto=format&fit=max&s=27dc5532c4525f2eb84969bda718e19f",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Huge storm slams California, flooding towns and prompting Yosemite to close",
+              "url": "https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite"
+            },
+            {
+              "name": "BBC News",
+              "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+              "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-3",
+          "headline": "Snapchat Parent Company Agrees to $500M Settlement",
+          "summary": "The parent company of Snapchat has agreed to pay up to $500 million to settle allegations regarding teen safety. As part of the agreement, the platform will introduce new safeguards, including daily screen-time limits for teens in certain states.",
+          "whyItMatters": "This settlement impacts how tech companies protect children online and sets rules for the safety features available to young users.",
+          "explainer": "The company that owns Snapchat has agreed to a multi-million-dollar settlement of up to $500 million following investigations into youth safety and app usage limits. Under the agreement, the social media firm will introduce new safety features, such as daily screen-time limits for teenage users in select U.S. states. The move aims to address concerns about how apps affect the mental health and safety of young people.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
+              "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+              "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-4",
+          "headline": "Meta AI Chief Apologizes for Offensive Remarks",
+          "summary": "Meta's chief AI officer, Alexandr Wang, apologized for using a slur and calling humans 'stupid' during a private event last summer. Wang expressed regret for the remarks, which suggested artificial intelligence would replace human workers.",
+          "whyItMatters": "Comments from top technology leaders influence public trust in artificial intelligence and shape the ethical debate over its role in society.",
+          "explainer": "Alexandr Wang, the 29-year-old chief AI officer at Meta, issued an apology for remarks he made at a private event last summer. In a leaked audio recording, Wang claimed that artificial intelligence is superior to humans, referred to people using a derogatory slur, and suggested that AI would hollow out human society. Wang posted on social media that his language was totally wrong and that he took full responsibility for the comments.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/6c87a0eb83c3faa99eb0131a84931d0e79984580/503_0_5028_4023/master/5028.jpg?width=140&quality=85&auto=format&fit=max&s=de2fb723cd667afc4e4bbe0ebecd92e3",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+              "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments"
+            },
+            {
+              "name": "BBC News",
+              "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+              "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-world",
+      "title": "Politics · World",
+      "bricks": [
+        {
+          "id": "politics-world-0",
+          "headline": "Global Leaders React as US Launches Airstrikes Against Cuba",
+          "summary": "The US military launched airstrikes against a naval shipyard in Cuba, drawing international condemnation and concern over a potential wider crackdown. Cuban President Miguel Díaz-Canel vowed never to surrender, while US President Donald Trump stated that Secretary of State Marco Rubio is holding talks with Cuban officials.",
+          "whyItMatters": "This sudden military action escalates international tensions, affecting regional safety and the security of families in both countries.",
+          "explainer": "The United States military recently launched airstrikes targeting a naval shipyard in Havana, Cuba. The attack has drawn sharp criticism from various global leaders and international observers who question its legality under international law. Cuban President Miguel Díaz-Canel strongly condemned the action and vowed that his country would not surrender to foreign pressure. Meanwhile, the United States administration has defended its stance, with President Donald Trump noting that talks are ongoing through Secretary of State Marco Rubio, though he warned that patience with Havana is limited. The escalation has also sparked domestic debates and political fallout in other nations as leaders navigate the developing diplomatic crisis.",
+          "keyTerms": [
+            {
+              "term": "Airstrike",
+              "definition": "An attack carried out by military aircraft dropping bombs or firing missiles."
+            },
+            {
+              "term": "Shipyard",
+              "definition": "A place where ships are built and repaired."
+            }
+          ],
+          "disagreement": "While US officials signal ongoing discussions and potential security concerns, Cuban leaders and several international governments maintain that the island poses no threat and that the strikes violated international law.",
+          "update": null,
+          "importance": 9,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T173405Z_917115473_RC2GIPAVB5DW_RTRMADP_3_CUBA-CRISIS-1024x726.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Cuba seeks to intimidate dissenters in wake of U.S. strike, fueling fear of a wider crackdown",
+              "url": "https://www.pbs.org/newshour/world/cuba-seeks-to-intimidate-dissenters-in-wake-of-u-s-strike-fueling-fear-of-a-wider-crackdown"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
+              "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+              "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+              "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
+              "url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+              "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
+              "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+              "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
+              "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
+              "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks"
+            },
+            {
+              "name": "BBC News",
+              "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+              "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "DSA praise of Cuba’s ‘alternative to US capitalism’ draws criticism from some Democrats",
+              "url": "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Germany questions legality of US strikes on Cuba",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Which countries support US aggression towards Cuba, and why?",
+              "url": "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-1",
+          "headline": "Russia and Ukraine Exchange Strikes Ahead of Holiday Ceasefire",
+          "summary": "Russia and Ukraine traded heavy missile and drone strikes, damaging buildings in Kyiv, just before a planned holiday ceasefire. The two sides also carried out a large prisoner exchange involving 350 people from each side.",
+          "whyItMatters": "The ongoing conflict directly threatens the lives and safety of ordinary people living through bombardments and separates families of captured soldiers.",
+          "explainer": "On the eve of a planned holiday ceasefire, Russia launched a massive wave of missile and drone attacks across Ukraine, causing damage to residential areas and a kindergarten in Kyiv. Despite the heavy bombardments, both nations completed a large prisoner-of-war exchange in Belarus, swapping 350 detainees from each side. The developments come as international leaders attempt to broker paths toward ending the prolonged conflict, though active fighting continues to severely impact daily life in the region.",
+          "keyTerms": [
+            {
+              "term": "Ceasefire",
+              "definition": "A temporary stop to fighting agreed upon by the warring sides."
+            },
+            {
+              "term": "Prisoner Exchange",
+              "definition": "The trade of captured soldiers or citizens between enemy countries."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c41f/live/62ff1740-047b-11f2-857b-116d6e26972c.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Ukrainians hope for respite ahead of new year ceasefire",
+              "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
+              "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Russia and Ukraine swap more prisoners before brief holiday ceasefire begins",
+              "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-2",
+          "headline": "United Nations Enters New Year With Caretaker Chief",
+          "summary": "The United Nations entered the new year led by a caretaker secretary-general due to a deadlock between major global powers. Deepening divisions among member nations have raised serious questions about the future effectiveness of the organization.",
+          "whyItMatters": "Divisions at the UN can weaken international cooperation on global issues like wars, poverty, and climate change.",
+          "explainer": "For the first time in 65 years, the United Nations is operating under a caretaker secretary-general. The leadership vacuum is the result of a deep deadlock among major global powers who could not agree on a permanent successor. Observers warn that these widening political divisions may hinder the international organization's ability to address major global crises and maintain peace around the world.",
+          "keyTerms": [
+            {
+              "term": "Caretaker",
+              "definition": "A person temporarily filling a leadership role until a permanent replacement is chosen."
+            },
+            {
+              "term": "Deadlock",
+              "definition": "A situation where progress is stopped because opposing sides cannot agree."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T152640Z_983301027_RC2RHPAI6EB3_RTRMADP_3_CUBA-CRISIS-USA-UN-1-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "UN enters 2027 in uncharted waters with a caretaker chief and deeply divided major powers",
+              "url": "https://www.pbs.org/newshour/world/un-enters-2027-in-uncharted-waters-with-a-caretaker-chief-and-deeply-divided-major-powers"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-3",
+          "headline": "Meta AI Chief Apologizes for Leaked Offensive Remarks",
+          "summary": "Meta's chief AI officer, Alexandr Wang, apologized after audio leaked of him calling humans 'stupid' and using a slur. Wang expressed regret for the remarks, which he made at a private event.",
+          "whyItMatters": "Comments from top technology leaders shape public trust in the artificial intelligence systems that increasingly impact jobs and daily life.",
+          "explainer": "Alexandr Wang, the chief AI officer at Meta, issued a public apology following the leak of audio from a private event held the previous summer. In the recording, the 29-year-old executive used a derogatory slur and referred to humans as \"stupid\" while discussing the potential power of artificial intelligence. Wang stated that his language was totally wrong and took personal responsibility for the remarks, though the incident drew swift public criticism.",
+          "keyTerms": [
+            {
+              "term": "Artificial Intelligence",
+              "definition": "Computer systems designed to perform tasks that typically require human thinking."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/6c87a0eb83c3faa99eb0131a84931d0e79984580/503_0_5028_4023/master/5028.jpg?width=140&quality=85&auto=format&fit=max&s=de2fb723cd667afc4e4bbe0ebecd92e3",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+              "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments"
+            },
+            {
+              "name": "BBC News",
+              "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+              "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-world",
+      "title": "Economy · World",
+      "bricks": [
+        {
+          "id": "economy-world-0",
+          "headline": "Gucci Owner Apologizes After Chief Calls Big Spenders Cows",
+          "summary": "The head of Kering, the owner of Gucci, called high-spending customers \"crazies\" and said they are \"milked like cows.\" The remarks leaked in a video, sending company shares sliding and prompting an apology.",
+          "whyItMatters": "This hurts the company's public image and causes its stock price to drop, which affects investors and workers.",
+          "explainer": "A leaked video showed Luca de Meo, chief executive of Gucci owner Kering, making harsh comments about the fashion house's top spenders. He referred to them as crazies who should be milked like cows. The remarks quickly spread online and caused company shares to slide. Kering later stated that the comments did not reflect the spirit of the discussion, and the boss apologized for his words.",
+          "keyTerms": [
+            {
+              "term": "shares",
+              "definition": "Tiny pieces of ownership in a company that people can buy and sell."
+            },
+            {
+              "term": "public relations",
+              "definition": "How a company manages its public image and relations with the media and customers."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/996ee08eec825af13c7df0eb32669c09998a7846/411_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=cb7cb07dbcb6b3e6920aee2bbfffabce",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+              "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video"
+            },
+            {
+              "name": "BBC News",
+              "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+              "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-1",
+          "headline": "Hackers Steal Cutting-Edge AI Code From Google",
+          "summary": "Hackers broke into a Google testing environment on Christmas Eve and Christmas Day. They stole source code for two advanced AI models named Gemini 4 Hydrogen and Gemini 4 Carbon.",
+          "whyItMatters": "Major security breaches at top tech companies can expose sensitive data and threaten the safety of digital systems people use every day.",
+          "explainer": "Google announced that cyber-attackers managed to steal code linked to some of its newest Gemini AI models. The hack happened during the Christmas holidays after an intruder used an employee credential to enter a testing environment. Alphabet, Google's parent company, said the stolen files include code for Gemini 4 Hydrogen and Gemini 4 Carbon. This event adds to a growing wave of cyber-attacks connected to the rapid rise of advanced artificial intelligence systems.",
+          "keyTerms": [
+            {
+              "term": "source code",
+              "definition": "The underlying instructions written by programmers that make computer software work."
+            },
+            {
+              "term": "credential",
+              "definition": "Digital details like a password or username used to prove who you are online."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Google says cutting-edge AI code stolen in Christmas hack",
+              "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+              "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-2",
+          "headline": "Judge Says Trump Truth Social Deal Likely Violates Constitution",
+          "summary": "A federal judge found that President Trump is probably violating the constitution. Wall Street firms pay $100,000 a month to get market-moving posts on Truth Social before the general public.",
+          "whyItMatters": "When powerful financial firms get early access to government information, regular investors and the broader market face an unfair disadvantage.",
+          "explainer": "A federal judge issued a written ruling stating that President Trump is likely violating the constitution through a special service on his Truth Social platform. Wall Street firms pay $100,000 a month to receive posts that can change the stock market before anyone else sees them. The judge pointed to an old appeals court decision that warned against allowing the government to create unfair advantages for select groups using inside information.",
+          "keyTerms": [
+            {
+              "term": "constitution",
+              "definition": "The supreme set of laws and rules for how a country is governed."
+            },
+            {
+              "term": "market-moving",
+              "definition": "Information powerful enough to change the prices of stocks and investments."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/ed8a0d9daef6517e50fe6da388de7a74c021f57e/578_0_3993_3194/master/3993.jpg?width=140&quality=85&auto=format&fit=max&s=f537411eec50c166b794e423a1e60329",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
+              "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-africa",
+      "title": "World · Africa",
+      "bricks": [
+        {
+          "id": "region-africa-0",
+          "headline": "More Than 30 Christians Beheaded in Mozambique",
+          "summary": "A bishop reports that more than 30 Christians were beheaded in Mozambique. The violent attacks have drawn strong anger and worry from countries around the world.",
+          "whyItMatters": "This violence threatens the safety and lives of ordinary people living in the region.",
+          "explainer": "A church bishop in Mozambique reports that over 30 Christians were recently killed by being beheaded in ongoing violence. These brutal attacks have shocked people across the globe, leading leaders in many countries to condemn the bloodshed. Mozambique has faced severe security challenges and insurgencies in certain areas, putting local communities and families at constant risk.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c55/live/e3aab9b0-0478-11f2-b462-6bbda1ac84cb.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+              "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-1",
+          "headline": "Sudan Reports Progress After Clashes Near Ethiopia Border",
+          "summary": "Sudan says it has neutralized the group that attacked its border with Ethiopia. Meanwhile, the United Nations warns that people are still fleeing heavy cross-border fighting.",
+          "whyItMatters": "Fighting near the border puts families in danger and forces people to flee their homes.",
+          "explainer": "Sudan's foreign minister stated that the country has neutralized the rebel group responsible for recent attacks near the Ethiopian border. At the same time, the United Nations humanitarian chief has raised alarms over rising casualties and thousands of people fleeing the escalating conflict. Sudan previously accused Ethiopia of allowing its territory to be used by rebel forces.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Sudan states it has neutralized the group that attacked its border, while the UN reports ongoing concern over people fleeing the area.",
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57cc/live/e36e0c40-036f-11f2-b462-6bbda1ac84cb.png",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
+              "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+              "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-2",
+          "headline": "Co-pilot Dies After Plane Crash in Nigeria",
+          "summary": "The co-pilot who survived a plane crash near a Nigerian airport has died in the hospital. Investigators are still trying to figure out what caused the tragic accident.",
+          "whyItMatters": "Plane crashes threaten public safety and deeply impact the families of those involved.",
+          "explainer": "The co-pilot of a plane that recently crashed near a Nigerian airport has passed away in the hospital. All five crew members have now died from the accident. Aviation authorities are actively investigating the wreckage to determine the exact cause of the crash.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The co-pilot who initially survived the crash has sadly died in the hospital, bringing the total number of crew fatalities to five.",
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7572/live/28a70310-0452-11f2-b858-7d969661e661.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+              "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
+              "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-3",
+          "headline": "Angola Renovates Old Cinemas Amid Citizen Questions",
+          "summary": "Angola has fixed up its old, neglected cinemas to boost its cultural economy. However, some residents question if this is the best use of money while people struggle.",
+          "whyItMatters": "Government spending choices affect public services and the daily lives of citizens in the country.",
+          "explainer": "The government of Angola has renovated several old and neglected cinemas in an effort to boost its cultural economy. While officials hope this will help local arts, some young residents question the spending. Critics argue that the government should focus on creating better conditions and management for qualified people rather than just building structures.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://i.guim.co.uk/img/media/b36c51fd3be04e476a266fcf7bbbc8b1906209d8/365_100_4676_3740/master/4676.jpg?width=140&quality=85&auto=format&fit=max&s=0e86f6e3fb02e18f895098cd9b12fe91",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Angola has renovated its neglected cinemas. So why isn’t everyone happy?",
+              "url": "https://www.theguardian.com/global-development/2026/dec/30/angola-has-renovated-its-neglected-cinemas-so-why-isnt-everyone-happy"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-4",
+          "headline": "Nigeria Warns Against Controversial Voter Fraud Slogan",
+          "summary": "A popular social media slogan meant to warn against vote-rigging in Nigeria is causing concern. Officials warn that the phrase could instead be seen as a threat of violence.",
+          "whyItMatters": "Elections affect the safety, rights, and future of everyone living in the country.",
+          "explainer": "A social media slogan aimed at warning people about possible voter fraud in Nigeria has sparked controversy. While creators intended to highlight the dangers of rigging elections, authorities point out that the phrasing can easily be interpreted as a threat. Ensuring fair and safe elections is crucial for the public.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6da3/live/c9bdccd0-03c0-11f2-b462-6bbda1ac84cb.png",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
+              "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-asia",
+      "title": "World · Asia & Pacific",
+      "bricks": [
+        {
+          "id": "region-asia-0",
+          "headline": "China Nears Completion of New South China Sea Runway",
+          "summary": "China is finishing a new military runway on Antelope Reef. The two-mile strip near Vietnam will help Beijing control a key waterway. Experts say the base lets China project power across south-east Asia.",
+          "whyItMatters": "This construction increases regional tensions and security concerns for neighboring countries that use the South China Sea for trade and fishing.",
+          "explainer": "Satellite images show that China is close to finishing a two-mile military runway on Antelope Reef in the South China Sea. Located less than 200 miles from Vietnam's coast, the base is expected to be completed in 2027. Analysts say the new runway will allow Beijing to tighten its control over one of the world's most strategic waterways and project its military power across south-east Asia.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/ddc7daec542c8a1b58eeb63d60cbddb8745b0272/0_2093_9715_7768/master/9715.jpg?width=140&quality=85&auto=format&fit=max&s=ed81b774b19c654b8892c9e1b05c4445",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "China nearing completion of new military runway in disputed South China Sea",
+              "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-1",
+          "headline": "South Korea Blocks Naver's Crypto Exchange Purchase",
+          "summary": "South Korean regulators blocked tech firm Naver from buying a cryptocurrency exchange for $11 billion. The deal would have given Naver control over stablecoins. Regulators stopped the sale over worries about market control.",
+          "whyItMatters": "The decision affects major tech investments and how digital money and stablecoins are handled in South Korea.",
+          "explainer": "South Korea's financial regulator has blocked a massive $11 billion deal by tech company Naver to purchase a cryptocurrency exchange. The regulator stated that the acquisition would have given Naver too much control over the issuance, distribution, and payments of stablecoins. Stablecoins are digital currencies pegged to traditional assets like the US dollar.",
+          "keyTerms": [
+            {
+              "term": "stablecoin",
+              "definition": "A type of digital currency whose value is tied to another asset, like regular money or gold."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
+              "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-2",
+          "headline": "South Korea Ends Year With No Foreign Adoptions",
+          "summary": "South Korea ended the year with zero foreign adoptions for the first time in 70 years. Since the 1950s, the country has sent about 170,000 children abroad. Changing laws and social views have shifted adoption practices.",
+          "whyItMatters": "This milestone marks a major historic shift for family policy and child welfare in South Korea after decades of sending children overseas.",
+          "explainer": "For the first time in 70 years, South Korea is ending a calendar year with no foreign adoptions. Since the 1950s, the nation has sent roughly 170,000 children and babies abroad for adoption. The drop to zero reflects significant changes in domestic laws, government policies, and social attitudes toward family and child care within the country.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b04/live/9dfce2c0-041f-11f2-a84e-25f0ef83c790.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+              "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-europe",
+      "title": "World · Europe",
+      "bricks": [
+        {
+          "id": "region-europe-0",
+          "headline": "Eight Killed in German Building Collapse",
+          "summary": "Eight people, including a seven-year-old girl, died in a building collapse in Germany. Police are investigating footage that shows a glow in the building before the incident.",
+          "whyItMatters": "This tragedy directly impacts community safety and raises urgent questions about building standards and local emergency checks.",
+          "explainer": "A building collapse in Germany resulted in eight deaths, including a young child. Local authorities have opened an investigation into the cause of the disaster. Police are reviewing video footage that apparently shows a strange glow inside the structure right before it came down, hoping to determine if a fire or other hazard triggered the collapse.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a385/live/abb62910-0430-11f2-867a-3f6d23f2a099.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Resident investigated after eight killed in German building collapse",
+              "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-1",
+          "headline": "France and UK Launch New Anti-Smuggling Unit",
+          "summary": "France and the UK have set up a new police unit in Normandy to stop migrant boat crossings. The unit aims to catch smugglers using wider and more remote parts of the English Channel.",
+          "whyItMatters": "This security effort affects migration policy and border safety for people trying to cross the English Channel.",
+          "explainer": "The British and French governments have funded a new police task force based in Normandy, France. The unit's job is to intercept small boats and taxi boats used by human smugglers. Officials created the force to stop gangs from shifting their illegal crossing operations to wider, more remote parts of the Channel coast.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://i.guim.co.uk/img/media/50d4376ff1b4301c72fe1706e6d884132cde0ff3/373_0_6713_5370/master/6713.jpg?width=140&quality=85&auto=format&fit=max&s=25d7c12c0ce052541aac86c7c2c6e7ae",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "New police unit set up in Normandy to intercept people-smuggling ‘taxi boats’",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/30/french-police-unit-normandy-intercept-people-smuggling-taxi-boats-channel-uk"
+            },
+            {
+              "name": "BBC News",
+              "title": "New UK-funded French task force to target small boat crossings from remote spots",
+              "url": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-latam",
+      "title": "World · Latin America",
+      "bricks": [
+        {
+          "id": "region-latam-0",
+          "headline": "World Leaders Criticize US Airstrikes on Cuba",
+          "summary": "The US military bombed a naval site in Havana, claiming it held dangerous technology. Many countries at the UN criticized the strike as illegal, while Cuban leaders say they will not surrender to the US.",
+          "whyItMatters": "This military action creates high tension that could affect regional safety, local economies, and the lives of people living in both countries.",
+          "explainer": "The US government recently carried out a military attack on a naval shipyard in Havana, Cuba. US officials claim this action was necessary to protect their country from potential threats, specifically mentioning drone technology. However, the United Nations and other world leaders have condemned the strike, saying it violates international law. In Cuba, the government has vowed to remain firm against the US. Meanwhile, some people in the US, including Cuban-Americans, have expressed support for the strike in hopes of political change. As tensions remain high, leaders from other nations are calling for peaceful talks to prevent further violence.",
+          "keyTerms": [
+            {
+              "term": "Airstrike",
+              "definition": "An attack where military planes drop bombs on a target."
+            },
+            {
+              "term": "Sovereign",
+              "definition": "Having the right and power to govern oneself without outside control."
+            }
+          ],
+          "disagreement": "US officials claim the strike was necessary for safety, while many international leaders and critics call the strike an illegal act of aggression.",
+          "update": "International criticism is growing as the US remains isolated at the UN and the Cuban government refuses to negotiate under pressure.",
+          "importance": 10,
+          "image": "https://i.guim.co.uk/img/media/142025f436ec741a4e09edb4450a777416f31a29/263_0_2714_2172/master/2714.jpg?width=140&quality=85&auto=format&fit=max&s=3c590e5eb664b3a0de22336f949abdcb",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis plays out",
+              "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
+              "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+              "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+              "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
+              "url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+              "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Ordinary Cubans are caught in the ideological crossfire | Letters",
+              "url": "https://www.theguardian.com/world/2026/dec/30/ordinary-cubans-are-caught-in-the-ideological-crossfire"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
+              "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
+              "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks"
+            },
+            {
+              "name": "BBC News",
+              "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+              "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "DSA praise of Cuba’s ‘alternative to US capitalism’ draws criticism from some Democrats",
+              "url": "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Cuban Americans in Miami optimistic after US attack: ‘A free Cuba will start new businesses’",
+              "url": "https://www.theguardian.com/us-news/2026/dec/30/cuban-americans-miami-military-strike-economy"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Germany questions legality of US strikes on Cuba",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Which countries support US aggression towards Cuba, and why?",
+              "url": "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
+              "url": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Pope Leo urges US and Cuba to open ‘sincere dialogue’ after Havana strike",
+              "url": "https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack"
+            },
+            {
+              "name": "BBC News",
+              "title": "What reasons are US leaders giving for Cuba strikes?",
+              "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
+              "url": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert"
+            },
+            {
+              "name": "BBC News",
+              "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+              "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "US isolated as UN security council members condemn attack on Cuba",
+              "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Cuba condemns US strikes as illegal aggression over ‘false pretext’ at UN security council – video",
+              "url": "https://www.theguardian.com/world/video/2026/dec/30/cuba-condemns-us-strikes-as-aggression-over-false-pretext-at-un-security-council-video"
+            },
+            {
+              "name": "BBC News",
+              "title": "Cuba backlash at UN meeting puts distance between US and European allies",
+              "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "'Trump did his duty' by ordering strike on Cuba, says US ambassador to the UN – video",
+              "url": "https://www.theguardian.com/world/video/2026/dec/29/video-mike-waltz-un-cuba-attack-trump"
+            },
+            {
+              "name": "BBC News",
+              "title": "'There has to be change' and 'They want to destroy us' - How people in Cuba feel after US strikes",
+              "url": "https://www.bbc.co.uk/news/videos/c3qjjd9y514eo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+              "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "As Democrats prepare to take Congress, can they rein in Trump over Cuba?",
+              "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike"
+            },
+            {
+              "name": "BBC News",
+              "title": "'Stop being a bully': Americans protest overnight against Cuba strikes",
+              "url": "https://www.bbc.co.uk/news/videos/c5y44vxzvd3eo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Why US strike on Cuba won't play out like its attack on Venezuela",
+              "url": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "'It's bombs, not thunder': Cubans at home and abroad react to US attack",
+              "url": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "'Huge disappointment' or 'very hopeful': How Americans feel about Cuba strikes",
+              "url": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "How the rivalry between the US and Cuba began",
+              "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "US strike on Havana in maps and images",
+              "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "How is China reacting to US strikes on Cuba?",
+              "url": "https://www.bbc.co.uk/news/videos/c61kkj8rkx1zo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Watch: People elated and dancing in Miami's Little Havana",
+              "url": "https://www.bbc.co.uk/news/videos/ck5yy00gl0r1o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-latam-1",
+          "headline": "Brazilian Goalkeeper Dies in Accident",
+          "summary": "Diogenes, a 25-year-old goalkeeper for the Santos soccer team, has died. He passed away following an accident involving a speedboat.",
+          "whyItMatters": "This is a significant loss for the Santos soccer team and its supporters, as Diogenes was a regular starter for the club during the 2026 season.",
+          "explainer": "Diogenes, the 25-year-old starting goalkeeper for the Santos football club in Brazil, has died. His death followed a recent accident involving a speedboat. Diogenes had established himself as a key member of the team during the 2026 season, playing in 14 league matches. His death is a major loss for the club and its fans, who are mourning the loss of a young athlete who was becoming a regular presence on the pitch.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil",
+              "url": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-mideast",
+      "title": "World · Middle East",
+      "bricks": [
+        {
+          "id": "region-mideast-0",
+          "headline": "Gaza Death Toll Surpasses 75,000",
+          "summary": "More than 75,000 Palestinians have died in Gaza since 2023. About 85 people have been killed in airstrikes and gunfire since Israel's new leader took power on December 10.",
+          "whyItMatters": "The ongoing violence poses a constant threat to the lives and safety of civilians living in Gaza.",
+          "explainer": "Since 2023, the conflict in Gaza has caused a significant loss of life. Officials in Gaza report that the total number of deaths has now passed 75,000. Recently, Israel changed leadership, with Gadi Eisenkot becoming prime minister on December 10. Since he took office, approximately 85 people have died due to military actions, including the recent death of a 10-year-old girl in the northern part of the region.",
+          "keyTerms": [
+            {
+              "term": "Gaza",
+              "definition": "A small area of land on the Mediterranean coast that is home to a large population of Palestinians."
+            }
+          ],
+          "disagreement": null,
+          "update": "The total death toll has reached over 75,000 as violence continues under the new Israeli leadership.",
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/59d950df6de16ea1d95151d808a5f653b4586da4/1336_385_5500_4402/master/5500.jpg?width=140&quality=85&auto=format&fit=max&s=9de1ee59769fb26328c27770f9526193",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+              "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-1",
+          "headline": "Israel to Join UNICEF Executive Board",
+          "summary": "Israel is scheduled to join the executive board of UNICEF starting January 1st. Critics are raising concerns about this appointment given the high number of children killed in Gaza.",
+          "whyItMatters": "This appointment highlights debates about international accountability and the role of countries in global children's rights organizations.",
+          "explainer": "UNICEF is a United Nations agency responsible for providing humanitarian and developmental aid to children worldwide. An executive board helps set the rules and goals for this agency. Israel has been selected to join this board beginning on the first of January. However, this decision has faced opposition from critics who point to the more than 20,000 Palestinian children who have been killed in Gaza during the current conflict, questioning if this role is appropriate.",
+          "keyTerms": [
+            {
+              "term": "UNICEF",
+              "definition": "A United Nations group that works to protect the health and rights of children around the world."
+            },
+            {
+              "term": "Executive Board",
+              "definition": "A group of people who make important decisions and oversee the work of an organization."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Israel joining UNICEF board despite killing more than 20,000 children",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-2",
+          "headline": "Flydubai Co-pilot Faces Hijacking and Terrorism Charges",
+          "summary": "A co-pilot for the airline Flydubai will stand trial in the United Arab Emirates. He is accused of planning to crash a plane that was flying to Israel with over 170 people on board.",
+          "whyItMatters": "This case involves serious security concerns for international air travel and the safety of passengers.",
+          "explainer": "A co-pilot working for Flydubai has been charged with hijacking and terrorism in the United Arab Emirates. Authorities claim the pilot intended to crash a passenger flight that was traveling to Israel. The plane was carrying more than 170 passengers at the time of the alleged incident. The pilot will now face a trial to answer these serious accusations regarding the safety of the flight and its passengers.",
+          "keyTerms": [
+            {
+              "term": "Hijacking",
+              "definition": "The illegal act of taking control of a vehicle, such as a plane, by force."
+            },
+            {
+              "term": "Terrorism",
+              "definition": "The use of violence or threats to create fear, often for political reasons."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8092/live/6ab37a20-bfbc-11f1-a64c-550be9e3c66b.png",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges",
+              "url": "https://www.bbc.co.uk/news/articles/ckwyydy89njyo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-3",
+          "headline": "Iraq Advances Disarmament Talks with Militia",
+          "summary": "The Iraqi government is working to bring the Iran-aligned group Kataib Hezbollah under state control. Both sides are currently holding talks to discuss the disarmament of the group's members.",
+          "whyItMatters": "Bringing armed groups under government control is a key step toward improving national security and stability in Iraq.",
+          "explainer": "In Iraq, there are various militias that operate outside of direct government command. One of these groups is Kataib Hezbollah, which has ties to Iran. The Iraqi government is currently engaged in negotiations with the group to encourage them to give up their weapons. If successful, this process would place the group under the official control of the Iraqi state, which the government hopes will help stabilize the country.",
+          "keyTerms": [
+            {
+              "term": "Disarmament",
+              "definition": "The act of giving up or reducing weapons."
+            },
+            {
+              "term": "Militia",
+              "definition": "A group of citizens who organize into a military force to support or challenge the government."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+              "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "top-us",
+      "title": "Top Stories · United States",
+      "bricks": [
+        {
+          "id": "top-us-0",
+          "headline": "U.S. Faces Global Criticism Over Cuba Airstrikes",
+          "summary": "President Trump says the U.S. struck a Cuban naval base to stop threats, but the attack sparked protests across the U.S. and criticism from world leaders at the United Nations. Cuba has vowed to stay defiant as international experts warn the event marks a major escalation in tensions.",
+          "whyItMatters": "This conflict could lead to a wider regional crisis, impacting national security and the safety of people in both nations.",
+          "explainer": "The U.S. launched a military attack against a naval shipyard in Havana, Cuba, earlier this week. President Trump claims the strike was necessary to stop Cuba from posing a direct threat to the U.S. using drones. However, the move has caused significant international tension. At an emergency meeting, the United Nations criticized the action, and some European allies have signaled distance from the U.S. position. Protests against the military action have occurred in several major U.S. cities. Before the attack, reports indicate the U.S. was pressuring Cuba to privatize state-owned industries. The situation has raised fears of a long-term military confrontation similar to the Cold War era.",
+          "keyTerms": [
+            {
+              "term": "Sovereignty",
+              "definition": "The right of a country to have complete control over its own government and land."
+            },
+            {
+              "term": "Escalation",
+              "definition": "A situation where a conflict becomes more intense or violent."
+            }
+          ],
+          "disagreement": "The U.S. government maintains the strikes were a necessary defense against a drone threat, while Cuban officials and other world leaders argue the attack violates international law.",
+          "update": "The U.S. remains under intense pressure at the UN as global leaders and Cuban officials condemn the strikes, even as President Trump claims the countries remain in daily contact.",
+          "importance": 9,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T173405Z_917115473_RC2GIPAVB5DW_RTRMADP_3_CUBA-CRISIS-1024x726.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Cuba seeks to intimidate dissenters in wake of U.S. strike, fueling fear of a wider crackdown",
+              "url": "https://www.pbs.org/newshour/world/cuba-seeks-to-intimidate-dissenters-in-wake-of-u-s-strike-fueling-fear-of-a-wider-crackdown"
+            },
+            {
+              "name": "BBC News",
+              "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+              "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "At Miami's Our Lady of Charity shrine, cheers for U.S. strikes mix with fears for relatives in Cuba",
+              "url": "https://www.pbs.org/newshour/nation/at-miamis-our-lady-of-charity-shrine-cheers-for-u-s-strikes-mix-with-fears-for-relatives-in-cuba"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Pope calls for urgent U.S.-Cuba talks and respect for Cuban sovereignty",
+              "url": "https://www.pbs.org/newshour/world/pope-calls-for-urgent-u-s-cuba-talks-and-respect-for-cuban-sovereignty"
+            },
+            {
+              "name": "NPR",
+              "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+              "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting"
+            },
+            {
+              "name": "NPR",
+              "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+              "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
+            },
+            {
+              "name": "BBC News",
+              "title": "What reasons are US leaders giving for Cuba strikes?",
+              "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "Five moments that defined the U.S.-Cuba relationship",
+              "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship"
+            },
+            {
+              "name": "BBC News",
+              "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Cuba backlash at UN meeting puts distance between US and European allies",
+              "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "U.S. stands by Cuba strikes as world leaders voice criticism at United Nations",
+              "url": "https://www.pbs.org/newshour/show/u-s-stands-by-cuba-strikes-as-world-leaders-voice-criticism-at-united-nations"
+            },
+            {
+              "name": "BBC News",
+              "title": "'There has to be change' and 'They want to destroy us' - How people in Cuba feel after US strikes",
+              "url": "https://www.bbc.co.uk/news/videos/c3qjjd9y514eo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Experts assess fallout and stakes of U.S. strikes on Cuba",
+              "url": "https://www.pbs.org/newshour/show/experts-assess-fallout-and-stakes-of-u-s-strikes-on-cuba"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "North Korean leader condemns U.S. over Cuba strike and vows to expand nuclear arsenal",
+              "url": "https://www.pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "What the U.S. demanded from Cuba before launching military attack",
+              "url": "https://www.pbs.org/newshour/show/what-the-u-s-demanded-from-cuba-before-launching-military-attack"
+            },
+            {
+              "name": "BBC News",
+              "title": "'Stop being a bully': Americans protest overnight against Cuba strikes",
+              "url": "https://www.bbc.co.uk/news/videos/c5y44vxzvd3eo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "'Huge disappointment' or 'very hopeful': How Americans feel about Cuba strikes",
+              "url": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "How the rivalry between the US and Cuba began",
+              "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "US strike on Havana in maps and images",
+              "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-us-1",
+          "headline": "Severe Winter Storms Sweep Across U.S. Coasts",
+          "summary": "Powerful storms are causing floods and power outages from the East Coast to the West Coast. California is facing high winds and heavy rain, while parts of the East have seen falling trees and travel disruptions.",
+          "whyItMatters": "Dangerous weather conditions threaten homes, local businesses, and travel plans, potentially causing physical harm and financial losses.",
+          "explainer": "A series of massive winter storms is moving across the United States. In the West, particularly California, officials have issued flood watches due to heavy rain, strong winds, and mountain blizzard conditions that are expected to last through the New Year. On the East Coast, the storms have already caused power outages for many people by toppling trees and damaging roads. These weather events are creating major problems for local communities, including travel uncertainty and the risk of flash flooding, as emergency teams work to manage the damage.",
+          "keyTerms": [
+            {
+              "term": "Flash flooding",
+              "definition": "A sudden and fast rise in water levels, often caused by heavy rain."
+            }
+          ],
+          "disagreement": null,
+          "update": "Storms continue to batter both coasts, with California now bracing for further rain and wind that threatens to disrupt New Year's celebrations.",
+          "importance": 7,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8099x5400+0+0/resize/8099x5400!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fad%2F1b%2Fbd1ea4564498b07e6ff88d61ba96%2Fap26364624743992.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "California will ring in the New Year with heavy rain and snow",
+              "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather"
+            },
+            {
+              "name": "BBC News",
+              "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+              "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH: Los Angeles officials give update on New Year's Eve weather as powerful storm rolls in",
+              "url": "https://www.pbs.org/newshour/nation/watch-live-los-angeles-officials-give-update-on-new-years-eve-weather-as-powerful-storm-rolls-in"
+            },
+            {
+              "name": "BBC News",
+              "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
+              "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Flooding and power outages as storms hit US coasts",
+              "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-us-2",
+          "headline": "Hacker Steals Sensitive Google AI Code",
+          "summary": "Google reported that an attacker stole code for its advanced Gemini AI models over the holidays. The hacker gained access by stealing employee login information, prompting a federal investigation into the security breach.",
+          "whyItMatters": "The theft of powerful AI technology could impact the future of software security and user privacy for millions of people.",
+          "explainer": "Google recently confirmed that a hacker accessed and took copies of its high-tech AI software, known as Gemini. The breach occurred during the holiday season when an attacker successfully obtained an employee's login credentials. Google’s security teams are working to understand the extent of the theft as federal agencies investigate the attack. This event is part of a growing number of digital threats linked to the development of new, powerful artificial intelligence systems.",
+          "keyTerms": [
+            {
+              "term": "Credentials",
+              "definition": "Information, such as a username and password, used to prove someone's identity to a computer system."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7593x5062+0+0/resize/7593x5062!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0d%2F26%2F8b36db0b4d6cb005c48292ceb165%2Fap26343571520430.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+              "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Google says hacker stole Gemini 4 AI code in Christmas intrusion",
+              "url": "https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion"
+            },
+            {
+              "name": "BBC News",
+              "title": "Google says cutting-edge AI code stolen in Christmas hack",
+              "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-us",
+      "title": "Politics · United States",
+      "bricks": [
+        {
+          "id": "politics-us-0",
+          "headline": "U.S. Continues Defense of Recent Military Strikes on Cuba",
+          "summary": "President Trump says the recent airstrikes on a Cuban shipyard were necessary to stop drone and missile programs. Some lawmakers and historians are questioning the action and its impact on international relations. The United Nations and Congress are reviewing the situation.",
+          "whyItMatters": "Military actions against other nations can affect global stability, national safety, and the price of goods that rely on open trade routes.",
+          "explainer": "President Trump claims that a shipyard in Cuba was building weapons that could threaten the United States. He and his officials have used this as a reason for recent military airstrikes, often referencing the Monroe Doctrine, a long-standing U.S. policy that opposes foreign military interference in the Western Hemisphere. Meanwhile, some members of Congress and historians are debating the necessity and potential consequences of these strikes. Some experts worry this move significantly damages the relationship between the two countries, pushing it back to a time of high conflict seen in the 1960s. Democratic leaders have stated they intend to investigate the decision-making process behind these military actions.",
+          "keyTerms": [
+            {
+              "term": "Airstrikes",
+              "definition": "An attack made by military aircraft using bombs or missiles."
+            },
+            {
+              "term": "Monroe Doctrine",
+              "definition": "A historical U.S. policy that seeks to keep foreign powers from interfering in the affairs of countries in the Americas."
+            }
+          ],
+          "disagreement": null,
+          "update": "President Trump reaffirmed his stance against the Cuban government following the recent military strikes.",
+          "importance": 10,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8294x5530+0+0/resize/8294x5530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F68%2Ff89b5be04587af588a9a910c5cbd%2Fap26364010451038.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+              "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
+            },
+            {
+              "name": "NPR",
+              "title": "Sen. Mark Warner, D-Va., discusses U.S. attack on Cuba",
+              "url": "https://www.npr.org/2026/12/30/nx-s1-6095353/sen-mark-warner-d-va-discusses-u-s-attack-on-cuba"
+            },
+            {
+              "name": "NPR",
+              "title": "Five moments that defined the U.S.-Cuba relationship",
+              "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Drones and Monroe Doctrine among reasons Trump and officials give to justify Cuban airstrikes",
+              "url": "https://www.pbs.org/newshour/politics/drones-and-monroe-doctrine-among-reasons-trump-and-officials-give-to-justify-cuban-airstrikes"
+            },
+            {
+              "name": "NPR",
+              "title": "Rep. Nicole Malliotakis, R-N.Y, discusses her support of the U.S. strikes on Cuba",
+              "url": "https://www.npr.org/2026/12/29/nx-s1-6094079/rep-nicole-malliotakis-r-n-y-discusses-her-support-of-the-u-s-strikes-on-cuba"
+            },
+            {
+              "name": "Politico",
+              "title": "What’s next after the Cuba strikes",
+              "url": "https://www.politico.com/video/2026/12/29/whats-next-after-the-cuba-strikes-2262478"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-1",
+          "headline": "Small Businesses Ask New Congress for Tariff Relief",
+          "summary": "More than 1,000 small businesses are asking the upcoming Democratic-led Congress for help. They want relief from tariffs put in place by the Trump administration. These businesses say the extra costs are hurting their operations.",
+          "whyItMatters": "Tariffs are taxes on imported goods that often increase prices for businesses and customers, potentially leading to higher costs for everyday items.",
+          "explainer": "Tariffs are taxes placed by a government on goods coming into the country from abroad. While intended to protect domestic industries, they also raise the cost of supplies for many businesses that rely on imported parts or materials. As Democrats prepare to take control of Congress in January, over 1,000 small businesses have sent a letter requesting that lawmakers review and reduce these costs. The businesses argue that these taxes make it difficult to remain profitable and grow. Whether Congress will be able to change these trade policies depends on their ability to work with the Trump administration, which enacted the tariffs.",
+          "keyTerms": [
+            {
+              "term": "Tariff",
+              "definition": "A tax imposed by a government on goods or services imported from other countries."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6054015",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Over 1,000 small businesses ask new Democrat-led Congress for tariff relief",
+              "url": "https://www.npr.org/2026/12/30/nx-s1-6054015/over-1-000-small-businesses-ask-new-democrat-led-congress-for-tariff-relief"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-2",
+          "headline": "Federal Food and Medicaid Benefits See Declines",
+          "summary": "Federal reports show that fewer people are receiving food assistance and Medicaid under the current administration. Democrats would need cooperation from Republicans and President Trump to change these trends. Many families now face stricter rules to qualify for these programs.",
+          "whyItMatters": "Changes to these programs impact the ability of millions of low-income people to afford basic groceries and healthcare services.",
+          "explainer": "Federal programs like Medicaid and the Supplemental Nutrition Assistance Program provide critical support for low-income families, covering medical costs and groceries. Recently, the number of people enrolled in these programs has dropped significantly. Analysts attribute this to policy changes that have tightened eligibility requirements, making it harder for people to qualify or stay enrolled. While the incoming Democratic majority in Congress has expressed interest in expanding access to these safety nets, any meaningful change would require them to work with the Republican party and President Trump, who have generally favored reducing the scope of these federal programs.",
+          "keyTerms": [
+            {
+              "term": "Medicaid",
+              "definition": "A government program that provides free or low-cost health insurance to people with limited income."
+            },
+            {
+              "term": "Safety net",
+              "definition": "Government programs that provide help to people who are struggling financially."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2F43%2Fd45024e047d79c2651a544f9b4f4%2Fgettyimages-2302247997.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "How the social safety net has shrunk under Trump",
+              "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-us",
+      "title": "Economy · United States",
+      "bricks": [
+        {
+          "id": "economy-us-0",
+          "headline": "Fed Officials Signal Possible Future Interest Rate Hikes",
+          "summary": "Federal Reserve officials recently discussed the need for further interest rate hikes. Some members expressed openness to larger increases to manage the economy. Investors are now watching these potential changes closely.",
+          "whyItMatters": "Higher interest rates make it more expensive for you to borrow money for things like cars, houses, and credit cards.",
+          "explainer": "The Federal Reserve is the central bank of the United States. Its main job is to keep prices stable and help the economy grow. To do this, it sets interest rates, which affect how much it costs to borrow money. When the Fed raises rates, it becomes more expensive for people to take out loans or use credit cards, which usually cools down spending. Recently, leaders at the Federal Reserve suggested they might need to raise rates even more in the future. They are weighing these decisions as they look at how the economy is performing and how to keep inflation under control.",
+          "keyTerms": [
+            {
+              "term": "Federal Reserve",
+              "definition": "The central bank of the U.S. that manages the country's money and interest rates."
+            },
+            {
+              "term": "Interest rates",
+              "definition": "The extra cost you pay when you borrow money."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": null,
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+              "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+            },
+            {
+              "name": "CNBC",
+              "title": "Treasury yields inch lower as investors assess Fed minutes",
+              "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-1",
+          "headline": "Restaurant Bankruptcies Reach Record High in 2026",
+          "summary": "The restaurant industry saw a record number of businesses file for bankruptcy in 2026. At least 790 restaurants went out of business last year. Experts are tracking these trends as the industry faces economic pressure.",
+          "whyItMatters": "This means fewer local dining options and potential job losses for workers in the food service industry.",
+          "explainer": "Bankruptcy happens when a business can no longer pay its bills or debts. When a large number of restaurants close at once, it often signals that businesses are struggling with rising costs, such as the price of food or labor, or a decline in customers who can afford to eat out. While the restaurant industry has faced challenges in recent years, the record-breaking number of 790 filings in 2026 shows a significant struggle for many small and large food businesses across the country.",
+          "keyTerms": [
+            {
+              "term": "Bankruptcy",
+              "definition": "A legal process for a person or business that cannot pay its debts."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "Restaurant bankruptcies hit record high in 2026",
+              "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-2",
+          "headline": "New Federal Retirement Match Starts in 2027",
+          "summary": "Starting in 2027, some workers can get a federal match of up to $1,000 for their retirement savings. This money can be claimed when workers file their tax returns in 2028. It is designed to help more people save for the future.",
+          "whyItMatters": "This program can increase your personal savings for retirement, helping you be more secure when you stop working.",
+          "explainer": "The federal government is introducing the 'Saver's Match' to encourage more people to put money into their retirement accounts. If you qualify based on your income and save money in an eligible retirement plan, the government will contribute extra money to your account. You will be able to see the results of this benefit when you file your taxes in 2028. This is intended to help workers who may find it difficult to save enough money on their own to cover their needs later in life.",
+          "keyTerms": [
+            {
+              "term": "Retirement account",
+              "definition": "A special savings account used to set aside money to live on after you stop working."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
+              "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-top",
+      "title": "Sports · Top Headlines",
+      "bricks": [
+        {
+          "id": "sports-top-0",
+          "headline": "Goalkeeper and son die in speedboat accident",
+          "summary": "Santos goalkeeper Diogenes Vinicius da Silva died in a speedboat crash. His 11-month-old son also passed away in the accident near Rio de Janeiro.",
+          "whyItMatters": "This tragic news affects the football community and the fans of the goalkeeper's team.",
+          "explainer": "The incident involved a boat carrying several people off the coast of Brazil. Officials report that the athlete and his young child were among four people who lost their lives in the crash. The loss is a significant blow to the club, where da Silva served as a professional goalkeeper.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b28d/live/6749b9e0-0426-11f2-9be4-255d8ae9759a.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Santos goalkeeper and baby son die in speedboat accident",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-1",
+          "headline": "Jockey Billy Loughnane breaks record for most wins",
+          "summary": "Jockey Billy Loughnane has set a new record for the most horse racing winners in a single year in Great Britain. He reached 307 wins to beat the previous record of 306 set by AP McCoy.",
+          "whyItMatters": "This achievement marks a historic milestone in the sport of horse racing.",
+          "explainer": "A jockey is a person who rides horses in professional races. Billy Loughnane secured his place in history by surpassing a record that had stood for many years. To reach this total, he had to participate in and win hundreds of races across the country throughout the calendar year.",
+          "keyTerms": [
+            {
+              "term": "Jockey",
+              "definition": "A professional rider who competes in horse races."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d45/live/97656260-0452-11f2-b858-7d969661e661.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Loughnane breaks McCoy's record for most winners in a year",
+              "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-2",
+          "headline": "Leeds United move into Premier League top four",
+          "summary": "Leeds United defeated Hull City 5-0 to move into the top four of the Premier League. The victory broke Hull City's unbeaten home record this season.",
+          "whyItMatters": "This win changes the standings in the top flight of English football, impacting the race for European competition spots.",
+          "explainer": "The Premier League is the highest level of professional football in England. Teams earn three points for a win. By beating Hull City, Leeds moved up the league table, which helps them qualify for important tournaments at the end of the season.",
+          "keyTerms": [
+            {
+              "term": "Premier League",
+              "definition": "The top division of professional football clubs in England."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4759/live/e4a9fe50-03d5-11f2-857b-116d6e26972c.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Five-star Leeds thrash Hull to move into top four",
+              "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nfl",
+      "title": "Sports · NFL",
+      "bricks": [
+        {
+          "id": "sports-nfl-0",
+          "headline": "Giants Consider Options for Quarterback Position",
+          "summary": "The New York Giants are looking for new options at quarterback after recent injuries. Reports indicate the team has considered adding veteran Aaron Rodgers to the roster.",
+          "whyItMatters": "The team's performance and chance of success depend heavily on having a healthy and effective quarterback leading the offense.",
+          "explainer": "In professional football, the quarterback is the most important position because they are responsible for calling plays and throwing the ball to teammates. When a starting quarterback is injured, a team must quickly find a replacement to remain competitive. The Giants are currently in a difficult position after their quarterback J.J. McCarthy suffered a thumb injury that requires surgery. By considering experienced players like Aaron Rodgers, the team hopes to maintain their offensive capability for the rest of the season. A backup player must learn the team's strategies and work well with other players in a very short amount of time to be effective.",
+          "keyTerms": [
+            {
+              "term": "Quarterback",
+              "definition": "The player who leads the team's offense and usually throws the ball."
+            },
+            {
+              "term": "Roster",
+              "definition": "The official list of all players who are currently on a team."
+            }
+          ],
+          "disagreement": null,
+          "update": "The Giants are looking for new quarterbacks, including Aaron Rodgers, following the injury to J.J. McCarthy.",
+          "importance": 7,
+          "image": "https://a.espncdn.com/photo/2026/1125/r1751146_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Aaron Rodgers among contingency QBs considered by injury-plagued Giants",
+              "url": "https://www.espn.com/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-1",
+          "headline": "Eagles Coach Does Not Discuss Job Status",
+          "summary": "Philadelphia Eagles coach Nick Sirianni declined to say if the team's owner has promised him that he will keep his job. Coaches often face questions about their future when a season does not go as planned.",
+          "whyItMatters": "Uncertainty regarding the head coach can impact team morale and influence how players focus on their upcoming games.",
+          "explainer": "The head coach of an NFL team is responsible for managing the players, creating game plans, and leading the staff. When a team does not win as many games as fans or owners expect, the coach's job security often becomes a major topic of conversation in the media. By refusing to confirm if the owner has given him job security, Nick Sirianni is choosing not to share private discussions about his future. This creates questions about whether he will remain with the team for the next season.",
+          "keyTerms": [
+            {
+              "term": "Head Coach",
+              "definition": "The person in charge of all team strategies and coaching staff members."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1230/r1765691_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sirianni declines to say if he's received assurances from Eagles on job status",
+              "url": "https://www.espn.com/nfl/story/_/id/50921202/sirianni-declines-say-received-reassurances-eagles"
+            }
+          ]
+        },
+        {
+          "id": "sports-nfl-2",
+          "headline": "Bears Coach Criticizes Hit That Caused Injury",
+          "summary": "Bears coach Ben Johnson said he was unhappy after watching a video of a play involving Packers linebacker Zaire Franklin. The play resulted in an injury to Bears running back Kyle Monangai on Christmas Day.",
+          "whyItMatters": "Injuries change a team's lineup and can impact their ability to win future games during the season.",
+          "explainer": "Coaches often review recordings of games, known as tape, to see how players performed and to check for illegal or dangerous moves. Ben Johnson expressed concern about a specific action by a defensive player during a recent game. Safety is a priority in the NFL, and players are expected to follow rules meant to prevent unnecessary harm to others. When a coach speaks out about a hit, it highlights concerns about how players treat one another during the high-speed action of a football game.",
+          "keyTerms": [
+            {
+              "term": "Linebacker",
+              "definition": "A defensive player who helps stop the opposing team's running and passing plays."
+            },
+            {
+              "term": "Running Back",
+              "definition": "A player whose main job is to run with the football."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1229/r1765409_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bears' Ben Johnson calls out Franklin's actions that led to Monangai injury",
+              "url": "https://www.espn.com/nfl/story/_/id/50913686/bears-ben-johnson-addresses-zaire-franklin-post-whistle-actions-injured-kyle-monangai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nba",
+      "title": "Sports · NBA",
+      "bricks": [
+        {
+          "id": "sports-nba-0",
+          "headline": "Luka Doncic scores 40 in return for Lakers",
+          "summary": "Luka Doncic returned from a two-game injury to lead the Lakers to a 131-113 win over the Rockets. He recorded 40 points and 10 assists during the game.",
+          "whyItMatters": "This return strengthens the Lakers' roster as they compete for a better spot in the league standings.",
+          "explainer": "Luka Doncic, a star player for the Los Angeles Lakers, missed two games due to an injury. He returned to the court on Tuesday night and performed well, helping his team beat the Houston Rockets by a score of 131-113. A player's performance often changes how high their team ranks in the league throughout the regular season, which helps decide which teams move on to the playoffs. A triple-double is a stat line where a player reaches double digits in three different categories, such as points, rebounds, and assists, showing they helped their team in many ways.",
+          "keyTerms": [
+            {
+              "term": "Triple-double",
+              "definition": "A performance where a player reaches at least ten in three of five statistical categories in one game."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1230/r1765537_3_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Luka Doncic returns to lineup in style, scores 40 as Lakers knock off Rockets",
+              "url": "https://www.espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets"
+            },
+            {
+              "name": "ESPN",
+              "title": "Luka Doncic drops 40 in his return from injury, leading Lakers past Rockets 131-113",
+              "url": "http://www.espn.com/nba/recap?gameId=401910219"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-1",
+          "headline": "Cooper Flagg scores 39 despite arm injury",
+          "summary": "Dallas Mavericks player Cooper Flagg had a 39-point triple-double during a win over the Miami Heat. He played through an arm injury and received praise from the opposing coach.",
+          "whyItMatters": "A star player's ability to perform while injured is vital for a team's success in upcoming games.",
+          "explainer": "Cooper Flagg plays for the Dallas Mavericks. In a recent game against the Miami Heat, Flagg hurt his right arm but stayed in the game. He continued to lead his team, finishing with 39 points and a triple-double. Miami Heat coach Erik Spoelstra praised Flagg's effort after the match. These types of performances are important because they show how resilient a team can be even when their key players are dealing with physical setbacks during a long season.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1230/r1765515_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Cooper Flagg hurts arm, caps 39-point triple-double in Mavs' win over Heat",
+              "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-2",
+          "headline": "Damian Lillard returns for Trail Blazers",
+          "summary": "Damian Lillard returned to the Trail Blazers lineup after missing 14 games. He scored 24 points to help his team beat the Brooklyn Nets 132-118.",
+          "whyItMatters": "The return of a lead scorer improves the team's chances of winning and climbing the standings.",
+          "explainer": "Damian Lillard had been out for 14 games due to a calf injury and concerns about blood clots. He returned to play on Tuesday night for the Portland Trail Blazers against the Brooklyn Nets. Lillard played 26 minutes and scored 24 points in the team's victory. His return is a positive development for the Trail Blazers, as teams rely on their top scorers to maintain their competitive position in the conference rankings.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1230/r1765533_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Damian Lillard scores 24 after missing time due to calf, blood clot concern",
+              "url": "https://www.espn.com/nba/story/_/id/50917713/blazers-damian-lillard-scores-24-points-missing-due-calf-blood-clot-concern"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-wnba",
+      "title": "Sports · WNBA",
+      "bricks": []
+    },
+    {
+      "id": "sports-mlb",
+      "title": "Sports · MLB",
+      "bricks": [
+        {
+          "id": "sports-mlb-0",
+          "headline": "Former MLB MVP Bobby Shantz Dies at 101",
+          "summary": "Bobby Shantz has passed away at age 101. He was a three-time All-Star and won the American League Most Valuable Player award in 1952.",
+          "whyItMatters": "This marks the loss of a historic figure in baseball and the final living member of the Philadelphia Athletics.",
+          "explainer": "Bobby Shantz was a professional baseball player known for winning the American League Most Valuable Player (MVP) award in 1952. He was a talented pitcher who played for several teams during his career. As a three-time All-Star, he was recognized as one of the best players in the league during his prime. His passing at 101 years old is notable because he was the last surviving player from the Philadelphia Athletics, a team that relocated decades ago. His career represents a significant chapter in baseball history, reflecting the style of play and the players who defined the sport in the middle of the 20th century.",
+          "keyTerms": [
+            {
+              "term": "MVP",
+              "definition": "The Most Valuable Player award is given to the athlete judged to have had the best season."
+            },
+            {
+              "term": "All-Star",
+              "definition": "A player selected to play in a special exhibition game because they are considered one of the best in the league."
+            }
+          ],
+          "disagreement": null,
+          "update": "This is the same news as yesterday, with no new information.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2015/0522/mlb_a_glove01jr_B_1296x729.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bobby Shantz, 1952 AL MVP and 3-time All-Star, dies at 101",
+              "url": "https://www.espn.com/mlb/story/_/id/50869539/bobby-shantz-1952-al-mvp-3-all-star-dies-101"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-1",
+          "headline": "Pirates Pitcher Paul Skenes Announces Engagement",
+          "summary": "Pittsburgh Pirates pitcher Paul Skenes and gymnast Livvy Dunne have announced their engagement. The couple shared photos of the proposal on social media.",
+          "whyItMatters": "This is personal news for a high-profile athlete and does not impact the team's performance or standings.",
+          "explainer": "Paul Skenes, a starting pitcher for the Pittsburgh Pirates, and Livvy Dunne, a well-known former gymnast, recently announced their engagement. The couple confirmed the news by sharing photos of the proposal on their social media accounts. Skenes is a prominent young talent in Major League Baseball, while Dunne is a widely recognized athlete and internet personality. Engagement announcements for professional athletes are common public interests for fans who follow the personal lives of sports stars, though such events do not affect the competitive nature or the rules of the sport itself.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "This is the same news as yesterday, with no new information.",
+          "importance": 2,
+          "image": "https://a.espncdn.com/photo/2025/0415/r1479028_608x342_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Pirates ace Paul Skenes, Livvy Dunne announce engagement with joint Instagram post",
+              "url": "https://www.espn.com/mlb/story/_/id/50892569/paul-skenes-livvy-dunne-engagement"
+            }
+          ]
+        },
+        {
+          "id": "sports-mlb-2",
+          "headline": "MLB Front Offices During the Lockout",
+          "summary": "Major League Baseball teams are currently managing operations during a league-wide lockout. Twelve front offices are adjusting their strategies while regular team activities remain shut down.",
+          "whyItMatters": "A lockout stops player movement and team training, which affects how organizations prepare for the upcoming season.",
+          "explainer": "A lockout in professional sports happens when team owners stop players from using team facilities or participating in official team activities. This usually occurs during contract negotiations between the league and the players' union. While the lockout is in effect, front offices must change how they run the team. They focus on internal planning, scouting, and preparing for when play eventually resumes. Because no new contracts can be signed and team training is paused, these administrative periods are critical for leadership to maintain their team's future competitiveness despite the lack of on-field action.",
+          "keyTerms": [
+            {
+              "term": "Lockout",
+              "definition": "A situation where team owners prevent players from working as part of a labor dispute."
+            },
+            {
+              "term": "Front Office",
+              "definition": "The group of people, such as managers and executives, who run the business and scouting side of a sports team."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1221/r1762645_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "How Phillies, Angels and Yankees front offices are spending the lockout",
+              "url": "https://www.espn.com/mlb/story/_/id/50819219/mlb-lockout-angels-phillies-yankees-dodgers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nhl",
+      "title": "Sports · NHL",
+      "bricks": [
+        {
+          "id": "sports-nhl-0",
+          "headline": "Maple Leafs Win in Coach Gerard Gallant's Debut",
+          "summary": "The Toronto Maple Leafs defeated the Anaheim Ducks 5-2 in their first game under new coach Gerard Gallant. Forward Easton Cowan scored two goals to help secure the win for Toronto.",
+          "whyItMatters": "This win is important for Maple Leafs fans hoping to see their team improve after a difficult season.",
+          "explainer": "Gerard Gallant has taken over as the interim coach for the Toronto Maple Leafs. In his first game leading the team, Toronto showed improved energy and performance, resulting in a 5-2 victory over the Anaheim Ducks. Young forward Easton Cowan played a major role by scoring two early goals. The team hopes this result marks a turning point as they look to climb the standings for the remainder of the season.",
+          "keyTerms": [
+            {
+              "term": "Interim coach",
+              "definition": "A temporary coach hired to lead a team until a permanent replacement is found."
+            }
+          ],
+          "disagreement": null,
+          "update": "Toronto secured their first win under new head coach Gerard Gallant.",
+          "importance": 5,
+          "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401893029.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Easton Cowan scores twice as Maple Leafs beat Ducks 5-2 in Gerard Gallant's debut as coach",
+              "url": "http://www.espn.com/nhl/recap?gameId=401893029"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-1",
+          "headline": "Josh Manson Returns to Avalanche Lineup",
+          "summary": "Colorado Avalanche defenseman Josh Manson is back playing after missing two months. He was out with an ankle injury and returned for a game against the St. Louis Blues.",
+          "whyItMatters": "Manson's return strengthens the Avalanche defense, which is vital for the team's ability to win games.",
+          "explainer": "Josh Manson, a key defensive player for the Colorado Avalanche, has returned to the team's active lineup. He had been sidelined for the past two months recovering from an ankle injury. His return provides the Avalanche with more depth and experience on the ice as they continue their regular-season schedule.",
+          "keyTerms": [
+            {
+              "term": "Defenseman",
+              "definition": "A player whose primary role is to prevent the opposing team from scoring."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2022/0531/r1019785_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Defenseman Josh Manson (ankle) back in Avalanche lineup after 2-month absence",
+              "url": "https://www.espn.com/nhl/story/_/id/50912432/josh-manson-ankle-back-avs-lineup-2-month-absence"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cfb",
+      "title": "Sports · College Football",
+      "bricks": [
+        {
+          "id": "sports-cfb-0",
+          "headline": "Protect College Sports Act to be signed into law",
+          "summary": "President Donald Trump will sign the Protect College Sports Act into law on Monday. The ceremony will take place at the White House.",
+          "whyItMatters": "This law could change how college sports are governed and impact how universities manage their athletic programs and athletes.",
+          "explainer": "The Protect College Sports Act is a new piece of federal legislation set to be signed by the President. While the exact details of the law are not specified in the items, such national laws often aim to regulate the changing landscape of college athletics, including issues like athlete compensation, transfer rules, and the relationship between universities and student-athletes. This move highlights the growing federal interest in overseeing college sports as they become more commercialized.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 9,
+          "image": "https://a.espncdn.com/photo/2026/1229/r1765375_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Protect College Sports Act to be signed into law on Monday",
+              "url": "https://www.espn.com/college-sports/story/_/id/50912697/protect-college-sports-act-signed-law-monday"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-1",
+          "headline": "Top college players declare for draft or transfer",
+          "summary": "Several star players are making decisions about their futures. Notable athletes include Tennessee's Xavier Gilliam, who is entering the NFL draft, and Oregon State's Jesse Legree, who plans to transfer schools.",
+          "whyItMatters": "The movement of star players significantly impacts team rosters and their chances of winning games in the upcoming season.",
+          "explainer": "College football players often face decisions at the end of a season regarding whether to finish their college careers, move to a new school, or enter the professional NFL draft. The NCAA transfer portal is a digital tool that allows players to officially announce they are looking for a new team. When top players leave or transfer, it forces schools to adjust their strategies and recruit new talent to fill key spots on their teams.",
+          "keyTerms": [
+            {
+              "term": "NCAA transfer portal",
+              "definition": "A digital system that tracks college athletes who want to leave their current school to play for another."
+            },
+            {
+              "term": "NFL draft",
+              "definition": "An annual event where professional football teams select players from college teams to join their squads."
+            }
+          ],
+          "disagreement": null,
+          "update": "More players are confirming their plans to leave or transfer as the off-season window begins.",
+          "importance": 8,
+          "image": "https://a.espncdn.com/photo/2026/1023/r1735097_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Oregon State receiver Jesse Legree plans to enter transfer portal, agency says",
+              "url": "https://www.espn.com/college-football/story/_/id/50921723/oregon-state-wr-jesse-legree-plans-enter-transfer-portal"
+            },
+            {
+              "name": "ESPN",
+              "title": "Sources: Kentucky's Kenny Minchey expected to enter portal, miss Music City Bowl",
+              "url": "https://www.espn.com/college-football/story/_/id/50914241/sources-kentucky-kenny-minchey-likely-miss-bowl-transfer"
+            },
+            {
+              "name": "ESPN",
+              "title": "Sources: QB Raiola has yet to inform Oregon coaches his intention to transfer",
+              "url": "https://www.espn.com/college-football/story/_/id/50920639/sources-raiola-informed-oregon-intention-transfer"
+            },
+            {
+              "name": "ESPN",
+              "title": "Miami QB Darian Mensah, projected top-10 pick, weighing 5th season vs. NFL draft",
+              "url": "https://www.espn.com/college-football/story/_/id/50913354/miami-qb-darian-mensah-undecided-5th-season-vs-nfl-draft"
+            },
+            {
+              "name": "ESPN",
+              "title": "DE Luke Wafle, days after announcing transfer plans, will return to USC",
+              "url": "https://www.espn.com/college-football/story/_/id/50917490/luke-wafle-returning-usc-trojans-2027-season"
+            },
+            {
+              "name": "ESPN",
+              "title": "Source: USC to attempt to uphold contract with DE Wafle",
+              "url": "https://www.espn.com/college-football/story/_/id/50912914/source-usc-attempt-uphold-contract-de-wafle"
+            },
+            {
+              "name": "ESPN",
+              "title": "Tennessee DT Xavier Gilliam, a projected 1st-round pick, to declare for NFL draft",
+              "url": "https://www.espn.com/college-football/story/_/id/50910559/vols-gilliam-espn-top-ranked-dt-declare-nfl-draft"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-2",
+          "headline": "Oregon defeats Houston in Alamo Bowl",
+          "summary": "No. 20 Oregon beat No. 16 Houston 38-16 in the Alamo Bowl. Quarterback Dylan Raiola led his team to victory with a strong passing performance.",
+          "whyItMatters": "This result marks a significant win for Oregon's season and highlights the team's strength in post-season play.",
+          "explainer": "Bowl games are postseason football contests played between college teams. These games are often considered a reward for a successful season. A victory in a bowl game helps a team build momentum and finish their year on a high note. Winning against a ranked opponent like Houston is a notable achievement for the Oregon program.",
+          "keyTerms": [
+            {
+              "term": "Bowl game",
+              "definition": "A post-season football game played between two college teams."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401874426.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "No. 20 Oregon rolls past No. 16 Houston 38-16 in Alamo Bowl",
+              "url": "http://www.espn.com/ncf/recap?gameId=401874426"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-3",
+          "headline": "Multiple college programs announce coaching changes",
+          "summary": "Several universities are shifting their coaching staffs. Longtime Ohio State coach Larry Johnson is retiring, while Texas Tech and Northern Arizona have named new coordinators and head coaches.",
+          "whyItMatters": "Coaching changes can lead to new strategies and playing styles, which directly affect how teams perform on the field.",
+          "explainer": "Coaching staffs manage player development and game-day strategies. When a coach retires or leaves for a new role, the university must hire replacements. These transitions are common at the end of a season as programs aim to improve their results for the following year. Changes in leadership often lead to shifts in the team's culture and future performance.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "New staff appointments continue as schools prepare their leadership for the next season.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1230/r1765675_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Ohio State defensive line coach Larry Johnson retires",
+              "url": "https://www.espn.com/college-football/story/_/id/50920920/ohio-state-defensive-line-coach-larry-johnson-retires"
+            },
+            {
+              "name": "ESPN",
+              "title": "Former Texas Tech QB Seth Doege replaces Mack Leftwich as Red Raiders OC",
+              "url": "https://www.espn.com/college-football/story/_/id/50920918/former-texas-tech-qb-seth-doege-comes-home-oc-hire"
+            },
+            {
+              "name": "ESPN",
+              "title": "Texas Tech finalizing deal to hire Arizona's Seth Doege as OC, sources say",
+              "url": "https://www.espn.com/college-football/story/_/id/50915346/sources-texas-tech-finalizing-deal-hire-doege-oc"
+            },
+            {
+              "name": "ESPN",
+              "title": "Northern Arizona hires Arizona State tight ends coach Jason Mohns as head coach",
+              "url": "https://www.espn.com/college-football/story/_/id/50914940/northern-arizona-hires-arizona-state-assistant-jason-mohns-coach"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cbb",
+      "title": "Sports · College Basketball",
+      "bricks": [
+        {
+          "id": "sports-cbb-0",
+          "headline": "Michigan Men's Basketball Defeats Toledo",
+          "summary": "Michigan won against Toledo with a final score of 86-61. Players Elliot Cadeau and Trey McKenney each scored 16 points for the team.",
+          "whyItMatters": "This win helps Michigan improve their overall standing and momentum during the regular season.",
+          "explainer": "In a recent college basketball game, the Michigan team secured a victory over Toledo. Michigan controlled the game well, led by strong individual performances from players Elliot Cadeau and Trey McKenney. Cadeau contributed with both points and assists, while McKenney added points and rebounds. This result is part of the ongoing regular season schedule for both schools as they compete to build their records before potential tournament play later in the year.",
+          "keyTerms": [
+            {
+              "term": "Assists",
+              "definition": "A pass to a teammate that leads directly to a made basket."
+            },
+            {
+              "term": "Rebounds",
+              "definition": "Gaining control of the ball after a missed shot attempt."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401925736.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Elliot Cadeau has 16 points and 11 assists, Michigan beats Toledo 86-61",
+              "url": "http://www.espn.com/ncb/recap?gameId=401925736"
+            }
+          ]
+        },
+        {
+          "id": "sports-cbb-1",
+          "headline": "Georgetown's Elmarko Jackson Out With Broken Foot",
+          "summary": "Georgetown guard Elmarko Jackson will miss at least six weeks of play. He needs surgery to repair a broken foot.",
+          "whyItMatters": "The loss of a key player affects the team's ability to compete and adjust their lineup for upcoming games.",
+          "explainer": "Georgetown basketball player Elmarko Jackson is sidelined due to a foot injury. Medical staff determined that he needs surgery to fix the break. The recovery process is expected to keep him off the court for at least six weeks. This type of injury requires time for the bone to heal correctly before the athlete can return to high-intensity training or competitive games.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1230/r1765642_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Georgetown guard Elmarko Jackson out at least 6 weeks after breaking foot",
+              "url": "https://www.espn.com/mens-college-basketball/story/_/id/50920337/georgetown-jackson-least-6-weeks-breaking-foot"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mls",
+      "title": "Sports · MLS",
+      "bricks": [
+        {
+          "id": "sports-mls-0",
+          "headline": "Sporting Kansas City Hires New Coach",
+          "summary": "Sporting Kansas City has hired Dick Schreuder as their new head coach. He was previously the coach of the year in the top Dutch league.",
+          "whyItMatters": "This change in leadership could influence the team's performance, tactical style, and overall success in upcoming seasons.",
+          "explainer": "Sporting Kansas City has appointed Dick Schreuder to be its head coach. Schreuder moves to Major League Soccer from NEC Nijmegen, a professional club in the Netherlands. He arrives in Kansas City after recently being named the coach of the year in the Dutch Eredivisie, which is the highest level of professional soccer in that country. The team hopes his experience will lead to better results on the field.",
+          "keyTerms": [
+            {
+              "term": "Head Coach",
+              "definition": "The person in charge of a sports team who makes decisions about strategy and players."
+            },
+            {
+              "term": "Eredivisie",
+              "definition": "The top level of professional soccer leagues in the Netherlands."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1229/r1765285_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sporting KC appoints reigning Dutch coach of the year Dick Schreuder from NEC",
+              "url": "https://www.espn.com/soccer/story/_/id/50910773/mls-sporting-kansas-city-coach-dick-schreuder-nec-nijmegen"
+            }
+          ]
+        },
+        {
+          "id": "sports-mls-1",
+          "headline": "LA Galaxy Parts Ways With General Manager",
+          "summary": "The LA Galaxy announced that general manager Will Kuntz is leaving the team. This decision followed an outside review of how the club handles its soccer operations.",
+          "whyItMatters": "As the person responsible for building the team roster, a change in general manager can lead to significant shifts in player acquisitions and team direction.",
+          "explainer": "The LA Galaxy has parted ways with general manager Will Kuntz. The club made this announcement after a third-party company conducted an audit of the team's soccer operations. An audit is an official review of how a group functions. This review was prompted by the club's recent struggles on the field. The general manager position is responsible for major decisions, including signing players and managing the team budget within league rules.",
+          "keyTerms": [
+            {
+              "term": "General Manager",
+              "definition": "The person who manages a sports team's roster, contracts, and overall business strategy."
+            },
+            {
+              "term": "Audit",
+              "definition": "An official and independent review or inspection of how an organization is run."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1230/r1765752_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "LA Galaxy axe GM Will Kuntz after external review of struggling MLS club",
+              "url": "https://www.espn.com/soccer/story/_/id/50921621/la-galaxy-general-manager-review-mls-kuntz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-epl",
+      "title": "Sports · Premier League",
+      "bricks": [
+        {
+          "id": "sports-epl-0",
+          "headline": "Manchester City Held to Draw at Everton",
+          "summary": "Manchester City failed to beat Everton in a scoreless draw. The result keeps pressure on City as they chase the Premier League leaders.",
+          "whyItMatters": "This draw impacts Manchester City's ability to compete for the league title this season.",
+          "explainer": "Manchester City, one of the top clubs in the league, played Everton and finished with a 0-0 score. The match was significant because City needed a win to keep up with the teams at the top of the standings. Manager Enzo Maresca made a notable change to his lineup by benching goalkeeper Gianluigi Donnarumma for Gerónimo Rulli. Despite having high-scoring players like Erling Haaland, the team could not find the back of the net. This result leaves fans and experts questioning if the team has enough momentum to stay in the title race, especially as they face financial uncertainty at the club.",
+          "keyTerms": [
+            {
+              "term": "Draw",
+              "definition": "A game that ends with both teams having the same score."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/1229/r1765391_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Everton vs Manchester City LIVE: Premier League updates as Enzo Maresca drops Gianluigi Donnarumma from starting XI",
+              "url": "https://www.espn.com/soccer/story/_/id/50911531/everton-vs-manchester-city-live-updates-team-news-goals-premier-league-donnarumma"
+            },
+            {
+              "name": "ESPN",
+              "title": "Haaland's scoring streak ends as Man City held to draw by Everton",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401879192"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-1",
+          "headline": "Chelsea Faces Internal Issues with Players and Staff",
+          "summary": "Chelsea has banned staff and players from playing Fantasy Premier League to prevent team news leaks. Additionally, player Wesley Fofana apologized for comments about the club.",
+          "whyItMatters": "These internal distractions may affect team focus and morale during a busy part of the football season.",
+          "explainer": "Chelsea is dealing with two off-field situations. First, the club has stopped everyone working for the team from participating in the popular online game Fantasy Premier League. The club is worried that people could use private information about team injuries or lineup changes to gain an advantage in the game. Separately, player Wesley Fofana publicly apologized to supporters after an unauthorized interview where he appeared to make light of the club's recent loss in a cup tournament. The club is trying to manage these distractions to keep the squad focused on their upcoming league matches.",
+          "keyTerms": [
+            {
+              "term": "Fantasy Premier League",
+              "definition": "A popular online game where fans pick real players to build their own virtual team."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1230/r1765593_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Chelsea ban players and staff from Fantasy Premier League - sources",
+              "url": "https://www.espn.com/soccer/story/_/id/50919438/chelsea-ban-players-fpl-joao-pedro-morgan-rogers"
+            },
+            {
+              "name": "ESPN",
+              "title": "Wesley Fofana apologies to Chelsea fans: 'I never tried to disrespect the club'",
+              "url": "https://www.espn.com/soccer/story/_/id/50909494/wesley-fofana-chelsea-zack-nani"
+            }
+          ]
+        },
+        {
+          "id": "sports-epl-2",
+          "headline": "Ipswich Town Nears Deal for New Coach",
+          "summary": "Ipswich Town is in advanced talks to hire Carlos Corberan as their new head coach. The club is looking for new leadership after recent coaching changes.",
+          "whyItMatters": "A new coach will influence the team's strategy and performance for the rest of the season.",
+          "explainer": "Ipswich Town is currently working to fill their vacant head coach position. Reports indicate that the club is talking with Carlos Corberan to take over the role. Finding the right coach is important for a team's stability, as they are responsible for training sessions, picking the players who start, and creating the tactics for every match. The club hopes to finalize the deal soon to help improve their standing in the league as the busy season continues.",
+          "keyTerms": [
+            {
+              "term": "Head Coach",
+              "definition": "The person in charge of training the players and deciding team tactics."
+            }
+          ],
+          "disagreement": null,
+          "update": "The club is nearing an agreement with a new candidate for the head coach job.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1228/r1765040_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Ipswich in advance talks with Carlos Corberan over head coach role - reports",
+              "url": "https://www.espn.com/soccer/story/_/id/50902995/carlos-corberan-ipswich-town"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-laliga",
+      "title": "Sports · La Liga",
+      "bricks": [
+        {
+          "id": "sports-laliga-0",
+          "headline": "Disney+ to stream La Liga games in UK",
+          "summary": "Starting in January, fans in the UK and Ireland can watch all La Liga matches on Disney+. The games will be shown on the ESPN channel within the app at no extra cost.",
+          "whyItMatters": "This change affects how millions of fans in the UK and Ireland access and pay to watch Spanish football matches.",
+          "explainer": "La Liga is the top professional football division in Spain, featuring world-famous clubs like Real Madrid and Barcelona. The league has broadcasting deals globally to help fans watch games live. Recently, Disney+ announced a new agreement to include ESPN content within its service. From January onwards, this means viewers with a Disney+ subscription in the UK and Ireland will be able to stream every live match from the league without paying additional fees. This move simplifies where fans go to watch their favorite teams and integrates sports coverage directly into a popular entertainment streaming platform, providing a new way for viewers to keep up with the season's results and standings.",
+          "keyTerms": [
+            {
+              "term": "Streaming",
+              "definition": "Watching video content over the internet as it is being delivered rather than downloading it first."
+            },
+            {
+              "term": "La Liga",
+              "definition": "The top professional football league in Spain."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1230/r1765554_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Disney+ to show every LaLiga match in UK and Ireland",
+              "url": "https://www.espn.com/soccer/story/_/id/50909074/disney-laliga-espn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-bundesliga",
+      "title": "Sports · Bundesliga",
+      "bricks": [
+        {
+          "id": "sports-bundesliga-0",
+          "headline": "Bayern Munich Eyes Marcus Rashford for Transfer",
+          "summary": "Bayern Munich is considering a move for Manchester United forward Marcus Rashford. The team may look to sign him when the winter transfer window opens in January.",
+          "whyItMatters": "New players can change how a team performs during the second half of the soccer season.",
+          "explainer": "In professional soccer, a transfer window is a period of time when clubs are allowed to buy or trade players from other teams. The winter transfer window happens in January. Reports suggest that Bayern Munich, a top German team, is watching Marcus Rashford, who currently plays for Manchester United in England. If a deal happens, Rashford would leave his current team to join Bayern Munich for the remainder of their season. Fans often watch these rumors closely because new signings can help a team win more games or improve their standing in the league.",
+          "keyTerms": [
+            {
+              "term": "Transfer window",
+              "definition": "A specific time of year when soccer clubs can trade or sign players from other teams."
+            },
+            {
+              "term": "Forward",
+              "definition": "A soccer player whose main job is to attack and score goals."
+            }
+          ],
+          "disagreement": null,
+          "update": "There is no new information today regarding the potential transfer of Marcus Rashford.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "January transfer window preview: What do Europe's big clubs need?",
+              "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona"
+            },
+            {
+              "name": "ESPN",
+              "title": "Transfer rumors, news: Man United's Marcus Rashford to join Harry Kane at Bayern?",
+              "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-seriea",
+      "title": "Sports · Serie A",
+      "bricks": []
+    },
+    {
+      "id": "sports-ligue1",
+      "title": "Sports · Ligue 1",
+      "bricks": [
+        {
+          "id": "sports-ligue1-0",
+          "headline": "PSG Shows Interest in Amad Diallo",
+          "summary": "Paris Saint-Germain is looking at Manchester United player Amad Diallo. The club may try to sign the winger during the January transfer window.",
+          "whyItMatters": "New player signings can change a team's performance for the rest of the season.",
+          "explainer": "The January transfer window is a set period when professional soccer teams are allowed to trade players or sign new ones to their rosters. Paris Saint-Germain is currently considering adding Amad Diallo, a winger who plays for Manchester United, to their squad. A transfer window is a specific month during the season when international league rules permit clubs to move players between teams. If the deal happens, it could alter the team's tactics and effectiveness for the remainder of the league schedule.",
+          "keyTerms": [
+            {
+              "term": "Transfer window",
+              "definition": "A specific time when soccer teams are allowed to sign or trade players."
+            },
+            {
+              "term": "Winger",
+              "definition": "A player who plays on the sides of the field near the sidelines."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1108/r1743054_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+              "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-f1",
+      "title": "Sports · Formula 1",
+      "bricks": [
+        {
+          "id": "sports-f1-0",
+          "headline": "Speculation surrounds Ferrari's future leadership team",
+          "summary": "Reports suggest various candidates are being considered for leadership roles at Ferrari. No official changes have been announced for the current team management.",
+          "whyItMatters": "Changes in team leadership can influence how a racing team performs and chooses its drivers in future seasons.",
+          "explainer": "Formula 1 teams often evaluate their leadership to improve race results and strategy. Recently, news reports have discussed potential candidates who could lead the Ferrari team. While names like Christian Horner and Massimo Rivola are being mentioned by reporters, the team has not confirmed any plans to replace its current leadership. Leadership changes in Formula 1 are significant because the team boss makes decisions about car development, budgets, and driver contracts. Any shift in management would likely impact the team's performance and the career path of its drivers, including Lewis Hamilton. For now, these discussions remain speculative as no official decisions have been made by Ferrari.",
+          "keyTerms": [
+            {
+              "term": "Team Principal",
+              "definition": "The person in charge of a Formula 1 team's racing operations and management."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1230/r1765550_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Christian Horner to Ferrari? What we know, obstacles and the Lewis Hamilton factor",
+              "url": "https://www.espn.com/f1/story/_/id/50918407/christian-horner-ferrari-lewis-hamilton"
+            },
+            {
+              "name": "ESPN",
+              "title": "Who will be Ferrari's next F1 boss? Rivola, Horner and the leading candidates",
+              "url": "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-golf",
+      "title": "Sports · Golf",
+      "bricks": [
+        {
+          "id": "sports-golf-0",
+          "headline": "Bryson DeChambeau settles LIV Golf bankruptcy claim",
+          "summary": "Professional golfer Bryson DeChambeau reached a settlement regarding his bankruptcy claim against the defunct LIV Golf league. He is now officially discharged from all service to the league.",
+          "whyItMatters": "This move settles legal and financial ties between a high-profile athlete and a former golf organization.",
+          "explainer": "Bryson DeChambeau has finalized a legal settlement concerning his bankruptcy claim against LIV Golf. As part of this agreement, he has been officially released from any remaining contractual duties or services to the league, which is now considered defunct. LIV Golf had previously undergone significant structural changes, and this settlement clarifies DeChambeau's legal standing as the organization resolves its financial matters. For fans and observers, this brings a formal end to the business relationship between the player and the former entity, allowing DeChambeau to focus entirely on his current professional play without ongoing legal disputes related to the league's previous structure.",
+          "keyTerms": [
+            {
+              "term": "Bankruptcy",
+              "definition": "A legal process for people or businesses that cannot pay back the money they owe."
+            },
+            {
+              "term": "Defunct",
+              "definition": "No longer existing or operating."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/0718/r1690892_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bryson DeChambeau reaches bankruptcy settlement with LIV Golf",
+              "url": "https://www.espn.com/golf/story/_/id/50910924/bryson-dechambeau-reaches-bankruptcy-settlement-liv-golf"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
