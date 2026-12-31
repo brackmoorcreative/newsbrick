@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-30T20:06:54.091Z",
-  "weekEnding": "2026-12-30",
+  "generatedAt": "2026-12-31T17:19:24.962Z",
+  "weekEnding": "2026-12-31",
   "questions": [
     {
       "storyId": "region-latam-0",
-      "question": "What did the US military target in Havana, Cuba?",
+      "question": "What did the US military target in Havana during its airstrikes?",
       "options": [
         "A naval shipyard",
+        "An airport runway",
         "A power plant",
-        "A government office",
-        "A school building"
+        "A sugar factory"
       ],
       "answer": 0,
-      "explanation": "The U.S. military carried out airstrikes on a naval shipyard in Havana."
+      "explanation": "The US military carried out an airstrike on a naval shipyard in Havana."
+    },
+    {
+      "storyId": "politics-world-0",
+      "question": "By how much did global Brent crude oil prices rise following reports about tensions with Iran?",
+      "options": [
+        "More than two percent",
+        "More than four percent",
+        "More than six percent",
+        "More than ten percent"
+      ],
+      "answer": 2,
+      "explanation": "Global oil prices rose by more than six percent following news reports about potential US strikes."
+    },
+    {
+      "storyId": "region-europe-0",
+      "question": "How long was the temporary holiday ceasefire agreed upon by Ukraine and Russia?",
+      "options": [
+        "24 hours",
+        "48 hours",
+        "7 days",
+        "14 days"
+      ],
+      "answer": 1,
+      "explanation": "Ukraine and Russia began a temporary 48-hour holiday ceasefire."
     },
     {
       "storyId": "region-mideast-0",
       "question": "Who became the new prime minister of Israel on December 10?",
       "options": [
-        "A Hezbollah leader",
+        "Benjamin Netanyahu",
+        "Yair Lapid",
         "Gadi Eisenkot",
-        "Volodymyr Zelenskyy",
-        "Miguel Díaz-Canel"
-      ],
-      "answer": 1,
-      "explanation": "Gadi Eisenkot took office as the prime minister of Israel on December 10."
-    },
-    {
-      "storyId": "region-africa-1",
-      "question": "How many Chadian soldiers were killed in the fight against Boko Haram?",
-      "options": [
-        "200",
-        "85",
-        "56",
-        "10"
+        "Naftali Bennett"
       ],
       "answer": 2,
-      "explanation": "The army reported that 56 soldiers died during the clash with Boko Haram."
+      "explanation": "Gadi Eisenkot became prime minister on December 10."
     },
     {
       "storyId": "economy-world-0",
-      "question": "What is the name of the website being investigated for suspicious betting on the Cuba attack?",
+      "question": "What prediction platform was mentioned in reports regarding suspicious betting activity before the Cuba attacks?",
       "options": [
-        "GlobalBet",
         "Polymarket",
-        "CubaTrade",
-        "MarketWatch"
-      ],
-      "answer": 1,
-      "explanation": "Investigators are looking into reports of suspicious betting activity on the platform Polymarket."
-    },
-    {
-      "storyId": "region-europe-0",
-      "question": "What country does Ukraine claim provided some of the missiles Russia used in recent attacks?",
-      "options": [
-        "North Korea",
-        "China",
-        "Germany",
-        "France"
+        "PredictIt",
+        "Betfair",
+        "Kalshi"
       ],
       "answer": 0,
-      "explanation": "The Ukrainian government claims that some of the missiles used by Russia were supplied by North Korea."
+      "explanation": "Investigators looked into suspicious betting activity on a platform called Polymarket."
     }
   ]
 }
