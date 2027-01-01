@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-31T17:19:24.962Z",
-  "weekEnding": "2026-12-31",
+  "generatedAt": "2027-01-01T17:41:54.625Z",
+  "weekEnding": "2027-01-01",
   "questions": [
     {
       "storyId": "region-latam-0",
-      "question": "What did the US military target in Havana during its airstrikes?",
+      "question": "What did former Cuban leader Raúl Castro urge citizens to do following the US military strikes?",
       "options": [
-        "A naval shipyard",
-        "An airport runway",
-        "A power plant",
-        "A sugar factory"
+        "Stay united",
+        "Leave the island immediately",
+        "Protest at the US embassy",
+        "Surrender to foreign pressure"
       ],
       "answer": 0,
-      "explanation": "The US military carried out an airstrike on a naval shipyard in Havana."
+      "explanation": "Raúl Castro urged citizens to stay united to overcome current obstacles."
     },
     {
       "storyId": "politics-world-0",
-      "question": "By how much did global Brent crude oil prices rise following reports about tensions with Iran?",
+      "question": "By how much did international oil prices rise following news reports about potential US strikes on Iran?",
       "options": [
-        "More than two percent",
-        "More than four percent",
+        "Less than two percent",
+        "Exactly four percent",
         "More than six percent",
-        "More than ten percent"
+        "Ten percent"
       ],
       "answer": 2,
-      "explanation": "Global oil prices rose by more than six percent following news reports about potential US strikes."
+      "explanation": "Global oil prices rose by more than six percent following reports of potential US strikes."
     },
     {
       "storyId": "region-europe-0",
       "question": "How long was the temporary holiday ceasefire agreed upon by Ukraine and Russia?",
       "options": [
+        "12 hours",
         "24 hours",
         "48 hours",
-        "7 days",
-        "14 days"
+        "72 hours"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Ukraine and Russia began a temporary 48-hour holiday ceasefire."
     },
     {
-      "storyId": "region-mideast-0",
-      "question": "Who became the new prime minister of Israel on December 10?",
+      "storyId": "politics-us-0",
+      "question": "According to US intelligence agencies, since what year has Cuba been developing drones?",
       "options": [
-        "Benjamin Netanyahu",
-        "Yair Lapid",
-        "Gadi Eisenkot",
-        "Naftali Bennett"
+        "2020",
+        "2021",
+        "2022",
+        "2023"
       ],
-      "answer": 2,
-      "explanation": "Gadi Eisenkot became prime minister on December 10."
+      "answer": 3,
+      "explanation": "US intelligence told Congress that Cuba has been developing drones since at least 2023."
     },
     {
-      "storyId": "economy-world-0",
-      "question": "What prediction platform was mentioned in reports regarding suspicious betting activity before the Cuba attacks?",
+      "storyId": "top-world-1",
+      "question": "What buildings were damaged during the massive Russian missile and drone attack on Ukraine before the ceasefire?",
       "options": [
-        "Polymarket",
-        "PredictIt",
-        "Betfair",
-        "Kalshi"
+        "Residential buildings and a kindergarten",
+        "A power plant and a railway station",
+        "A military base and a government office",
+        "A hospital and a university"
       ],
       "answer": 0,
-      "explanation": "Investigators looked into suspicious betting activity on a platform called Polymarket."
+      "explanation": "The massive attacks damaged residential buildings and a kindergarten in Kyiv."
     }
   ]
 }

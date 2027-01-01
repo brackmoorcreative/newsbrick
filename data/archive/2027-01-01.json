@@ -1,0 +1,1958 @@
+{
+  "version": 1,
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T17:41:50.682Z",
+  "model": "gemini-3.7-flash, gemini-3.8-flash, gemini-3.5-flash-lite, gemini-3.5-flash",
+  "categories": [
+    {
+      "id": "top-world",
+      "title": "Top Stories · World",
+      "bricks": [
+        {
+          "id": "top-world-0",
+          "headline": "Trump Says No Imminent Strikes Planned Against Iran",
+          "summary": "President Donald Trump said that no US attack on Iran is planned right now. His remarks came after reports that he was considering military strikes. Iran previously stated that its military was fully prepared for any attack.",
+          "whyItMatters": "Lower tensions between the US and Iran reduce the immediate risk of a wider war that could drive up world oil prices.",
+          "explainer": "Tensions between the United States and Iran rose this week following reports that President Trump was weighing military strikes. In response, Iranian officials warned that their armed forces were \"locked and loaded\" to defend the country. On Friday, Trump pushed back against fears of an immediate conflict, stating that \"nothing imminent\" was planned against Tehran. However, he accused Iran of \"misbehaving\" and noted that options remain open. Meanwhile, diplomats in the Middle East have been holding discussions to prevent further escalation. Energy analysts closely watch US-Iran relations because open conflict in the oil-rich region could disrupt global supplies.",
+          "keyTerms": [
+            {
+              "term": "imminent",
+              "definition": "About to happen very soon."
+            }
+          ],
+          "disagreement": null,
+          "update": "President Donald Trump said no military action is imminent against Iran, easing immediate fears after reports that he was weighing strikes.",
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Iran to host meeting with five regional countries: Why it matters",
+              "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+              "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027"
+            },
+            {
+              "name": "BBC News",
+              "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+              "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-1",
+          "headline": "Raúl Castro Speaks After US Strikes on Havana",
+          "summary": "Former Cuban leader Raúl Castro gave his first speech since US military strikes hit Havana. He said Cubans can overcome all challenges together. Meanwhile, US President Donald Trump claimed the Castro family will soon leave the island.",
+          "whyItMatters": "Rising hostility between the United States and Cuba creates deep uncertainty for civilians living on the island and impacts international diplomacy across the Americas.",
+          "explainer": "Former Cuban president Raúl Castro addressed his country for the first time since the United States carried out military strikes on Havana. In a new year message published by state media, the 95-year-old former leader expressed confidence that Cubans could unite to overcome current hardships. Across the Florida Straits, US President Donald Trump stated that he expects the Castro family \"would be leaving\" Cuba and stressed that \"all options\" remain on the table regarding the Caribbean nation. The exchanges highlight severe friction between Washington and Havana following the unprecedented American military action.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://i.guim.co.uk/img/media/cd69c862568671ee1e53ce0ae8b5dcce6266fa5d/390_0_5133_4108/master/5133.jpg?width=140&quality=85&auto=format&fit=max&s=ab953589da231235acde167737ad2604",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Cuba’s Castro makes first address since US attack",
+              "url": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
+              "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles"
+            },
+            {
+              "name": "BBC News",
+              "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+              "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-2",
+          "headline": "Rescuers Search for Kashmir Avalanche Survivors as Toll Rises",
+          "summary": "Rescuers in Kashmir are searching through deep snow after an avalanche buried a remote village. At least 73 people are now feared dead. Roads remain blocked, and residents spent days digging out neighbors on their own.",
+          "whyItMatters": "Severe winter weather cuts off isolated mountain communities from medical help, food, and emergency rescue services.",
+          "explainer": "A massive avalanche struck the remote village of Gund Gul Sheikh in the Gurez Valley of Indian-administered Kashmir after heavy winter snowfall. Government officials confirmed that at least 65 people died, while local reports indicate that at least 73 are feared dead. Bitter cold, freezing temperatures, and deep snow have severely hindered official rescue teams trying to reach the area. Because mountain roads were blocked and communication networks collapsed, surviving villagers were forced to dig through the snow using basic tools for days before outside help arrived.",
+          "keyTerms": [
+            {
+              "term": "avalanche",
+              "definition": "A large mass of snow and ice falling quickly down a mountain."
+            }
+          ],
+          "disagreement": null,
+          "update": "The feared death toll rose to at least 73 as freezing weather slowed rescue efforts.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Kashmiri man mourns 28 family members killed in avalanche",
+              "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+              "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Indian-administered Kashmir mourns avalanche victims",
+              "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Deep snow hampers rescue efforts at avalanche-hit Kashmir village",
+              "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir"
+            }
+          ]
+        },
+        {
+          "id": "top-world-3",
+          "headline": "Ukraine Reports Ceasefire Violations and Six Deaths",
+          "summary": "Ukraine said Russian attacks broke a temporary new year ceasefire, killing six people. Ukrainian President Volodymyr Zelenskyy praised his people for staying strong. The short truce followed a brief holiday break between the two warring nations.",
+          "whyItMatters": "Ceasefire violations prolong danger for civilians living in war zones and prevent essential infrastructure repairs during freezing winter weather.",
+          "explainer": "Ukrainian officials announced that Russian military strikes violated a scheduled new year ceasefire along the frontline, leaving at least six people dead. The temporary truce had been set to conclude late on Friday following a brief holiday pause. President Volodymyr Zelenskyy commended Ukrainian soldiers and civilians for their resilience against ongoing aggression, despite what he described as betrayal. Ukrainian authorities noted that attacks during scheduled pauses prevent front-line towns from receiving necessary relief and repair work during the freezing winter months.",
+          "keyTerms": [
+            {
+              "term": "ceasefire",
+              "definition": "An agreed pause in fighting during a war."
+            }
+          ],
+          "disagreement": null,
+          "update": "Ukraine reported that Russian attacks breached the new year ceasefire and killed six people.",
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/05fdf4a5d6ac25c008aad996bb23106f12f0af5d/295_30_1243_994/master/1243.jpg?width=140&quality=85&auto=format&fit=max&s=cd52a3db574912521f6e44296850b26d",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+              "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+              "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-world-4",
+          "headline": "Israeli Strikes Kill at Least 18 in Gaza",
+          "summary": "Israeli strikes in Gaza killed at least 18 Palestinians on New Year's Day. Medics said seven people from one family died in an apartment attack. The strikes came under Israel's new government led by Prime Minister Gadi Eisenkot.",
+          "whyItMatters": "Continued air strikes bring daily life-threatening danger and severe displacement to civilians trapped inside the Gaza Strip.",
+          "explainer": "Israeli military strikes killed at least 18 Palestinians across the Gaza Strip on the first day of the new year, marking one of the deadliest days in weeks. Medics and local officials reported that a series of strikes on an apartment building in Gaza City's Tuffah neighborhood killed seven members of a single family, who were relatives of an Al Jazeera journalist. The ongoing military operations follow the recent inauguration of Israeli Prime Minister Gadi Eisenkot, who took office promising to end the rule of Hamas.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+              "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
+              "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+              "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-world",
+      "title": "Politics · World",
+      "bricks": [
+        {
+          "id": "politics-world-0",
+          "headline": "Raúl Castro Responds After US Strikes on Cuba",
+          "summary": "Former Cuban leader Raúl Castro made his first public statement following US military strikes on Havana. He said the Cuban people can overcome any obstacles. Meanwhile, Cuba's deputy foreign minister said talks with the United States are still possible.",
+          "whyItMatters": "Rising tensions or conflict between the US and Cuba can affect international security, travel, and families living in both nations.",
+          "explainer": "Former Cuban president Raúl Castro gave a New Year address to the nation, his first public statement since United States President Donald Trump ordered military strikes on Havana. Castro expressed confidence that Cubans can overcome all obstacles if they stay united. Cuba's deputy foreign minister, Carlos Fernández de Cossío, said a structured and responsible dialogue between the two nations remains possible despite an increased military presence in Havana. Meanwhile, President Trump stated that he expects the Castro family to leave Cuba and warned that all options remain on the table.",
+          "keyTerms": [
+            {
+              "term": "dialogue",
+              "definition": "A formal talk between two countries to solve problems."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 8,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/AP26365699949549-1024x683.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Cuba’s Castro makes first address since US attack",
+              "url": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
+              "url": "https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
+              "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles"
+            },
+            {
+              "name": "BBC News",
+              "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+              "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-1",
+          "headline": "Russian Strikes Kill Six in Ukraine Despite Ceasefire",
+          "summary": "Ukraine reported that Russian attacks killed six people and injured 15 during a temporary holiday ceasefire. Both countries accused each other of breaking the truce. Ukrainian President Volodymyr Zelenskyy praised his citizens for staying strong despite frontline attacks.",
+          "whyItMatters": "Ceasefire violations mean civilians and soldiers remain in constant danger even during negotiated pauses in fighting.",
+          "explainer": "Ukrainian officials reported that Russian strikes killed six people and wounded 15 on Friday despite a holiday ceasefire brokered by the United States. The truce was scheduled to conclude on Friday night after following an earlier short Christmas pause. Ukraine's military reported local attacks along the frontline, while both nations traded accusations of truce violations. Ukrainian President Volodymyr Zelenskyy addressed the nation, praising Ukrainian resilience against ongoing Russian aggression despite what he described as betrayal by some individuals. Authorities noted that attacks around ceasefires leave Ukrainian civilians and soldiers with little respite from the conflict.",
+          "keyTerms": [
+            {
+              "term": "ceasefire",
+              "definition": "A temporary agreement between fighting sides to stop shooting."
+            }
+          ],
+          "disagreement": null,
+          "update": "Ukraine reported that Russian attacks killed six people and wounded 15 during a holiday ceasefire.",
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2026-12-31T182518Z_1832319351_RC2XIPAPG034_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+              "url": "https://www.pbs.org/newshour/world/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+              "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+              "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-2",
+          "headline": "Israeli Strikes Kill at Least 18 Palestinians in Gaza",
+          "summary": "Israeli strikes across Gaza killed at least 18 Palestinians, according to local officials and witnesses. The attacks hit several areas, including a home where seven family members died. Fighting has continued under Israeli Prime Minister Gadi Eisenkot.",
+          "whyItMatters": "Ongoing strikes endanger the lives of civilians trapped in the war zone and destroy essential shelter and infrastructure.",
+          "explainer": "Heavy Israeli strikes hit the Gaza Strip on the first days of the year, resulting in widespread casualties. Officials in Gaza reported that at least 18 Palestinians were killed in what they described as the bloodiest single day since Prime Minister Gadi Eisenkot took office. Among those killed were seven members of a single family after strikes hit an apartment in Gaza City's Tuffah neighborhood. Prime Minister Eisenkot took office promising to bring an end to Hamas rule in Gaza. Medics, witnesses, and local officials noted that attacks have continued on a near-daily basis across the territory.",
+          "keyTerms": [
+            {
+              "term": "casualty",
+              "definition": "A person killed or injured in a war or accident."
+            }
+          ],
+          "disagreement": "News organizations reported differing death tolls for the strikes, ranging from at least 14 to 18 people killed.",
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+              "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
+              "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 14",
+              "url": "https://www.pbs.org/newshour/world/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+              "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-3",
+          "headline": "US Raises Tariffs on Canadian Auto Imports to 35%",
+          "summary": "President Donald Trump increased US tariffs on cars imported from Canada to 35 percent. The decision escalates an ongoing trade war between the two neighbors. The move adds taxes to parts previously protected by trade rules.",
+          "whyItMatters": "Higher tariffs can raise car prices for shoppers and threaten jobs at vehicle factories in North America.",
+          "explainer": "United States President Donald Trump increased tariffs on automobiles imported from Canada to 35 percent on Thursday. The decision marks a major escalation in a trade war launched against one of America's closest allies and largest export markets. The new tariffs now apply to auto parts that were once shielded by a trade agreement between the countries. Officials and trade experts note that this move places heavy pressure on Canada's auto manufacturing industry, which is already struggling, and could disrupt the closely linked vehicle supply chains that operate across the US-Canada border.",
+          "keyTerms": [
+            {
+              "term": "tariff",
+              "definition": "A tax that a country places on goods imported from abroad."
+            },
+            {
+              "term": "trade war",
+              "definition": "An economic conflict where countries raise taxes on each other's goods."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T024339Z_1796130961_RC2DJPA6M9IZ_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
+              "url": "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+              "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "politics-world-4",
+          "headline": "DR Congo Agrees to One-Month Ceasefire With Rebels",
+          "summary": "The Democratic Republic of the Congo signed a one-month ceasefire with a rebel alliance. The truce covers eastern areas of the country. Officials hope the pause will allow medical workers to fight a deadly Ebola outbreak.",
+          "whyItMatters": "Pausing armed conflict allows health workers to safely deliver medicine and treat dangerous disease outbreaks among local populations.",
+          "explainer": "The government of the Democratic Republic of the Congo has agreed to a one-month humanitarian ceasefire with a rebel alliance known as the Front for the Refoundation of the Nation. The agreement took effect late Thursday in the eastern part of the country, where years of fighting have destabilized communities. Ongoing violence has severely disrupted medical efforts to track and contain a deadly outbreak of the Ebola virus. By pausing active combat, both sides aim to provide humanitarian groups and healthcare workers with safe access to affected towns and villages to deliver treatment and control the disease.",
+          "keyTerms": [
+            {
+              "term": "humanitarian pause",
+              "definition": "A temporary stop in fighting to let aid workers help civilians."
+            },
+            {
+              "term": "Ebola",
+              "definition": "A severe and often deadly virus that causes internal bleeding and organ failure."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=140&quality=85&auto=format&fit=max&s=cb997de5574eaee7f32d2310432c6492",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+              "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-world",
+      "title": "Economy · World",
+      "bricks": [
+        {
+          "id": "economy-world-0",
+          "headline": "US Raises Tariffs on Canadian Cars to 35%",
+          "summary": "President Donald Trump raised taxes on Canadian cars and auto parts from 25% to 35%. The increase escalates a trade dispute between the two countries. Experts say the new fees could disrupt car manufacturing across North America.",
+          "whyItMatters": "Higher tariffs can raise prices for car buyers and disrupt parts supply chains that cross the US-Canada border.",
+          "explainer": "The White House announced that tariffs on Canadian passenger vehicles and core automotive parts will increase to 35%. Donald Trump had previously threatened to double the levies, so this move stops short of that threat. Even so, the change marks a serious escalation in the trade war between the United States and Canada. North America is the second-largest car-producing region in the world, trailing only China. Car companies often move parts across the border several times before a vehicle is finished. Experts warn that the higher taxes could raise production costs, cause factory delays, and lead to more expensive cars for everyday drivers.",
+          "keyTerms": [
+            {
+              "term": "tariff",
+              "definition": "A tax that a government places on goods coming into the country from abroad."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+              "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+              "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+            },
+            {
+              "name": "NPR",
+              "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+              "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-1",
+          "headline": "Oil Prices Jump as US Considers Iran Strikes",
+          "summary": "World oil prices jumped more than 6% to around $90 a barrel on Thursday. The spike came after reports that President Donald Trump discussed possible military attacks on Iran. Oil prices are now on track to finish the year 45% higher.",
+          "whyItMatters": "Expensive crude oil can quickly drive up the cost of gasoline, heating, and everyday goods that rely on shipping.",
+          "explainer": "The price of Brent crude, the main international benchmark for oil, surged by more than 6% on Thursday. The jump happened after reports emerged that President Donald Trump met with national security aides to discuss a possible large-scale strike on Iran. The talks reportedly focused on the Strait of Hormuz, a narrow waterway that is critical for global petroleum shipments. Tensions in the region raised fears that oil supplies could be interrupted. This sudden price hike puts Brent crude on track to end the year 45% higher than where it started, threatening to raise fuel and transportation costs worldwide.",
+          "keyTerms": [
+            {
+              "term": "Brent crude",
+              "definition": "A major type of oil used around the world as a standard for pricing."
+            },
+            {
+              "term": "Strait of Hormuz",
+              "definition": "A narrow ocean passage used by ships to transport much of the world's oil."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/44e1f5ca41311108d4f1fafb33a92ed23e9b8f9d/0_0_4688_3751/master/4688.jpg?width=140&quality=85&auto=format&fit=max&s=6654824e05f32405c0c52a6e1db5121f",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+              "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+            }
+          ]
+        },
+        {
+          "id": "economy-world-2",
+          "headline": "UK Energy Bills Jump 26% Despite Government Relief",
+          "summary": "Household energy bills in the United Kingdom are set to rise by 26% starting in January. About 20 million homes in England will get a £100 payment to help. However, forecasters say high bills will barely drop this spring.",
+          "whyItMatters": "Millions of households will have to pay significantly more to heat and power their homes during cold winter months.",
+          "explainer": "The UK government's energy price cap is jumping by 26% in January, sharply increasing heating and electricity costs for millions of people as winter sets in. To ease the pressure, up to 20 million households in England are receiving a £100 payment. Even with that help, experts say many families will end up worse off because the bill increase is much larger than the relief check. Looking ahead, the energy consultancy Cornwall Insight predicted that household energy bills will decrease by just 1% in the spring. That means families should not expect quick relief from elevated utility costs as the new year begins.",
+          "keyTerms": [
+            {
+              "term": "price cap",
+              "definition": "A government limit on how much companies can charge customers for a service."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Energy bills rise for millions as price cap jumps by 26%",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Energy bills are soaring - here are four things you can do",
+              "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Could you be entitled to a £100 energy payment?",
+              "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Household energy bills forecast to fall in spring - but by just 1%",
+              "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-africa",
+      "title": "World · Africa",
+      "bricks": [
+        {
+          "id": "region-africa-0",
+          "headline": "DR Congo Agrees Ceasefire to Fight Deadly Ebola Outbreak",
+          "summary": "The DR Congo government and a rebel alliance agreed to a one-month ceasefire. The pause in fighting will help health workers battle an Ebola outbreak. The agreement covers conflict areas in the eastern part of the country.",
+          "whyItMatters": "Halting the violence allows doctors and aid workers to safely treat sick patients and prevent a deadly disease from spreading further.",
+          "explainer": "The Democratic Republic of the Congo has agreed to a temporary one-month truce with a rebel alliance known as the Front for the Refoundation of the Nation. Fighting between government forces and armed groups in the eastern part of the country has raged for months, endangering civilians. The unrest has also severely disrupted efforts to stop an outbreak of the deadly Ebola virus. Health workers require safe access to local communities to isolate infections and provide medical care. Officials hope this humanitarian pause will allow emergency medical teams to contain the health crisis without coming under attack.",
+          "keyTerms": [
+            {
+              "term": "ceasefire",
+              "definition": "An agreement between fighting groups to stop attacking each other."
+            },
+            {
+              "term": "humanitarian",
+              "definition": "Actions taken to save lives and reduce human suffering."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=140&quality=85&auto=format&fit=max&s=cb997de5574eaee7f32d2310432c6492",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+              "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+            }
+          ]
+        },
+        {
+          "id": "region-africa-1",
+          "headline": "Nigerian Singer Surrenders to Police After Deadly Concert Riot",
+          "summary": "A Nigerian singer turned himself in to police after a riot at his concert. Fans went on a deadly rampage when the singer failed to appear. Officials noted several fatal crowd incidents during the holiday season.",
+          "whyItMatters": "The tragedy highlights dangerous crowd-control conditions and public safety hazards at large live events.",
+          "explainer": "A popular Nigerian singer has surrendered to the police after a violent outbreak at a concert venue. Fans grew angry when the performer failed to take the stage, leading to a deadly rampage. Authorities in Nigeria have voiced growing concern over crowd safety, pointing out that several fatal crowd-related incidents have occurred during the busy holiday season. Police are investigating the circumstances surrounding the artist's absence and the resulting violence. Large public gatherings often present serious risks when security is overwhelmed and crowds panic or become destructive.",
+          "keyTerms": [
+            {
+              "term": "rampage",
+              "definition": "A period of wild, violent, and destructive behavior by a group of people."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7572/live/28a70310-0452-11f2-b858-7d969661e661.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+              "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-asia",
+      "title": "World · Asia & Pacific",
+      "bricks": [
+        {
+          "id": "region-asia-0",
+          "headline": "Kashmir Avalanche Toll Rises as Villagers Search Alone",
+          "summary": "Rescue efforts continue in Kashmir after avalanches hit the remote Gurez Valley. At least 73 people are feared dead. Blocked roads and cut phone lines forced villagers to dig for survivors on their own.",
+          "whyItMatters": "Avalanches and cut communication lines leave remote mountain communities vulnerable to severe loss of life when disaster strikes.",
+          "explainer": "A massive avalanche struck the remote Gurez Valley in Indian-administered Kashmir. Snow covered entire homes and buried residents. Local villagers had to use shovels and their hands to search through deep snow for days because mountain roads were blocked and mobile phone networks were down. Families held funeral prayers as the feared death toll climbed to at least 73 people, with dozens still reported missing. Mountainous parts of Kashmir face frequent harsh winter weather and landslides, making emergency rescue operations slow and dangerous for rescue teams and residents alike.",
+          "keyTerms": [
+            {
+              "term": "avalanche",
+              "definition": "A large mass of snow, ice, and rocks sliding rapidly down a mountain."
+            }
+          ],
+          "disagreement": null,
+          "update": "Villagers searched for survivors on their own as blocked roads delayed help, and at least 73 people are now feared dead.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Kashmiri man mourns 28 family members killed in avalanche",
+              "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+              "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Indian-administered Kashmir mourns avalanche victims",
+              "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+              "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-1",
+          "headline": "China Enforces Mandarin Over Uighur Language in Xinjiang",
+          "summary": "New government rules in Xinjiang give priority to the Mandarin language. The policy ends the Uighur language's equal status in the region. The move affects official business and daily communication.",
+          "whyItMatters": "The language rule changes daily life and education for millions of Uighur people in western China.",
+          "explainer": "The Chinese government has introduced new rules in the western region of Xinjiang that prioritize Mandarin over the local Uighur language. This policy officially ends the equal status that the Uighur language previously held alongside Mandarin in regional administration and public life. Beijing states the measures promote unity and national integration. However, critics and rights groups express concern that restricting the local language erodes the cultural identity and traditions of the Uighur population. The policy reflects a broader, ongoing effort by Chinese authorities to standardize language and tighten political control across minority regions.",
+          "keyTerms": [
+            {
+              "term": "Mandarin",
+              "definition": "The official national language spoken across most of China."
+            },
+            {
+              "term": "Uighur",
+              "definition": "A Turkic-speaking ethnic minority group primarily living in northwestern China."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
+              "url": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-asia-2",
+          "headline": "Flash Floods in Sulawesi, Indonesia Leave Four Dead",
+          "summary": "Flash floods struck the Indonesian island of Sulawesi, killing at least four people. Search teams are looking for 13 missing residents. Heavy waters damaged local areas.",
+          "whyItMatters": "Severe flooding damages homes and threatens the safety of families living near rivers and hillsides.",
+          "explainer": "Heavy rains caused sudden flash floods on the Indonesian island of Sulawesi. The rushing waters swept through communities, leading to at least four confirmed deaths. Emergency officials reported that search and rescue teams are actively looking for 13 residents who remain unaccounted for. Flash flooding is a recurring danger across Indonesia during periods of intense rainfall, especially in steep or poorly drained areas. The disaster disrupts daily life, washes away roads and buildings, and forces families to flee their homes while rescue crews search through mud and debris for survivors.",
+          "keyTerms": [
+            {
+              "term": "flash flood",
+              "definition": "A sudden and fast-moving rush of water caused by heavy rainfall."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+              "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-europe",
+      "title": "World · Europe",
+      "bricks": [
+        {
+          "id": "region-europe-0",
+          "headline": "Switzerland Marks One Year Since Deadly Ski Resort Fire",
+          "summary": "Survivors, families, and officials gathered in Crans-Montana to remember the 41 people killed in a New Year's bar fire. The Swiss president told attendees that victims and families have a right to justice as the criminal investigation continues.",
+          "whyItMatters": "This tragedy deeply affected families and communities across Switzerland, leaving many survivors with life-changing injuries as they seek legal accountability.",
+          "explainer": "One year after a devastating fire swept through a crowded ski resort bar named Le Constellation in Crans-Montana, Switzerland, hundreds of people gathered for a memorial ceremony. The tragedy, which occurred during New Year's celebrations, killed 41 people—mostly young partygoers—and left many others with severe, life-changing injuries. Switzerland's president addressed the grieving families and survivors, stating clearly that they have a right to justice. Meanwhile, the criminal investigation into the exact cause of the deadly blaze remains ongoing, with loved ones demanding answers and accountability.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Families and survivors gathered for a memorial marking one year since the tragic New Year's fire.",
+          "importance": 7,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+              "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
+              "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland"
+            },
+            {
+              "name": "BBC News",
+              "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+              "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-europe-1",
+          "headline": "Ukraine Reports Attacks as Holiday Ceasefire Ends",
+          "summary": "Ukraine marked the end of a 48-hour holiday ceasefire by reporting that Russian attacks killed several people. President Zelenskyy praised national resolve despite ongoing power outages and what he called betrayal by some people.",
+          "whyItMatters": "The ongoing conflict continues to threaten the safety and daily survival of ordinary people in Ukraine through bombings and severe utility disruptions.",
+          "explainer": "As a 48-hour holiday ceasefire came to an end, Ukraine stated that Russian attacks had violated the truce and killed several people. Citizens faced another New Year under the threat of conflict, dealing with widespread power outages and ongoing drone strikes. Despite the grim conditions near the start of the conflict's fifth year, Ukrainian leaders praised the resilience of their people while noting ongoing challenges and security threats along the frontline.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The 48-hour holiday ceasefire has ended, with Ukraine reporting new violations and deaths while dealing with ongoing power outages.",
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/05fdf4a5d6ac25c008aad996bb23106f12f0af5d/295_30_1243_994/master/1243.jpg?width=140&quality=85&auto=format&fit=max&s=cd52a3db574912521f6e44296850b26d",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+              "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+              "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
+            },
+            {
+              "name": "BBC News",
+              "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+              "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "Ukrainians hope for respite ahead of new year ceasefire",
+              "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-latam",
+      "title": "World · Latin America",
+      "bricks": [
+        {
+          "id": "region-latam-0",
+          "headline": "Raúl Castro Says Cuba Will Overcome Obstacles After US Strikes",
+          "summary": "Former Cuban leader Raúl Castro urged citizens to stay united after US military strikes on Havana. Meanwhile, President Trump predicts the Castro family will leave power, and the US is working to evacuate stranded Americans.",
+          "whyItMatters": "Rising tensions between the US and Cuba directly threaten the safety and daily lives of people living on the island and citizens trying to travel.",
+          "explainer": "Following a US military strike on a naval shipyard in Havana, Cuba's former president Raúl Castro issued his first public remarks, stating that citizens united by duty can overcome current obstacles. President Donald Trump stated that he expects the Castro family to leave the island and noted that all options remain open. At the same time, the US State Department is working to help Americans stranded in Cuba after commercial flights were disrupted by the conflict. In addition, Cuban authorities released prominent political dissident Manuel Cuesta Morúa from jail and placed him under house arrest.",
+          "keyTerms": [
+            {
+              "term": "Dissident",
+              "definition": "A person who opposes official government policy."
+            }
+          ],
+          "disagreement": null,
+          "update": "Former leader Raúl Castro gave his first public remarks since the strikes, urging unity, while the US works to evacuate stranded citizens.",
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/cd69c862568671ee1e53ce0ae8b5dcce6266fa5d/390_0_5133_4108/master/5133.jpg?width=140&quality=85&auto=format&fit=max&s=ab953589da231235acde167737ad2604",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Cuba’s Castro makes first address since US attack",
+              "url": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
+              "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles"
+            },
+            {
+              "name": "BBC News",
+              "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+              "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+              "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+            },
+            {
+              "name": "BBC News",
+              "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+              "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC News",
+              "title": "'The toughest year for Cubans' - BBC reports from Havana",
+              "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Trump says US working to get stranded Americans out of Cuba",
+              "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
+              "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-mideast",
+      "title": "World · Middle East",
+      "bricks": [
+        {
+          "id": "region-mideast-0",
+          "headline": "Iran Warns US Over Potential Military Strikes",
+          "summary": "Iran says its forces are ready for war after reports that US officials discussed potential large-scale strikes. Global oil prices rose by more than six percent following the news.",
+          "whyItMatters": "Spikes in oil prices can raise the cost of gasoline and goods for people around the world.",
+          "explainer": "Iran stated its military is fully prepared for a possible conflict after news reports said US leaders met to weigh large-scale attacks. In response to the tension, the price of international oil jumped by more than six percent. Officials in Iran say their forces are ready to fight if talks fail.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Iran's foreign minister stated today that the country's forces are more prepared for war than at any time since the conflict began.",
+          "importance": 9,
+          "image": "https://i.guim.co.uk/img/media/44e1f5ca41311108d4f1fafb33a92ed23e9b8f9d/0_0_4688_3751/master/4688.jpg?width=140&quality=85&auto=format&fit=max&s=6654824e05f32405c0c52a6e1db5121f",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+              "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+            },
+            {
+              "name": "BBC News",
+              "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+              "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+              "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-1",
+          "headline": "Israeli Strikes in Gaza Kill At Least 18 Palestinians",
+          "summary": "Israeli military strikes in Gaza killed at least 18 Palestinians, including seven members of one family. The attacks are part of an ongoing campaign since Prime Minister Gadi Eisenkot took office.",
+          "whyItMatters": "The ongoing violence directly threatens the lives and safety of civilians living in the region.",
+          "explainer": "New Israeli military strikes in Gaza have killed at least 18 people. Among the dead were seven members of a single family in Gaza City. Medics and witnesses report that daily attacks have continued since Prime Minister Gadi Eisenkot took power with a vow to end Hamas rule.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Officials in Gaza reported that this was the bloodiest single day since the new government took power early last month.",
+          "importance": 8,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+              "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Guardian",
+              "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
+              "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+              "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-2",
+          "headline": "Palestinian-American on Hunger Strike in Israeli Detention",
+          "summary": "A Palestinian-American man held by Israel without formal charges is on a hunger strike. His lawyer says he is protesting poor conditions inside a West Bank prison.",
+          "whyItMatters": "This case highlights the legal rights and safety concerns of foreign citizens detained abroad without trial.",
+          "explainer": "Hatem Mohtaseb, a Palestinian-American manager from California, was detained by Israeli forces while trying to return to the US after visiting family. Held without charges in a West Bank prison, he has started a hunger strike to protest his detention and poor prison conditions.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "His lawyer reported that he began the hunger strike following his detention after a family visit to East Jerusalem.",
+          "importance": 6,
+          "image": "https://i.guim.co.uk/img/media/befe92f51a17fccb83948d1197244a9b795168aa/421_236_1085_868/master/1085.jpg?width=140&quality=85&auto=format&fit=max&s=02a9b0b71d6346dd66930a400ef9a13e",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "title": "Palestinian-American goes on hunger strike in Israeli detention",
+              "url": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention"
+            }
+          ]
+        },
+        {
+          "id": "region-mideast-3",
+          "headline": "Tens of Thousands Rally in Istanbul to Support Palestine",
+          "summary": "Hundreds of thousands of people marched in Istanbul on New Year's Day. The protesters called for an end to the war in Gaza.",
+          "whyItMatters": "Large public protests show how deeply international citizens care about ongoing foreign conflicts.",
+          "explainer": "Huge crowds gathered in Istanbul, Turkey, for a New Year's Day demonstration. Marchers voiced strong support for Palestine and demanded an immediate end to the war in Gaza. It was the fourth major rally held in the city over the holiday.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": null,
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "title": "Tens of thousands rally in Istanbul in support of Palestine",
+              "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "title": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
+              "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "top-us",
+      "title": "Top Stories · United States",
+      "bricks": [
+        {
+          "id": "top-us-0",
+          "headline": "U.S. and Cuba Trade Tensions After Military Strikes",
+          "summary": "Cuba signaled a willingness for dialogue following U.S. airstrikes, while U.S. intelligence briefed Congress on Cuban drone programs. President Trump invoked a 1950s anti-communist law to target supporters of the Cuban government, drawing warnings from free speech experts.",
+          "whyItMatters": "Heightened tensions between the U.S. and Cuba could impact regional security, travel, and the safety of citizens in both countries.",
+          "explainer": "Following U.S. military airstrikes on a Cuban naval base, diplomatic ties remain strained. Cuban officials stated a willingness to hold serious talks, while President Trump suggested the Castro family could leave power. Meanwhile, the U.S. administration directed officials to use a rarely invoked 1950s anti-communist law against those supporting the Cuban government. Human rights groups and legal experts warn this law violates free speech rights, and civil society groups reported the temporary detention of several local activists on the island.",
+          "keyTerms": [
+            {
+              "term": "Dissidents",
+              "definition": "People who speak out against their government's policies or leaders."
+            },
+            {
+              "term": "First Amendment",
+              "definition": "The part of the U.S. Constitution that protects freedom of speech and the press."
+            }
+          ],
+          "disagreement": null,
+          "update": "Cuba signaled potential for dialogue and released a detained activist to house arrest, while the U.S. invoked a 1950s anti-communist law to target Cuban government supporters.",
+          "importance": 9,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T150827Z_1363019869_RC22HPAXL94D_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike",
+              "url": "https://www.pbs.org/newshour/politics/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
+              "url": "https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence"
+            },
+            {
+              "name": "BBC News",
+              "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+              "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
+              "url": "https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Cuba releases opposition activist detained after U.S. strike, placing him under house arrest",
+              "url": "https://www.pbs.org/newshour/world/cuba-releases-opposition-activist-detained-after-u-s-strike-placing-him-under-house-arrest"
+            },
+            {
+              "name": "BBC News",
+              "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+              "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-us-1",
+          "headline": "Historic California Storms Cause Flooding and Postpone Parade",
+          "summary": "A powerful winter storm brought heavy rain, mudslides, and mountain snow to California. The severe weather forced the historic first-ever postponement of the Rose Parade, left tens of customers without power, and delayed flights.",
+          "whyItMatters": "Severe weather disrupts daily life, damages property, and poses safety risks for travelers and local residents.",
+          "explainer": "A severe winter storm battered California with torrential rains, flooding streets, and triggering mudslides in southern parts of the state. Heavy snow fell in the mountains, accumulating by the feet. The extreme weather forced officials to postpone the famous Rose Parade for the first time in its 137-year history, while tens of thousands of residents lost electricity and numerous flights faced delays.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Continued heavy rains and mountain snow caused further flooding and mudslides across California, maintaining power outages and travel disruptions.",
+          "importance": 7,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8000x5333+0+0/resize/8000x5333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc8%2Fe6%2F93d71aa148e0918350903b5d3819%2Fap26365779066793.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+              "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california"
+            },
+            {
+              "name": "BBC News",
+              "title": "California's Rose Parade postponed for first time ever over relentless storm",
+              "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "News Wrap: Torrential rains cause flooding in California",
+              "url": "https://www.pbs.org/newshour/show/news-wrap-torrential-rains-cause-flooding-in-california"
+            },
+            {
+              "name": "BBC News",
+              "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+              "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "top-us-2",
+          "headline": "U.S. Raises Import Tariffs on Canadian Cars to 35%",
+          "summary": "President Donald Trump increased tariffs on automobiles imported from Canada to 35%. This move marks the latest escalation in trade tensions with a major U.S. neighbor and trading partner.",
+          "whyItMatters": "Higher tariffs can increase the cost of vehicles for everyday consumers and impact manufacturing jobs across North America.",
+          "explainer": "President Donald Trump raised tariffs on cars imported from Canada to 35%. The decision is part of a broader protectionist trade strategy by the White House aimed at domestic manufacturing. Canada is one of the United States' largest export markets, and trade experts warn that such tariffs can lead to higher prices for vehicles and retaliatory measures affecting American businesses.",
+          "keyTerms": [
+            {
+              "term": "Tariff",
+              "definition": "A tax placed by a government on goods imported from other countries."
+            },
+            {
+              "term": "Protectionist",
+              "definition": "Economic policies that restrict trade to protect domestic industries from foreign competition."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T024339Z_1796130961_RC2DJPA6M9IZ_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
+              "url": "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move"
+            }
+          ]
+        },
+        {
+          "id": "top-us-3",
+          "headline": "Federal Panel Approves Trump's D.C. Construction Projects",
+          "summary": "A federal planning commission approved several construction projects in Washington, D.C., including a golf course backed by Donald Trump. Many local residents and city groups had opposed the plans and attempted to halt them.",
+          "whyItMatters": "Local development decisions directly change public spaces, recreation areas, and city infrastructure in the nation's capital.",
+          "explainer": "The National Capital Planning Commission advanced several construction projects in Washington, D.C., including a golf course plan. The vote took place during a rare New Year's Eve session despite hours of public pushback from local residents and legal challenges. While the federal panel approved the agenda, some of the controversial projects remain blocked by ongoing court rulings from local judges.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "A federal planning commission officially approved several Trump-backed D.C. projects during a New Year's Eve session despite local opposition.",
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f45/live/2e40d500-048c-11f2-8bbd-1fb17f04c9ed.jpg",
+          "sources": [
+            {
+              "name": "BBC News",
+              "title": "Board approves four of Trump's controversial DC renovation projects",
+              "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "NPR",
+              "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+              "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans"
+            },
+            {
+              "name": "NPR",
+              "title": "Federal panel approves Trump's D.C. golf course plans and advances other pet projects",
+              "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval"
+            },
+            {
+              "name": "NPR",
+              "title": "Morning news brief",
+              "url": "https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief"
+            }
+          ]
+        },
+        {
+          "id": "top-us-4",
+          "headline": "California Court Rejects Governor's Death Row Clemency Bid",
+          "summary": "California's high court rejected a request by the state's governor to commute hundreds of death row sentences. The decision blocked an effort to grant clemency before the governor leaves office.",
+          "whyItMatters": "This legal decision impacts the state's penal system and the legal status of hundreds of inmates facing capital punishment.",
+          "explainer": "The California Supreme Court rejected a request from the state's governor to commute the sentences of all 548 people on death row. The governor, a Democrat finishing his final term, sought to grant clemency before leaving office in January. The court's refusal halts the mass commutation plan, keeping the current death row sentences in place as the governor considers a future presidential run.",
+          "keyTerms": [
+            {
+              "term": "Commute",
+              "definition": "To reduce a criminal sentence to a less severe one."
+            },
+            {
+              "term": "Clemency",
+              "definition": "Mercy or leniency granted to an offender by an official, such as reducing a punishment."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4877x3251+0+0/resize/4877x3251!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F13%2Fb9%2F72e507334200a778c6b8ed0ef4b8%2Fap26348633649472.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+              "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics-us",
+      "title": "Politics · United States",
+      "bricks": [
+        {
+          "id": "politics-us-0",
+          "headline": "Trump Uses Old Cold War Law After Strikes on Cuba",
+          "summary": "President Trump told Congress that Cuba has built drones since 2023. He then used a 1950s anti-communist law to target Cuban supporters. Free speech experts say this law breaks the Constitution.",
+          "whyItMatters": "This touches national security and basic constitutional rights, as the government targets people for their political views.",
+          "explainer": "Following recent military strikes on Cuba, President Donald Trump directed his administration to target groups or individuals supporting the Cuban government using a rarely used 1950s law meant to counter the Communist Party. Meanwhile, U.S. intelligence agencies told Congress that Cuba has been developing drones since at least 2023, increasing their efforts over the past year to guard against potential American military action. Free speech experts warn that the 1950s law violates the First Amendment and will likely fail in court.",
+          "keyTerms": [
+            {
+              "term": "First Amendment",
+              "definition": "The part of the U.S. Constitution that protects freedom of speech and the press."
+            },
+            {
+              "term": "Intelligence agencies",
+              "definition": "Government groups that gather and study information to protect the country."
+            }
+          ],
+          "disagreement": null,
+          "update": "U.S. intelligence revealed Cuba built drones to prepare for possible U.S. action, and Trump invoked a 1950s law targeting Cuban supporters.",
+          "importance": 9,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T150827Z_1363019869_RC22HPAXL94D_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike",
+              "url": "https://www.pbs.org/newshour/politics/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
+              "url": "https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-1",
+          "headline": "Federal Panel Approves Trump D.C. Golf Course",
+          "summary": "A federal planning commission approved plans for a new championship golf course in Washington, D.C. The vote happened during a rare New Year's Eve meeting. Some of the controversial projects remain blocked by a judge.",
+          "whyItMatters": "This decision changes public parkland in the nation's capital, though some projects are still stuck in legal battles.",
+          "explainer": "The National Capital Planning Commission held a rare New Year's Eve meeting to vote on construction projects pushed by President Donald Trump. Despite overwhelming public comments against the plan, the commission approved converting a historic public park and golf courses into a championship-level golf course. While the panel advanced several pet projects, some of these controversial developments remain blocked by a federal judge's order.",
+          "keyTerms": [
+            {
+              "term": "Planning commission",
+              "definition": "A group of officials that decides how land and buildings are used in an area."
+            }
+          ],
+          "disagreement": null,
+          "update": "The panel finished its vote and approved the golf course project despite public opposition, though a judge's block remains on certain parts.",
+          "importance": 6,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5932x3957+0+0/resize/5932x3957!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F38%2F4c%2F462da187404bb9f03d02076f24d5%2Fgettyimages-2304972480.jpg",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "Federal panel approves Trump's D.C. golf course plans and advances other pet projects",
+              "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval"
+            },
+            {
+              "name": "NPR",
+              "title": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
+              "url": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects"
+            },
+            {
+              "name": "PBS NewsHour",
+              "title": "WATCH: Federal planning commission approves Trump's embattled D.C. golf course project",
+              "url": "https://www.pbs.org/newshour/politics/watch-live-federal-planning-commission-votes-on-trumps-embattled-d-c-construction-projects"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-2",
+          "headline": "New Law Bans Chinese Autos From U.S.",
+          "summary": "President Trump signed a bill that bans Chinese cars from the U.S. for at least 15 years. The Connected Vehicle Security Act passed with bipartisan support.",
+          "whyItMatters": "This law protects American car makers from foreign competition and shapes what kinds of vehicles drivers can buy in the future.",
+          "explainer": "President Donald Trump signed the Connected Vehicle Security Act, a new law that blocks Chinese automobiles from entering the U.S. market for at least 15 years. The bill secured a major win for domestic automakers and passed with bipartisan support in December. Lawmakers backed the measure to address national security concerns regarding connected vehicle technology.",
+          "keyTerms": [
+            {
+              "term": "Bipartisan",
+              "definition": "Supported by members of two political parties, usually Democrats and Republicans."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T202533Z_1264052689_RC22HPAQU4S6_RTRMADP_3_CUBA-CRISIS-DONROE-DOCTRINE-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
+              "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-3",
+          "headline": "Trump Signs Aviation Safety Bill",
+          "summary": "President Trump signed a new aviation safety bill following a 2025 midair collision. The law requires most aircraft in crowded airspace to carry tracking systems.",
+          "whyItMatters": "This law directly affects air safety for anyone flying in crowded skies by helping pilots avoid crashes.",
+          "explainer": "President Trump signed the Rotorcraft Operations Transparency and Oversight Reform Act, a new aviation safety law based on lessons learned from a 2025 midair collision. The legislation requires all civilian and military aircraft flying in crowded airspace around airports to have systems that help pilots find nearby aircraft. The law contains one exception, though details on it were not specified.",
+          "keyTerms": [
+            {
+              "term": "Aviation",
+              "definition": "The flying or operating of aircraft."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T211008Z_1023151706_RC2I8PAF9PVL_RTRMADP_3_USA-CRASH-WASHINGTONDC-1024x665.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump signs aviation safety bill based on lessons from 2025 midair collision",
+              "url": "https://www.pbs.org/newshour/politics/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision"
+            }
+          ]
+        },
+        {
+          "id": "politics-us-4",
+          "headline": "EPA Head to Serve as U.N. Ambassador",
+          "summary": "President Trump announced that EPA Administrator Lee Zeldin will also act as the U.S. ambassador to the United Nations. This is the latest cabinet post with multiple roles.",
+          "whyItMatters": "This appointment gives one official power over both national environmental rules and international diplomacy.",
+          "explainer": "President Donald Trump stated that Environmental Protection Agency Administrator Lee Zeldin will take on an additional role as the acting U.S. ambassador to the United Nations. This appointment makes Zeldin the latest member of Trump's cabinet to manage multiple important government jobs at the same time.",
+          "keyTerms": [
+            {
+              "term": "Cabinet",
+              "definition": "A group of top government officials chosen by the president to lead federal agencies."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6098034",
+          "sources": [
+            {
+              "name": "NPR",
+              "title": "EPA head to serve as acting U.S. ambassador to the U.N.",
+              "url": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-us",
+      "title": "Economy · United States",
+      "bricks": [
+        {
+          "id": "economy-us-0",
+          "headline": "U.S. Raises Tariffs on Canadian Vehicles to 35%",
+          "summary": "The White House raised tariffs on cars and auto parts from Canada to 35 percent. The government stated the move was a response to actions by Canada that hurt U.S. national security.",
+          "whyItMatters": "Higher taxes on imported cars from Canada could raise vehicle prices for American buyers and change costs for the auto industry.",
+          "explainer": "The White House announced that the United States is raising its tariffs, or taxes on imported goods, on vehicles and auto parts coming from Canada to 35 percent. According to the administration, this decision was made because of Canadian actions that undermine U.S. national security. Tariffs are paid by companies importing the goods, but these extra costs are often passed along to everyday consumers buying cars and parts. This action marks a significant change in trade rules between the two neighboring countries and could affect the price and availability of popular car models in the United States.",
+          "keyTerms": [
+            {
+              "term": "Tariff",
+              "definition": "A tax placed by a government on goods imported from other countries."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1853+0+0/resize/3000x1853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F64%2Fecded1b443dab1b96afcf8dee70c%2Fcar-border.jpg",
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "Trump hikes Canada auto tariffs to 35%",
+              "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+            },
+            {
+              "name": "NPR",
+              "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+              "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-1",
+          "headline": "U.S. Bans Chinese Connected Vehicles for 15 Years",
+          "summary": "A new law bans Chinese automobiles from the United States for at least 15 years. The measure, called the Connected Vehicle Security Act, won bipartisan support and gives a major win to domestic automakers.",
+          "whyItMatters": "This ban blocks Chinese car brands from entering the U.S. market, reducing choices for buyers while protecting American car manufacturing jobs.",
+          "explainer": "The federal government has officially banned automobiles made in China from being sold in the United States for a period of at least 15 years. Known as the Connected Vehicle Security Act, the bill received strong bipartisan support in December before being signed into law. The measure provides a significant advantage to U.S. automakers by keeping foreign competitors out of the domestic market. Proponents argue the ban is necessary for national security, while it effectively stops American consumers from purchasing Chinese-made cars.",
+          "keyTerms": [
+            {
+              "term": "Bipartisan",
+              "definition": "Supported by two political parties that usually disagree."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 7,
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T202533Z_1264052689_RC22HPAQU4S6_RTRMADP_3_CUBA-CRISIS-DONROE-DOCTRINE-1024x683.jpg",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
+              "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-2",
+          "headline": "Copper Prices Rise After New 15% U.S. Tariff",
+          "summary": "Copper futures jumped significantly after a 15 percent U.S. tariff on refined copper imports took effect on January 1. The tax rate is scheduled to increase to 30 percent in 2028.",
+          "whyItMatters": "Higher copper prices can increase manufacturing costs for electronics, plumbing, and construction, which may lead to higher prices for consumers.",
+          "explainer": "Copper prices saw their biggest one-day jump since July 2025 following the implementation of a new U.S. import tax. The federal government placed a 15 percent tariff on refined copper from foreign countries starting on January 1. Market analysts note that this duty is already slated to double to 30 percent in 2028. Because copper is widely used in home building, electrical wiring, and consumer goods, price increases in the raw metal often flow down to everyday items and construction projects.",
+          "keyTerms": [
+            {
+              "term": "Futures",
+              "definition": "Financial contracts to buy or sell an asset at a set price on a future date."
+            }
+          ],
+          "disagreement": null,
+          "update": "The 15 percent tariff officially took effect on January 1, causing copper futures to rally.",
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+              "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+            }
+          ]
+        },
+        {
+          "id": "economy-us-3",
+          "headline": "New Medicaid Work Rules Begin Amid State Hurdles",
+          "summary": "New work requirements for Medicaid began on January 1. Many state governments face administrative challenges that could put the health coverage of eligible Americans at risk.",
+          "whyItMatters": "Millions of low-income Americans rely on Medicaid for healthcare, and administrative delays could cause people to lose their benefits.",
+          "explainer": "New federal rules requiring able-bodied adults to work or participate in job-related activities to keep their Medicaid health coverage went into effect on January 1. However, many states are struggling to set up the necessary systems to process these changes smoothly. Officials and health advocates warn that these administrative hurdles might result in eligible individuals losing access to medical care simply because paperwork was not processed in time.",
+          "keyTerms": [
+            {
+              "term": "Medicaid",
+              "definition": "A government program that provides free or low-cost health coverage to people with low incomes."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": null,
+          "sources": [
+            {
+              "name": "CNBC",
+              "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+              "url": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-top",
+      "title": "Sports · Top Headlines",
+      "bricks": [
+        {
+          "id": "sports-top-0",
+          "headline": "NBA Stars Anthony Davis and Draymond Green Traded",
+          "summary": "Ten-time NBA All-Star Anthony Davis is moving to the Golden State Warriors. Four-time NBA champion Draymond Green is heading to the Washington Wizards in a blockbuster trade.",
+          "whyItMatters": "This trade shakes up team lineups and championship hopes for both the Warriors and the Wizards.",
+          "explainer": "In professional basketball, teams often trade players to improve their chances of winning. Ten-time NBA All-Star Anthony Davis is moving to the Golden State Warriors. Four-time NBA champion Draymond Green is heading in the opposite direction to the Washington Wizards as part of the blockbuster deal. Such trades can completely change how both teams play and compete for the rest of the season.",
+          "keyTerms": [
+            {
+              "term": "Trade",
+              "definition": "An agreement where sports teams exchange players with each other."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a95/live/f7193230-05c0-11f2-a0fd-d55129ceb920.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Davis joins Warriors as Green moves to Wizards in blockbuster deal",
+              "url": "https://www.bbc.co.uk/sport/basketball/articles/cwz00d4850kmo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "sports-top-1",
+          "headline": "Bengals Beat Ravens in Overtime to Make Playoffs",
+          "summary": "Led by Joe Burrow, the Cincinnati Bengals secured a spot in the NFL playoffs. They defeated the Baltimore Ravens in a thrilling overtime victory.",
+          "whyItMatters": "The win sends the Bengals forward into the postseason while altering the playoff picture for the Ravens.",
+          "explainer": "The Cincinnati Bengals secured a spot in the NFL playoffs with a hard-fought victory over the Baltimore Ravens. Led by quarterback Joe Burrow, the team won the game in overtime. The win keeps their championship hopes alive as they advance to the postseason, while the Ravens must look ahead to the next challenge.",
+          "keyTerms": [
+            {
+              "term": "Overtime",
+              "definition": "Extra playing time added to break a tie at the end of a regular game."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fbed/live/642c1ee0-05d6-11f2-857b-116d6e26972c.jpg",
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "title": "Burrow & Chase inspire Bengals to win over Ravens",
+              "url": "https://www.bbc.co.uk/sport/american-football/videos/c6x22jye7v7vo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC Sport",
+              "title": "Bengals beat Ravens in overtime to make play-offs",
+              "url": "https://www.bbc.co.uk/sport/american-football/articles/cqwyynl9z030o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nfl",
+      "title": "Sports · NFL",
+      "bricks": [
+        {
+          "id": "sports-nfl-0",
+          "headline": "Bengals Beat Ravens in Overtime to Win Division",
+          "summary": "Joe Burrow threw four touchdowns to help the Cincinnati Bengals beat the Baltimore Ravens in overtime. The win gave Cincinnati its first AFC North title since 2022.",
+          "whyItMatters": "This win secures a division title and a playoff spot for the Bengals, changing their postseason path.",
+          "explainer": "The Cincinnati Bengals played a tight game against the Baltimore Ravens on Thursday night. Quarterback Joe Burrow had a huge game with 410 passing yards and four touchdowns. The Ravens led by at least seven points in the fourth quarter, but a late fumble helped the Bengals tie the game. In overtime, Cincinnati finished the comeback to win 37-30 and claim the AFC North division crown.",
+          "keyTerms": [
+            {
+              "term": "AFC North",
+              "definition": "A group of four professional football teams in the American Football Conference."
+            }
+          ],
+          "disagreement": null,
+          "update": "The Bengals defeated the Ravens in overtime to capture the AFC North title.",
+          "importance": 7,
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766174_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Joe Burrow rallies Bengals to AFC North title, calls it just 'a stepping stone'",
+              "url": "https://www.espn.com/nfl/story/_/id/50936077/joe-burrow-rallies-bengals-afc-north-title-see-stepping-stone"
+            },
+            {
+              "name": "ESPN",
+              "title": "Ravens fumble away shot at upset, fall in OT to Bengals in latest collapse",
+              "url": "https://www.espn.com/nfl/story/_/id/50936139/ravens-drop-another-heartbreaker-fall-bengals-over"
+            },
+            {
+              "name": "ESPN",
+              "title": "Bengals win AFC North title with 37-30 victory over Ravens",
+              "url": "http://www.espn.com/nfl/recap?gameId=401873156"
+            },
+            {
+              "name": "ESPN",
+              "title": "Bengals pull off OT stunner against Ravens to clinch AFC North",
+              "url": "https://www.espn.com/nfl/story/_/id/50931670/2026-nfl-baltimore-ravens-cincinnati-bengals-week-17"
+            },
+            {
+              "name": "ESPN",
+              "title": "Week 17 TNF highlights: Bengals pull out OT win over Ravens",
+              "url": "https://www.espn.com/nfl/story/_/id/50931762/nfl-thursday-night-football-ravens-bengals-week-17"
+            },
+            {
+              "name": "ESPN",
+              "title": "Bengals fans bring black-and-white tiger stripes to the stands against Ravens",
+              "url": "https://www.espn.com/nfl/story/_/id/50933758/bengals-black-white-paycor-stadium-stripe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nba",
+      "title": "Sports · NBA",
+      "bricks": [
+        {
+          "id": "sports-nba-0",
+          "headline": "Josh Kushner and Bob Iger Sign Lakers Purchase Deal",
+          "summary": "Businessmen Josh Kushner and Bob Iger signed a deal to buy the Lakers. They reached the agreement with outgoing owner Mark Walter.",
+          "whyItMatters": "This change in ownership could affect the team's management, spending, and long-term goals for fans.",
+          "explainer": "Businessmen Josh Kushner and Bob Iger have taken a major step toward taking over the Los Angeles Lakers. Sources told ESPN that Kushner and Iger signed a definitive $12.5 billion purchase agreement with the team's outgoing owner, Mark Walter. When a historic sports franchise changes hands, it often brings new leadership and a fresh vision for the future, which fans watch closely to see how it impacts the team's success on the court.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 6,
+          "image": "https://a.espncdn.com/photo/2026/0527/r1664559_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Kushner, Iger sign definitive $12.5B purchase agreement for Lakers",
+              "url": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-1",
+          "headline": "Warriors Plan to Retire Draymond Green's Jersey",
+          "summary": "The Golden State Warriors will retire Draymond Green's No. 23 jersey. Team leaders praised his hard work and long career with the team.",
+          "whyItMatters": "Fans of the team celebrate this honor as a tribute to years of success and memorable championship seasons.",
+          "explainer": "The Golden State Warriors announced plans to retire the No. 23 jersey worn by longtime star Draymond Green. Majority owner Joe Lacob said he is grateful for Green's contributions, and teammate Stephen Curry called Green a franchise immortal. Retiring a player's jersey is a special honor in basketball, meaning no future player on the team will ever wear that number again, cementing Green's legacy in Golden State sports history.",
+          "keyTerms": [
+            {
+              "term": "Jersey retirement",
+              "definition": "A team honors a former player by hanging a shirt with their number on the arena wall so no one else can use it."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2023/0316/r1145234_600x600_1-1.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "'Forever grateful' Warriors plan to retire Draymond Green's No. 23 jersey",
+              "url": "https://www.espn.com/nba/story/_/id/50933236/warriors-plan-retire-draymond-green-no-23-jersey"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-2",
+          "headline": "Warriors Lose Podziemski for Two Weeks",
+          "summary": "The Golden State Warriors will be missing guard Brandin Podziemski. He has an oblique strain and will sit out for at least two weeks.",
+          "whyItMatters": "Injuries to key players force coaches to change their lineups, which can impact the team's chances in upcoming games.",
+          "explainer": "The Golden State Warriors are dealing with a fresh roster challenge after losing starting guard Brandin Podziemski. League sources told ESPN that Podziemski has suffered an oblique strain that will sideline him for at least two weeks. Injuries to starters require teams to lean more heavily on their bench players to fill the gap while key contributors recover.",
+          "keyTerms": [
+            {
+              "term": "Oblique strain",
+              "definition": "An injury to the muscles on the side of the torso, common in twisting and turning sports."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1112/r1744690_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Warriors lose Podziemski for at least 2 weeks due to oblique strain",
+              "url": "https://www.espn.com/nba/story/_/id/50932377/warriors-podziemski-two-weeks-oblique-strain"
+            }
+          ]
+        },
+        {
+          "id": "sports-nba-3",
+          "headline": "Suns Defeat Knicks as Devin Booker Scores 37",
+          "summary": "Devin Booker scored 37 points to help the Phoenix Suns beat the New York Knicks. Jamaree Bouyea added 16 points off the bench.",
+          "whyItMatters": "Game outcomes change team standings and playoff hopes for fans following the regular season.",
+          "explainer": "The Phoenix Suns secured a 121-102 victory over the New York Knicks on Thursday night. Devin Booker led the charge with a 37-point scoring performance, while teammate Jamaree Bouyea contributed a season-high 16 points coming off the bench. The win helps the Suns build momentum as they navigate the long regular season schedule.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910234.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Devin Booker continues scoring spree, drops 37 points as Suns beat Knicks 121-102",
+              "url": "http://www.espn.com/nba/recap?gameId=401910234"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-wnba",
+      "title": "Sports · WNBA",
+      "bricks": [
+        {
+          "id": "sports-wnba-0",
+          "headline": "Chiney Ogwumike Opens First Girls Basketball Facility In Nigeria",
+          "summary": "Former WNBA star Chiney Ogwumike helped open the first girls basketball facility in Nigeria. She says this project is a family tradition of giving back.",
+          "whyItMatters": "This project creates new opportunities for young female basketball players to practice and develop their skills in Nigeria.",
+          "explainer": "Former WNBA star Chiney Ogwumike helped open a new basketball facility in Nigeria. The building is the first of its kind in the country dedicated specifically to girls. Ogwumike shared that working on this project is part of her family tradition of giving back to the community. Facilities like this help young athletes get better access to sports equipment and training spaces to help them grow.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "The facility is now officially open to the public after the unveiling event.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1229/r1765186_968x545_16-9.png",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "WNBA legend Chiney Ogwumike helps open Nigeria's first girls' basketball facility",
+              "url": "https://www.espn.com/espn/story/_/id/50907322/wnba-legend-chiney-ogwumike-helps-open-nigeria-first-girls-basketball-facility"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-mlb",
+      "title": "Sports · MLB",
+      "bricks": [
+        {
+          "id": "sports-mlb-0",
+          "headline": "Former MLB MVP Bobby Shantz Dies at 101",
+          "summary": "Bobby Shantz has died at age 101. He won the American League Most Valuable Player award in 1952 and was a three-time All-Star.",
+          "whyItMatters": "This marks the passing of baseball history as the last living member of the Philadelphia Athletics.",
+          "explainer": "Bobby Shantz was a famous baseball player who achieved great success in the major leagues. In 1952, he won the American League Most Valuable Player award, which is given to the best player in the league each year. He was also named an All-Star three times, meaning he was chosen as one of the top players at his position. At the time of his passing, he was 101 years old and the last surviving player who had played for the Philadelphia Athletics team.",
+          "keyTerms": [
+            {
+              "term": "MVP",
+              "definition": "Stands for Most Valuable Player, an award given to the top player in a sports league."
+            },
+            {
+              "term": "All-Star",
+              "definition": "A player chosen as one of the best at their position in a given season."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2015/0522/mlb_a_glove01jr_B_1296x729.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bobby Shantz, 1952 AL MVP and 3-time All-Star, dies at 101",
+              "url": "https://www.espn.com/mlb/story/_/id/50869539/bobby-shantz-1952-al-mvp-3-all-star-dies-101"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-nhl",
+      "title": "Sports · NHL",
+      "bricks": [
+        {
+          "id": "sports-nhl-0",
+          "headline": "Tampa Bay Lightning Seeks Trade for Suspended Nikita Kucherov",
+          "summary": "The Tampa Bay Lightning suspended star player Nikita Kucherov without pay. A source says he is willing to sit out the rest of the season if needed while the team looks for a trade.",
+          "whyItMatters": "This affects the team's season performance and its roster stability by losing a top player.",
+          "explainer": "The Tampa Bay Lightning have suspended star player Nikita Kucherov without pay as the team works to find a trade partner. According to sources close to the player, Kucherov is comfortable sitting out the remainder of the season if a trade is not worked out quickly. As one of the league's top talents, his absence changes the outlook for the franchise and leaves fans wondering where the former MVP will play next.",
+          "keyTerms": [
+            {
+              "term": "Suspended",
+              "definition": "To temporarily stop a player from playing and getting paid due to a rule break or team decision."
+            }
+          ],
+          "disagreement": null,
+          "update": "The team is actively exploring trade options for the suspended star player.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766050_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Nikita Kucherov matchmaker: 8 possible trades for the reigning NHL MVP",
+              "url": "https://www.espn.com/nhl/story/_/id/50928947/nhl-2026-27-nikita-kucherov-trade-teams-lightning-prospects-draft-picks-rumors-buzz"
+            },
+            {
+              "name": "ESPN",
+              "title": "Source: Lightning's Nikita Kucherov willing to miss rest of season",
+              "url": "https://www.espn.com/nhl/story/_/id/50930019/source-mvp-nikita-kucherov-willing-miss-rest-season"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-1",
+          "headline": "Utah Beats Colorado in NHL Winter Classic",
+          "summary": "Vincent Trocheck scored with forty-four seconds left to give Utah a win over Colorado. MacKenzie Weegar also scored late in the game to help secure the victory in the outdoor Winter Classic.",
+          "whyItMatters": "This game impacts the standings and playoff hopes for both teams involved in the special outdoor event.",
+          "explainer": "The Utah hockey team secured a dramatic victory against the Colorado Avalanche in the NHL Winter Classic, an annual outdoor game held on Thursday night. MacKenzie Weegar tied the game with just over five minutes remaining, and Vincent Trocheck scored the game-winning goal with only forty-four seconds left on the clock. The win gives Utah a memorable victory in a high-profile showcase event.",
+          "keyTerms": [
+            {
+              "term": "Winter Classic",
+              "definition": "An annual professional hockey game played outdoors on a rink built inside a baseball or football stadium."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766151_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Trocheck's late tip-in lifts Mammoth over Avs in Winter Classic",
+              "url": "https://www.espn.com/nhl/story/_/id/50934736/trocheck-late-goal-mammoth-avs-winter-classic"
+            }
+          ]
+        },
+        {
+          "id": "sports-nhl-2",
+          "headline": "Rangers Rally Past Stars with Four Goals in Third Period",
+          "summary": "The New York Rangers came from behind to beat the Dallas Stars 5-4. Tye Kartye and Alexis Lafreniere each scored twice, including two quick goals at the start of the third period.",
+          "whyItMatters": "The win alters the regular-season standings and momentum for both teams.",
+          "explainer": "The New York Rangers pulled off a comeback win against the Dallas Stars, winning 5-4 on Thursday night. Trailing in the game, the Rangers turned things around quickly when Tye Kartye and Alexis Lafreniere each scored their second goals of the night during the first three and a half minutes of the third period. The burst of offense allowed New York to secure the regular-season victory.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401893041.png?templateId=espn.applewatch.awayhome.1",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Tye Kartye and Alexis Lafreniere each score twice as Rangers rally past Stars 5-4",
+              "url": "http://www.espn.com/nhl/recap?gameId=401893041"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cfb",
+      "title": "Sports · College Football",
+      "bricks": [
+        {
+          "id": "sports-cfb-0",
+          "headline": "Missouri Beats Baylor in Fight-Filled Texas Bowl",
+          "summary": "Missouri beat Baylor 31-28 in the Texas Bowl. Quarterback Matt Zollers threw three touchdown passes in the win. Eight players were ejected after a late fight broke out between the teams.",
+          "whyItMatters": "The win finishes Missouri's season with a bowl victory, while the late brawl drew public apologies from both programs.",
+          "explainer": "Missouri defeated Baylor 31-28 to win the Texas Bowl on Thursday. Missouri was led by quarterback Matt Zollers, who threw for 286 yards and three touchdowns to secure the victory. However, the end of the game was marred by an ugly altercation between the two teams. Eight players were ejected following a widespread brawl that broke out after a late onside kick. During the fight, a Baylor player appeared to kick a Missouri player in the head while on the ground. Following the game, officials and leaders from both universities issued public apologies for the behavior of their players.",
+          "keyTerms": [
+            {
+              "term": "Texas Bowl",
+              "definition": "An annual college football bowl game played after the regular season."
+            },
+            {
+              "term": "onside kick",
+              "definition": "A short kickoff where the kicking team attempts to regain possession of the ball."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766171_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Eight ejected in ugly Mizzou-Baylor brawl after late onside kick in Texas Bowl",
+              "url": "https://www.espn.com/college-football/story/_/id/50935462/seven-ejected-missouri-baylor-brawl-texas-bowl"
+            },
+            {
+              "name": "ESPN",
+              "title": "Matt Zollers throws 3 TD passes as Missouri beats Baylor 31-28 in fight-filled Texas Bowl",
+              "url": "http://www.espn.com/ncf/recap?gameId=401874431"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-1",
+          "headline": "More College Football Players Enter Transfer Portal",
+          "summary": "Several more college football players announced plans to change schools. Clemson receiver T.J. Moore, Texas State quarterback Brad Jackson, and Alabama lineman Michael Carroll plan to enter the transfer portal.",
+          "whyItMatters": "Roster changes during the transfer period alter team depth and talent for the upcoming season.",
+          "explainer": "More high-profile college football players have announced their intentions to leave their current programs. Clemson wide receiver T.J. Moore, Alabama offensive lineman Michael Carroll, and Texas State starting quarterback Brad Jackson are all planning to enter the transfer portal. Jackson accumulated over 8,200 total yards and 81 touchdowns during his two seasons as starter at Texas State. Players entering the transfer portal can be recruited by and sign with other college programs for future seasons. Carroll publicly expressed his gratitude to Alabama as he announced his departure.",
+          "keyTerms": [
+            {
+              "term": "transfer portal",
+              "definition": "A database where college athletes signal their intention to transfer to another school."
+            }
+          ],
+          "disagreement": null,
+          "update": "More college football players, including Clemson receiver T.J. Moore and Texas State quarterback Brad Jackson, announced plans to enter the transfer portal.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1230/r1765473_600x400_3-2.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Clemson wide receiver T.J. Moore to enter transfer portal",
+              "url": "https://www.espn.com/college-football/story/_/id/50938711/clemson-wr-tj-moore-enter-transfer-portal"
+            },
+            {
+              "name": "ESPN",
+              "title": "Texas State QB Brad Jackson to enter transfer portal after 2 seasons as starter",
+              "url": "https://www.espn.com/college-football/story/_/id/50938071/texas-state-qb-brad-jackson-enter-transfer-portal"
+            },
+            {
+              "name": "ESPN",
+              "title": "Alabama offensive lineman Michael Carroll entering transfer portal",
+              "url": "https://www.espn.com/college-football/story/_/id/50938192/alabama-offensive-lineman-michael-carroll-entering-transfer-portal"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-2",
+          "headline": "Notre Dame QB CJ Carr Healthy for CFP Game",
+          "summary": "Notre Dame quarterback CJ Carr announced he is fully healthy for the College Football Playoff. He stated he is 100 percent ready for Friday's quarterfinal game against Iowa.",
+          "whyItMatters": "Having a healthy starting quarterback improves Notre Dame's chances of advancing toward a national title.",
+          "explainer": "Notre Dame starting quarterback CJ Carr confirmed that he is physically 100 percent healthy ahead of the team's upcoming College Football Playoff quarterfinal game against Iowa. Carr's health status had been a key question as Notre Dame prepared for the high-stakes postseason match. Notre Dame earned a bye into the quarterfinal round of the expanded 12-team playoff format. The Fighting Irish are scheduled to face Iowa on Friday night, with the winning school advancing directly to the national semifinal round.",
+          "keyTerms": [
+            {
+              "term": "quarterfinal",
+              "definition": "A tournament round with eight teams where the winners move on to the semifinals."
+            }
+          ],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/1115/r1745915_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "QB Carr '100 percent' in for Irish CFP quarterfinal game with Iowa",
+              "url": "https://www.espn.com/college-football/story/_/id/50933078/cj-carr-notre-dame-cfp-quarterfinal-iowa"
+            }
+          ]
+        },
+        {
+          "id": "sports-cfb-3",
+          "headline": "Air Force Extends Coach Troy Calhoun Through 2032",
+          "summary": "Air Force extended head football coach Troy Calhoun with a new six-year contract. Calhoun has coached the team since 2007, and his new agreement runs through 2032.",
+          "whyItMatters": "The long-term extension provides coaching stability for the Air Force football program for years to come.",
+          "explainer": "Air Force has agreed to a new six-year contract extension with head football coach Troy Calhoun, keeping him with the program through the 2032 season. Calhoun has led the Falcons since 2007, making his coaching tenure one of the longest in modern college football. Under his guidance, the program has maintained long-term stability and success. The long-term commitment ensures that Calhoun will continue leading the team's coaching staff and recruiting efforts for the next eight seasons.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2014/0226/ncf_u_troycalhoun_ms_600x400.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Sources: Air Force extends longtime coach Troy Calhoun through 2032",
+              "url": "https://www.espn.com/college-football/story/_/id/50937897/sources-air-force-extends-coach-troy-calhoun-2032"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-cbb",
+      "title": "Sports · College Basketball",
+      "bricks": []
+    },
+    {
+      "id": "sports-mls",
+      "title": "Sports · MLS",
+      "bricks": []
+    },
+    {
+      "id": "sports-epl",
+      "title": "Sports · Premier League",
+      "bricks": [
+        {
+          "id": "sports-epl-0",
+          "headline": "Chelsea Coach Xabi Alonso Rules Out Wesley Fofana Exit",
+          "summary": "Chelsea coach Xabi Alonso says defender Wesley Fofana's apology is an important step and ruled out a January departure. Alonso also praised recent performances from teammates Moises Caicedo and Morgan Rogers.",
+          "whyItMatters": "These squad decisions affect Chelsea's depth and performance as the team competes near the top of the Premier League standings.",
+          "explainer": "Chelsea recently secured a strong 4-0 win against Ipswich, driven by goals from Moises Caicedo and Morgan Rogers. Amidst team successes, coach Xabi Alonso addressed the future of defender Wesley Fofana by calling his recent apology an important step and confirming he will not leave the club in January. Alonso also highlighted the massive impact of Rogers since his big-money arrival and promised more playing time for young forward Chizaram Ezenwata following a surprise debut.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": "Coach Xabi Alonso ruled out a January transfer for defender Wesley Fofana following the team's recent 4-0 victory over Ipswich.",
+          "importance": 5,
+          "image": "https://a.espncdn.com/photo/2027/0101/r1766206_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Wesley Fofana apology 'important,' Chelsea exit ruled out - Xabi Alonso",
+              "url": "https://www.espn.com/soccer/story/_/id/50937581/wesley-fofana-xabi-alonso-chelsea-apology"
+            },
+            {
+              "name": "ESPN",
+              "title": "Xabi Alonso promises Chizaram Ezenwata more Chelsea chances after surprise debut",
+              "url": "https://www.espn.com/soccer/story/_/id/50928341/xabi-alonso-chizaram-ezenwata-chelsea"
+            },
+            {
+              "name": "ESPN",
+              "title": "Xabi Alonso praises 'massive impact' of Morgan Rogers since arrival at Chelsea",
+              "url": "https://www.espn.com/soccer/story/_/id/50923843/chelsea-xabi-alonso-morgan-rogers"
+            },
+            {
+              "name": "ESPN",
+              "title": "Chelsea thump Ipswich, Moisés Caicedo scores twice",
+              "url": "http://www.espn.com/soccer/report/_/gameId/401879189"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-laliga",
+      "title": "Sports · La Liga",
+      "bricks": [
+        {
+          "id": "sports-laliga-0",
+          "headline": "Real Madrid Player Endrick Needs Foot Surgery",
+          "summary": "Real Madrid player Endrick broke his left foot in practice. He will need to have surgery to fix the injury.",
+          "whyItMatters": "This injury means the team will miss a player for upcoming games.",
+          "explainer": "Real Madrid forward Endrick suffered a fracture in his left foot during a Wednesday training session. The injury was severe enough that the Brazilian player will need to undergo surgery. Injuries like this affect a team's lineup and game strategy while the player recovers.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1231/r1766046_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Madrid say Endrick set for surgery after breaking foot in training",
+              "url": "https://www.espn.com/soccer/story/_/id/50930698/endrick-surgery-broken-foot-real-madrid"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-bundesliga",
+      "title": "Sports · Bundesliga",
+      "bricks": []
+    },
+    {
+      "id": "sports-seriea",
+      "title": "Sports · Serie A",
+      "bricks": [
+        {
+          "id": "sports-seriea-0",
+          "headline": "Milan seeks to end trophy drought",
+          "summary": "AC Milan head coach Ruben Amorim warned his players they must end the club's trophy drought. The team is preparing for a match against Monza.",
+          "whyItMatters": "This matters for fans hoping to see their team win a title after two years.",
+          "explainer": "AC Milan head coach Ruben Amorim has sent a clear warning to his squad ahead of their upcoming match against Monza. The team is currently facing a two-year trophy drought, meaning they have not won a major championship in that timeframe. Amorim wants his players to focus and change that record as the season continues. Monza is described as resurgent, meaning they have been playing much better recently and will present a tough challenge for Milan.",
+          "keyTerms": [],
+          "disagreement": null,
+          "update": null,
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1214/r1759822_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Milan boss Ruben Amorim warns players to end club's two-year trophy drought",
+              "url": "https://www.espn.com/soccer/story/_/id/50938461/ac-milan-boss-ruben-amorim-wants-end-club-trophy-drought"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-ligue1",
+      "title": "Sports · Ligue 1",
+      "bricks": []
+    },
+    {
+      "id": "sports-ucl",
+      "title": "Sports · Champions League",
+      "bricks": []
+    },
+    {
+      "id": "sports-f1",
+      "title": "Sports · Formula 1",
+      "bricks": [
+        {
+          "id": "sports-f1-0",
+          "headline": "Lando Norris receives MBE award",
+          "summary": "Formula 1 champion Lando Norris is on the New Year Honours list. He was given an MBE for his work.",
+          "whyItMatters": "It recognizes the driver for his major sports achievements.",
+          "explainer": "Formula 1 champion Lando Norris has been given an MBE on the New Year Honours list. An MBE is an official honor given by the government to recognize special achievements and service. This award highlights his successful career in racing and his impact on the sport. Norris joins other sports stars who also received honors for their work in competitions like cricket and football.",
+          "keyTerms": [
+            {
+              "term": "MBE",
+              "definition": "A special award given by the government to honor someone for their achievements."
+            }
+          ],
+          "disagreement": null,
+          "update": "This is a continuation of yesterday's news about Lando Norris receiving an MBE.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1230/r1765643_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "New Year Honours: Lando Norris, Aaron Ramsey get MBEs, Jonny Bairstow awarded OBE",
+              "url": "https://www.espn.com/f1/story/_/id/50919545/2027-new-year-honours-sports"
+            }
+          ]
+        },
+        {
+          "id": "sports-f1-1",
+          "headline": "Reports explore Christian Horner as a Ferrari candidate",
+          "summary": "Reports look at who might take over leadership roles at Ferrari. Candidates include Massimo Rivola and Christian Horner, though no official changes have been made.",
+          "whyItMatters": "Changes in team leadership can shift the competitive balance and strategy for major racing teams.",
+          "explainer": "Reports are looking at who might take over leadership roles at the Ferrari Formula 1 team. The names discussed as possible candidates include Massimo Rivola and Christian Horner. However, no official changes have been announced yet, and any potential deal faces several obstacles. Observers are also looking at how such a leadership change could affect drivers like Lewis Hamilton.",
+          "keyTerms": [
+            {
+              "term": "candidate",
+              "definition": "A person who is being considered for a job or position."
+            }
+          ],
+          "disagreement": null,
+          "update": "Reports continue to examine potential candidates like Christian Horner for leadership roles at Ferrari.",
+          "importance": 3,
+          "image": "https://a.espncdn.com/photo/2026/1230/r1765550_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Christian Horner to Ferrari? What we know, obstacles and the Lewis Hamilton factor",
+              "url": "https://www.espn.com/f1/story/_/id/50918407/christian-horner-ferrari-lewis-hamilton"
+            },
+            {
+              "name": "ESPN",
+              "title": "Who will be Ferrari's next F1 boss? Rivola, Horner and the leading candidates",
+              "url": "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-golf",
+      "title": "Sports · Golf",
+      "bricks": [
+        {
+          "id": "sports-golf-0",
+          "headline": "Bryson DeChambeau Settles LIV Golf Claim",
+          "summary": "Bryson DeChambeau has reached a settlement regarding his bankruptcy claim against the LIV Golf league. He is now officially discharged from all service to the league.",
+          "whyItMatters": "This marks the formal end of business and legal ties between the player and the defunct golf league.",
+          "explainer": "Bryson DeChambeau has resolved a bankruptcy claim involving LIV Golf. According to the agreement, his claim is now subordinated, meaning it takes a lower priority behind other debts. He is also officially released from any remaining service to the league, which is described as defunct. This brings a clean legal end to his connection with the organization, clearing the way for him to focus entirely on his ongoing professional golf career without lingering court or financial disputes from this venture.",
+          "keyTerms": [
+            {
+              "term": "Bankruptcy",
+              "definition": "A legal process for people or groups who cannot pay back the money they owe."
+            },
+            {
+              "term": "Defunct",
+              "definition": "No longer existing or operating."
+            }
+          ],
+          "disagreement": null,
+          "update": "The legal process has officially concluded with a finalized settlement.",
+          "importance": 4,
+          "image": "https://a.espncdn.com/photo/2026/0718/r1690892_1296x729_16-9.jpg",
+          "sources": [
+            {
+              "name": "ESPN",
+              "title": "Bryson DeChambeau reaches bankruptcy settlement with LIV Golf",
+              "url": "https://www.espn.com/golf/story/_/id/50910924/bryson-dechambeau-reaches-bankruptcy-settlement-liv-golf"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
